@@ -7079,6 +7079,57 @@ const lessons = [
             { en: 'Nice meeting you too.', pr: 'نايس ميتينج يو تو', ar: 'وأنا كمان حلو إني قابلتك.' },
         ],
     },
+    {
+        id: 'onlineorder',
+        number: 139,
+        title: 'طلب أونلاين',
+        subtitle: 'اسأل عن طلب لسه مجاش',
+        intro: 'طلبت جاكيت من موقع ولسه مجاش. هتتصل بخدمة العملاء، وتقول رقم الطلب، وتسأل هيوصل إمتى. الموقف ده مثال للتدريب. الأرقام والمدد أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت طلبت حاجة من موقع ومجتش لسه. بتتصل بخدمة العملاء:',
+                them: 'Hello. Customer service. How can I help you?',
+                themAr: 'أهلا. خدمة العملاء. أقدر أساعدك إزاي؟',
+                choices: ["Hello. I ordered a jacket online last week.", "Hello. I a jacket ordered online last week.", "Hello. Ordered I online a jacket last week."],
+                correct: 0,
+                explain: '"I ordered a jacket online" يعني "طلبت جاكيت أونلاين". بنقول Hello وبعدها I ordered a jacket online last week، وده الترتيب الصح.',
+                phrase: { en: 'I ordered a jacket online.', pr: 'آي أوردرد إيه جاكيت أونلاين', ar: 'طلبت جاكيت أونلاين.' },
+            },
+            {
+                scene: 'الموظف بيسأل:',
+                them: 'Do you have the order number?',
+                themAr: 'معاك رقم الطلب؟',
+                choices: ["Yes. It is four five six seven.", "Yes. It four five six seven is.", "Yes. Is it four five six seven."],
+                correct: 0,
+                explain: '"It is four five six seven" يعني "هو أربعة خمسة ستة سبعة". بنقول Yes وبعدها it is four five six seven، وده الترتيب الصح.',
+                phrase: { en: 'It is four five six seven.', pr: 'إت إز فور فايف سيكس سيفن', ar: 'هو أربعة خمسة ستة سبعة.' },
+            },
+            {
+                scene: 'الموظف بيراجع:',
+                them: 'One moment. Your order is on the way.',
+                themAr: 'لحظة. طلبك في الطريق.',
+                choices: ["When will it arrive?", "When it will arrive?", "It will when arrive?"],
+                correct: 0,
+                explain: '"When will it arrive?" يعني "هيوصل إمتى؟". السؤال بيبدأ بـ When وبعدها will it arrive، وده الترتيب الصح.',
+                phrase: { en: 'When will it arrive?', pr: 'وين ويل إت أرايف', ar: 'هيوصل إمتى؟' },
+            },
+            {
+                scene: 'الموظف بيرد:',
+                them: 'It will arrive in two days.',
+                themAr: 'هيوصل في خلال يومين.',
+                choices: ["Okay. Thank you for checking.", "Okay. Thank you for check.", "Okay. You thank for checking."],
+                correct: 0,
+                explain: '"Thank you for checking" يعني "شكرا إنك راجعت". بنقول Okay وبعدها thank you for checking، وده الترتيب الصح.',
+                phrase: { en: 'Thank you for checking.', pr: 'ثانك يو فور تشيكينج', ar: 'شكرا إنك راجعت.' },
+            },
+        ],
+        phrases: [
+            { en: 'I ordered a jacket online.', pr: 'آي أوردرد إيه جاكيت أونلاين', ar: 'طلبت جاكيت أونلاين.' },
+            { en: 'It is four five six seven.', pr: 'إت إز فور فايف سيكس سيفن', ar: 'هو أربعة خمسة ستة سبعة.' },
+            { en: 'When will it arrive?', pr: 'وين ويل إت أرايف', ar: 'هيوصل إمتى؟' },
+            { en: 'Thank you for checking.', pr: 'ثانك يو فور تشيكينج', ar: 'شكرا إنك راجعت.' },
+        ],
+    },
 ];
 
 const quiz = [
