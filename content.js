@@ -7232,6 +7232,57 @@ const lessons = [
             { en: 'I can stay for an hour.', pr: 'آي كان ستاي فور أن آور', ar: 'أقدر أفضل ساعة.' },
         ],
     },
+    {
+        id: 'stationery',
+        number: 142,
+        title: 'محل الأدوات',
+        subtitle: 'اشترِ كشاكيل وقلم',
+        intro: 'رحت محل أدوات مكتبية. هتقول عايز إيه، وتختار اللون، وتدفع، وترد على البياع. الموقف ده مثال للتدريب. الأسعار أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري كشاكيل وأقلام. البياع بيرحب بيك:',
+                them: 'Welcome. What are you looking for?',
+                themAr: 'أهلا بيك. بتدور على إيه؟',
+                choices: ["I need two notebooks and a pen.", "I two notebooks need and a pen.", "Need I two notebooks and a pen."],
+                correct: 0,
+                explain: '"I need two notebooks and a pen" يعني "محتاج كراستين وقلم". بنقول I need وبعدها two notebooks and a pen، وده الترتيب الصح.',
+                phrase: { en: 'I need two notebooks and a pen.', pr: 'آي نيد تو نوتبوكس أند إيه بن', ar: 'محتاج كراستين وقلم.' },
+            },
+            {
+                scene: 'البياع بيوريك الكشاكيل:',
+                them: 'These notebooks are on the shelf. Which color do you like?',
+                themAr: 'الكشاكيل دي على الرف. بتحب أنهي لون؟',
+                choices: ["I like the blue one.", "I the blue one like.", "Like I the blue one."],
+                correct: 0,
+                explain: '"I like the blue one" يعني "بحب الأزرق". بنقول I like وبعدها the blue one، وده الترتيب الصح.',
+                phrase: { en: 'I like the blue one.', pr: 'آي لايك ذا بلو وان', ar: 'بحب الأزرق.' },
+            },
+            {
+                scene: 'البياع بيحسب الحاجات:',
+                them: 'Here you are. That is ten pounds.',
+                themAr: 'اتفضل. ده عشرة جنيه.',
+                choices: ["Here is the money.", "Here the money is.", "Is here the money."],
+                correct: 0,
+                explain: '"Here is the money" يعني "اتفضل الفلوس". بنقول Here is وبعدها the money، وده الترتيب الصح.',
+                phrase: { en: 'Here is the money.', pr: 'هير إز ذا ماني', ar: 'اتفضل الفلوس.' },
+            },
+            {
+                scene: 'البياع بيدّيك الباقي:',
+                them: 'Here is your change. Do you need a bag?',
+                themAr: 'اتفضل الباقي. عايز شنطة؟',
+                choices: ["No, thank you. I have a bag.", "No, thank you. I a bag have.", "No, thank you. Have I a bag."],
+                correct: 0,
+                explain: '"I have a bag" يعني "لا، شكرا. معايا شنطة". بنقول No, thank you وبعدها I have a bag، وده الترتيب الصح.',
+                phrase: { en: 'I have a bag.', pr: 'آي هاف إيه باج', ar: 'معايا شنطة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need two notebooks and a pen.', pr: 'آي نيد تو نوتبوكس أند إيه بن', ar: 'محتاج كراستين وقلم.' },
+            { en: 'I like the blue one.', pr: 'آي لايك ذا بلو وان', ar: 'بحب الأزرق.' },
+            { en: 'Here is the money.', pr: 'هير إز ذا ماني', ar: 'اتفضل الفلوس.' },
+            { en: 'I have a bag.', pr: 'آي هاف إيه باج', ar: 'معايا شنطة.' },
+        ],
+    },
 ];
 
 const quiz = [
