@@ -7640,6 +7640,57 @@ const lessons = [
             { en: 'Thank you for your help.', pr: 'ثانك يو فور يور هلب', ar: 'شكرا على مساعدتك.' },
         ],
     },
+    {
+        id: 'pickupfriend',
+        number: 150,
+        title: 'هاخدك من البيت',
+        subtitle: 'استنى صاحبك قدام بيته',
+        intro: 'جيت بعربيتك تاخد صاحبك من قدام بيته. هتقوله إنت فين، وتستناه، وتوصفله العربية، وترد على شكره. الموقف ده مثال للتدريب. الدقايق وشكل العربية أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت جاي بالعربية تاخد صاحبك من قدام بيته. بيتصل بيك:',
+                them: 'Hello. Where are you?',
+                themAr: 'أهلا. إنت فين؟',
+                choices: ["I am in front of your building.", "I am your building in front of.", "I in front am of your building."],
+                correct: 0,
+                explain: '"I am in front of your building" يعني "أنا قدام عمارتك". بنقول I am وبعدها in front of your building، وده الترتيب الصح.',
+                phrase: { en: 'I am in front of your building.', pr: 'آي أم إن فرونت أوف يور بيلدينج', ar: 'أنا قدام عمارتك.' },
+            },
+            {
+                scene: 'صاحبك بيرد:',
+                them: 'Okay. I will come down in two minutes.',
+                themAr: 'تمام. هنزل في خلال دقيقتين.',
+                choices: ["No problem. I will wait for you.", "No problem. I wait will for you.", "No problem. Will I wait you for."],
+                correct: 0,
+                explain: '"I will wait for you" يعني "هستناك". بنقول No problem وبعدها I will wait for you، وده الترتيب الصح.',
+                phrase: { en: 'I will wait for you.', pr: 'آي ويل ويت فور يو', ar: 'هستناك.' },
+            },
+            {
+                scene: 'صاحبك نازل وبيسأل:',
+                them: 'I am coming now. Which car is yours?',
+                themAr: 'أنا نازل دلوقتي. عربيتك أنهي واحدة؟',
+                choices: ["It is the white car near the door.", "It is the car white near the door.", "It the white car is near the door."],
+                correct: 0,
+                explain: '"It is the white car near the door" يعني "هي العربية البيضا قريب من الباب". بنقول It is وبعدها the white car near the door، وده الترتيب الصح.',
+                phrase: { en: 'It is the white car.', pr: 'إت إز ذا وايت كار', ar: 'هي العربية البيضا.' },
+            },
+            {
+                scene: 'صاحبك وصل للعربية:',
+                them: 'I see you. Thank you for waiting.',
+                themAr: 'شفتك. شكرا إنك استنيتني.',
+                choices: ["You are welcome. Let us go.", "You welcome are. Let us go.", "You are welcome. Us let go."],
+                correct: 0,
+                explain: '"You are welcome" يعني "العفو. يلا نمشي". بنقول You are welcome وبعدها Let us go، وده الترتيب الصح.',
+                phrase: { en: 'You are welcome.', pr: 'يو آر ويلكَم', ar: 'العفو.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am in front of your building.', pr: 'آي أم إن فرونت أوف يور بيلدينج', ar: 'أنا قدام عمارتك.' },
+            { en: 'I will wait for you.', pr: 'آي ويل ويت فور يو', ar: 'هستناك.' },
+            { en: 'It is the white car.', pr: 'إت إز ذا وايت كار', ar: 'هي العربية البيضا.' },
+            { en: 'You are welcome.', pr: 'يو آر ويلكَم', ar: 'العفو.' },
+        ],
+    },
 ];
 
 const quiz = [
