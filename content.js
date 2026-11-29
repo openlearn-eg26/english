@@ -7436,6 +7436,57 @@ const lessons = [
             { en: 'Thursday is good.', pr: 'ثرزداي إز جود', ar: 'الخميس مناسب.' },
         ],
     },
+    {
+        id: 'renewid',
+        number: 146,
+        title: 'تجديد البطاقة',
+        subtitle: 'جدد بطاقتك في المكتب',
+        intro: 'رحت مكتب حكومي عشان تجدد بطاقتك. هتقول عايز إيه، وتطلع البطاقة القديمة، وتملا الاستمارة، وتتفق على معاد تاني. الموقف ده مثال للتدريب. المدد أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتب حكومي وعايز تجدد بطاقتك. الموظف بيسألك:',
+                them: 'Good morning. How can I help you?',
+                themAr: 'صباح الخير. أقدر أساعدك إزاي؟',
+                choices: ["I need to renew my ID card.", "I need renew to my ID card.", "I to need renew my ID card."],
+                correct: 0,
+                explain: '"I need to renew my ID card" يعني "محتاج أجدد بطاقتي". بنقول I need to renew وبعدها my ID card، وده الترتيب الصح.',
+                phrase: { en: 'I need to renew my ID card.', pr: 'آي نيد تو رينيو ماي آي دي كارد', ar: 'محتاج أجدد بطاقتي.' },
+            },
+            {
+                scene: 'الموظف بيطلب البطاقة القديمة:',
+                them: 'Do you have your old card?',
+                themAr: 'معاك بطاقتك القديمة؟',
+                choices: ["Yes. Here it is.", "Yes. Here is it.", "Yes. It here is."],
+                correct: 0,
+                explain: '"Here it is" يعني "أيوه. اتفضل". بنقول Yes وبعدها Here it is، وده الترتيب الصح.',
+                phrase: { en: 'Here it is.', pr: 'هير إت إز', ar: 'اتفضل.' },
+            },
+            {
+                scene: 'الموظف بيديك ورقة:',
+                them: 'Please fill in this form.',
+                themAr: 'من فضلك املا الاستمارة دي.',
+                choices: ["Okay. Where do I sign?", "Okay. Where I do sign?", "Okay. Do where I sign?"],
+                correct: 0,
+                explain: '"Where do I sign?" يعني "فين أمضي؟". السؤال بيبدأ بـ Where وبعدها do I sign، وده الترتيب الصح.',
+                phrase: { en: 'Where do I sign?', pr: 'وير دو آي ساين', ar: 'فين أمضي؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Sign here. Please come back in one week.',
+                themAr: 'امضي هنا. ارجع بعد أسبوع من فضلك.',
+                choices: ["Thank you. I will come back next week.", "Thank you. I come will back next week.", "Thank you. Will I back come next week."],
+                correct: 0,
+                explain: '"I will come back next week" يعني "هرجع الأسبوع الجاي". بنقول Thank you وبعدها I will come back next week، وده الترتيب الصح.',
+                phrase: { en: 'I will come back next week.', pr: 'آي ويل كَم باك نكست ويك', ar: 'هرجع الأسبوع الجاي.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need to renew my ID card.', pr: 'آي نيد تو رينيو ماي آي دي كارد', ar: 'محتاج أجدد بطاقتي.' },
+            { en: 'Here it is.', pr: 'هير إت إز', ar: 'اتفضل.' },
+            { en: 'Where do I sign?', pr: 'وير دو آي ساين', ar: 'فين أمضي؟' },
+            { en: 'I will come back next week.', pr: 'آي ويل كَم باك نكست ويك', ar: 'هرجع الأسبوع الجاي.' },
+        ],
+    },
 ];
 
 const quiz = [
