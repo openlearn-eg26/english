@@ -7487,6 +7487,57 @@ const lessons = [
             { en: 'I will come back next week.', pr: 'آي ويل كَم باك نكست ويك', ar: 'هرجع الأسبوع الجاي.' },
         ],
     },
+    {
+        id: 'newglasses',
+        number: 147,
+        title: 'نضارة جديدة',
+        subtitle: 'اشترِ إطار نضارة',
+        intro: 'رحت محل نظارات عشان تختار إطار جديد. هتقول عايز إيه، وتختار إطار، وتسأل على السعر، وتتفق على معاد الاستلام. الموقف ده مثال للتدريب. السعر والمدة أمثلة للتدريب، ومفيش فيه كلام طبي.',
+        steps: [
+            {
+                scene: 'إنت في محل نظارات وعايز نضارة جديدة. البياع بيرحب بيك:',
+                them: 'Welcome. How can I help you?',
+                themAr: 'أهلا بيك. أقدر أساعدك إزاي؟',
+                choices: ["I would like a new pair of glasses.", "I would like a pair new of glasses.", "I like would a new pair of glasses."],
+                correct: 0,
+                explain: '"I would like a new pair of glasses" يعني "عايز نضارة جديدة". بنقول I would like وبعدها a new pair of glasses، وده الترتيب الصح.',
+                phrase: { en: 'I would like a new pair of glasses.', pr: 'آي وود لايك إيه نيو بير أوف جلاسيز', ar: 'عايز نضارة جديدة.' },
+            },
+            {
+                scene: 'البياع بيوريك الإطارات:',
+                them: 'Which frame do you like?',
+                themAr: 'بتحب أنهي إطار؟',
+                choices: ["I like this black one.", "I this black one like.", "Like I this black one."],
+                correct: 0,
+                explain: '"I like this black one" يعني "بحب ده الأسود". بنقول I like وبعدها this black one، وده الترتيب الصح.',
+                phrase: { en: 'I like this black one.', pr: 'آي لايك ذيس بلاك وان', ar: 'بحب ده الأسود.' },
+            },
+            {
+                scene: 'البياع بيديك الإطار:',
+                them: 'Please try it on.',
+                themAr: 'اتفضل جرّبه.',
+                choices: ["It looks good. How much is it?", "It good looks. How much is it?", "It looks good. How is much it?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "شكله حلو. بكام؟". السؤال بيبدأ بـ How much وبعدها is it، وده الترتيب الصح.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيرد:',
+                them: 'It is eighty pounds. It will be ready in three days.',
+                themAr: 'بتمانين جنيه. هتبقى جاهزة بعد تلات أيام.',
+                choices: ["Okay. I will come back on Sunday.", "Okay. I come will back on Sunday.", "Okay. Will I come back on Sunday."],
+                correct: 0,
+                explain: '"I will come back on Sunday" يعني "هرجع يوم الأحد". بنقول Okay وبعدها I will come back on Sunday، وده الترتيب الصح.',
+                phrase: { en: 'I will come back on Sunday.', pr: 'آي ويل كَم باك أون صنداي', ar: 'هرجع يوم الأحد.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like a new pair of glasses.', pr: 'آي وود لايك إيه نيو بير أوف جلاسيز', ar: 'عايز نضارة جديدة.' },
+            { en: 'I like this black one.', pr: 'آي لايك ذيس بلاك وان', ar: 'بحب ده الأسود.' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'I will come back on Sunday.', pr: 'آي ويل كَم باك أون صنداي', ar: 'هرجع يوم الأحد.' },
+        ],
+    },
 ];
 
 const quiz = [
