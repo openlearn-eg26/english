@@ -7538,6 +7538,57 @@ const lessons = [
             { en: 'I will come back on Sunday.', pr: 'آي ويل كَم باك أون صنداي', ar: 'هرجع يوم الأحد.' },
         ],
     },
+    {
+        id: 'keyboardshop',
+        number: 148,
+        title: 'كيبورد جديد',
+        subtitle: 'اشترِ كيبورد للابتوب',
+        intro: 'رحت محل كمبيوتر عشان تشتري كيبورد للابتوب. هتقول محتاج إيه، وتختار النوع، وترد على سؤال الماوس، وتسأل تدفع بالكارت. الموقف ده مثال للتدريب. السعر مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل كمبيوتر وعايز كيبورد لابتوبك. البياع بيسألك:',
+                them: 'Hello. What are you looking for?',
+                themAr: 'أهلا. بتدور على إيه؟',
+                choices: ["I need a keyboard for my laptop.", "I need a keyboard my laptop for.", "I a keyboard need for my laptop."],
+                correct: 0,
+                explain: '"I need a keyboard for my laptop" يعني "محتاج كيبورد للابتوب بتاعي". بنقول I need a keyboard وبعدها for my laptop، وده الترتيب الصح.',
+                phrase: { en: 'I need a keyboard for my laptop.', pr: 'آي نيد إيه كيبورد فور ماي لابتوب', ar: 'محتاج كيبورد للابتوب بتاعي.' },
+            },
+            {
+                scene: 'البياع بيوريك نوعين:',
+                them: 'We have a small one and a big one.',
+                themAr: 'عندنا واحد صغير وواحد كبير.',
+                choices: ["I will take the small one.", "I will the small one take.", "I take will the small one."],
+                correct: 0,
+                explain: '"I will take the small one" يعني "هاخد الصغير". بنقول I will take وبعدها the small one، وده الترتيب الصح.',
+                phrase: { en: 'I will take the small one.', pr: 'آي ويل تيك ذا سمول وان', ar: 'هاخد الصغير.' },
+            },
+            {
+                scene: 'البياع بيسأل:',
+                them: 'Do you need a mouse too?',
+                themAr: 'محتاج ماوس كمان؟',
+                choices: ["No, thank you. I have one.", "No, thank you. I one have.", "No, thank you. Have I one."],
+                correct: 0,
+                explain: '"I have one" يعني "لا، شكرا. عندي واحد". بنقول No, thank you وبعدها I have one، وده الترتيب الصح.',
+                phrase: { en: 'I have one.', pr: 'آي هاف وان', ar: 'عندي واحد.' },
+            },
+            {
+                scene: 'البياع بيقولك السعر:',
+                them: 'That is one hundred and twenty pounds.',
+                themAr: 'ده مئة وعشرين جنيه.',
+                choices: ["Can I pay by card?", "Can I by card pay?", "I can pay by card?"],
+                correct: 0,
+                explain: '"Can I pay by card?" يعني "أقدر أدفع بالكارت؟". بنقول Can I pay وبعدها by card، وده الترتيب الصح.',
+                phrase: { en: 'Can I pay by card?', pr: 'كان آي باي باي كارد', ar: 'أقدر أدفع بالكارت؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a keyboard for my laptop.', pr: 'آي نيد إيه كيبورد فور ماي لابتوب', ar: 'محتاج كيبورد للابتوب بتاعي.' },
+            { en: 'I will take the small one.', pr: 'آي ويل تيك ذا سمول وان', ar: 'هاخد الصغير.' },
+            { en: 'I have one.', pr: 'آي هاف وان', ar: 'عندي واحد.' },
+            { en: 'Can I pay by card?', pr: 'كان آي باي باي كارد', ar: 'أقدر أدفع بالكارت؟' },
+        ],
+    },
 ];
 
 const quiz = [
