@@ -7793,6 +7793,57 @@ const lessons = [
             { en: 'Have a good day, sir.', pr: 'هاف إيه جود داي سير', ar: 'يوم سعيد يا عم.' },
         ],
     },
+    {
+        id: 'icecream',
+        number: 153,
+        title: 'آيس كريم',
+        subtitle: 'اطلب آيس كريم من المحل',
+        intro: 'إنت في محل آيس كريم. هتختار الطعم، وتقول عايزه في كوب ولا كون، وتشكر البائع. الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت واقف قدام البائع في محل الآيس كريم. هو بيسألك:',
+                them: 'What flavor would you like?',
+                themAr: 'تحب أي طعم؟',
+                choices: ["I would like chocolate, please.", "I like would chocolate, please.", "Chocolate would I like, please."],
+                correct: 0,
+                explain: '"I would like chocolate, please" يعني "عايز شوكولاتة لو سمحت". بنقول I would like وبعدها الطعم، وده الترتيب الصح.',
+                phrase: { en: 'I would like chocolate, please.', pr: 'آي ود لايك شوكوليت بليز', ar: 'عايز شوكولاتة لو سمحت.' },
+            },
+            {
+                scene: 'البائع بيسألك:',
+                them: 'Would you like it in a cup or a cone?',
+                themAr: 'تحبه في كوب ولا في كون؟',
+                choices: ["A cone, please.", "Please a cone.", "Cone a, please."],
+                correct: 0,
+                explain: '"A cone, please" يعني "كون لو سمحت". بنقول A cone وبعدها please، وده الترتيب الصح.',
+                phrase: { en: 'A cone, please.', pr: 'إيه كون بليز', ar: 'كون لو سمحت.' },
+            },
+            {
+                scene: 'البائع بيسألك:',
+                them: 'One scoop or two scoops?',
+                themAr: 'مغرفة واحدة ولا اتنين؟',
+                choices: ["Two scoops, please.", "Please scoops two.", "Scoops two, please."],
+                correct: 0,
+                explain: '"Two scoops, please" يعني "اتنين مغرفة لو سمحت". بنقول Two scoops وبعدها please، وده الترتيب الصح.',
+                phrase: { en: 'Two scoops, please.', pr: 'تو سكوبس بليز', ar: 'اتنين مغرفة لو سمحت.' },
+            },
+            {
+                scene: 'البائع بيديك الآيس كريم:',
+                them: 'Here you go. Enjoy!',
+                themAr: 'اتفضل. بالهنا!',
+                choices: ["Thank you very much.", "Thank very you much.", "You thank very much."],
+                correct: 0,
+                explain: '"Thank you very much" يعني "شكرا جدا". بنقول Thank you وبعدها very much، وده الترتيب الصح.',
+                phrase: { en: 'Thank you very much.', pr: 'ثانك يو فيري ماتش', ar: 'شكرا جدا.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like chocolate, please.', pr: 'آي ود لايك شوكوليت بليز', ar: 'عايز شوكولاتة لو سمحت.' },
+            { en: 'A cone, please.', pr: 'إيه كون بليز', ar: 'كون لو سمحت.' },
+            { en: 'Two scoops, please.', pr: 'تو سكوبس بليز', ar: 'اتنين مغرفة لو سمحت.' },
+            { en: 'Thank you very much.', pr: 'ثانك يو فيري ماتش', ar: 'شكرا جدا.' },
+        ],
+    },
 ];
 
 const quiz = [
