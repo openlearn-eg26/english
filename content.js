@@ -7895,6 +7895,57 @@ const lessons = [
             { en: 'Thank you. Have a nice day.', pr: 'ثانك يو. هاف إيه نايس داي', ar: 'شكرا. يوم سعيد.' },
         ],
     },
+    {
+        id: 'carmechanic',
+        number: 155,
+        title: 'ميكانيكي العربية',
+        subtitle: 'اشرح مشكلة عربيتك',
+        intro: 'عربيتك فيها مشكلة وإنت عند الميكانيكي. هتشرحله المشكلة، وتسأل هياخد وقت قد إيه، وتسأل عن التكلفة. الموقف ده مثال للتدريب، والوقت والأسعار مجرد أمثلة.',
+        steps: [
+            {
+                scene: 'إنت دخلت ورشة تصليح العربيات. الميكانيكي بيسألك:',
+                them: 'What seems to be the problem?',
+                themAr: 'إيه المشكلة؟',
+                choices: ["The car makes a strange noise.", "The car a strange noise makes.", "Makes the car noise a strange."],
+                correct: 0,
+                explain: '"The car makes a strange noise" يعني "العربية بتطلع صوت غريب". بنقول The car وبعدها makes a strange noise، وده الترتيب الصح.',
+                phrase: { en: 'The car makes a strange noise.', pr: 'ذا كار ميكس إيه ستريند نويز', ar: 'العربية بتطلع صوت غريب.' },
+            },
+            {
+                scene: 'الميكانيكي بيقولك:',
+                them: 'I need to check the engine.',
+                themAr: 'لازم أفحص الموتور.',
+                choices: ["How long will it take?", "How will long it take?", "Long how it will take?"],
+                correct: 0,
+                explain: '"How long will it take?" يعني "هياخد وقت قد إيه؟". بنقول How long وبعدها will it take، وده الترتيب الصح.',
+                phrase: { en: 'How long will it take?', pr: 'هاو لونج ويل إت تيك', ar: 'هياخد وقت قد إيه؟' },
+            },
+            {
+                scene: 'الميكانيكي بيرد:',
+                them: 'It will take about two hours.',
+                themAr: 'هياخد حوالي ساعتين.',
+                choices: ["How much will it cost?", "How will much it cost?", "Much how it will cost?"],
+                correct: 0,
+                explain: '"How much will it cost?" يعني "هيكلف كام؟". بنقول How much وبعدها will it cost، وده الترتيب الصح.',
+                phrase: { en: 'How much will it cost?', pr: 'هاو ماتش ويل إت كوست', ar: 'هيكلف كام؟' },
+            },
+            {
+                scene: 'الميكانيكي بيقولك التكلفة:',
+                them: 'It will cost about three hundred pounds.',
+                themAr: 'هيكلف حوالي تلتمية جنيه.',
+                choices: ["Okay. Please start the work.", "Okay. Start please the work.", "Okay. The work please start."],
+                correct: 0,
+                explain: '"Please start the work" يعني "ابدأ الشغل لو سمحت". بنقول Okay وبعدها Please start the work، وده الترتيب الصح.',
+                phrase: { en: 'Okay. Please start the work.', pr: 'أوكي. بليز ستارت ذا ورك', ar: 'تمام. ابدأ الشغل لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'The car makes a strange noise.', pr: 'ذا كار ميكس إيه ستريند نويز', ar: 'العربية بتطلع صوت غريب.' },
+            { en: 'How long will it take?', pr: 'هاو لونج ويل إت تيك', ar: 'هياخد وقت قد إيه؟' },
+            { en: 'How much will it cost?', pr: 'هاو ماتش ويل إت كوست', ar: 'هيكلف كام؟' },
+            { en: 'Okay. Please start the work.', pr: 'أوكي. بليز ستارت ذا ورك', ar: 'تمام. ابدأ الشغل لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
