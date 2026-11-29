@@ -7334,6 +7334,57 @@ const lessons = [
             { en: 'I will take it.', pr: 'آي ويل تيك إت', ar: 'هاخدها.' },
         ],
     },
+    {
+        id: 'callplumber',
+        number: 144,
+        title: 'كلّم السباك',
+        subtitle: 'الحنفية بتنقّط',
+        intro: 'الحنفية في مطبخك بتنقّط. هتتصل بالسباك، وتقول المشكلة، وتقول عنوانك، وتتفق معاه على معاد. الموقف ده مثال للتدريب. العنوان والمعاد أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'الحنفية في مطبخك بتنقّط وإنت بتتصل بالسباك:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["Hello. The tap in my kitchen is leaking.", "Hello. The tap my kitchen in is leaking.", "Hello. Leaking is the tap in my kitchen."],
+                correct: 0,
+                explain: '"The tap in my kitchen is leaking" يعني "الحنفية في مطبخي بتسرّب". بنقول Hello وبعدها The tap in my kitchen is leaking، وده الترتيب الصح.',
+                phrase: { en: 'The tap is leaking.', pr: 'ذا تاب إز ليكينج', ar: 'الحنفية بتسرّب.' },
+            },
+            {
+                scene: 'السباك بيسأل:',
+                them: 'Where is your house?',
+                themAr: 'بيتك فين؟',
+                choices: ["It is on Garden Street, number twelve.", "It on Garden Street is, number twelve.", "Is it on Garden Street, number twelve."],
+                correct: 0,
+                explain: '"It is on Garden Street, number twelve" يعني "هو في شارع الجنينة، رقم اتناشر". بنقول It is on Garden Street وبعدها number twelve، وده الترتيب الصح.',
+                phrase: { en: 'It is on Garden Street.', pr: 'إت إز أون جاردن ستريت', ar: 'هو في شارع الجنينة.' },
+            },
+            {
+                scene: 'السباك بيحدد معاد:',
+                them: 'I can come tomorrow morning.',
+                themAr: 'أقدر آجي بكرة الصبح.',
+                choices: ["Great. What time can you come?", "Great. What time you can come?", "Great. Can what time you come?"],
+                correct: 0,
+                explain: '"What time can you come?" يعني "تقدر تيجي الساعة كام؟". بنقول Great وبعدها what time can you come، وده الترتيب الصح.',
+                phrase: { en: 'What time can you come?', pr: 'وات تايم كان يو كَم', ar: 'تقدر تيجي الساعة كام؟' },
+            },
+            {
+                scene: 'السباك بيرد:',
+                them: 'I can come at nine.',
+                themAr: 'أقدر آجي الساعة تسعة.',
+                choices: ["Nine is fine. See you tomorrow.", "Nine fine is. See you tomorrow.", "Is nine fine. You see tomorrow."],
+                correct: 0,
+                explain: '"Nine is fine" يعني "تسعة مناسبة. أشوفك بكرة". بنقول Nine is fine وبعدها See you tomorrow، وده الترتيب الصح.',
+                phrase: { en: 'Nine is fine.', pr: 'ناين إز فاين', ar: 'تسعة مناسبة.' },
+            },
+        ],
+        phrases: [
+            { en: 'The tap is leaking.', pr: 'ذا تاب إز ليكينج', ar: 'الحنفية بتسرّب.' },
+            { en: 'It is on Garden Street.', pr: 'إت إز أون جاردن ستريت', ar: 'هو في شارع الجنينة.' },
+            { en: 'What time can you come?', pr: 'وات تايم كان يو كَم', ar: 'تقدر تيجي الساعة كام؟' },
+            { en: 'Nine is fine.', pr: 'ناين إز فاين', ar: 'تسعة مناسبة.' },
+        ],
+    },
 ];
 
 const quiz = [
