@@ -7691,6 +7691,57 @@ const lessons = [
             { en: 'You are welcome.', pr: 'يو آر ويلكَم', ar: 'العفو.' },
         ],
     },
+    {
+        id: 'splitbill',
+        number: 151,
+        title: 'قسّم الحساب',
+        subtitle: 'اقسم الحساب مع صاحبك',
+        intro: 'خلصت أكل مع صاحبك في مطعم. هتطلب تقسموا الحساب، وتدفع نصيبك، وتشكر صاحبك لو عزمك. الموقف ده مثال للتدريب. الأسعار أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت وصاحبك خلصتوا أكل في مطعم. الجرسون بيجيب الحساب:',
+                them: 'Here is the bill. It is ninety pounds.',
+                themAr: 'اتفضلوا الحساب. تسعين جنيه.',
+                choices: ["Can we split the bill?", "Can we the bill split?", "We can split the bill?"],
+                correct: 0,
+                explain: '"Can we split the bill?" يعني "نقدر نقسم الحساب؟". بنقول Can we split وبعدها the bill، وده الترتيب الصح.',
+                phrase: { en: 'Can we split the bill?', pr: 'كان وي سبليت ذا بيل', ar: 'نقدر نقسم الحساب؟' },
+            },
+            {
+                scene: 'الجرسون بيوافق:',
+                them: 'Of course. Each person pays forty-five pounds.',
+                themAr: 'طبعا. كل واحد يدفع خمسة وأربعين جنيه.',
+                choices: ["Great. I will pay my part.", "Great. I pay will my part.", "Great. Will I pay my part."],
+                correct: 0,
+                explain: '"I will pay my part" يعني "هدفع نصيبي". بنقول Great وبعدها I will pay my part، وده الترتيب الصح.',
+                phrase: { en: 'I will pay my part.', pr: 'آي ويل باي ماي بارت', ar: 'هدفع نصيبي.' },
+            },
+            {
+                scene: 'صاحبك بيقولك:',
+                them: 'Let me pay this time. You paid last time.',
+                themAr: 'سيبني أدفع المرة دي. إنت دفعت المرة اللي فاتت.',
+                choices: ["Thank you. Next time is mine.", "Thank you. Next time mine is.", "Thank you. Is next time mine."],
+                correct: 0,
+                explain: '"Next time is mine" يعني "المرة الجاية عليا". بنقول Thank you وبعدها next time is mine، وده الترتيب الصح.',
+                phrase: { en: 'Next time is mine.', pr: 'نكست تايم إز ماين', ar: 'المرة الجاية عليا.' },
+            },
+            {
+                scene: 'الجرسون بيرجع الباقي:',
+                them: 'Here is your change. Have a nice day.',
+                themAr: 'اتفضل الباقي. يوم سعيد.',
+                choices: ["Thank you. You too.", "Thank you. Too you.", "Thank you. You also too."],
+                correct: 0,
+                explain: '"You too" يعني "وإنت كمان". بنقول Thank you وبعدها You too، وده الترتيب الصح.',
+                phrase: { en: 'You too.', pr: 'يو تو', ar: 'وإنت كمان.' },
+            },
+        ],
+        phrases: [
+            { en: 'Can we split the bill?', pr: 'كان وي سبليت ذا بيل', ar: 'نقدر نقسم الحساب؟' },
+            { en: 'I will pay my part.', pr: 'آي ويل باي ماي بارت', ar: 'هدفع نصيبي.' },
+            { en: 'Next time is mine.', pr: 'نكست تايم إز ماين', ar: 'المرة الجاية عليا.' },
+            { en: 'You too.', pr: 'يو تو', ar: 'وإنت كمان.' },
+        ],
+    },
 ];
 
 const quiz = [
