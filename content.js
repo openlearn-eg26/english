@@ -7844,6 +7844,57 @@ const lessons = [
             { en: 'Thank you very much.', pr: 'ثانك يو فيري ماتش', ar: 'شكرا جدا.' },
         ],
     },
+    {
+        id: 'cinematickets',
+        number: 154,
+        title: 'تذكرة السينما',
+        subtitle: 'اشتري تذكرة فيلم',
+        intro: 'إنت في السينما عند شباك التذاكر. هتقول عايز تذكرتين، وتختار الميعاد، وتسأل عن السعر. الموقف ده مثال للتدريب، والفيلم والأسعار مجرد أمثلة.',
+        steps: [
+            {
+                scene: 'إنت واقف عند شباك التذاكر في السينما. الموظف بيسألك:',
+                them: 'How many tickets do you need?',
+                themAr: 'محتاج كام تذكرة؟',
+                choices: ["I need two tickets, please.", "I two need tickets, please.", "Tickets two I need, please."],
+                correct: 0,
+                explain: '"I need two tickets, please" يعني "محتاج تذكرتين لو سمحت". بنقول I need وبعدها two tickets، وده الترتيب الصح.',
+                phrase: { en: 'I need two tickets, please.', pr: 'آي نيد تو تيكتس بليز', ar: 'محتاج تذكرتين لو سمحت.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'Which show do you want?',
+                themAr: 'عايز أنهي حفلة؟',
+                choices: ["The seven o'clock show, please.", "The show seven o'clock, please.", "Seven the o'clock show, please."],
+                correct: 0,
+                explain: '"The seven o\'clock show" يعني "حفلة الساعة سبعة". بنقول The seven o\'clock وبعدها show، وده الترتيب الصح.',
+                phrase: { en: 'The seven o\'clock show, please.', pr: 'ذا سيفن أوكلوك شو بليز', ar: 'حفلة الساعة سبعة لو سمحت.' },
+            },
+            {
+                scene: 'الموظف بيقولك السعر:',
+                them: 'That is one hundred pounds.',
+                themAr: 'ده مية جنيه.',
+                choices: ["Here is the money.", "Here the money is.", "Money the here is."],
+                correct: 0,
+                explain: '"Here is the money" يعني "اتفضل الفلوس". بنقول Here is وبعدها the money، وده الترتيب الصح.',
+                phrase: { en: 'Here is the money.', pr: 'هير إز ذا ماني', ar: 'اتفضل الفلوس.' },
+            },
+            {
+                scene: 'الموظف بيديك التذكرتين:',
+                them: 'Here are your tickets. Enjoy the movie!',
+                themAr: 'اتفضل تذكرتك. استمتع بالفيلم!',
+                choices: ["Thank you. Have a nice day.", "Thank you. Have a day nice.", "You thank. Have nice a day."],
+                correct: 0,
+                explain: '"Have a nice day" يعني "يوم سعيد". بنقول Thank you وبعدها Have a nice day، وده الترتيب الصح.',
+                phrase: { en: 'Thank you. Have a nice day.', pr: 'ثانك يو. هاف إيه نايس داي', ar: 'شكرا. يوم سعيد.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need two tickets, please.', pr: 'آي نيد تو تيكتس بليز', ar: 'محتاج تذكرتين لو سمحت.' },
+            { en: 'The seven o\'clock show, please.', pr: 'ذا سيفن أوكلوك شو بليز', ar: 'حفلة الساعة سبعة لو سمحت.' },
+            { en: 'Here is the money.', pr: 'هير إز ذا ماني', ar: 'اتفضل الفلوس.' },
+            { en: 'Thank you. Have a nice day.', pr: 'ثانك يو. هاف إيه نايس داي', ar: 'شكرا. يوم سعيد.' },
+        ],
+    },
 ];
 
 const quiz = [
