@@ -7589,6 +7589,57 @@ const lessons = [
             { en: 'Can I pay by card?', pr: 'كان آي باي باي كارد', ar: 'أقدر أدفع بالكارت؟' },
         ],
     },
+    {
+        id: 'newsim',
+        number: 149,
+        title: 'شريحة جديدة',
+        subtitle: 'اشترِ شريحة موبايل',
+        intro: 'رحت محل موبايلات عشان تشتري شريحة جديدة. هتقول عايز إيه، وتطلع بطاقتك، وتختار الباقة، وتشكر البياع. الموقف ده مثال للتدريب. الخطوات الحقيقية ممكن تختلف من شركة لشركة.',
+        steps: [
+            {
+                scene: 'إنت في محل موبايلات وعايز شريحة جديدة. البياع بيرحب بيك:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I want a new SIM card.", "I want a SIM new card.", "I a new want SIM card."],
+                correct: 0,
+                explain: '"I want a new SIM card" يعني "عايز شريحة جديدة". بنقول I want وبعدها a new SIM card، وده الترتيب الصح.',
+                phrase: { en: 'I want a new SIM card.', pr: 'آي وانت إيه نيو سيم كارد', ar: 'عايز شريحة جديدة.' },
+            },
+            {
+                scene: 'البياع بيطلب بطاقتك:',
+                them: 'Do you have your ID?',
+                themAr: 'معاك بطاقتك؟',
+                choices: ["Yes. Here it is.", "Yes. Here is it.", "Yes. It here is."],
+                correct: 0,
+                explain: '"Here it is" يعني "أيوه. اتفضل". بنقول Yes وبعدها Here it is، وده الترتيب الصح.',
+                phrase: { en: 'Here it is.', pr: 'هير إت إز', ar: 'اتفضل.' },
+            },
+            {
+                scene: 'البياع بيسأل عن الباقة:',
+                them: 'Which package do you want?',
+                themAr: 'عايز أنهي باقة؟',
+                choices: ["The small one, please.", "The one small, please.", "Small the one, please."],
+                correct: 0,
+                explain: '"The small one, please" يعني "الصغيرة من فضلك". بنقول The small one وبعدها please، وده الترتيب الصح.',
+                phrase: { en: 'The small one, please.', pr: 'ذا سمول وان بليز', ar: 'الصغيرة من فضلك.' },
+            },
+            {
+                scene: 'البياع بيخلّص:',
+                them: 'Done. Please turn your phone off and on.',
+                themAr: 'خلصنا. اقفل موبايلك وافتحه من فضلك.',
+                choices: ["Okay. Thank you for your help.", "Okay. Thank you your help for.", "Okay. You thank for your help."],
+                correct: 0,
+                explain: '"Thank you for your help" يعني "شكرا على مساعدتك". بنقول Okay وبعدها thank you for your help، وده الترتيب الصح.',
+                phrase: { en: 'Thank you for your help.', pr: 'ثانك يو فور يور هلب', ar: 'شكرا على مساعدتك.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a new SIM card.', pr: 'آي وانت إيه نيو سيم كارد', ar: 'عايز شريحة جديدة.' },
+            { en: 'Here it is.', pr: 'هير إت إز', ar: 'اتفضل.' },
+            { en: 'The small one, please.', pr: 'ذا سمول وان بليز', ar: 'الصغيرة من فضلك.' },
+            { en: 'Thank you for your help.', pr: 'ثانك يو فور يور هلب', ar: 'شكرا على مساعدتك.' },
+        ],
+    },
 ];
 
 const quiz = [
