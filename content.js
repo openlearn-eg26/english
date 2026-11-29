@@ -7181,6 +7181,57 @@ const lessons = [
             { en: 'That is very kind.', pr: 'ذات إز فيري كايند', ar: 'ده لطيف جدا منك.' },
         ],
     },
+    {
+        id: 'visitfriend',
+        number: 141,
+        title: 'زيارة صاحبك',
+        subtitle: 'زور صاحبك العيّان في البيت',
+        intro: 'صاحبك تعبان وقاعد في البيت. هتزوره، وتسأله حاسس بإيه، وتديله هدية بسيطة، وتقعد معاه. الموقف ده مثال للتدريب وفيه كلام عادي بس.',
+        steps: [
+            {
+                scene: 'صاحبك عيان في البيت وإنت رايح تزوره. هو بيفتح الباب:',
+                them: 'Hi. Thank you for coming.',
+                themAr: 'أهلا. شكرا إنك جيت.',
+                choices: ["Hi. How are you feeling today?", "Hi. How you are feeling today?", "Hi. Are how you feeling today?"],
+                correct: 0,
+                explain: '"How are you feeling today?" يعني "أنت حاسس بإيه النهارده؟". بنقول Hi وبعدها How are you feeling today، وده الترتيب الصح.',
+                phrase: { en: 'How are you feeling today?', pr: 'هاو آر يو فيلينج توداي', ar: 'أنت حاسس بإيه النهارده؟' },
+            },
+            {
+                scene: 'صاحبك بيرد:',
+                them: 'I am a little tired, but better.',
+                themAr: 'أنا تعبان شوية، بس أحسن.',
+                choices: ["I brought you some fruit.", "I you brought some fruit.", "Brought I you some fruit."],
+                correct: 0,
+                explain: '"I brought you some fruit" يعني "جبتلك شوية فاكهة". بنقول I brought you وبعدها some fruit، وده الترتيب الصح.',
+                phrase: { en: 'I brought you some fruit.', pr: 'آي برووت يو سَم فروت', ar: 'جبتلك شوية فاكهة.' },
+            },
+            {
+                scene: 'صاحبك بيشكرك:',
+                them: 'That is very nice. Please sit down.',
+                themAr: 'ده لطيف جدا. اتفضل اقعد.',
+                choices: ["Thank you. Do you need anything?", "Thank you. You need do anything?", "Thank you. Need you anything?"],
+                correct: 0,
+                explain: '"Do you need anything?" يعني "محتاج حاجة؟". بنقول Thank you وبعدها do you need anything، وده الترتيب الصح.',
+                phrase: { en: 'Do you need anything?', pr: 'دو يو نيد إنيثينج', ar: 'محتاج حاجة؟' },
+            },
+            {
+                scene: 'صاحبك بيرد:',
+                them: 'No, thank you. Just stay and talk.',
+                themAr: 'لا، شكرا. بس خليك واتكلم معايا.',
+                choices: ["Okay. I can stay for an hour.", "Okay. I stay can for an hour.", "Okay. I can for stay an hour."],
+                correct: 0,
+                explain: '"I can stay for an hour" يعني "أقدر أفضل ساعة". بنقول Okay وبعدها I can stay for an hour، وده الترتيب الصح.',
+                phrase: { en: 'I can stay for an hour.', pr: 'آي كان ستاي فور أن آور', ar: 'أقدر أفضل ساعة.' },
+            },
+        ],
+        phrases: [
+            { en: 'How are you feeling today?', pr: 'هاو آر يو فيلينج توداي', ar: 'أنت حاسس بإيه النهارده؟' },
+            { en: 'I brought you some fruit.', pr: 'آي برووت يو سَم فروت', ar: 'جبتلك شوية فاكهة.' },
+            { en: 'Do you need anything?', pr: 'دو يو نيد إنيثينج', ar: 'محتاج حاجة؟' },
+            { en: 'I can stay for an hour.', pr: 'آي كان ستاي فور أن آور', ar: 'أقدر أفضل ساعة.' },
+        ],
+    },
 ];
 
 const quiz = [
