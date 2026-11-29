@@ -7742,6 +7742,57 @@ const lessons = [
             { en: 'You too.', pr: 'يو تو', ar: 'وإنت كمان.' },
         ],
     },
+    {
+        id: 'giveseat',
+        number: 152,
+        title: 'اقعد مكاني',
+        subtitle: 'اعرض مكانك في المترو',
+        intro: 'إنت في المترو وشفت راجل كبير في السن واقف. هتعرض عليه مكانك، وترد على شكره، وتقوله يوم سعيد. الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت قاعد في المترو وراجل كبير في السن واقف جنبك. هو بيسألك:',
+                them: 'Excuse me. Is this seat free?',
+                themAr: 'لو سمحت. الكرسي ده فاضي؟',
+                choices: ["Please take my seat.", "Please my seat take.", "Take please seat my."],
+                correct: 0,
+                explain: '"Please take my seat" يعني "اتفضل اقعد مكاني". بنقول Please وبعدها take my seat، وده الترتيب الصح.',
+                phrase: { en: 'Please take my seat.', pr: 'بليز تيك ماي سيت', ar: 'اتفضل اقعد مكاني.' },
+            },
+            {
+                scene: 'الراجل بيشكرك:',
+                them: 'Thank you, young man. You are very kind.',
+                themAr: 'شكرا يا شاب. إنت محترم جدا.',
+                choices: ["You are welcome. It is my pleasure.", "You welcome are. It is my pleasure.", "You are welcome. My pleasure is it."],
+                correct: 0,
+                explain: '"It is my pleasure" يعني "العفو. ده يسعدني". بنقول You are welcome وبعدها It is my pleasure، وده الترتيب الصح.',
+                phrase: { en: 'It is my pleasure.', pr: 'إت إز ماي بليجر', ar: 'ده يسعدني.' },
+            },
+            {
+                scene: 'الراجل بيسأل:',
+                them: 'Which station are you going to?',
+                themAr: 'إنت رايح أنهي محطة؟',
+                choices: ["I am going to the next station.", "I am going the next to station.", "I going am to the next station."],
+                correct: 0,
+                explain: '"I am going to the next station" يعني "أنا رايح المحطة الجاية". بنقول I am going to وبعدها the next station، وده الترتيب الصح.',
+                phrase: { en: 'I am going to the next station.', pr: 'آي أم جوينج تو ذا نكست ستيشن', ar: 'أنا رايح المحطة الجاية.' },
+            },
+            {
+                scene: 'المترو بيوقف:',
+                them: 'This is the next station.',
+                themAr: 'دي المحطة الجاية.',
+                choices: ["Have a good day, sir.", "Have a day good, sir.", "A good day have, sir."],
+                correct: 0,
+                explain: '"Have a good day, sir" يعني "يوم سعيد يا عم". بنقول Have a good day وبعدها sir، وده الترتيب الصح.',
+                phrase: { en: 'Have a good day, sir.', pr: 'هاف إيه جود داي سير', ar: 'يوم سعيد يا عم.' },
+            },
+        ],
+        phrases: [
+            { en: 'Please take my seat.', pr: 'بليز تيك ماي سيت', ar: 'اتفضل اقعد مكاني.' },
+            { en: 'It is my pleasure.', pr: 'إت إز ماي بليجر', ar: 'ده يسعدني.' },
+            { en: 'I am going to the next station.', pr: 'آي أم جوينج تو ذا نكست ستيشن', ar: 'أنا رايح المحطة الجاية.' },
+            { en: 'Have a good day, sir.', pr: 'هاف إيه جود داي سير', ar: 'يوم سعيد يا عم.' },
+        ],
+    },
 ];
 
 const quiz = [
