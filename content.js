@@ -7283,6 +7283,57 @@ const lessons = [
             { en: 'I have a bag.', pr: 'آي هاف إيه باج', ar: 'معايا شنطة.' },
         ],
     },
+    {
+        id: 'cheaperbag',
+        number: 143,
+        title: 'عايز أرخص',
+        subtitle: 'اطلب شنطة أرخص',
+        intro: 'رحت محل شنط وعايز شنطة ضهر. هتقول بتدور على إيه، وتقول إنها غالية شوية، وتسأل على أرخص، وتاخد الأنسب. الموقف ده مثال للتدريب. الأسعار أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل شنط وعايز شنطة ضهر للشغل. البياع بيسألك:',
+                them: 'Good morning. Can I help you?',
+                themAr: 'صباح الخير. أقدر أساعدك؟',
+                choices: ["Yes. I am looking for a backpack.", "Yes. I looking am for a backpack.", "Yes. Am I looking for a backpack."],
+                correct: 0,
+                explain: '"I am looking for a backpack" يعني "أنا بدور على شنطة ضهر". بنقول Yes وبعدها I am looking for a backpack، وده الترتيب الصح.',
+                phrase: { en: 'I am looking for a backpack.', pr: 'آي أم لوكينج فور إيه باكباك', ar: 'أنا بدور على شنطة ضهر.' },
+            },
+            {
+                scene: 'البياع بيوريك شنطة:',
+                them: 'This one is good. It is two hundred pounds.',
+                themAr: 'دي كويسة. بمئتين جنيه.',
+                choices: ["It is a little expensive for me.", "It a little is expensive for me.", "It is expensive a little for me."],
+                correct: 0,
+                explain: '"It is a little expensive for me" يعني "هي غالية شوية عليا". بنقول It is وبعدها a little expensive for me، وده الترتيب الصح.',
+                phrase: { en: 'It is a little expensive for me.', pr: 'إت إز إيه ليتل إكسبنسيف فور مي', ar: 'هي غالية شوية عليا.' },
+            },
+            {
+                scene: 'البياع بيفكر:',
+                them: 'I understand. Let me think.',
+                themAr: 'فاهمك. خليني أفكر.',
+                choices: ["Do you have a cheaper one?", "Do you have one cheaper?", "You do have a cheaper one?"],
+                correct: 0,
+                explain: '"Do you have a cheaper one?" يعني "عندك واحدة أرخص؟". بنقول Do you have وبعدها a cheaper one، وده الترتيب الصح.',
+                phrase: { en: 'Do you have a cheaper one?', pr: 'دو يو هاف إيه تشيبر وان', ar: 'عندك واحدة أرخص؟' },
+            },
+            {
+                scene: 'البياع بيجيب شنطة تانية:',
+                them: 'Yes. This one is one hundred and fifty pounds.',
+                themAr: 'أيوه. دي بمئة وخمسين جنيه.',
+                choices: ["That is good. I will take it.", "That good is. I will take it.", "That is good. I take will it."],
+                correct: 0,
+                explain: '"I will take it" يعني "كويس. هاخدها". بنقول That is good وبعدها I will take it، وده الترتيب الصح.',
+                phrase: { en: 'I will take it.', pr: 'آي ويل تيك إت', ar: 'هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for a backpack.', pr: 'آي أم لوكينج فور إيه باكباك', ar: 'أنا بدور على شنطة ضهر.' },
+            { en: 'It is a little expensive for me.', pr: 'إت إز إيه ليتل إكسبنسيف فور مي', ar: 'هي غالية شوية عليا.' },
+            { en: 'Do you have a cheaper one?', pr: 'دو يو هاف إيه تشيبر وان', ar: 'عندك واحدة أرخص؟' },
+            { en: 'I will take it.', pr: 'آي ويل تيك إت', ar: 'هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
