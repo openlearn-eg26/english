@@ -7130,6 +7130,57 @@ const lessons = [
             { en: 'Thank you for checking.', pr: 'ثانك يو فور تشيكينج', ar: 'شكرا إنك راجعت.' },
         ],
     },
+    {
+        id: 'askmanager',
+        number: 140,
+        title: 'كلّم المدير',
+        subtitle: 'اطلب تتكلم مع المدير',
+        intro: 'اشتريت سماعة ومش شغالة. هتطلب تتكلم مع المدير، وتشرح المشكلة، وتشكره على الحل. الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل واشتريت سماعة ومش شغالة. بتكلم البياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["Hello. Can I speak to the manager?", "Hello. I can speak to manager the?", "Hello. Speak can I the manager?"],
+                correct: 0,
+                explain: '"Can I speak to the manager?" يعني "أقدر أتكلم مع المدير؟". بنقول Hello وبعدها Can I speak to the manager، وده الترتيب الصح.',
+                phrase: { en: 'Can I speak to the manager?', pr: 'كان آي سبيك تو ذا مانيجر', ar: 'أقدر أتكلم مع المدير؟' },
+            },
+            {
+                scene: 'البياع بيسأل:',
+                them: 'Is there a problem?',
+                themAr: 'في مشكلة؟',
+                choices: ["Yes. This one does not work.", "Yes. This one not does work.", "Yes. Does not this one work."],
+                correct: 0,
+                explain: '"This one does not work" يعني "هذا مش شغال". بنقول Yes وبعدها this one does not work، وده الترتيب الصح.',
+                phrase: { en: 'This one does not work.', pr: 'ذيس وان داز نوت وورك', ar: 'ده مش شغال.' },
+            },
+            {
+                scene: 'المدير جه وبيسألك:',
+                them: 'I am the manager. What happened?',
+                themAr: 'أنا المدير. إيه اللي حصل؟',
+                choices: ["I bought it yesterday.", "I yesterday bought it.", "Bought I it yesterday."],
+                correct: 0,
+                explain: '"I bought it yesterday" يعني "اشتريته امبارح". بنقول I bought it وبعدها yesterday، وده الترتيب الصح.',
+                phrase: { en: 'I bought it yesterday.', pr: 'آي بوت إت يستردي', ar: 'اشتريته امبارح.' },
+            },
+            {
+                scene: 'المدير بيعرض حل:',
+                them: 'I am sorry. I can give you a new one.',
+                themAr: 'أنا آسف. أقدر أديك واحدة جديدة.',
+                choices: ["Thank you. That is very kind.", "Thank you. That very is kind.", "Thank you. Is that kind very."],
+                correct: 0,
+                explain: '"That is very kind" يعني "شكرا. ده لطيف جدا منك". بنقول Thank you وبعدها that is very kind، وده الترتيب الصح.',
+                phrase: { en: 'That is very kind.', pr: 'ذات إز فيري كايند', ar: 'ده لطيف جدا منك.' },
+            },
+        ],
+        phrases: [
+            { en: 'Can I speak to the manager?', pr: 'كان آي سبيك تو ذا مانيجر', ar: 'أقدر أتكلم مع المدير؟' },
+            { en: 'This one does not work.', pr: 'ذيس وان داز نوت وورك', ar: 'ده مش شغال.' },
+            { en: 'I bought it yesterday.', pr: 'آي بوت إت يستردي', ar: 'اشتريته امبارح.' },
+            { en: 'That is very kind.', pr: 'ذات إز فيري كايند', ar: 'ده لطيف جدا منك.' },
+        ],
+    },
 ];
 
 const quiz = [
