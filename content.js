@@ -7385,6 +7385,57 @@ const lessons = [
             { en: 'Nine is fine.', pr: 'ناين إز فاين', ar: 'تسعة مناسبة.' },
         ],
     },
+    {
+        id: 'washingmachine',
+        number: 145,
+        title: 'شراء غسالة',
+        subtitle: 'اشترِ غسالة واسأل على الضمان',
+        intro: 'رحت محل أجهزة عشان تشتري غسالة. هتقول عايز إيه، وتسأل على الضمان، وتطلب توصيل لبيتك. الموقف ده مثال للتدريب. المدد والأيام أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أجهزة وعايز تشتري غسالة. البياع بيرحب بيك:',
+                them: 'Good afternoon. What do you need today?',
+                themAr: 'مساء الخير. محتاج إيه النهارده؟',
+                choices: ["I want to buy a washing machine.", "I want buy to a washing machine.", "I to want buy a washing machine."],
+                correct: 0,
+                explain: '"I want to buy a washing machine" يعني "عايز أشتري غسالة". بنقول I want to buy وبعدها a washing machine، وده الترتيب الصح.',
+                phrase: { en: 'I want to buy a washing machine.', pr: 'آي وانت تو باي إيه واشينج ماشين', ar: 'عايز أشتري غسالة.' },
+            },
+            {
+                scene: 'البياع بيوريك غسالة:',
+                them: 'This one is new and quiet.',
+                themAr: 'دي جديدة وهادية.',
+                choices: ["How long is the warranty?", "How is long the warranty?", "How the warranty is long?"],
+                correct: 0,
+                explain: '"How long is the warranty?" يعني "الضمان مدته قد إيه؟". السؤال بيبدأ بـ How long وبعدها is the warranty، وده الترتيب الصح.',
+                phrase: { en: 'How long is the warranty?', pr: 'هاو لونج إز ذا وورانتي', ar: 'الضمان مدته قد إيه؟' },
+            },
+            {
+                scene: 'البياع بيرد:',
+                them: 'The warranty is two years.',
+                themAr: 'الضمان سنتين.',
+                choices: ["Can you deliver it to my house?", "Can you it deliver to my house?", "You can deliver it to my house?"],
+                correct: 0,
+                explain: '"Can you deliver it to my house?" يعني "تقدر توصّلها لبيتي؟". بنقول Can you deliver it وبعدها to my house، وده الترتيب الصح.',
+                phrase: { en: 'Can you deliver it to my house?', pr: 'كان يو ديليفر إت تو ماي هاوس', ar: 'تقدر توصّلها لبيتي؟' },
+            },
+            {
+                scene: 'البياع بيرد:',
+                them: 'Yes. We can deliver it on Thursday.',
+                themAr: 'أيوه. نقدر نوصّلها يوم الخميس.',
+                choices: ["Thursday is good. Thank you.", "Thursday good is. Thank you.", "Is Thursday good. You thank."],
+                correct: 0,
+                explain: '"Thursday is good" يعني "الخميس مناسب. شكرا". بنقول Thursday is good وبعدها Thank you، وده الترتيب الصح.',
+                phrase: { en: 'Thursday is good.', pr: 'ثرزداي إز جود', ar: 'الخميس مناسب.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to buy a washing machine.', pr: 'آي وانت تو باي إيه واشينج ماشين', ar: 'عايز أشتري غسالة.' },
+            { en: 'How long is the warranty?', pr: 'هاو لونج إز ذا وورانتي', ar: 'الضمان مدته قد إيه؟' },
+            { en: 'Can you deliver it to my house?', pr: 'كان يو ديليفر إت تو ماي هاوس', ar: 'تقدر توصّلها لبيتي؟' },
+            { en: 'Thursday is good.', pr: 'ثرزداي إز جود', ar: 'الخميس مناسب.' },
+        ],
+    },
 ];
 
 const quiz = [
