@@ -8099,6 +8099,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'أوكي. آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'examday',
+        number: 159,
+        title: 'يوم الامتحان',
+        subtitle: 'اتكلم مع المراقب في الامتحان',
+        intro: 'النهارده يوم الامتحان وإنت قاعد في القاعة. هتجاوب على سؤال المدرس، وتسأله عن كلمة، وتسلمه ورقتك. الموقف ده مثال للتدريب، والمدة مجرد مثال.',
+        steps: [
+            {
+                scene: 'إنت قاعد في قاعة الامتحان. المدرس بيسألك:',
+                them: 'Are you ready for the exam?',
+                themAr: 'جاهز للامتحان؟',
+                choices: ["Yes, I studied all week.", "Yes, I all week studied.", "Yes, studied I all week."],
+                correct: 0,
+                explain: '"I studied all week" يعني "ذاكرت الأسبوع كله". بنقول Yes وبعدها I studied all week، وده الترتيب الصح.',
+                phrase: { en: 'Yes, I studied all week.', pr: 'يس آي ستاديد أول ويك', ar: 'أيوه، ذاكرت الأسبوع كله.' },
+            },
+            {
+                scene: 'المدرس بيقولك:',
+                them: 'You have one hour. Please begin.',
+                themAr: 'معاك ساعة. ابدأ لو سمحت.',
+                choices: ["May I ask a question?", "May I a question ask?", "I may ask question a?"],
+                correct: 0,
+                explain: '"May I ask a question?" يعني "ممكن أسأل سؤال؟". بنقول May I وبعدها ask a question، وده الترتيب الصح.',
+                phrase: { en: 'May I ask a question?', pr: 'ماي آي آسك إيه كويستشن', ar: 'ممكن أسأل سؤال؟' },
+            },
+            {
+                scene: 'المدرس بيرد:',
+                them: 'Yes. What is your question?',
+                themAr: 'أيوه. إيه سؤالك؟',
+                choices: ["What does this word mean?", "What this word does mean?", "Does what this word mean?"],
+                correct: 0,
+                explain: '"What does this word mean?" يعني "الكلمة دي معناها إيه؟". بنقول What does وبعدها this word mean، وده الترتيب الصح.',
+                phrase: { en: 'What does this word mean?', pr: 'وات داز ذيس ورد مين', ar: 'الكلمة دي معناها إيه؟' },
+            },
+            {
+                scene: 'الوقت خلص. المدرس بيقولك:',
+                them: 'Time is up. Please stop writing.',
+                themAr: 'الوقت خلص. وقّف كتابة لو سمحت.',
+                choices: ["Okay. Here is my paper.", "Okay. Here my paper is.", "Okay. Paper my here is."],
+                correct: 0,
+                explain: '"Here is my paper" يعني "اتفضل ورقتي". بنقول Okay وبعدها Here is my paper، وده الترتيب الصح.',
+                phrase: { en: 'Okay. Here is my paper.', pr: 'أوكي. هير إز ماي بيبر', ar: 'تمام. اتفضل ورقتي.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I studied all week.', pr: 'يس آي ستاديد أول ويك', ar: 'أيوه، ذاكرت الأسبوع كله.' },
+            { en: 'May I ask a question?', pr: 'ماي آي آسك إيه كويستشن', ar: 'ممكن أسأل سؤال؟' },
+            { en: 'What does this word mean?', pr: 'وات داز ذيس ورد مين', ar: 'الكلمة دي معناها إيه؟' },
+            { en: 'Okay. Here is my paper.', pr: 'أوكي. هير إز ماي بيبر', ar: 'تمام. اتفضل ورقتي.' },
+        ],
+    },
 ];
 
 const quiz = [
