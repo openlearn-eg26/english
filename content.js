@@ -8762,6 +8762,57 @@ const lessons = [
             { en: 'Thank you. I will wait for you.', pr: 'ثانك يو. آي ويل ويت فور يو', ar: 'شكرا. هستناك.' },
         ],
     },
+    {
+        id: 'graduation',
+        number: 172,
+        title: 'مبروك التخرج',
+        subtitle: 'هنّي صاحبك بالتخرج',
+        intro: 'صاحبك اتخرج النهارده. هتهنيه، وتقوله إنه يستاهل، وتقبل دعوته للحفلة. الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'صاحبك خلص الجامعة النهارده. إنت قابلته وبتقوله:',
+                them: 'Hi! I heard you graduated today.',
+                themAr: 'أهلا! سمعت إنك اتخرجت النهارده.',
+                choices: ["Congratulations! I am very proud of you.", "Congratulations! I am proud very of you.", "Congratulations! I am very you of proud."],
+                correct: 0,
+                explain: '"I am very proud of you" يعني "أنا فخور بيك جدا". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Congratulations! I am very proud of you.', pr: 'كونجراتشيوليشنز. آي أم فيري براود أوف يو', ar: 'مبروك! أنا فخور بيك جدا.' },
+            },
+            {
+                scene: 'صاحبك بيقولك:',
+                them: 'Thank you. It was four years of hard work.',
+                themAr: 'شكرا. كانت أربع سنين تعب.',
+                choices: ["You worked hard, and you deserve it.", "You hard worked, and you deserve it.", "You worked hard, and deserve you it."],
+                correct: 0,
+                explain: '"You deserve it" يعني "تستاهل". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'You worked hard, and you deserve it.', pr: 'يو وركد هارد أند يو ديزيرف إت', ar: 'إنت تعبت وتستاهل.' },
+            },
+            {
+                scene: 'صاحبك بيسألك:',
+                them: 'Can you come to the party on Friday?',
+                themAr: 'تقدر تيجي الحفلة يوم الجمعة؟',
+                choices: ["Yes, I would love to come.", "Yes, I would to love come.", "Yes, I love would to come."],
+                correct: 0,
+                explain: '"I would love to come" يعني "أحب أجي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, I would love to come.', pr: 'يس آي وود لاف تو كام', ar: 'أيوه، يسعدني أجي.' },
+            },
+            {
+                scene: 'صاحبك بيقولك:',
+                them: 'Great. I will send you the address.',
+                themAr: 'تمام. هبعتلك العنوان.',
+                choices: ["Thank you. See you on Friday.", "Thank you. You see on Friday.", "Thank you. See Friday you on."],
+                correct: 0,
+                explain: '"See you on Friday" يعني "نشوفك يوم الجمعة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. See you on Friday.', pr: 'ثانك يو. سي يو أون فرايداي', ar: 'شكرا. نشوفك يوم الجمعة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Congratulations! I am very proud of you.', pr: 'كونجراتشيوليشنز. آي أم فيري براود أوف يو', ar: 'مبروك! أنا فخور بيك جدا.' },
+            { en: 'You worked hard, and you deserve it.', pr: 'يو وركد هارد أند يو ديزيرف إت', ar: 'إنت تعبت وتستاهل.' },
+            { en: 'Yes, I would love to come.', pr: 'يس آي وود لاف تو كام', ar: 'أيوه، يسعدني أجي.' },
+            { en: 'Thank you. See you on Friday.', pr: 'ثانك يو. سي يو أون فرايداي', ar: 'شكرا. نشوفك يوم الجمعة.' },
+        ],
+    },
 ];
 
 const quiz = [
