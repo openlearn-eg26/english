@@ -9017,6 +9017,57 @@ const lessons = [
             { en: 'Yes, now I understand. Thank you.', pr: 'يس ناو آي أندرستاند. ثانك يو', ar: 'أيوه، دلوقتي فهمت. شكرا.' },
         ],
     },
+    {
+        id: 'swimpool',
+        number: 177,
+        title: 'الاشتراك في حمام السباحة',
+        subtitle: 'اسأل عن الاشتراك والمواعيد',
+        intro: 'إنت في النادي وعايز تشترك في حمام السباحة. هتسأل عن سعر الاشتراك ومواعيد الفتح. الأسعار والمواعيد في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في النادي وعايز تشترك في حمام السباحة. موظف الاستقبال بيسألك:',
+                them: 'How can I help you?',
+                themAr: 'أقدر أساعدك إزاي؟',
+                choices: ["I would like to join the swimming pool.", "I would like to join the pool swimming.", "I would like join to the swimming pool."],
+                correct: 0,
+                explain: '"I would like to join the swimming pool" يعني "عايز أشترك في حمام السباحة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like to join the swimming pool.', pr: 'آي وود لايك تو جوين ذا سويمينج بول', ar: 'عايز أشترك في حمام السباحة.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'We have a monthly membership.',
+                themAr: 'عندنا اشتراك شهري.',
+                choices: ["How much is the monthly membership?", "How much the monthly membership is?", "How is much the monthly membership?"],
+                correct: 0,
+                explain: '"How much is the monthly membership" يعني "الاشتراك الشهري بكام". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is the monthly membership?', pr: 'هاو ماتش إز ذا مانثلي ممبرشيب', ar: 'الاشتراك الشهري بكام؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'It is four hundred pounds a month.',
+                themAr: 'بأربعمية جنيه في الشهر.',
+                choices: ["What are the opening hours?", "What the opening hours are?", "What are hours the opening?"],
+                correct: 0,
+                explain: '"What are the opening hours" يعني "مواعيد الفتح إيه". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'What are the opening hours?', pr: 'وات آر ذا أوبنينج أورز', ar: 'مواعيد الفتح إيه؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'We open from eight in the morning until ten at night.',
+                themAr: 'بنفتح من تمانية الصبح لحد عشرة بالليل.',
+                choices: ["Great. I would like to start tomorrow.", "Great. I would like start to tomorrow.", "Great. I like would to start tomorrow."],
+                correct: 0,
+                explain: '"I would like to start tomorrow" يعني "عايز أبدأ بكرة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Great. I would like to start tomorrow.', pr: 'جريت. آي وود لايك تو ستارت تومورو', ar: 'تمام. عايز أبدأ بكرة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like to join the swimming pool.', pr: 'آي وود لايك تو جوين ذا سويمينج بول', ar: 'عايز أشترك في حمام السباحة.' },
+            { en: 'How much is the monthly membership?', pr: 'هاو ماتش إز ذا مانثلي ممبرشيب', ar: 'الاشتراك الشهري بكام؟' },
+            { en: 'What are the opening hours?', pr: 'وات آر ذا أوبنينج أورز', ar: 'مواعيد الفتح إيه؟' },
+            { en: 'Great. I would like to start tomorrow.', pr: 'جريت. آي وود لايك تو ستارت تومورو', ar: 'تمام. عايز أبدأ بكرة.' },
+        ],
+    },
 ];
 
 const quiz = [
