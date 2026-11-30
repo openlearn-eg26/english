@@ -8405,6 +8405,57 @@ const lessons = [
             { en: 'Thank you. Enjoy the holiday.', pr: 'ثانك يو. إنجوي ذا هوليداي', ar: 'شكرا. استمتع بالإجازة.' },
         ],
     },
+    {
+        id: 'atmcash',
+        number: 165,
+        title: 'السحب من الـATM',
+        subtitle: 'اسحب فلوس من الماكينة',
+        intro: 'إنت قدام ماكينة ATM وعايز تسحب فلوس. هتطلب مساعدة، وتدخل الكارت، وتسحب الفلوس. الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت واقف قدام ماكينة الـATM وعايز تسحب فلوس. موظف الأمن بيسألك:',
+                them: 'Can I help you with the machine?',
+                themAr: 'أقدر أساعدك في الماكينة؟',
+                choices: ["Yes, please. I want to take out some cash.", "Yes, please. I want to out take some cash.", "Yes, please. I to want take out some cash."],
+                correct: 0,
+                explain: '"أنا عايز أسحب شوية فلوس" يعني "I want to take out some cash". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, please. I want to take out some cash.', pr: 'يس بليز. آي وانت تو تيك آوت سام كاش', ar: 'أيوه لو سمحت. عايز أسحب شوية فلوس.' },
+            },
+            {
+                scene: 'الماكينة مش بتقبل الكارت. الموظف بيقولك:',
+                them: 'Please put the card in again.',
+                themAr: 'من فضلك دخّل الكارت تاني.',
+                choices: ["Okay. The card is in now.", "Okay. The card now is in.", "Okay. Is the card in now."],
+                correct: 0,
+                explain: '"الكارت دخل دلوقتي" يعني "The card is in now". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. The card is in now.', pr: 'أوكي. ذا كارد إز إن ناو', ar: 'تمام. الكارت دخل دلوقتي.' },
+            },
+            {
+                scene: 'الماكينة طلعت رسالة. الموظف بيسألك:',
+                them: 'Did you enter the right PIN?',
+                themAr: 'دخّلت الرقم السري الصح؟',
+                choices: ["No, I made a mistake. I will try again.", "No, I made a mistake. I will again try.", "No, I a mistake made. I will try again."],
+                correct: 0,
+                explain: '"غلطت. هحاول تاني" يعني "I made a mistake. I will try again". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'No, I made a mistake. I will try again.', pr: 'نو آي ميد إيه ميستيك. آي ويل تراي أجين', ar: 'لأ، غلطت. هحاول تاني.' },
+            },
+            {
+                scene: 'الفلوس خرجت. الموظف بيقولك:',
+                them: 'Do not forget your card.',
+                themAr: 'متنساش الكارت بتاعك.',
+                choices: ["Thank you. I have my card.", "Thank you. I my card have.", "Thank you. Have I my card."],
+                correct: 0,
+                explain: '"الكارت معايا" يعني "I have my card". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I have my card.', pr: 'ثانك يو. آي هاف ماي كارد', ar: 'شكرا. الكارت معايا.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, please. I want to take out some cash.', pr: 'يس بليز. آي وانت تو تيك آوت سام كاش', ar: 'أيوه لو سمحت. عايز أسحب شوية فلوس.' },
+            { en: 'Okay. The card is in now.', pr: 'أوكي. ذا كارد إز إن ناو', ar: 'تمام. الكارت دخل دلوقتي.' },
+            { en: 'No, I made a mistake. I will try again.', pr: 'نو آي ميد إيه ميستيك. آي ويل تراي أجين', ar: 'لأ، غلطت. هحاول تاني.' },
+            { en: 'Thank you. I have my card.', pr: 'ثانك يو. آي هاف ماي كارد', ar: 'شكرا. الكارت معايا.' },
+        ],
+    },
 ];
 
 const quiz = [
