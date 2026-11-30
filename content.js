@@ -9476,6 +9476,57 @@ const lessons = [
             { en: 'Thank you. I will take two cans and one brush.', pr: 'آي ويل تيك تو كانز أند وان برش', ar: 'شكرا. هاخد علبتين وفرشة.' },
         ],
     },
+    {
+        id: 'flowershop',
+        number: 186,
+        title: 'شراء ورد لصاحبك',
+        subtitle: 'اشتري باقة ورد لبيت جديد',
+        intro: 'صاحبك اشترى بيت جديد وإنت عايز تهديله ورد. هتسأل عن الورد والسعر. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل ورد وعايز تشتري ورد لصاحبك. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I would like some flowers for a friend.", "I would like some flowers a friend for.", "I like would some flowers for a friend."],
+                correct: 0,
+                explain: '"I would like some flowers for a friend" يعني "عايز شوية ورد لصاحبي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like some flowers for a friend.', pr: 'آي وود لايك سام فلاورز فور ا فريند', ar: 'عايز شوية ورد لصاحبي.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Sure. What is the occasion?',
+                themAr: 'طبعا. إيه المناسبة؟',
+                choices: ["He has a new house. Which flowers are good?", "He has a new house. Which are flowers good?", "He a new house has. Which flowers are good?"],
+                correct: 0,
+                explain: '"Which flowers are good" يعني "أنهي ورد حلو". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'He has a new house. Which flowers are good?', pr: 'ويتش فلاورز آر جود', ar: 'عنده بيت جديد. أنهي ورد حلو؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'These yellow flowers are very nice.',
+                themAr: 'الورد الأصفر ده حلو أوي.',
+                choices: ["I like them. How much is one bunch?", "I like them. How much one bunch is?", "I them like. How much is one bunch?"],
+                correct: 0,
+                explain: '"How much is one bunch" يعني "الباقة بكام". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I like them. How much is one bunch?', pr: 'هاو ماتش إز وان بانش', ar: 'عجبوني. الباقة بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is sixty pounds.',
+                themAr: 'بستين جنيه.',
+                choices: ["Okay. I will take one bunch, please.", "Okay. I will one bunch take, please.", "Okay. Will I take one bunch, please."],
+                correct: 0,
+                explain: '"I will take one bunch" يعني "هاخد باقة واحدة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take one bunch, please.', pr: 'آي ويل تيك وان بانش', ar: 'تمام. هاخد باقة واحدة لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like some flowers for a friend.', pr: 'آي وود لايك سام فلاورز فور ا فريند', ar: 'عايز شوية ورد لصاحبي.' },
+            { en: 'He has a new house. Which flowers are good?', pr: 'ويتش فلاورز آر جود', ar: 'عنده بيت جديد. أنهي ورد حلو؟' },
+            { en: 'I like them. How much is one bunch?', pr: 'هاو ماتش إز وان بانش', ar: 'عجبوني. الباقة بكام؟' },
+            { en: 'Okay. I will take one bunch, please.', pr: 'آي ويل تيك وان بانش', ar: 'تمام. هاخد باقة واحدة لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
