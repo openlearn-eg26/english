@@ -8507,6 +8507,57 @@ const lessons = [
             { en: 'Thank you. It looks very clean.', pr: 'ثانك يو. إت لوكس فيري كلين', ar: 'شكرا. شكلها نضيف قوي.' },
         ],
     },
+    {
+        id: 'buyfridge',
+        number: 167,
+        title: 'شراء تلاجة',
+        subtitle: 'اسأل عن تلاجة وعن الضمان',
+        intro: 'إنت في محل أجهزة كهربائية وعايز تشتري تلاجة. هتقول المقاس اللي محتاجه، وتسأل عن الضمان والتوصيل. الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أجهزة كهربائية وعايز تشتري تلاجة. البائع بيسألك:',
+                them: 'What size fridge do you need?',
+                themAr: 'محتاج تلاجة مقاسها كام؟',
+                choices: ["I need a small fridge for two people.", "I need a fridge small for two people.", "I a small need fridge for two people."],
+                correct: 0,
+                explain: '"I need a small fridge for two people" يعني "محتاج تلاجة صغيرة لاتنين". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a small fridge for two people.', pr: 'آي نيد إيه سمول فريدج فور تو بيبل', ar: 'محتاج تلاجة صغيرة لاتنين.' },
+            },
+            {
+                scene: 'البائع بيقولك:',
+                them: 'This one uses very little electricity.',
+                themAr: 'دي بتستهلك كهرباء قليلة جدا.',
+                choices: ["That is good. How long is the warranty?", "That is good. How long the warranty is?", "That good is. How long is the warranty?"],
+                correct: 0,
+                explain: '"How long is the warranty" يعني "الضمان قد إيه". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How long is the warranty?', pr: 'ذات إز جود. هاو لونج إز ذا وورنتي', ar: 'ده كويس. الضمان قد إيه؟' },
+            },
+            {
+                scene: 'البائع بيقولك:',
+                them: 'The warranty is two years.',
+                themAr: 'الضمان سنتين.',
+                choices: ["Good. Can you deliver it to my home?", "Good. Can you it deliver to my home?", "Good. You can deliver it to my home?"],
+                correct: 0,
+                explain: '"Can you deliver it to my home" يعني "تقدر توصلها لبيتي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. Can you deliver it to my home?', pr: 'جود. كان يو ديليفر إت تو ماي هوم', ar: 'كويس. تقدر توصلها لبيتي؟' },
+            },
+            {
+                scene: 'البائع بيقولك:',
+                them: 'Yes, we can deliver it tomorrow.',
+                themAr: 'أيوه، نقدر نوصلها بكرة.',
+                choices: ["Great. Thank you for your help.", "Great. Thank you for help your.", "Great. Thank you your for help."],
+                correct: 0,
+                explain: '"Thank you for your help" يعني "شكرا على مساعدتك". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Great. Thank you for your help.', pr: 'جريت. ثانك يو فور يور هلب', ar: 'تمام. شكرا على مساعدتك.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a small fridge for two people.', pr: 'آي نيد إيه سمول فريدج فور تو بيبل', ar: 'محتاج تلاجة صغيرة لاتنين.' },
+            { en: 'That is good. How long is the warranty?', pr: 'ذات إز جود. هاو لونج إز ذا وورنتي', ar: 'ده كويس. الضمان قد إيه؟' },
+            { en: 'Good. Can you deliver it to my home?', pr: 'جود. كان يو ديليفر إت تو ماي هوم', ar: 'كويس. تقدر توصلها لبيتي؟' },
+            { en: 'Great. Thank you for your help.', pr: 'جريت. ثانك يو فور يور هلب', ar: 'تمام. شكرا على مساعدتك.' },
+        ],
+    },
 ];
 
 const quiz = [
