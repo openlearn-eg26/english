@@ -8711,6 +8711,57 @@ const lessons = [
             { en: 'Here you are. Thank you very much.', pr: 'هير يو آر. ثانك يو فيري ماتش', ar: 'اتفضل. شكرا جزيلا.' },
         ],
     },
+    {
+        id: 'electrician',
+        number: 171,
+        title: 'الكهربا قاطعة',
+        subtitle: 'كلم فني كهربا',
+        intro: 'الكهربا قطعت في شقتك وإنت بتكلم فني كهربا في التليفون. هتشرح المشكلة وتسمع نصيحته. الموقف ده مثال للتدريب، ومش بديل عن فني مختص.',
+        steps: [
+            {
+                scene: 'الكهربا قطعت في شقتك. إنت بتكلم فني كهربا في التليفون:',
+                them: 'Hello. How can I help you?',
+                themAr: 'ألو. أقدر أساعدك إزاي؟',
+                choices: ["Hello. The power is off in my apartment.", "Hello. The power off is in my apartment.", "Hello. The is power off in my apartment."],
+                correct: 0,
+                explain: '"The power is off" يعني "الكهربا قاطعة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Hello. The power is off in my apartment.', pr: 'هالو. ذا باور إز أوف إن ماي أبارتمنت', ar: 'ألو. الكهربا قاطعة في شقتي.' },
+            },
+            {
+                scene: 'الفني بيسألك:',
+                them: 'Is the power off in the whole building?',
+                themAr: 'الكهربا قاطعة في العمارة كلها؟',
+                choices: ["No, only in my apartment.", "No, in only my apartment.", "No, only my in apartment."],
+                correct: 0,
+                explain: '"Only in my apartment" يعني "في شقتي بس". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'No, only in my apartment.', pr: 'نو أونلي إن ماي أبارتمنت', ar: 'لأ، في شقتي بس.' },
+            },
+            {
+                scene: 'الفني بيقولك:',
+                them: 'Please check the fuse box near the door.',
+                themAr: 'من فضلك بص على علبة الفيوزات جنب الباب.',
+                choices: ["I checked it. One switch is down.", "I checked it. One is switch down.", "I it checked. One switch is down."],
+                correct: 0,
+                explain: '"One switch is down" يعني "مفتاح واحد نازل". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I checked it. One switch is down.', pr: 'آي تشيكت إت. وان سويتش إز داون', ar: 'بصيت عليها. مفتاح واحد نازل.' },
+            },
+            {
+                scene: 'الفني بيقولك:',
+                them: 'Do not touch it. I will come in one hour.',
+                themAr: 'متلمسوش. هاجي كمان ساعة.',
+                choices: ["Thank you. I will wait for you.", "Thank you. I will for you wait.", "Thank you. I wait will for you."],
+                correct: 0,
+                explain: '"I will wait for you" يعني "هستناك". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will wait for you.', pr: 'ثانك يو. آي ويل ويت فور يو', ar: 'شكرا. هستناك.' },
+            },
+        ],
+        phrases: [
+            { en: 'Hello. The power is off in my apartment.', pr: 'هالو. ذا باور إز أوف إن ماي أبارتمنت', ar: 'ألو. الكهربا قاطعة في شقتي.' },
+            { en: 'No, only in my apartment.', pr: 'نو أونلي إن ماي أبارتمنت', ar: 'لأ، في شقتي بس.' },
+            { en: 'I checked it. One switch is down.', pr: 'آي تشيكت إت. وان سويتش إز داون', ar: 'بصيت عليها. مفتاح واحد نازل.' },
+            { en: 'Thank you. I will wait for you.', pr: 'ثانك يو. آي ويل ويت فور يو', ar: 'شكرا. هستناك.' },
+        ],
+    },
 ];
 
 const quiz = [
