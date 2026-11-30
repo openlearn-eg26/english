@@ -7997,6 +7997,57 @@ const lessons = [
             { en: 'Thank you very much.', pr: 'ثانك يو فيري ماتش', ar: 'شكرا جدا.' },
         ],
     },
+    {
+        id: 'drycleaner',
+        number: 157,
+        title: 'المكوجي',
+        subtitle: 'سلّم بدلتك للمكوجي',
+        intro: 'إنت رايح المكوجي علشان تسلّم بدلتك. هتقوله عايز تنضفها، وتسأل هتجهز امتى، وتسأل عن السعر. الموقف ده مثال للتدريب، والأيام والأسعار مجرد أمثلة.',
+        steps: [
+            {
+                scene: 'إنت دخلت محل المكوجي ومعاك بدلتك. المكوجي بيسألك:',
+                them: 'How can I help you?',
+                themAr: 'أقدر أساعدك إزاي؟',
+                choices: ["I would like to clean this suit.", "I would like clean to this suit.", "I like would clean to this suit."],
+                correct: 0,
+                explain: '"I would like to clean this suit" يعني "عايز أنضف البدلة دي". بنقول I would like to clean وبعدها this suit، وده الترتيب الصح.',
+                phrase: { en: 'I would like to clean this suit.', pr: 'آي ود لايك تو كلين ذيس سوت', ar: 'عايز أنضف البدلة دي.' },
+            },
+            {
+                scene: 'المكوجي بيقولك:',
+                them: 'We can do it for you.',
+                themAr: 'نقدر نعملهالك.',
+                choices: ["When will it be ready?", "When it will be ready?", "Will when it be ready?"],
+                correct: 0,
+                explain: '"When will it be ready?" يعني "هتجهز امتى؟". بنقول When will وبعدها it be ready، وده الترتيب الصح.',
+                phrase: { en: 'When will it be ready?', pr: 'ون ويل إت بي ريدي', ar: 'هتجهز امتى؟' },
+            },
+            {
+                scene: 'المكوجي بيرد:',
+                them: 'It will be ready on Thursday.',
+                themAr: 'هتكون جاهزة يوم الخميس.',
+                choices: ["How much is it?", "How is much it?", "Much how is it?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". بنقول How much وبعدها is it، وده الترتيب الصح.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'المكوجي بيقولك السعر:',
+                them: 'It is fifty pounds.',
+                themAr: 'بخمسين جنيه.',
+                choices: ["Okay. I will come on Thursday.", "Okay. I will on Thursday come.", "Okay. Thursday I come will."],
+                correct: 0,
+                explain: '"I will come on Thursday" يعني "هاجي يوم الخميس". بنقول Okay وبعدها I will come on Thursday، وده الترتيب الصح.',
+                phrase: { en: 'Okay. I will come on Thursday.', pr: 'أوكي. آي ويل كام أون ثيرزداي', ar: 'تمام. هاجي يوم الخميس.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like to clean this suit.', pr: 'آي ود لايك تو كلين ذيس سوت', ar: 'عايز أنضف البدلة دي.' },
+            { en: 'When will it be ready?', pr: 'ون ويل إت بي ريدي', ar: 'هتجهز امتى؟' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will come on Thursday.', pr: 'أوكي. آي ويل كام أون ثيرزداي', ar: 'تمام. هاجي يوم الخميس.' },
+        ],
+    },
 ];
 
 const quiz = [
