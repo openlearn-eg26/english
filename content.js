@@ -9680,6 +9680,57 @@ const lessons = [
             { en: 'Great. Can you deliver it to my home?', pr: 'كان يو ديليفر إت تو ماي هوم', ar: 'ممتاز. ممكن توصلها البيت؟' },
         ],
     },
+    {
+        id: 'kettle',
+        number: 190,
+        title: 'شراء غلاية كهربا',
+        subtitle: 'اسأل عن الغلاية والسعر',
+        intro: 'إنت في محل أجهزة منزلية وعايز تشتري غلاية كهربا. هتسأل عنها وعن السعر وتدفع بالكارت. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أجهزة منزلية وعايز تشتري غلاية. بتقول للبياع:',
+                them: 'Good afternoon. Can I help you?',
+                themAr: 'مساء الخير. أقدر أساعدك؟',
+                choices: ["Yes, I need an electric kettle.", "Yes, I need a kettle electric.", "Yes, I an electric need kettle."],
+                correct: 0,
+                explain: '"I need an electric kettle" يعني "محتاج غلاية كهربا". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, I need an electric kettle.', pr: 'آي نيد أن إليكتريك كيتل', ar: 'أيوه، محتاج غلاية كهربا.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one is very popular.',
+                themAr: 'دي مطلوبة جدا.',
+                choices: ["Does it turn off by itself?", "Does turn it off by itself?", "Does it off turn by itself?"],
+                correct: 0,
+                explain: '"Does it turn off by itself" يعني "بتفصل لوحدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it turn off by itself?', pr: 'داز إت تيرن أوف باي إتسيلف', ar: 'بتفصل لوحدها؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it has an automatic switch.',
+                themAr: 'أيوه، فيها مفتاح أوتوماتيك.',
+                choices: ["That is good. How much is it?", "That is good. How much it is?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is one hundred fifty pounds.',
+                themAr: 'بمية وخمسين جنيه.',
+                choices: ["Okay. Can I pay by card?", "Okay. Can I by card pay?", "Okay. I can pay by card?"],
+                correct: 0,
+                explain: '"Can I pay by card" يعني "ممكن أدفع بالكارت". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. Can I pay by card?', pr: 'كان آي باي باي كارد', ar: 'تمام. ممكن أدفع بالكارت؟' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I need an electric kettle.', pr: 'آي نيد أن إليكتريك كيتل', ar: 'أيوه، محتاج غلاية كهربا.' },
+            { en: 'Does it turn off by itself?', pr: 'داز إت تيرن أوف باي إتسيلف', ar: 'بتفصل لوحدها؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'كويس. بكام؟' },
+            { en: 'Okay. Can I pay by card?', pr: 'كان آي باي باي كارد', ar: 'تمام. ممكن أدفع بالكارت؟' },
+        ],
+    },
 ];
 
 const quiz = [
