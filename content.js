@@ -8048,6 +8048,57 @@ const lessons = [
             { en: 'Okay. I will come on Thursday.', pr: 'أوكي. آي ويل كام أون ثيرزداي', ar: 'تمام. هاجي يوم الخميس.' },
         ],
     },
+    {
+        id: 'lightbulbshop',
+        number: 158,
+        title: 'لمبة للبيت',
+        subtitle: 'اشتري لمبة من محل الكهرباء',
+        intro: 'لمبة في البيت اتحرقت وإنت رايح محل الكهرباء. هتقول عايز لمبة، وتختار النوع، وتسأل عن السعر. الموقف ده مثال للتدريب، والأسعار مجرد أمثلة.',
+        steps: [
+            {
+                scene: 'إنت دخلت محل أدوات الكهرباء. البائع بيسألك:',
+                them: 'What do you need today?',
+                themAr: 'محتاج إيه النهارده؟',
+                choices: ["I need a light bulb, please.", "I need a bulb light, please.", "A need I light bulb, please."],
+                correct: 0,
+                explain: '"I need a light bulb" يعني "محتاج لمبة". بنقول I need وبعدها a light bulb، وده الترتيب الصح.',
+                phrase: { en: 'I need a light bulb, please.', pr: 'آي نيد إيه لايت بالب بليز', ar: 'محتاج لمبة لو سمحت.' },
+            },
+            {
+                scene: 'البائع بيسألك:',
+                them: 'Which one do you want, white or yellow?',
+                themAr: 'عايز أنهي واحدة، أبيض ولا أصفر؟',
+                choices: ["The white one, please.", "The one white, please.", "White the one, please."],
+                correct: 0,
+                explain: '"The white one, please" يعني "الأبيض لو سمحت". بنقول The white one وبعدها please، وده الترتيب الصح.',
+                phrase: { en: 'The white one, please.', pr: 'ذا وايت وان بليز', ar: 'الأبيض لو سمحت.' },
+            },
+            {
+                scene: 'البائع بيقولك السعر:',
+                them: 'It is twenty pounds.',
+                themAr: 'بعشرين جنيه.',
+                choices: ["Does it work well?", "Does it well work?", "It does work well?"],
+                correct: 0,
+                explain: '"Does it work well?" يعني "بتشتغل كويس؟". بنقول Does it وبعدها work well، وده الترتيب الصح.',
+                phrase: { en: 'Does it work well?', pr: 'داز إت ورك ويل', ar: 'بتشتغل كويس؟' },
+            },
+            {
+                scene: 'البائع بيرد:',
+                them: 'Yes, it works very well.',
+                themAr: 'أيوه بتشتغل كويس جدا.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. It will I take."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". بنقول Okay وبعدها I will take it، وده الترتيب الصح.',
+                phrase: { en: 'Okay. I will take it.', pr: 'أوكي. آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a light bulb, please.', pr: 'آي نيد إيه لايت بالب بليز', ar: 'محتاج لمبة لو سمحت.' },
+            { en: 'The white one, please.', pr: 'ذا وايت وان بليز', ar: 'الأبيض لو سمحت.' },
+            { en: 'Does it work well?', pr: 'داز إت ورك ويل', ar: 'بتشتغل كويس؟' },
+            { en: 'Okay. I will take it.', pr: 'أوكي. آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
