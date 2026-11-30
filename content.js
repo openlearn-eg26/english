@@ -9170,6 +9170,57 @@ const lessons = [
             { en: 'Here you are. Keep the change.', pr: 'كيب ذا تشينج', ar: 'اتفضل. خلي الباقي.' },
         ],
     },
+    {
+        id: 'busstop',
+        number: 180,
+        title: 'السؤال عن محطة الأتوبيس',
+        subtitle: 'اسأل عن الأتوبيس والمواعيد',
+        intro: 'إنت في الشارع وعايز تروح المطار بالأتوبيس. هتسأل عن المحطة والرقم والمواعيد. الأرقام والمواعيد في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت واقف في الشارع وعايز تعرف محطة الأتوبيس. بتقول لواحد ماشي:',
+                them: 'Hello. Can I help you?',
+                themAr: 'أهلا. أقدر أساعدك؟',
+                choices: ["Yes, where is the bus stop?", "Yes, where the bus stop is?", "Yes, is where the bus stop?"],
+                correct: 0,
+                explain: '"Where is the bus stop" يعني "فين محطة الأتوبيس". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, where is the bus stop?', pr: 'وير إز ذا باس ستوب', ar: 'أيوه، فين محطة الأتوبيس؟' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'It is near the bank, on the left.',
+                themAr: 'هي جنب البنك، على الشمال.',
+                choices: ["Thank you. Which bus goes to the airport?", "Thank you. Which goes bus to the airport?", "Thank you. Which bus to goes the airport?"],
+                correct: 0,
+                explain: '"Which bus goes to the airport" يعني "أنهي أتوبيس رايح المطار". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. Which bus goes to the airport?', pr: 'ويتش باس جوز تو ذا إيربورت', ar: 'شكرا. أنهي أتوبيس رايح المطار؟' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'Take number twenty.',
+                themAr: 'خد رقم عشرين.',
+                choices: ["Okay. How often does it come?", "Okay. How often it does come?", "Okay. How does often it come?"],
+                correct: 0,
+                explain: '"How often does it come" يعني "بييجي كل قد إيه". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. How often does it come?', pr: 'هاو أوفن داز إت كام', ar: 'تمام. بييجي كل قد إيه؟' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'Every ten minutes.',
+                themAr: 'كل عشر دقايق.',
+                choices: ["Great. Thank you for your help.", "Great. Thank you for help your.", "Great. You thank for your help."],
+                correct: 0,
+                explain: '"Thank you for your help" يعني "شكرا على مساعدتك". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Great. Thank you for your help.', pr: 'ثانك يو فور يور هيلب', ar: 'ممتاز. شكرا على مساعدتك.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, where is the bus stop?', pr: 'وير إز ذا باس ستوب', ar: 'أيوه، فين محطة الأتوبيس؟' },
+            { en: 'Thank you. Which bus goes to the airport?', pr: 'ويتش باس جوز تو ذا إيربورت', ar: 'شكرا. أنهي أتوبيس رايح المطار؟' },
+            { en: 'Okay. How often does it come?', pr: 'هاو أوفن داز إت كام', ar: 'تمام. بييجي كل قد إيه؟' },
+            { en: 'Great. Thank you for your help.', pr: 'ثانك يو فور يور هيلب', ar: 'ممتاز. شكرا على مساعدتك.' },
+        ],
+    },
 ];
 
 const quiz = [
