@@ -9425,6 +9425,57 @@ const lessons = [
             { en: 'Great. Thank you for your help.', pr: 'ثانك يو فور يور هيلب', ar: 'ممتاز. شكرا على مساعدتك.' },
         ],
     },
+    {
+        id: 'paintshop',
+        number: 185,
+        title: 'شراء دهان للأوضة',
+        subtitle: 'اشتري دهان وفرش من المحل',
+        intro: 'إنت في محل دهانات وعايز تدهن أوضتك بلون أبيض. هتسأل عن عدد العلب والفرش. الكميات في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل دهانات وعايز تدهن أوضة. بتقول للبياع:',
+                them: 'Welcome. What are you looking for?',
+                themAr: 'أهلا بيك. بتدور على إيه؟',
+                choices: ["I need white paint for my room.", "I need paint white for my room.", "I white need paint for my room."],
+                correct: 0,
+                explain: '"I need white paint for my room" يعني "محتاج دهان أبيض لأوضتي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need white paint for my room.', pr: 'آي نيد وايت بينت فور ماي روم', ar: 'محتاج دهان أبيض لأوضتي.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'How big is the room?',
+                themAr: 'الأوضة كبيرة قد إيه؟',
+                choices: ["It is small. How many cans do I need?", "It is small. How many cans I do need?", "It is small. How do many cans I need?"],
+                correct: 0,
+                explain: '"How many cans do I need" يعني "محتاج كام علبة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'It is small. How many cans do I need?', pr: 'هاو ميني كانز دو آي نيد', ar: 'صغيرة. محتاج كام علبة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Two cans are enough.',
+                themAr: 'علبتين كفاية.',
+                choices: ["Good. Do you also have brushes?", "Good. Do also you have brushes?", "Good. You do also have brushes?"],
+                correct: 0,
+                explain: '"Do you also have brushes" يعني "عندك فرش كمان". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. Do you also have brushes?', pr: 'دو يو أولسو هاف بروشيز', ar: 'كويس. عندك فرش كمان؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they are on the second shelf.',
+                themAr: 'أيوه، هما على الرف التاني.',
+                choices: ["Thank you. I will take two cans and one brush.", "Thank you. I will two cans take and one brush.", "Thank you. I take will two cans and one brush."],
+                correct: 0,
+                explain: '"I will take two cans and one brush" يعني "هاخد علبتين وفرشة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will take two cans and one brush.', pr: 'آي ويل تيك تو كانز أند وان برش', ar: 'شكرا. هاخد علبتين وفرشة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need white paint for my room.', pr: 'آي نيد وايت بينت فور ماي روم', ar: 'محتاج دهان أبيض لأوضتي.' },
+            { en: 'It is small. How many cans do I need?', pr: 'هاو ميني كانز دو آي نيد', ar: 'صغيرة. محتاج كام علبة؟' },
+            { en: 'Good. Do you also have brushes?', pr: 'دو يو أولسو هاف بروشيز', ar: 'كويس. عندك فرش كمان؟' },
+            { en: 'Thank you. I will take two cans and one brush.', pr: 'آي ويل تيك تو كانز أند وان برش', ar: 'شكرا. هاخد علبتين وفرشة.' },
+        ],
+    },
 ];
 
 const quiz = [
