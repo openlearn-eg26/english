@@ -8609,6 +8609,57 @@ const lessons = [
             { en: 'That sounds good. I will take it.', pr: 'ذات ساوندز جود. آي ويل تيك إت', ar: 'كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'nileboat',
+        number: 169,
+        title: 'مركب في النيل',
+        subtitle: 'اركب مركب شراعي على النيل',
+        intro: 'إنت على كورنيش النيل وعايز تركب مركب شراعي. هتسأل عن السعر وعدد الركاب، وتشكر صاحب المركب. السعر في الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت على كورنيش النيل وعايز تركب مركب شراعي. صاحب المركب بيسألك:',
+                them: 'Do you want a boat ride on the Nile?',
+                themAr: 'عايز تركب مركب في النيل؟',
+                choices: ["Yes, how much is an hour?", "Yes, how much an hour is?", "Yes, how is much an hour?"],
+                correct: 0,
+                explain: '"How much is an hour" يعني "الساعة بكام". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, how much is an hour?', pr: 'يس هاو ماتش إز إن آور', ar: 'أيوه، الساعة بكام؟' },
+            },
+            {
+                scene: 'صاحب المركب بيقولك:',
+                them: 'It is one hundred pounds for the boat.',
+                themAr: 'المركب بمية جنيه.',
+                choices: ["That is fine. How many people can come?", "That is fine. How many can people come?", "That fine is. How many people can come?"],
+                correct: 0,
+                explain: '"How many people can come" يعني "كام واحد يقدر يركب". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is fine. How many people can come?', pr: 'ذات إز فاين. هاو ماني بيبل كان كام', ar: 'ماشي. كام واحد يقدر يركب؟' },
+            },
+            {
+                scene: 'صاحب المركب بيقولك:',
+                them: 'Up to six people can come.',
+                themAr: 'لحد ستة أشخاص يقدروا يركبوا.',
+                choices: ["Good. We are four people.", "Good. We four are people.", "Good. We are people four."],
+                correct: 0,
+                explain: '"We are four people" يعني "إحنا أربعة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. We are four people.', pr: 'جود. وي آر فور بيبل', ar: 'كويس. إحنا أربعة.' },
+            },
+            {
+                scene: 'المركب وقفت عند الشط. صاحب المركب بيقولك:',
+                them: 'I hope you enjoyed the ride.',
+                themAr: 'أتمنى الرحلة عجبتكم.',
+                choices: ["Yes, thank you. It was beautiful.", "Yes, thank you. It beautiful was.", "Yes, thank you. Was it beautiful."],
+                correct: 0,
+                explain: '"It was beautiful" يعني "كانت حلوة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, thank you. It was beautiful.', pr: 'يس ثانك يو. إت واز بيوتيفول', ar: 'أيوه، شكرا. كانت حلوة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, how much is an hour?', pr: 'يس هاو ماتش إز إن آور', ar: 'أيوه، الساعة بكام؟' },
+            { en: 'That is fine. How many people can come?', pr: 'ذات إز فاين. هاو ماني بيبل كان كام', ar: 'ماشي. كام واحد يقدر يركب؟' },
+            { en: 'Good. We are four people.', pr: 'جود. وي آر فور بيبل', ar: 'كويس. إحنا أربعة.' },
+            { en: 'Yes, thank you. It was beautiful.', pr: 'يس ثانك يو. إت واز بيوتيفول', ar: 'أيوه، شكرا. كانت حلوة.' },
+        ],
+    },
 ];
 
 const quiz = [
