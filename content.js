@@ -8354,6 +8354,57 @@ const lessons = [
             { en: 'Get well soon, my friend.', pr: 'جيت ويل سون ماي فريند', ar: 'ألف سلامة يا صاحبي.' },
         ],
     },
+    {
+        id: 'eidgreeting',
+        number: 164,
+        title: 'تهنئة العيد',
+        subtitle: 'هنّي جارك بالعيد',
+        intro: 'النهارده أول يوم العيد وإنت قابلت جارك على السلم. هتهنيه بالعيد، وتشكره على الحلويات، وتتمنى له يوم حلو. الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت قابلت جارك يوم العيد. هو بيقولك:',
+                them: 'Eid Mubarak!',
+                themAr: 'عيد مبارك!',
+                choices: ["Eid Mubarak! I hope you have a happy Eid.", "Eid Mubarak! I hope you a happy Eid have.", "Eid Mubarak! Happy I hope you have Eid."],
+                correct: 0,
+                explain: '"I hope you have a happy Eid" يعني "أتمنى لك عيد سعيد". بنقول Eid Mubarak وبعدها I hope you have a happy Eid، وده الترتيب الصح.',
+                phrase: { en: 'Eid Mubarak! I hope you have a happy Eid.', pr: 'عيد مبارك. آي هوب يو هاف إيه هابي عيد', ar: 'عيد مبارك! أتمنى لك عيد سعيد.' },
+            },
+            {
+                scene: 'جارك بيقولك:',
+                them: 'Thank you. Please take some sweets.',
+                themAr: 'شكرا. اتفضل خد حلويات.',
+                choices: ["Thank you. They look delicious.", "Thank you. They delicious look.", "Thank you. Look they delicious."],
+                correct: 0,
+                explain: '"They look delicious" يعني "شكلها حلو قوي". بنقول Thank you وبعدها They look delicious، وده الترتيب الصح.',
+                phrase: { en: 'Thank you. They look delicious.', pr: 'ثانك يو. ذاي لوك ديليشس', ar: 'شكرا. شكلها حلو قوي.' },
+            },
+            {
+                scene: 'جارك بيسألك:',
+                them: 'Are you going to visit your family today?',
+                themAr: 'هتزور أهلك النهارده؟',
+                choices: ["Yes, I am going to visit my family after lunch.", "Yes, I am going visit to my family after lunch.", "Yes, I going am to visit my family after lunch."],
+                correct: 0,
+                explain: '"I am going to visit my family after lunch" يعني "هزور أهلي بعد الغدا". بنقول Yes وبعدها I am going to visit my family after lunch، وده الترتيب الصح.',
+                phrase: { en: 'Yes, I am going to visit my family after lunch.', pr: 'يس آي أم جوينج تو فيزيت ماي فاميلي آفتر لانش', ar: 'أيوه، هزور أهلي بعد الغدا.' },
+            },
+            {
+                scene: 'جارك بيقولك:',
+                them: 'Have a wonderful day.',
+                themAr: 'يوم جميل.',
+                choices: ["Thank you. Enjoy the holiday.", "Thank you. The holiday enjoy.", "Thank you. Holiday the enjoy."],
+                correct: 0,
+                explain: '"Enjoy the holiday" يعني "استمتع بالإجازة". بنقول Thank you وبعدها Enjoy the holiday، وده الترتيب الصح.',
+                phrase: { en: 'Thank you. Enjoy the holiday.', pr: 'ثانك يو. إنجوي ذا هوليداي', ar: 'شكرا. استمتع بالإجازة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Eid Mubarak! I hope you have a happy Eid.', pr: 'عيد مبارك. آي هوب يو هاف إيه هابي عيد', ar: 'عيد مبارك! أتمنى لك عيد سعيد.' },
+            { en: 'Thank you. They look delicious.', pr: 'ثانك يو. ذاي لوك ديليشس', ar: 'شكرا. شكلها حلو قوي.' },
+            { en: 'Yes, I am going to visit my family after lunch.', pr: 'يس آي أم جوينج تو فيزيت ماي فاميلي آفتر لانش', ar: 'أيوه، هزور أهلي بعد الغدا.' },
+            { en: 'Thank you. Enjoy the holiday.', pr: 'ثانك يو. إنجوي ذا هوليداي', ar: 'شكرا. استمتع بالإجازة.' },
+        ],
+    },
 ];
 
 const quiz = [
