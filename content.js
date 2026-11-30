@@ -8150,6 +8150,57 @@ const lessons = [
             { en: 'Okay. Here is my paper.', pr: 'أوكي. هير إز ماي بيبر', ar: 'تمام. اتفضل ورقتي.' },
         ],
     },
+    {
+        id: 'burgerorder',
+        number: 160,
+        title: 'وجبة سريعة',
+        subtitle: 'اطلب وجبة من مطعم برجر',
+        intro: 'إنت جعان وداخل مطعم برجر. هتطلب ساندوتش فراخ، وتختار مشروب، وتقول هتاخده معاك. الموقف ده مثال للتدريب، والأسعار مجرد أمثلة.',
+        steps: [
+            {
+                scene: 'إنت واقف عند الكاشير في مطعم برجر. الكاشير بيسألك:',
+                them: 'Welcome. What can I get you?',
+                themAr: 'أهلا بيك. أجيبلك إيه؟',
+                choices: ["I would like a chicken burger, please.", "I would like a burger chicken, please.", "A chicken would I like burger, please."],
+                correct: 0,
+                explain: '"I would like a chicken burger" يعني "عايز برجر فراخ". بنقول I would like وبعدها a chicken burger، وده الترتيب الصح.',
+                phrase: { en: 'I would like a chicken burger, please.', pr: 'آي ود لايك إيه تشيكن بيرجر بليز', ar: 'عايز برجر فراخ لو سمحت.' },
+            },
+            {
+                scene: 'الكاشير بيسألك:',
+                them: 'Would you like a drink with that?',
+                themAr: 'تحب مشروب معاه؟',
+                choices: ["Yes, a cold drink, please.", "Yes, a drink cold, please.", "Yes, cold a drink, please."],
+                correct: 0,
+                explain: '"A cold drink" يعني "مشروب بارد". بنقول Yes وبعدها a cold drink، وده الترتيب الصح.',
+                phrase: { en: 'Yes, a cold drink, please.', pr: 'يس إيه كولد درينك بليز', ar: 'أيوه، مشروب بارد لو سمحت.' },
+            },
+            {
+                scene: 'الكاشير بيسألك:',
+                them: 'Is it for here or to go?',
+                themAr: 'هتاكله هنا ولا معاك؟',
+                choices: ["To go, please.", "Please go to.", "Go to, please."],
+                correct: 0,
+                explain: '"To go, please" يعني "معايا لو سمحت". بنقول To go وبعدها please، وده الترتيب الصح.',
+                phrase: { en: 'To go, please.', pr: 'تو جو بليز', ar: 'معايا لو سمحت.' },
+            },
+            {
+                scene: 'الكاشير بيقولك السعر:',
+                them: 'That is sixty pounds. Please wait for your number.',
+                themAr: 'الحساب ستين جنيه. استنى رقمك لو سمحت.',
+                choices: ["Okay. I will wait here.", "Okay. I wait will here.", "Okay. Here I will wait."],
+                correct: 0,
+                explain: '"I will wait here" يعني "هستنى هنا". بنقول Okay وبعدها I will wait here، وده الترتيب الصح.',
+                phrase: { en: 'Okay. I will wait here.', pr: 'أوكي. آي ويل ويت هير', ar: 'تمام. هستنى هنا.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like a chicken burger, please.', pr: 'آي ود لايك إيه تشيكن بيرجر بليز', ar: 'عايز برجر فراخ لو سمحت.' },
+            { en: 'Yes, a cold drink, please.', pr: 'يس إيه كولد درينك بليز', ar: 'أيوه، مشروب بارد لو سمحت.' },
+            { en: 'To go, please.', pr: 'تو جو بليز', ar: 'معايا لو سمحت.' },
+            { en: 'Okay. I will wait here.', pr: 'أوكي. آي ويل ويت هير', ar: 'تمام. هستنى هنا.' },
+        ],
+    },
 ];
 
 const quiz = [
