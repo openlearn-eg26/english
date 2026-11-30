@@ -8252,6 +8252,57 @@ const lessons = [
             { en: 'Yes, please call me a taxi.', pr: 'يس بليز كول مي إيه تاكسي', ar: 'أيوه، اطلبلي تاكسي لو سمحت.' },
         ],
     },
+    {
+        id: 'askmosque',
+        number: 162,
+        title: 'فين المسجد',
+        subtitle: 'اسأل عن أقرب مسجد',
+        intro: 'إنت في شارع جديد وعايز تصلي. هتسأل راجل عن أقرب مسجد، وتسأل هو بعيد ولا لأ، وتشكره. الموقف ده مثال للتدريب، والمسافات والمواعيد مجرد أمثلة.',
+        steps: [
+            {
+                scene: 'إنت واقف في شارع مش عارفه. راجل بيقولك:',
+                them: 'Hello. Do you need help?',
+                themAr: 'أهلا. محتاج مساعدة؟',
+                choices: ["Yes, where is the nearest mosque?", "Yes, where the nearest mosque is?", "Yes, the nearest where is mosque?"],
+                correct: 0,
+                explain: '"Where is the nearest mosque?" يعني "فين أقرب مسجد؟". بنقول Yes وبعدها where is the nearest mosque، وده الترتيب الصح.',
+                phrase: { en: 'Yes, where is the nearest mosque?', pr: 'يس وير إز ذا نيرست موسك', ar: 'أيوه، فين أقرب مسجد؟' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'Go straight, then turn right at the corner.',
+                themAr: 'امشي على طول، وبعدين لف يمين عند الناصية.',
+                choices: ["Is it far from here?", "Is far it from here?", "It is far from here is?"],
+                correct: 0,
+                explain: '"Is it far from here?" يعني "هو بعيد من هنا؟". بنقول Is it وبعدها far from here، وده الترتيب الصح.',
+                phrase: { en: 'Is it far from here?', pr: 'إز إت فار فروم هير', ar: 'هو بعيد من هنا؟' },
+            },
+            {
+                scene: 'الراجل بيرد:',
+                them: 'No, it is five minutes on foot.',
+                themAr: 'لأ، ده خمس دقايق مشي.',
+                choices: ["Thank you for your help.", "Thank you your for help.", "You thank for your help."],
+                correct: 0,
+                explain: '"Thank you for your help" يعني "شكرا على مساعدتك". بنقول Thank you وبعدها for your help، وده الترتيب الصح.',
+                phrase: { en: 'Thank you for your help.', pr: 'ثانك يو فور يور هيلب', ar: 'شكرا على مساعدتك.' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'You are welcome. The prayer starts at one o\'clock.',
+                themAr: 'العفو. الصلاة بتبدأ الساعة واحدة.',
+                choices: ["Great. Thank you very much.", "Great. Thank very you much.", "Great. You thank very much."],
+                correct: 0,
+                explain: '"Thank you very much" يعني "شكرا جدا". بنقول Great وبعدها Thank you very much، وده الترتيب الصح.',
+                phrase: { en: 'Great. Thank you very much.', pr: 'جريت. ثانك يو فيري ماتش', ar: 'ممتاز. شكرا جدا.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, where is the nearest mosque?', pr: 'يس وير إز ذا نيرست موسك', ar: 'أيوه، فين أقرب مسجد؟' },
+            { en: 'Is it far from here?', pr: 'إز إت فار فروم هير', ar: 'هو بعيد من هنا؟' },
+            { en: 'Thank you for your help.', pr: 'ثانك يو فور يور هيلب', ar: 'شكرا على مساعدتك.' },
+            { en: 'Great. Thank you very much.', pr: 'جريت. ثانك يو فيري ماتش', ar: 'ممتاز. شكرا جدا.' },
+        ],
+    },
 ];
 
 const quiz = [
