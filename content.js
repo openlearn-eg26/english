@@ -9119,6 +9119,57 @@ const lessons = [
             { en: 'Thank you. I am ready to start.', pr: 'ثانك يو. آي أم ريدي تو ستارت', ar: 'شكرا. أنا جاهز أبدأ.' },
         ],
     },
+    {
+        id: 'newsstand',
+        number: 179,
+        title: 'شراء جرنال من الكشك',
+        subtitle: 'اشتري جرنال وإزازة ميه',
+        intro: 'إنت قدام كشك جرايد وعايز تشتري جرنال وإزازة ميه. هتسأل وتدفع. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت واقف قدام كشك جرايد وبتقول للبياع:',
+                them: 'Good morning. How can I help you?',
+                themAr: 'صباح الخير. أقدر أساعدك إزاي؟',
+                choices: ["Good morning. Do you have today's newspaper?", "Good morning. Do have you today's newspaper?", "Good morning. You do have today's newspaper?"],
+                correct: 0,
+                explain: '"Do you have today\'s newspaper" يعني "عندك جرنال النهارده". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good morning. Do you have today\'s newspaper?', pr: 'دو يو هاف توديز نيوزبيبر', ar: 'صباح الخير. عندك جرنال النهارده؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, here it is. Anything else?',
+                themAr: 'أيوه، اتفضل. أي حاجة تانية؟',
+                choices: ["Yes, I would like a bottle of water.", "Yes, I would like water of a bottle.", "Yes, I like would a bottle of water."],
+                correct: 0,
+                explain: '"I would like a bottle of water" يعني "عايز إزازة ميه". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, I would like a bottle of water.', pr: 'آي وود لايك ا بوتل أوف ووتر', ar: 'أيوه، عايز إزازة ميه.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Small or large?',
+                themAr: 'صغيرة ولا كبيرة؟',
+                choices: ["Small, please. How much is everything?", "Small, please. How much everything is?", "Small, please. How is much everything?"],
+                correct: 0,
+                explain: '"How much is everything" يعني "الحساب كام كله". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Small, please. How much is everything?', pr: 'هاو ماتش إز إيفريثينج', ar: 'صغيرة لو سمحت. الحساب كام كله؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is ten pounds in total.',
+                themAr: 'الحساب عشرة جنيه إجمالي.',
+                choices: ["Here you are. Keep the change.", "Here you are. The keep change.", "Here are you. Keep the change."],
+                correct: 0,
+                explain: '"Keep the change" يعني "خلي الباقي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Here you are. Keep the change.', pr: 'كيب ذا تشينج', ar: 'اتفضل. خلي الباقي.' },
+            },
+        ],
+        phrases: [
+            { en: 'Good morning. Do you have today\'s newspaper?', pr: 'دو يو هاف توديز نيوزبيبر', ar: 'صباح الخير. عندك جرنال النهارده؟' },
+            { en: 'Yes, I would like a bottle of water.', pr: 'آي وود لايك ا بوتل أوف ووتر', ar: 'أيوه، عايز إزازة ميه.' },
+            { en: 'Small, please. How much is everything?', pr: 'هاو ماتش إز إيفريثينج', ar: 'صغيرة لو سمحت. الحساب كام كله؟' },
+            { en: 'Here you are. Keep the change.', pr: 'كيب ذا تشينج', ar: 'اتفضل. خلي الباقي.' },
+        ],
+    },
 ];
 
 const quiz = [
