@@ -9221,6 +9221,57 @@ const lessons = [
             { en: 'Great. Thank you for your help.', pr: 'ثانك يو فور يور هيلب', ar: 'ممتاز. شكرا على مساعدتك.' },
         ],
     },
+    {
+        id: 'alarmclock',
+        number: 181,
+        title: 'شراء ساعة منبه',
+        subtitle: 'اشتري ساعة منبه من المحل',
+        intro: 'إنت في محل وعايز تشتري ساعة منبه عشان تصحى بدري. هتسأل عن اللون والبطاريات. الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل وعايز تشتري ساعة منبه. بتقول للبياع:',
+                them: 'Hello. What do you need?',
+                themAr: 'أهلا. محتاج إيه؟',
+                choices: ["I am looking for an alarm clock.", "I am for looking an alarm clock.", "I looking am for an alarm clock."],
+                correct: 0,
+                explain: '"I am looking for an alarm clock" يعني "أنا بدور على ساعة منبه". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am looking for an alarm clock.', pr: 'آي أم لوكينج فور أن ألارم كلوك', ar: 'أنا بدور على ساعة منبه.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'We have a black one and a white one.',
+                themAr: 'عندنا واحدة سودا وواحدة بيضا.',
+                choices: ["Can I see the black one, please?", "Can see I the black one, please?", "Can I the black one see, please?"],
+                correct: 0,
+                explain: '"Can I see the black one" يعني "ينفع أشوف السودا". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I see the black one, please?', pr: 'كان آي سي ذا بلاك وان', ar: 'ينفع أشوف السودا لو سمحت؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Here you are. It is very loud.',
+                themAr: 'اتفضل. صوتها عالي أوي.',
+                choices: ["Good. Does it have batteries?", "Good. Does have it batteries?", "Good. It does have batteries?"],
+                correct: 0,
+                explain: '"Does it have batteries" يعني "فيها بطاريات". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. Does it have batteries?', pr: 'داز إت هاف باتريز', ar: 'كويس. فيها بطاريات؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, the batteries are included.',
+                themAr: 'أيوه، البطاريات معاها.',
+                choices: ["Great. I will take it.", "Great. I it will take.", "Great. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Great. I will take it.', pr: 'آي ويل تيك إت', ar: 'ممتاز. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for an alarm clock.', pr: 'آي أم لوكينج فور أن ألارم كلوك', ar: 'أنا بدور على ساعة منبه.' },
+            { en: 'Can I see the black one, please?', pr: 'كان آي سي ذا بلاك وان', ar: 'ينفع أشوف السودا لو سمحت؟' },
+            { en: 'Good. Does it have batteries?', pr: 'داز إت هاف باتريز', ar: 'كويس. فيها بطاريات؟' },
+            { en: 'Great. I will take it.', pr: 'آي ويل تيك إت', ar: 'ممتاز. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
