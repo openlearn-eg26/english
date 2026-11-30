@@ -9629,6 +9629,57 @@ const lessons = [
             { en: 'Perfect. I will take two, please.', pr: 'آي ويل تيك تو', ar: 'تمام. هاخد اتنين لو سمحت.' },
         ],
     },
+    {
+        id: 'mattress',
+        number: 189,
+        title: 'شراء مرتبة جديدة',
+        subtitle: 'اسأل عن المقاس والضمان',
+        intro: 'إنت في محل مراتب وعايز تشتري مرتبة جديدة. هتسأل عن المقاس والضمان والتوصيل. المدة في الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل مراتب وعايز تشتري مرتبة جديدة. بتقول للبياع:',
+                them: 'Hello. Can I help you?',
+                themAr: 'أهلا. أقدر أساعدك؟',
+                choices: ["I would like to buy a new mattress.", "I would like to buy a mattress new.", "I would like buy to a new mattress."],
+                correct: 0,
+                explain: '"I would like to buy a new mattress" يعني "عايز أشتري مرتبة جديدة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like to buy a new mattress.', pr: 'آي وود لايك تو باي ا نيو ماتريس', ar: 'عايز أشتري مرتبة جديدة.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'What size do you need?',
+                themAr: 'محتاج مقاس كام؟',
+                choices: ["I need a single one. Is it comfortable?", "I need a single one. It is comfortable?", "I need one single a. Is it comfortable?"],
+                correct: 0,
+                explain: '"Is it comfortable" يعني "هي مريحة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a single one. Is it comfortable?', pr: 'إز إت كمفورتابل', ar: 'محتاج واحدة سنجل. هي مريحة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is very comfortable.',
+                themAr: 'أيوه، مريحة جدا.',
+                choices: ["Good. How long is the warranty?", "Good. How long the warranty is?", "Good. How is long the warranty?"],
+                correct: 0,
+                explain: '"How long is the warranty" يعني "الضمان قد إيه". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. How long is the warranty?', pr: 'هاو لونج إز ذا وورانتي', ar: 'كويس. الضمان قد إيه؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'The warranty is for two years.',
+                themAr: 'الضمان لمدة سنتين.',
+                choices: ["Great. Can you deliver it to my home?", "Great. Can you it deliver to my home?", "Great. You can deliver it to my home?"],
+                correct: 0,
+                explain: '"Can you deliver it to my home" يعني "ممكن توصلها البيت". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Great. Can you deliver it to my home?', pr: 'كان يو ديليفر إت تو ماي هوم', ar: 'ممتاز. ممكن توصلها البيت؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like to buy a new mattress.', pr: 'آي وود لايك تو باي ا نيو ماتريس', ar: 'عايز أشتري مرتبة جديدة.' },
+            { en: 'I need a single one. Is it comfortable?', pr: 'إز إت كمفورتابل', ar: 'محتاج واحدة سنجل. هي مريحة؟' },
+            { en: 'Good. How long is the warranty?', pr: 'هاو لونج إز ذا وورانتي', ar: 'كويس. الضمان قد إيه؟' },
+            { en: 'Great. Can you deliver it to my home?', pr: 'كان يو ديليفر إت تو ماي هوم', ar: 'ممتاز. ممكن توصلها البيت؟' },
+        ],
+    },
 ];
 
 const quiz = [
