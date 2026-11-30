@@ -9272,6 +9272,57 @@ const lessons = [
             { en: 'Great. I will take it.', pr: 'آي ويل تيك إت', ar: 'ممتاز. هاخدها.' },
         ],
     },
+    {
+        id: 'photoprint',
+        number: 182,
+        title: 'طباعة صورة في محل التصوير',
+        subtitle: 'اطبع صورة واسأل عن المقاس',
+        intro: 'إنت في محل تصوير وعايز تطبع صورة. هتختار المقاس وعدد النسخ وتسأل هتبقى جاهزة إمتى. المواعيد في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل تصوير وعايز تطبع صورة. بتقول للموظف:',
+                them: 'Good afternoon. How can I help you?',
+                themAr: 'مساء الخير. أقدر أساعدك إزاي؟',
+                choices: ["I would like to print this photo.", "I would like to this print photo.", "I like would to print this photo."],
+                correct: 0,
+                explain: '"I would like to print this photo" يعني "عايز أطبع الصورة دي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like to print this photo.', pr: 'آي وود لايك تو برينت ذيس فوتو', ar: 'عايز أطبع الصورة دي.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Which size do you want?',
+                themAr: 'عايز أنهي مقاس؟',
+                choices: ["I want the small size, please.", "I want the size small, please.", "I the small want size, please."],
+                correct: 0,
+                explain: '"I want the small size" يعني "عايز المقاس الصغير". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want the small size, please.', pr: 'آي وانت ذا سمول سايز', ar: 'عايز المقاس الصغير لو سمحت.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Okay. Do you want one copy or two?',
+                themAr: 'تمام. عايز نسخة واحدة ولا اتنين؟',
+                choices: ["Two copies, please. When will it be ready?", "Two copies, please. When it will be ready?", "Two copies, please. Will when it be ready?"],
+                correct: 0,
+                explain: '"When will it be ready" يعني "هتبقى جاهزة إمتى". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Two copies, please. When will it be ready?', pr: 'وين ويل إت بي ريدي', ar: 'نسختين لو سمحت. هتبقى جاهزة إمتى؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'It will be ready in twenty minutes.',
+                themAr: 'هتبقى جاهزة بعد عشرين دقيقة.',
+                choices: ["Perfect. I will wait outside.", "Perfect. I will outside wait.", "Perfect. Will I wait outside."],
+                correct: 0,
+                explain: '"I will wait outside" يعني "هستنى بره". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Perfect. I will wait outside.', pr: 'آي ويل ويت أوتسايد', ar: 'تمام. هستنى بره.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like to print this photo.', pr: 'آي وود لايك تو برينت ذيس فوتو', ar: 'عايز أطبع الصورة دي.' },
+            { en: 'I want the small size, please.', pr: 'آي وانت ذا سمول سايز', ar: 'عايز المقاس الصغير لو سمحت.' },
+            { en: 'Two copies, please. When will it be ready?', pr: 'وين ويل إت بي ريدي', ar: 'نسختين لو سمحت. هتبقى جاهزة إمتى؟' },
+            { en: 'Perfect. I will wait outside.', pr: 'آي ويل ويت أوتسايد', ar: 'تمام. هستنى بره.' },
+        ],
+    },
 ];
 
 const quiz = [
