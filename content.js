@@ -741,7 +741,7 @@ const lessons = [
         ],
     },
     {
-        id: 'phone',
+        id: 'phone-15',
         number: 15,
         title: 'في محل الموبايلات',
         subtitle: 'اشتري شاحن واسأل عن الضمان',
@@ -3408,7 +3408,7 @@ const lessons = [
         ],
     },
     {
-        id: 'helptourist',
+        id: 'helptourist-67',
         number: 67,
         title: 'ساعد سائح',
         subtitle: 'دل سائح على طريق المتحف',
@@ -4479,7 +4479,7 @@ const lessons = [
         ],
     },
     {
-        id: 'newneighbor',
+        id: 'newneighbor-88',
         number: 88,
         title: 'الجار الجديد',
         subtitle: 'رحّب بجارك الجديد في الأسانسير',
@@ -4887,7 +4887,7 @@ const lessons = [
         ],
     },
     {
-        id: 'supermarket',
+        id: 'supermarket-96',
         number: 96,
         title: 'في السوبر ماركت',
         subtitle: 'اسأل عن مكان الزيت وعن التخفيض',
@@ -5142,7 +5142,7 @@ const lessons = [
         ],
     },
     {
-        id: 'bookstore',
+        id: 'bookstore-101',
         number: 101,
         title: 'في المكتبة',
         subtitle: 'اشتري كتاب سهل لتعلم الإنجليزي',
@@ -6876,7 +6876,7 @@ const lessons = [
         ],
     },
     {
-        id: 'giftshop',
+        id: 'giftshop-135',
         number: 135,
         title: 'محل هدايا',
         subtitle: 'اشتري هدية صغيرة لصاحبك',
@@ -7998,7 +7998,7 @@ const lessons = [
         ],
     },
     {
-        id: 'drycleaner',
+        id: 'drycleaner-157',
         number: 157,
         title: 'المكوجي',
         subtitle: 'سلّم بدلتك للمكوجي',
