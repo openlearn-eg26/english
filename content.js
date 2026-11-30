@@ -7946,6 +7946,57 @@ const lessons = [
             { en: 'Okay. Please start the work.', pr: 'أوكي. بليز ستارت ذا ورك', ar: 'تمام. ابدأ الشغل لو سمحت.' },
         ],
     },
+    {
+        id: 'passportcontrol',
+        number: 156,
+        title: 'مراقبة الجوازات',
+        subtitle: 'اجاوب أسئلة الجوازات في المطار',
+        intro: 'وصلت مطار في بلد تانية وواقف عند ضابط الجوازات. هتديله الباسبور وتجاوب على أسئلته. الموقف ده مثال للتدريب، والمدد مجرد أمثلة.',
+        steps: [
+            {
+                scene: 'إنت واقف قدام ضابط الجوازات في المطار. هو بيقولك:',
+                them: 'May I see your passport, please?',
+                themAr: 'ممكن أشوف جواز سفرك لو سمحت؟',
+                choices: ["Here is my passport.", "Here my is passport.", "My here passport is."],
+                correct: 0,
+                explain: '"Here is my passport" يعني "اتفضل جواز سفري". بنقول Here is وبعدها my passport، وده الترتيب الصح.',
+                phrase: { en: 'Here is my passport.', pr: 'هير إز ماي باسبورت', ar: 'اتفضل جواز سفري.' },
+            },
+            {
+                scene: 'الضابط بيسألك:',
+                them: 'What is the purpose of your visit?',
+                themAr: 'إيه سبب زيارتك؟',
+                choices: ["I am here for work.", "I here am for work.", "I am work for here."],
+                correct: 0,
+                explain: '"I am here for work" يعني "أنا هنا علشان الشغل". بنقول I am here وبعدها for work، وده الترتيب الصح.',
+                phrase: { en: 'I am here for work.', pr: 'آي أم هير فور ورك', ar: 'أنا هنا علشان الشغل.' },
+            },
+            {
+                scene: 'الضابط بيسألك:',
+                them: 'How long will you stay?',
+                themAr: 'هتفضل قد إيه؟',
+                choices: ["I will stay for one week.", "I stay will for one week.", "I will for stay one week."],
+                correct: 0,
+                explain: '"I will stay for one week" يعني "هقعد أسبوع". بنقول I will stay وبعدها for one week، وده الترتيب الصح.',
+                phrase: { en: 'I will stay for one week.', pr: 'آي ويل ستاي فور وان ويك', ar: 'هقعد أسبوع.' },
+            },
+            {
+                scene: 'الضابط بيختم الجواز:',
+                them: 'Everything is fine. Welcome!',
+                themAr: 'كله تمام. أهلا بيك!',
+                choices: ["Thank you very much.", "Thank very you much.", "You thank very much."],
+                correct: 0,
+                explain: '"Thank you very much" يعني "شكرا جدا". بنقول Thank you وبعدها very much، وده الترتيب الصح.',
+                phrase: { en: 'Thank you very much.', pr: 'ثانك يو فيري ماتش', ar: 'شكرا جدا.' },
+            },
+        ],
+        phrases: [
+            { en: 'Here is my passport.', pr: 'هير إز ماي باسبورت', ar: 'اتفضل جواز سفري.' },
+            { en: 'I am here for work.', pr: 'آي أم هير فور ورك', ar: 'أنا هنا علشان الشغل.' },
+            { en: 'I will stay for one week.', pr: 'آي ويل ستاي فور وان ويك', ar: 'هقعد أسبوع.' },
+            { en: 'Thank you very much.', pr: 'ثانك يو فيري ماتش', ar: 'شكرا جدا.' },
+        ],
+    },
 ];
 
 const quiz = [
