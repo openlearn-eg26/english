@@ -8915,6 +8915,57 @@ const lessons = [
             { en: 'That is good. I will buy them.', pr: 'ذات إز جود. آي ويل باي ذيم', ar: 'كويس. هشتريهم.' },
         ],
     },
+    {
+        id: 'vegetables',
+        number: 175,
+        title: 'شراء خضار',
+        subtitle: 'اشتري بطاطس وخيار',
+        intro: 'إنت عند بتاع الخضار وعايز تشتري بطاطس وخيار. هتقول الكمية، وتدفع الحساب. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت عند بتاع الخضار وعايز تشتري خضار للغدا. البائع بيقولك:',
+                them: 'Good morning. Everything is fresh today.',
+                themAr: 'صباح الخير. كل حاجة طازة النهارده.',
+                choices: ["Good morning. I need some potatoes.", "Good morning. I need potatoes some.", "Good morning. I some need potatoes."],
+                correct: 0,
+                explain: '"I need some potatoes" يعني "محتاج شوية بطاطس". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good morning. I need some potatoes.', pr: 'جود مورنينج. آي نيد سام بوتيتوز', ar: 'صباح الخير. محتاج شوية بطاطس.' },
+            },
+            {
+                scene: 'البائع بيسألك:',
+                them: 'How many kilos do you want?',
+                themAr: 'عايز كام كيلو؟',
+                choices: ["Two kilos, please.", "Kilos two, please.", "Two please, kilos."],
+                correct: 0,
+                explain: '"Two kilos, please" يعني "اتنين كيلو لو سمحت". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Two kilos, please.', pr: 'تو كيلوز بليز', ar: 'اتنين كيلو لو سمحت.' },
+            },
+            {
+                scene: 'البائع بيقولك:',
+                them: 'Do you want cucumbers too?',
+                themAr: 'عايز خيار كمان؟',
+                choices: ["Yes, one kilo of cucumbers, please.", "Yes, one kilo cucumbers of, please.", "Yes, kilo one of cucumbers, please."],
+                correct: 0,
+                explain: '"One kilo of cucumbers" يعني "كيلو خيار". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, one kilo of cucumbers, please.', pr: 'وان كيلو أوف كيوكمبرز', ar: 'أيوه، كيلو خيار لو سمحت.' },
+            },
+            {
+                scene: 'البائع بيقولك:',
+                them: 'Here you go. It is twenty pounds.',
+                themAr: 'اتفضل. الحساب عشرين جنيه.',
+                choices: ["Thank you. Keep the change.", "Thank you. The change keep.", "Thank you. Keep change the."],
+                correct: 0,
+                explain: '"Keep the change" يعني "خلي الباقي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. Keep the change.', pr: 'ثانك يو. كيب ذا تشينج', ar: 'شكرا. خلي الباقي.' },
+            },
+        ],
+        phrases: [
+            { en: 'Good morning. I need some potatoes.', pr: 'جود مورنينج. آي نيد سام بوتيتوز', ar: 'صباح الخير. محتاج شوية بطاطس.' },
+            { en: 'Two kilos, please.', pr: 'تو كيلوز بليز', ar: 'اتنين كيلو لو سمحت.' },
+            { en: 'Yes, one kilo of cucumbers, please.', pr: 'وان كيلو أوف كيوكمبرز', ar: 'أيوه، كيلو خيار لو سمحت.' },
+            { en: 'Thank you. Keep the change.', pr: 'ثانك يو. كيب ذا تشينج', ar: 'شكرا. خلي الباقي.' },
+        ],
+    },
 ];
 
 const quiz = [
