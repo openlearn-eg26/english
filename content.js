@@ -8303,6 +8303,57 @@ const lessons = [
             { en: 'Great. Thank you very much.', pr: 'جريت. ثانك يو فيري ماتش', ar: 'ممتاز. شكرا جدا.' },
         ],
     },
+    {
+        id: 'visitsickfriend',
+        number: 163,
+        title: 'زيارة صاحب تعبان',
+        subtitle: 'زور صاحبك وهو تعبان',
+        intro: 'صاحبك تعبان وإنت رايح تزوره في البيت. هتسأله عن صحته، وتقبل الشاي، وتدعيله بالشفاء. الموقف ده للتدريب على الكلام بس، ومش نصيحة طبية.',
+        steps: [
+            {
+                scene: 'إنت وصلت بيت صاحبك التعبان. هو بيفتحلك الباب وبيقولك:',
+                them: 'Thank you for coming. Please come in.',
+                themAr: 'شكرا إنك جيت. اتفضل ادخل.',
+                choices: ["How are you feeling today?", "How you are feeling today?", "How feeling are you today?"],
+                correct: 0,
+                explain: '"How are you feeling today?" يعني "عامل إيه النهارده؟". بنقول How are you وبعدها feeling today، وده الترتيب الصح.',
+                phrase: { en: 'How are you feeling today?', pr: 'هاو آر يو فيلينج تودي', ar: 'عامل إيه النهارده؟' },
+            },
+            {
+                scene: 'صاحبك بيرد:',
+                them: 'I am a little better, thank you.',
+                themAr: 'أنا أحسن شوية، شكرا.',
+                choices: ["I am glad to hear that.", "I glad am to hear that.", "Glad I am hear to that."],
+                correct: 0,
+                explain: '"I am glad to hear that" يعني "أنا مبسوط إني سمعت كده". بنقول I am glad وبعدها to hear that، وده الترتيب الصح.',
+                phrase: { en: 'I am glad to hear that.', pr: 'آي أم جلاد تو هير ذات', ar: 'أنا مبسوط إني سمعت كده.' },
+            },
+            {
+                scene: 'صاحبك بيسألك:',
+                them: 'Would you like some tea?',
+                themAr: 'تحب شاي؟',
+                choices: ["Yes, please. I would love some tea.", "Yes, please. I love would some tea.", "Yes, please. Some tea I would love."],
+                correct: 0,
+                explain: '"I would love some tea" يعني "أنا هحب شاي". بنقول Yes, please وبعدها I would love some tea، وده الترتيب الصح.',
+                phrase: { en: 'Yes, please. I would love some tea.', pr: 'يس بليز. آي ود لاف سام تي', ar: 'أيوه لو سمحت. هحب شاي.' },
+            },
+            {
+                scene: 'إنت هتمشي وصاحبك بيقولك:',
+                them: 'Thank you for visiting me.',
+                themAr: 'شكرا إنك زرتني.',
+                choices: ["Get well soon, my friend.", "Well get soon, my friend.", "Soon get well, friend my."],
+                correct: 0,
+                explain: '"Get well soon" يعني "ألف سلامة". بنقول Get well soon وبعدها my friend، وده الترتيب الصح.',
+                phrase: { en: 'Get well soon, my friend.', pr: 'جيت ويل سون ماي فريند', ar: 'ألف سلامة يا صاحبي.' },
+            },
+        ],
+        phrases: [
+            { en: 'How are you feeling today?', pr: 'هاو آر يو فيلينج تودي', ar: 'عامل إيه النهارده؟' },
+            { en: 'I am glad to hear that.', pr: 'آي أم جلاد تو هير ذات', ar: 'أنا مبسوط إني سمعت كده.' },
+            { en: 'Yes, please. I would love some tea.', pr: 'يس بليز. آي ود لاف سام تي', ar: 'أيوه لو سمحت. هحب شاي.' },
+            { en: 'Get well soon, my friend.', pr: 'جيت ويل سون ماي فريند', ar: 'ألف سلامة يا صاحبي.' },
+        ],
+    },
 ];
 
 const quiz = [
