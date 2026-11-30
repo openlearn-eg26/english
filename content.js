@@ -8660,6 +8660,57 @@ const lessons = [
             { en: 'Yes, thank you. It was beautiful.', pr: 'يس ثانك يو. إت واز بيوتيفول', ar: 'أيوه، شكرا. كانت حلوة.' },
         ],
     },
+    {
+        id: 'spiceshop',
+        number: 170,
+        title: 'شراء توابل',
+        subtitle: 'اشتري كمون وفلفل من العطار',
+        intro: 'إنت في محل عطارة وعايز تشتري توابل. هتطلب الكمون والفلفل، وتقول الكمية اللي عايزها. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل عطارة وعايز تشتري توابل. البائع بيسألك:',
+                them: 'What would you like today?',
+                themAr: 'تحب تشتري إيه النهارده؟',
+                choices: ["I would like some cumin, please.", "I would like some cumin please, some.", "I would some like cumin, please."],
+                correct: 0,
+                explain: '"I would like some cumin" يعني "عايز شوية كمون". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like some cumin, please.', pr: 'آي وود لايك سام كيومن بليز', ar: 'عايز شوية كمون لو سمحت.' },
+            },
+            {
+                scene: 'البائع بيقولك:',
+                them: 'How much do you want?',
+                themAr: 'عايز كمية قد إيه؟',
+                choices: ["I want two hundred grams.", "I want grams two hundred.", "I two hundred want grams."],
+                correct: 0,
+                explain: '"I want two hundred grams" يعني "عايز مئتين جرام". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want two hundred grams.', pr: 'آي وانت تو هاندرد جرامز', ar: 'عايز مئتين جرام.' },
+            },
+            {
+                scene: 'البائع بيقولك:',
+                them: 'Do you need anything else?',
+                themAr: 'محتاج حاجة تانية؟',
+                choices: ["Yes, I also need some pepper.", "Yes, I need also some pepper.", "Yes, I also some need pepper."],
+                correct: 0,
+                explain: '"I also need some pepper" يعني "محتاج كمان شوية فلفل". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, I also need some pepper.', pr: 'يس آي أولسو نيد سام بيبر', ar: 'أيوه، محتاج كمان شوية فلفل.' },
+            },
+            {
+                scene: 'البائع بيقولك:',
+                them: 'That is all. It is thirty pounds.',
+                themAr: 'كده تمام. الحساب تلاتين جنيه.',
+                choices: ["Here you are. Thank you very much.", "Here you are. Thank very you much.", "Here are you. Thank you very much."],
+                correct: 0,
+                explain: '"Here you are" يعني "اتفضل". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Here you are. Thank you very much.', pr: 'هير يو آر. ثانك يو فيري ماتش', ar: 'اتفضل. شكرا جزيلا.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like some cumin, please.', pr: 'آي وود لايك سام كيومن بليز', ar: 'عايز شوية كمون لو سمحت.' },
+            { en: 'I want two hundred grams.', pr: 'آي وانت تو هاندرد جرامز', ar: 'عايز مئتين جرام.' },
+            { en: 'Yes, I also need some pepper.', pr: 'يس آي أولسو نيد سام بيبر', ar: 'أيوه، محتاج كمان شوية فلفل.' },
+            { en: 'Here you are. Thank you very much.', pr: 'هير يو آر. ثانك يو فيري ماتش', ar: 'اتفضل. شكرا جزيلا.' },
+        ],
+    },
 ];
 
 const quiz = [
