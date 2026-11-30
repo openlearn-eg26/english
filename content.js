@@ -9323,6 +9323,57 @@ const lessons = [
             { en: 'Perfect. I will wait outside.', pr: 'آي ويل ويت أوتسايد', ar: 'تمام. هستنى بره.' },
         ],
     },
+    {
+        id: 'tenniscourt',
+        number: 183,
+        title: 'حجز ملعب تنس',
+        subtitle: 'احجز ملعب واسأل عن السعر',
+        intro: 'إنت في نادي رياضي وعايز تحجز ملعب تنس. هتحدد الساعة وتسأل عن السعر. الساعات والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في نادي رياضي وعايز تحجز ملعب تنس. بتقول للموظف:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I would like to book a tennis court.", "I would like to a book tennis court.", "I like would to book a tennis court."],
+                correct: 0,
+                explain: '"I would like to book a tennis court" يعني "عايز أحجز ملعب تنس". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like to book a tennis court.', pr: 'آي وود لايك تو بوك ا تينيس كورت', ar: 'عايز أحجز ملعب تنس.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Sure. For what time?',
+                themAr: 'طبعا. لأنهي ساعة؟',
+                choices: ["For five o'clock, please.", "For o'clock five, please.", "Five for o'clock, please."],
+                correct: 0,
+                explain: '"For five o\'clock" يعني "للساعة خمسة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'For five o\'clock, please.', pr: 'فور فايف أوكلوك', ar: 'للساعة خمسة لو سمحت.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Okay. How long do you need it?',
+                themAr: 'تمام. محتاجه قد إيه؟',
+                choices: ["For one hour. How much is it?", "For one hour. How much it is?", "For one hour. How is much it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'For one hour. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ساعة واحدة. بكام؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'It is fifty pounds per hour.',
+                themAr: 'بخمسين جنيه في الساعة.',
+                choices: ["That is fine. I will pay now.", "That is fine. I will now pay.", "That fine is. I will pay now."],
+                correct: 0,
+                explain: '"I will pay now" يعني "هدفع دلوقتي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is fine. I will pay now.', pr: 'آي ويل باي ناو', ar: 'ماشي. هدفع دلوقتي.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like to book a tennis court.', pr: 'آي وود لايك تو بوك ا تينيس كورت', ar: 'عايز أحجز ملعب تنس.' },
+            { en: 'For five o\'clock, please.', pr: 'فور فايف أوكلوك', ar: 'للساعة خمسة لو سمحت.' },
+            { en: 'For one hour. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ساعة واحدة. بكام؟' },
+            { en: 'That is fine. I will pay now.', pr: 'آي ويل باي ناو', ar: 'ماشي. هدفع دلوقتي.' },
+        ],
+    },
 ];
 
 const quiz = [
