@@ -9527,6 +9527,57 @@ const lessons = [
             { en: 'Okay. I will take one bunch, please.', pr: 'آي ويل تيك وان بانش', ar: 'تمام. هاخد باقة واحدة لو سمحت.' },
         ],
     },
+    {
+        id: 'ironshirts',
+        number: 187,
+        title: 'كي القمصان في المغسلة',
+        subtitle: 'اطلب كي القمصان واسأل عن الميعاد',
+        intro: 'إنت في المغسلة وعايز تكوي قمصانك. هتسأل عن الميعاد والسعر. الأعداد والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في المغسلة وعايز تكوي قمصان. بتقول للعامل:',
+                them: 'Good evening. What do you need?',
+                themAr: 'مساء الخير. محتاج إيه؟',
+                choices: ["I need these shirts ironed, please.", "I need these ironed shirts, please.", "I these need shirts ironed, please."],
+                correct: 0,
+                explain: '"I need these shirts ironed" يعني "عايز القمصان دي تتكوي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need these shirts ironed, please.', pr: 'آي نيد ذيز شيرتس أيرند', ar: 'عايز القمصان دي تتكوي لو سمحت.' },
+            },
+            {
+                scene: 'العامل بيقولك:',
+                them: 'How many shirts do you have?',
+                themAr: 'معاك كام قميص؟',
+                choices: ["I have five shirts. When can I collect them?", "I have five shirts. When I can collect them?", "I have five shirts. When can collect I them?"],
+                correct: 0,
+                explain: '"When can I collect them" يعني "أستلمهم إمتى". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I have five shirts. When can I collect them?', pr: 'وين كان آي كوليكت ذيم', ar: 'معايا خمس قمصان. أستلمهم إمتى؟' },
+            },
+            {
+                scene: 'العامل بيقولك:',
+                them: 'They will be ready tomorrow morning.',
+                themAr: 'هيبقوا جاهزين بكرة الصبح.',
+                choices: ["That is good. How much is it for five shirts?", "That is good. How much is it five for shirts?", "That is good. How is much it for five shirts?"],
+                correct: 0,
+                explain: '"How much is it for five shirts" يعني "بكام لخمس قمصان". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it for five shirts?', pr: 'هاو ماتش إز إت فور فايف شيرتس', ar: 'كويس. بكام لخمس قمصان؟' },
+            },
+            {
+                scene: 'العامل بيقولك:',
+                them: 'It is thirty pounds in total.',
+                themAr: 'تلاتين جنيه إجمالي.',
+                choices: ["Okay. Here you are. See you tomorrow.", "Okay. Here are you. See you tomorrow.", "Okay. Here you are. You see tomorrow."],
+                correct: 0,
+                explain: '"See you tomorrow" يعني "أشوفك بكرة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. Here you are. See you tomorrow.', pr: 'سي يو تومورو', ar: 'تمام. اتفضل. أشوفك بكرة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need these shirts ironed, please.', pr: 'آي نيد ذيز شيرتس أيرند', ar: 'عايز القمصان دي تتكوي لو سمحت.' },
+            { en: 'I have five shirts. When can I collect them?', pr: 'وين كان آي كوليكت ذيم', ar: 'معايا خمس قمصان. أستلمهم إمتى؟' },
+            { en: 'That is good. How much is it for five shirts?', pr: 'هاو ماتش إز إت فور فايف شيرتس', ar: 'كويس. بكام لخمس قمصان؟' },
+            { en: 'Okay. Here you are. See you tomorrow.', pr: 'سي يو تومورو', ar: 'تمام. اتفضل. أشوفك بكرة.' },
+        ],
+    },
 ];
 
 const quiz = [
