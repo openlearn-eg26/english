@@ -8864,6 +8864,57 @@ const lessons = [
             { en: 'Thank you. I will not stay long.', pr: 'ثانك يو. آي ويل نوت ستاي لونج', ar: 'شكرا. مش هقعد كتير.' },
         ],
     },
+    {
+        id: 'headphones',
+        number: 174,
+        title: 'شراء سماعات',
+        subtitle: 'اسأل عن سماعات والبطارية',
+        intro: 'إنت في محل إلكترونيات وعايز تشتري سماعات. هتقول النوع اللي عايزه وتسأل عن البطارية. الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل إلكترونيات وعايز تشتري سماعات. البائع بيسألك:',
+                them: 'Hello. What are you looking for?',
+                themAr: 'أهلا. بتدور على إيه؟',
+                choices: ["I am looking for headphones.", "I am for looking headphones.", "I looking am for headphones."],
+                correct: 0,
+                explain: '"I am looking for headphones" يعني "بدور على سماعات". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am looking for headphones.', pr: 'آي أم لوكينج فور هيدفونز', ar: 'أنا بدور على سماعات.' },
+            },
+            {
+                scene: 'البائع بيسألك:',
+                them: 'Do you want wired or wireless ones?',
+                themAr: 'عايز بسلك ولا من غير سلك؟',
+                choices: ["I prefer wireless ones, please.", "I prefer ones wireless, please.", "I wireless prefer ones, please."],
+                correct: 0,
+                explain: '"I prefer wireless ones" يعني "بفضل اللي من غير سلك". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I prefer wireless ones, please.', pr: 'آي بريفر وايرليس وانز بليز', ar: 'أفضل اللي من غير سلك لو سمحت.' },
+            },
+            {
+                scene: 'البائع بيقولك:',
+                them: 'These ones have a good battery.',
+                themAr: 'دي بطاريتها كويسة.',
+                choices: ["How long does the battery last?", "How long the battery does last?", "How does long the battery last?"],
+                correct: 0,
+                explain: '"How long does the battery last" يعني "البطارية بتكفي قد إيه". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How long does the battery last?', pr: 'هاو لونج داز ذا باتري لاست', ar: 'البطارية بتكفي قد إيه؟' },
+            },
+            {
+                scene: 'البائع بيقولك:',
+                them: 'It lasts about ten hours.',
+                themAr: 'بتكفي حوالي عشر ساعات.',
+                choices: ["That is good. I will buy them.", "That is good. I will them buy.", "That good is. I will buy them."],
+                correct: 0,
+                explain: '"I will buy them" يعني "هشتريهم". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. I will buy them.', pr: 'ذات إز جود. آي ويل باي ذيم', ar: 'كويس. هشتريهم.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for headphones.', pr: 'آي أم لوكينج فور هيدفونز', ar: 'أنا بدور على سماعات.' },
+            { en: 'I prefer wireless ones, please.', pr: 'آي بريفر وايرليس وانز بليز', ar: 'أفضل اللي من غير سلك لو سمحت.' },
+            { en: 'How long does the battery last?', pr: 'هاو لونج داز ذا باتري لاست', ar: 'البطارية بتكفي قد إيه؟' },
+            { en: 'That is good. I will buy them.', pr: 'ذات إز جود. آي ويل باي ذيم', ar: 'كويس. هشتريهم.' },
+        ],
+    },
 ];
 
 const quiz = [
