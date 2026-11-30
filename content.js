@@ -8813,6 +8813,57 @@ const lessons = [
             { en: 'Thank you. See you on Friday.', pr: 'ثانك يو. سي يو أون فرايداي', ar: 'شكرا. نشوفك يوم الجمعة.' },
         ],
     },
+    {
+        id: 'hospitalinfo',
+        number: 173,
+        title: 'زيارة مريض في المستشفى',
+        subtitle: 'اسأل في الاستقبال عن أوضة قريبك',
+        intro: 'إنت رايح تزور قريبك في المستشفى. هتسأل في الاستقبال عن الأوضة والدور ومواعيد الزيارة. الاسم والأرقام في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في المستشفى عشان تزور قريبك. موظف الاستقبال بيسألك:',
+                them: 'Good afternoon. Who are you here to see?',
+                themAr: 'مساء الخير. جاي تزور مين؟',
+                choices: ["I am here to see my uncle.", "I am here see to my uncle.", "I here am to see my uncle."],
+                correct: 0,
+                explain: '"I am here to see my uncle" يعني "جاي أزور عمي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am here to see my uncle.', pr: 'آي أم هير تو سي ماي أنكل', ar: 'أنا جاي أزور عمي.' },
+            },
+            {
+                scene: 'موظف الاستقبال بيسألك:',
+                them: 'What is his name?',
+                themAr: 'اسمه إيه؟',
+                choices: ["His name is Hassan Ali.", "His name Hassan Ali is.", "Name his is Hassan Ali."],
+                correct: 0,
+                explain: '"His name is Hassan Ali" يعني "اسمه حسن علي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'His name is Hassan Ali.', pr: 'هيز نيم إز حسن علي', ar: 'اسمه حسن علي.' },
+            },
+            {
+                scene: 'موظف الاستقبال بيقولك:',
+                them: 'He is in room two hundred and five.',
+                themAr: 'هو في أوضة مية وخمسة.',
+                choices: ["Thank you. Which floor is that?", "Thank you. Which is floor that?", "Thank you. That which floor is?"],
+                correct: 0,
+                explain: '"Which floor is that" يعني "ده في أنهي دور". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. Which floor is that?', pr: 'ثانك يو. ويتش فلور إز ذات', ar: 'شكرا. ده في أنهي دور؟' },
+            },
+            {
+                scene: 'موظف الاستقبال بيقولك:',
+                them: 'It is on the second floor. Visiting hours end at eight.',
+                themAr: 'في الدور التاني. مواعيد الزيارة بتخلص الساعة تمانية.',
+                choices: ["Thank you. I will not stay long.", "Thank you. I will stay not long.", "Thank you. I not will stay long."],
+                correct: 0,
+                explain: '"I will not stay long" يعني "مش هقعد كتير". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will not stay long.', pr: 'ثانك يو. آي ويل نوت ستاي لونج', ar: 'شكرا. مش هقعد كتير.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am here to see my uncle.', pr: 'آي أم هير تو سي ماي أنكل', ar: 'أنا جاي أزور عمي.' },
+            { en: 'His name is Hassan Ali.', pr: 'هيز نيم إز حسن علي', ar: 'اسمه حسن علي.' },
+            { en: 'Thank you. Which floor is that?', pr: 'ثانك يو. ويتش فلور إز ذات', ar: 'شكرا. ده في أنهي دور؟' },
+            { en: 'Thank you. I will not stay long.', pr: 'ثانك يو. آي ويل نوت ستاي لونج', ar: 'شكرا. مش هقعد كتير.' },
+        ],
+    },
 ];
 
 const quiz = [
