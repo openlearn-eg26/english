@@ -9374,6 +9374,57 @@ const lessons = [
             { en: 'That is fine. I will pay now.', pr: 'آي ويل باي ناو', ar: 'ماشي. هدفع دلوقتي.' },
         ],
     },
+    {
+        id: 'zoo',
+        number: 184,
+        title: 'زيارة حديقة الحيوان',
+        subtitle: 'اشتري التذاكر واسأل عن الأسود',
+        intro: 'إنت في حديقة الحيوان وعايز تشتري تذاكر وتسأل عن مكان الأسود. الأسعار والمواعيد في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت قدام شباك التذاكر في حديقة الحيوان. بتقول للموظف:',
+                them: 'Good morning. How many tickets?',
+                themAr: 'صباح الخير. كام تذكرة؟',
+                choices: ["Two tickets, please. How much are they?", "Two tickets, please. How much they are?", "Two tickets, please. How are much they?"],
+                correct: 0,
+                explain: '"How much are they" يعني "بكام". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Two tickets, please. How much are they?', pr: 'هاو ماتش آر ذاي', ar: 'تذكرتين لو سمحت. بكام؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'They are forty pounds each.',
+                themAr: 'التذكرة بأربعين جنيه.',
+                choices: ["Okay. What time does the zoo close?", "Okay. What time the zoo does close?", "Okay. What does time the zoo close?"],
+                correct: 0,
+                explain: '"What time does the zoo close" يعني "الحديقة بتقفل الساعة كام". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. What time does the zoo close?', pr: 'وات تايم داز ذا زو كلوز', ar: 'تمام. الحديقة بتقفل الساعة كام؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'It closes at six.',
+                themAr: 'بتقفل الساعة ستة.',
+                choices: ["Thank you. Where can I see the lions?", "Thank you. Where I can see the lions?", "Thank you. Where can see I the lions?"],
+                correct: 0,
+                explain: '"Where can I see the lions" يعني "أشوف الأسود فين". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. Where can I see the lions?', pr: 'وير كان آي سي ذا لايونز', ar: 'شكرا. أشوف الأسود فين؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Go straight, then turn right.',
+                themAr: 'امشي على طول، وبعدين لف يمين.',
+                choices: ["Great. Thank you for your help.", "Great. Thank you for help your.", "Great. You thank for your help."],
+                correct: 0,
+                explain: '"Thank you for your help" يعني "شكرا على مساعدتك". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Great. Thank you for your help.', pr: 'ثانك يو فور يور هيلب', ar: 'ممتاز. شكرا على مساعدتك.' },
+            },
+        ],
+        phrases: [
+            { en: 'Two tickets, please. How much are they?', pr: 'هاو ماتش آر ذاي', ar: 'تذكرتين لو سمحت. بكام؟' },
+            { en: 'Okay. What time does the zoo close?', pr: 'وات تايم داز ذا زو كلوز', ar: 'تمام. الحديقة بتقفل الساعة كام؟' },
+            { en: 'Thank you. Where can I see the lions?', pr: 'وير كان آي سي ذا لايونز', ar: 'شكرا. أشوف الأسود فين؟' },
+            { en: 'Great. Thank you for your help.', pr: 'ثانك يو فور يور هيلب', ar: 'ممتاز. شكرا على مساعدتك.' },
+        ],
+    },
 ];
 
 const quiz = [
