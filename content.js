@@ -9068,6 +9068,57 @@ const lessons = [
             { en: 'Great. I would like to start tomorrow.', pr: 'جريت. آي وود لايك تو ستارت تومورو', ar: 'تمام. عايز أبدأ بكرة.' },
         ],
     },
+    {
+        id: 'volunteer',
+        number: 178,
+        title: 'التطوع في تنضيف الشارع',
+        subtitle: 'اتطوع في يوم تنضيف',
+        intro: 'في الحي بتاعك فيه يوم تنضيف للشارع وإنت عايز تتطوع. هتسأل تعمل إيه وتاخد الجوانتي. الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'في الحي بتاعك فيه يوم تنضيف للشارع. إنت رحت للمنظم وقلت له:',
+                them: 'Hello. Are you here to help?',
+                themAr: 'أهلا. جاي تساعد؟',
+                choices: ["Yes, I would like to volunteer.", "Yes, I would like volunteer to.", "Yes, I like would to volunteer."],
+                correct: 0,
+                explain: '"I would like to volunteer" يعني "عايز أتطوع". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, I would like to volunteer.', pr: 'يس آي وود لايك تو فولنتير', ar: 'أيوه، عايز أتطوع.' },
+            },
+            {
+                scene: 'المنظم بيقولك:',
+                them: 'Thank you. We start at nine.',
+                themAr: 'شكرا. بنبدأ الساعة تسعة.',
+                choices: ["What should I do first?", "What I should do first?", "What should do I first?"],
+                correct: 0,
+                explain: '"What should I do first" يعني "أعمل إيه الأول". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'What should I do first?', pr: 'وات شود آي دو فيرست', ar: 'أعمل إيه الأول؟' },
+            },
+            {
+                scene: 'المنظم بيقولك:',
+                them: 'Please collect the trash in these bags.',
+                themAr: 'من فضلك لم الزبالة في الأكياس دي.',
+                choices: ["Okay. Do I need gloves?", "Okay. Do need I gloves?", "Okay. I do need gloves?"],
+                correct: 0,
+                explain: '"Do I need gloves" يعني "محتاج جوانتي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. Do I need gloves?', pr: 'أوكي. دو آي نيد جلافز', ar: 'تمام. محتاج جوانتي؟' },
+            },
+            {
+                scene: 'المنظم بيقولك:',
+                them: 'Yes, here are some gloves.',
+                themAr: 'أيوه، اتفضل جوانتي.',
+                choices: ["Thank you. I am ready to start.", "Thank you. I ready am to start.", "Thank you. I am to ready start."],
+                correct: 0,
+                explain: '"I am ready to start" يعني "أنا جاهز أبدأ". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I am ready to start.', pr: 'ثانك يو. آي أم ريدي تو ستارت', ar: 'شكرا. أنا جاهز أبدأ.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I would like to volunteer.', pr: 'يس آي وود لايك تو فولنتير', ar: 'أيوه، عايز أتطوع.' },
+            { en: 'What should I do first?', pr: 'وات شود آي دو فيرست', ar: 'أعمل إيه الأول؟' },
+            { en: 'Okay. Do I need gloves?', pr: 'أوكي. دو آي نيد جلافز', ar: 'تمام. محتاج جوانتي؟' },
+            { en: 'Thank you. I am ready to start.', pr: 'ثانك يو. آي أم ريدي تو ستارت', ar: 'شكرا. أنا جاهز أبدأ.' },
+        ],
+    },
 ];
 
 const quiz = [
