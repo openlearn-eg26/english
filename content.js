@@ -8966,6 +8966,57 @@ const lessons = [
             { en: 'Thank you. Keep the change.', pr: 'ثانك يو. كيب ذا تشينج', ar: 'شكرا. خلي الباقي.' },
         ],
     },
+    {
+        id: 'askhomework',
+        number: 176,
+        title: 'سؤال عن الواجب',
+        subtitle: 'اسأل المدرس عن حاجة مش فاهمها',
+        intro: 'الحصة خلصت وإنت عايز تسأل المدرس عن حاجة مش فاهمها في الواجب. هتقول اللي صعب عليك وتطلب شرح. الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'الحصة خلصت وإنت عايز تسأل المدرس عن الواجب. المدرس بيقولك:',
+                them: 'Do you have a question?',
+                themAr: 'عندك سؤال؟',
+                choices: ["Yes, I do not understand the homework.", "Yes, I do not the homework understand.", "Yes, I not do understand the homework."],
+                correct: 0,
+                explain: '"I do not understand the homework" يعني "مش فاهم الواجب". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, I do not understand the homework.', pr: 'يس آي دو نوت أندرستاند ذا هوم وورك', ar: 'أيوه، مش فاهم الواجب.' },
+            },
+            {
+                scene: 'المدرس بيسألك:',
+                them: 'Which part is difficult for you?',
+                themAr: 'أنهي جزء صعب عليك؟',
+                choices: ["The second question is difficult.", "The second is question difficult.", "The question second is difficult."],
+                correct: 0,
+                explain: '"The second question is difficult" يعني "السؤال التاني صعب". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The second question is difficult.', pr: 'ذا سيكند كويستشن إز ديفيكلت', ar: 'السؤال التاني صعب.' },
+            },
+            {
+                scene: 'المدرس بيقولك:',
+                them: 'Read the question again slowly.',
+                themAr: 'اقرا السؤال تاني ببطء.',
+                choices: ["Could you explain it one more time?", "Could you it explain one more time?", "Could explain you it one more time?"],
+                correct: 0,
+                explain: '"Could you explain it one more time" يعني "ممكن تشرحه مرة كمان". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Could you explain it one more time?', pr: 'كود يو إكسبلين إت وان مور تايم', ar: 'ممكن تشرحه مرة كمان؟' },
+            },
+            {
+                scene: 'المدرس شرح لك السؤال. بعدين بيقولك:',
+                them: 'Now do you understand?',
+                themAr: 'دلوقتي فهمت؟',
+                choices: ["Yes, now I understand. Thank you.", "Yes, now understand I. Thank you.", "Yes, now I understand. Thank you for."],
+                correct: 0,
+                explain: '"Now I understand" يعني "دلوقتي فهمت". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, now I understand. Thank you.', pr: 'يس ناو آي أندرستاند. ثانك يو', ar: 'أيوه، دلوقتي فهمت. شكرا.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I do not understand the homework.', pr: 'يس آي دو نوت أندرستاند ذا هوم وورك', ar: 'أيوه، مش فاهم الواجب.' },
+            { en: 'The second question is difficult.', pr: 'ذا سيكند كويستشن إز ديفيكلت', ar: 'السؤال التاني صعب.' },
+            { en: 'Could you explain it one more time?', pr: 'كود يو إكسبلين إت وان مور تايم', ar: 'ممكن تشرحه مرة كمان؟' },
+            { en: 'Yes, now I understand. Thank you.', pr: 'يس ناو آي أندرستاند. ثانك يو', ar: 'أيوه، دلوقتي فهمت. شكرا.' },
+        ],
+    },
 ];
 
 const quiz = [
