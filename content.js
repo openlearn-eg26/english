@@ -8201,6 +8201,57 @@ const lessons = [
             { en: 'Okay. I will wait here.', pr: 'أوكي. آي ويل ويت هير', ar: 'تمام. هستنى هنا.' },
         ],
     },
+    {
+        id: 'hotelcheckout',
+        number: 161,
+        title: 'مغادرة الفندق',
+        subtitle: 'اطلب تشيك أوت من الفندق',
+        intro: 'خلصت إقامتك في الفندق وهتمشي. هتقول إنك عايز تعمل تشيك أوت، وتسأل عن الحساب، وتطلب تاكسي. الموقف ده مثال للتدريب، والأسعار والأرقام مجرد أمثلة.',
+        steps: [
+            {
+                scene: 'إنت نازل لمكتب الاستقبال في الفندق. الموظف بيسألك:',
+                them: 'Good morning. How can I help you?',
+                themAr: 'صباح الخير. أقدر أساعدك إزاي؟',
+                choices: ["I would like to check out, please.", "I would like to out check, please.", "Check I would like out, please."],
+                correct: 0,
+                explain: '"I would like to check out" يعني "عايز أعمل تشيك أوت". بنقول I would like to وبعدها check out، وده الترتيب الصح.',
+                phrase: { en: 'I would like to check out, please.', pr: 'آي ود لايك تو تشيك آوت بليز', ar: 'عايز أعمل تشيك أوت لو سمحت.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'What is your room number?',
+                themAr: 'رقم أوضتك كام؟',
+                choices: ["My room number is two oh five.", "My number room is two oh five.", "Room my number is two oh five."],
+                correct: 0,
+                explain: '"My room number is two oh five" يعني "رقم أوضتي مية وخمسة". بنقول My room number وبعدها is two oh five، وده الترتيب الصح.',
+                phrase: { en: 'My room number is two oh five.', pr: 'ماي روم نامبر إز تو أو فايف', ar: 'رقم أوضتي مية وخمسة.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Your total is nine hundred pounds.',
+                themAr: 'الحساب تسعمية جنيه.',
+                choices: ["Can I pay by card?", "Can I by pay card?", "I can pay Can by card?"],
+                correct: 0,
+                explain: '"Can I pay by card?" يعني "ينفع أدفع بالكارت؟". بنقول Can I وبعدها pay by card، وده الترتيب الصح.',
+                phrase: { en: 'Can I pay by card?', pr: 'كان آي باي باي كارد', ar: 'ينفع أدفع بالكارت؟' },
+            },
+            {
+                scene: 'الموظف بيرد:',
+                them: 'Yes, of course. Is there anything else?',
+                themAr: 'أيوه طبعا. فيه حاجة تانية؟',
+                choices: ["Yes, please call me a taxi.", "Yes, please me call a taxi.", "Yes, a taxi please call me."],
+                correct: 0,
+                explain: '"Please call me a taxi" يعني "اطلبلي تاكسي لو سمحت". بنقول Yes وبعدها please call me a taxi، وده الترتيب الصح.',
+                phrase: { en: 'Yes, please call me a taxi.', pr: 'يس بليز كول مي إيه تاكسي', ar: 'أيوه، اطلبلي تاكسي لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like to check out, please.', pr: 'آي ود لايك تو تشيك آوت بليز', ar: 'عايز أعمل تشيك أوت لو سمحت.' },
+            { en: 'My room number is two oh five.', pr: 'ماي روم نامبر إز تو أو فايف', ar: 'رقم أوضتي مية وخمسة.' },
+            { en: 'Can I pay by card?', pr: 'كان آي باي باي كارد', ar: 'ينفع أدفع بالكارت؟' },
+            { en: 'Yes, please call me a taxi.', pr: 'يس بليز كول مي إيه تاكسي', ar: 'أيوه، اطلبلي تاكسي لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
