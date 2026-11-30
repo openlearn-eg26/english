@@ -8558,6 +8558,57 @@ const lessons = [
             { en: 'Great. Thank you for your help.', pr: 'جريت. ثانك يو فور يور هلب', ar: 'تمام. شكرا على مساعدتك.' },
         ],
     },
+    {
+        id: 'buysofa',
+        number: 168,
+        title: 'شراء كنبة',
+        subtitle: 'اختار كنبة واسأل عن الخصم',
+        intro: 'إنت في معرض أثاث وعايز تشتري كنبة. هتختار اللون، وتسأل عن السعر والخصم. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في معرض أثاث وعايز تشتري كنبة. البائع بيسألك:',
+                them: 'Are you looking for something for your living room?',
+                themAr: 'بتدور على حاجة لأوضة المعيشة؟',
+                choices: ["Yes, I want a comfortable sofa.", "Yes, I want a sofa comfortable.", "Yes, I a comfortable want sofa."],
+                correct: 0,
+                explain: '"I want a comfortable sofa" يعني "عايز كنبة مريحة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, I want a comfortable sofa.', pr: 'يس آي وانت إيه كمفرتابل سوفا', ar: 'أيوه، عايز كنبة مريحة.' },
+            },
+            {
+                scene: 'البائع بيقولك:',
+                them: 'This sofa comes in blue and gray.',
+                themAr: 'الكنبة دي موجودة بالأزرق والرمادي.',
+                choices: ["I like the gray one. How much is it?", "I like the one gray. How much is it?", "I like the gray one. How is much it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I like the gray one. How much is it?', pr: 'آي لايك ذا جراي وان. هاو ماتش إز إت', ar: 'عجبني الرمادي. بكام؟' },
+            },
+            {
+                scene: 'البائع بيقولك:',
+                them: 'It is nine thousand pounds.',
+                themAr: 'سعرها تسعة آلاف جنيه.',
+                choices: ["That is a little expensive. Do you have a discount?", "That is a little expensive. Do you a discount have?", "That is expensive a little. Do you have a discount?"],
+                correct: 0,
+                explain: '"Do you have a discount" يعني "فيه خصم". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is a little expensive. Do you have a discount?', pr: 'ذات إز إيه ليتل إكسبنسيف. دو يو هاف إيه ديسكاونت', ar: 'ده غالي شوية. فيه خصم؟' },
+            },
+            {
+                scene: 'البائع بيقولك:',
+                them: 'I can take ten percent off.',
+                themAr: 'أقدر أخصم عشرة في المية.',
+                choices: ["That sounds good. I will take it.", "That sounds good. I it will take.", "That good sounds. I will take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That sounds good. I will take it.', pr: 'ذات ساوندز جود. آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I want a comfortable sofa.', pr: 'يس آي وانت إيه كمفرتابل سوفا', ar: 'أيوه، عايز كنبة مريحة.' },
+            { en: 'I like the gray one. How much is it?', pr: 'آي لايك ذا جراي وان. هاو ماتش إز إت', ar: 'عجبني الرمادي. بكام؟' },
+            { en: 'That is a little expensive. Do you have a discount?', pr: 'ذات إز إيه ليتل إكسبنسيف. دو يو هاف إيه ديسكاونت', ar: 'ده غالي شوية. فيه خصم؟' },
+            { en: 'That sounds good. I will take it.', pr: 'ذات ساوندز جود. آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
