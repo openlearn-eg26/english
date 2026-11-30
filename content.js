@@ -9578,6 +9578,57 @@ const lessons = [
             { en: 'Okay. Here you are. See you tomorrow.', pr: 'سي يو تومورو', ar: 'تمام. اتفضل. أشوفك بكرة.' },
         ],
     },
+    {
+        id: 'curtains',
+        number: 188,
+        title: 'شراء ستاير للأوضة',
+        subtitle: 'اختار اللون واسأل عن الطول',
+        intro: 'إنت في محل ستائر وعايز تشتري ستاير لأوضة النوم. هتختار اللون وتسأل عن الطول. الأطوال في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل ستائر وعايز تشتري ستارة للأوضة. بتقول للبياع:',
+                them: 'Welcome. Can I help you?',
+                themAr: 'أهلا بيك. أقدر أساعدك؟',
+                choices: ["I am looking for curtains for my bedroom.", "I am looking curtains for for my bedroom.", "I looking am for curtains for my bedroom."],
+                correct: 0,
+                explain: '"I am looking for curtains" يعني "أنا بدور على ستاير". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am looking for curtains for my bedroom.', pr: 'آي أم لوكينج فور كيرتنز', ar: 'أنا بدور على ستاير لأوضة النوم.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'What color do you prefer?',
+                themAr: 'بتفضل أنهي لون؟',
+                choices: ["I prefer light blue. Do you have it?", "I prefer blue light. Do you have it?", "I prefer light blue. You do have it?"],
+                correct: 0,
+                explain: '"I prefer light blue" يعني "بفضل الأزرق الفاتح". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I prefer light blue. Do you have it?', pr: 'آي بريفر لايت بلو', ar: 'بفضل الأزرق الفاتح. عندك منه؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, we have this one.',
+                themAr: 'أيوه، عندنا ده.',
+                choices: ["It is nice. How long is it?", "It is nice. How long it is?", "It is nice. How is long it?"],
+                correct: 0,
+                explain: '"How long is it" يعني "طولها كام". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'It is nice. How long is it?', pr: 'هاو لونج إز إت', ar: 'حلو. طولها كام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is two meters long.',
+                themAr: 'طولها متران.',
+                choices: ["Perfect. I will take two, please.", "Perfect. I will two take, please.", "Perfect. Will I take two, please."],
+                correct: 0,
+                explain: '"I will take two" يعني "هاخد اتنين". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Perfect. I will take two, please.', pr: 'آي ويل تيك تو', ar: 'تمام. هاخد اتنين لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for curtains for my bedroom.', pr: 'آي أم لوكينج فور كيرتنز', ar: 'أنا بدور على ستاير لأوضة النوم.' },
+            { en: 'I prefer light blue. Do you have it?', pr: 'آي بريفر لايت بلو', ar: 'بفضل الأزرق الفاتح. عندك منه؟' },
+            { en: 'It is nice. How long is it?', pr: 'هاو لونج إز إت', ar: 'حلو. طولها كام؟' },
+            { en: 'Perfect. I will take two, please.', pr: 'آي ويل تيك تو', ar: 'تمام. هاخد اتنين لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
