@@ -8456,6 +8456,57 @@ const lessons = [
             { en: 'Thank you. I have my card.', pr: 'ثانك يو. آي هاف ماي كارد', ar: 'شكرا. الكارت معايا.' },
         ],
     },
+    {
+        id: 'carwash',
+        number: 166,
+        title: 'غسيل العربية',
+        subtitle: 'اطلب غسيل لعربيتك',
+        intro: 'إنت وصلت محل غسيل العربيات. هتطلب نوع الغسيل، وتسأل عن الوقت، وتستلم عربيتك نضيفة. الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت وصلت محل غسيل العربيات. العامل بيسألك:',
+                them: 'What kind of wash do you want?',
+                themAr: 'عايز أي نوع غسيل؟',
+                choices: ["I want a full wash, please.", "I want a wash full, please.", "I a full want wash, please."],
+                correct: 0,
+                explain: '"I want a full wash" يعني "عايز غسيل كامل". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a full wash, please.', pr: 'آي وانت إيه فول واش بليز', ar: 'عايز غسيل كامل لو سمحت.' },
+            },
+            {
+                scene: 'العامل بيقولك:',
+                them: 'It will take about thirty minutes.',
+                themAr: 'هياخد حوالي تلاتين دقيقة.',
+                choices: ["That is fine. I will wait here.", "That is fine. I will here wait.", "That fine is. I will wait here."],
+                correct: 0,
+                explain: '"I will wait here" يعني "هستنى هنا". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is fine. I will wait here.', pr: 'ذات إز فاين. آي ويل ويت هير', ar: 'ماشي. هستنى هنا.' },
+            },
+            {
+                scene: 'العامل بيسألك:',
+                them: 'Should I clean the inside too?',
+                themAr: 'أنضف جوه العربية كمان؟',
+                choices: ["Yes, please clean the inside too.", "Yes, please the inside clean too.", "Yes, clean please the inside too."],
+                correct: 0,
+                explain: '"Please clean the inside too" يعني "نضف جوه العربية كمان لو سمحت". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, please clean the inside too.', pr: 'يس بليز كلين ذا إنسايد تو', ar: 'أيوه، نضف جوه العربية كمان لو سمحت.' },
+            },
+            {
+                scene: 'العربية خلصت. العامل بيقولك:',
+                them: 'Your car is ready.',
+                themAr: 'عربيتك جاهزة.',
+                choices: ["Thank you. It looks very clean.", "Thank you. It very looks clean.", "Thank you. Looks it very clean."],
+                correct: 0,
+                explain: '"It looks very clean" يعني "شكلها نضيف قوي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. It looks very clean.', pr: 'ثانك يو. إت لوكس فيري كلين', ar: 'شكرا. شكلها نضيف قوي.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a full wash, please.', pr: 'آي وانت إيه فول واش بليز', ar: 'عايز غسيل كامل لو سمحت.' },
+            { en: 'That is fine. I will wait here.', pr: 'ذات إز فاين. آي ويل ويت هير', ar: 'ماشي. هستنى هنا.' },
+            { en: 'Yes, please clean the inside too.', pr: 'يس بليز كلين ذا إنسايد تو', ar: 'أيوه، نضف جوه العربية كمان لو سمحت.' },
+            { en: 'Thank you. It looks very clean.', pr: 'ثانك يو. إت لوكس فيري كلين', ar: 'شكرا. شكلها نضيف قوي.' },
+        ],
+    },
 ];
 
 const quiz = [
