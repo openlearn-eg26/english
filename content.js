@@ -11057,6 +11057,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'plates',
+        number: 217,
+        title: 'شراء أطباق',
+        subtitle: 'اسأل عن المقاس والتحمل',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري أطباق للعشا. هتسأل عن التحمل والمقاس. العدد في الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري أطباق. بتقول للبياع:',
+                them: 'Welcome. What are you looking for today?',
+                themAr: 'أهلا بيك. بتدور على إيه النهاردة؟',
+                choices: ["I need six plates for dinner.", "I need plates six for dinner.", "I six need plates for dinner."],
+                correct: 0,
+                explain: '"I need six plates for dinner." يعني "أنا محتاج ست أطباق للعشا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need six plates for dinner.', pr: 'آي نيد سيكس بليتس فور دينر', ar: 'أنا محتاج ست أطباق للعشا.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'These white plates are very popular.',
+                themAr: 'الأطباق البيضا دي مشهورة قوي.',
+                choices: ["They look nice. Are they strong?", "They look nice. Are strong they?", "Nice they look. Are they strong?"],
+                correct: 0,
+                explain: '"They look nice. Are they strong?" يعني "شكلها حلو. هي قوية؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'They look nice. Are they strong?', pr: 'آر ذي سترونج', ar: 'شكلها حلو. هي قوية؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they do not break easily.',
+                themAr: 'أيوه، مبتتكسرش بسهولة.',
+                choices: ["Can I see a bigger size too?", "Can I see a size bigger too?", "I can see a bigger size too?"],
+                correct: 0,
+                explain: '"Can I see a bigger size too?" يعني "ينفع أشوف مقاس أكبر كمان؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I see a bigger size too?', pr: 'كان آي سي ا بيجر سايز تو', ar: 'ينفع أشوف مقاس أكبر كمان؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Of course. Here is a large plate.',
+                themAr: 'طبعا. اتفضل طبق كبير.',
+                choices: ["Thank you. I will take six.", "Thank you. I will six take.", "Thank you. Will I take six."],
+                correct: 0,
+                explain: '"Thank you. I will take six." يعني "شكرا. هاخد ست.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will take six.', pr: 'آي ويل تيك سيكس', ar: 'شكرا. هاخد ست.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need six plates for dinner.', pr: 'آي نيد سيكس بليتس فور دينر', ar: 'أنا محتاج ست أطباق للعشا.' },
+            { en: 'They look nice. Are they strong?', pr: 'آر ذي سترونج', ar: 'شكلها حلو. هي قوية؟' },
+            { en: 'Can I see a bigger size too?', pr: 'كان آي سي ا بيجر سايز تو', ar: 'ينفع أشوف مقاس أكبر كمان؟' },
+            { en: 'Thank you. I will take six.', pr: 'آي ويل تيك سيكس', ar: 'شكرا. هاخد ست.' },
+        ],
+    },
 ];
 
 const quiz = [
