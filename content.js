@@ -10445,6 +10445,57 @@ const lessons = [
             { en: 'Good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'كويس. هاخدهم.' },
         ],
     },
+    {
+        id: 'pencils',
+        number: 205,
+        title: 'شراء أقلام رصاص',
+        subtitle: 'اسأل عن العدد والنوع',
+        intro: 'إنت في مكتبة وعايز تشتري أقلام رصاص. هتسأل عن العدد والنوع. الأسعار والأرقام في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري أقلام رصاص. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I want a box of pencils.", "I want box a of pencils.", "I a want box of pencils."],
+                correct: 0,
+                explain: '"I want a box of pencils" يعني "أنا عايز علبة أقلام رصاص". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a box of pencils.', pr: 'آي وانت ا بوكس أوف بنسلز', ar: 'أنا عايز علبة أقلام رصاص.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'How many pencils do you need?',
+                themAr: 'محتاج كام قلم؟',
+                choices: ["Twelve, please. Are they dark?", "Twelve, please. Are dark they?", "Please twelve. Are they dark?"],
+                correct: 0,
+                explain: '"Are they dark" يعني "هما غامقين". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Twelve, please. Are they dark?', pr: 'آر ذاي دارك', ar: 'اتناشر لو سمحت. هما غامقين؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they are very dark.',
+                themAr: 'أيوه، غامقين جدا.',
+                choices: ["That is good. How much are they?", "That is good. How are much they?", "That is good. Much how are they?"],
+                correct: 0,
+                explain: '"How much are they" يعني "بكام دول". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much are they?', pr: 'هاو ماتش آر ذاي', ar: 'ده كويس. بكام دول؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'They are eight pounds.',
+                themAr: 'دول بتمنية جنيه.',
+                choices: ["Good. I will take them.", "Good. I them will take.", "Good. Will I take them."],
+                correct: 0,
+                explain: '"I will take them" يعني "هاخدهم". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'كويس. هاخدهم.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a box of pencils.', pr: 'آي وانت ا بوكس أوف بنسلز', ar: 'أنا عايز علبة أقلام رصاص.' },
+            { en: 'Twelve, please. Are they dark?', pr: 'آر ذاي دارك', ar: 'اتناشر لو سمحت. هما غامقين؟' },
+            { en: 'That is good. How much are they?', pr: 'هاو ماتش آر ذاي', ar: 'ده كويس. بكام دول؟' },
+            { en: 'Good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'كويس. هاخدهم.' },
+        ],
+    },
 ];
 
 const quiz = [
