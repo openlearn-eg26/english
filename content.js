@@ -10700,6 +10700,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'doormat',
+        number: 210,
+        title: 'شراء سجادة باب',
+        subtitle: 'اسأل عن الحجم واللون',
+        intro: 'إنت في محل مفروشات وعايز تشتري سجادة لباب الشقة. هتسأل عن الحجم واللون. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل مفروشات وعايز تشتري سجادة لباب الشقة. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I need a mat for my door.", "I need mat a for my door.", "Need I a mat for my door."],
+                correct: 0,
+                explain: '"I need a mat for my door" يعني "أنا محتاج سجادة لباب الشقة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a mat for my door.', pr: 'آي نيد ا مات فور ماي دور', ar: 'أنا محتاج سجادة لباب الشقة.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'What size do you want?',
+                themAr: 'عايز أنهي مقاس؟',
+                choices: ["A small one. Do you have a gray one?", "A small one. Do you a gray have one?", "A one small. Do you have a gray one?"],
+                correct: 0,
+                explain: '"Do you have a gray one" يعني "عندك واحدة رمادي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'A small one. Do you have a gray one?', pr: 'دو يو هاف ا جراي وان', ar: 'واحدة صغيرة. عندك واحدة رمادي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, we have a gray one.',
+                themAr: 'أيوه، عندنا واحدة رمادي.',
+                choices: ["That is great. How much is it?", "That is great. How is much it?", "That is great. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام دي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is great. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده ممتاز. بكام دي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is fifty pounds.',
+                themAr: 'بخمسين جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a mat for my door.', pr: 'آي نيد ا مات فور ماي دور', ar: 'أنا محتاج سجادة لباب الشقة.' },
+            { en: 'A small one. Do you have a gray one?', pr: 'دو يو هاف ا جراي وان', ar: 'واحدة صغيرة. عندك واحدة رمادي؟' },
+            { en: 'That is great. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده ممتاز. بكام دي؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
