@@ -13199,6 +13199,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'stickytape',
+        number: 259,
+        title: 'شراء شريط لاصق',
+        subtitle: 'اسأل عن القوة',
+        intro: 'إنت في مكتبة وعايز تشتري شريط لاصق. هتسأل عن القوة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري شريط لاصق. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want some tape, please.", "I want tape some, please.", "I some want tape, please."],
+                correct: 0,
+                explain: '"I want some tape, please." يعني "عايز شريط لاصق لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want some tape, please.', pr: 'آي وانت سام تيب بليز', ar: 'عايز شريط لاصق لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This tape is clear.',
+                themAr: 'الشريط ده شفاف.',
+                choices: ["Is it strong?", "Is strong it?", "Is it strong, it?"],
+                correct: 0,
+                explain: '"Is it strong?" يعني "هو قوي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it strong?', pr: 'إز إت سترونج', ar: 'هو قوي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is very strong.',
+                themAr: 'أيوه، قوي جدا.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is four pounds.',
+                themAr: 'بأربعة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want some tape, please.', pr: 'آي وانت سام تيب بليز', ar: 'عايز شريط لاصق لو سمحت.' },
+            { en: 'Is it strong?', pr: 'إز إت سترونج', ar: 'هو قوي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
