@@ -11159,6 +11159,57 @@ const lessons = [
             { en: 'Perfect. I will buy four.', pr: 'آي ويل باي فور', ar: 'تمام. هشتري أربعة.' },
         ],
     },
+    {
+        id: 'cutlery',
+        number: 219,
+        title: 'شراء طقم معالق وشوك',
+        subtitle: 'اسأل عن الخامة والعدد',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري طقم معالق وشوك. هتسأل عن الخامة والعدد. العدد في الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري طقم معالق وشوك. بتقول للبياع:',
+                them: 'Hello. What do you need today?',
+                themAr: 'أهلا. محتاج إيه النهاردة؟',
+                choices: ["I need a set of spoons and forks.", "I need a set of spoons forks and.", "I a need set of spoons and forks."],
+                correct: 0,
+                explain: '"I need a set of spoons and forks." يعني "أنا محتاج طقم معالق وشوك.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a set of spoons and forks.', pr: 'آي نيد ا سيت أوف سبونز أند فوركس', ar: 'أنا محتاج طقم معالق وشوك.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This set has twelve pieces.',
+                themAr: 'الطقم ده فيه اتناشر قطعة.',
+                choices: ["Are they made of steel?", "Are made they of steel?", "They are made steel of?"],
+                correct: 0,
+                explain: '"Are they made of steel?" يعني "هما من الستانلس؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Are they made of steel?', pr: 'آر ذي ميد أوف ستيل', ar: 'هما من الستانلس؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, and they do not rust.',
+                themAr: 'أيوه، ومبيصدوش.',
+                choices: ["Can you show me a smaller set?", "Can you me show a smaller set?", "You can show me a set smaller?"],
+                correct: 0,
+                explain: '"Can you show me a smaller set?" يعني "ينفع تورّيني طقم أصغر؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can you show me a smaller set?', pr: 'كان يو شو مي ا سموللر سيت', ar: 'ينفع تورّيني طقم أصغر؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Sure. This one has six pieces.',
+                themAr: 'طبعا. ده فيه ست قطع.',
+                choices: ["That is enough. I will take it.", "That is enough. I take will it.", "That enough is. I will take it."],
+                correct: 0,
+                explain: '"That is enough. I will take it." يعني "ده كفاية. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is enough. I will take it.', pr: 'آي ويل تيك إت', ar: 'ده كفاية. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a set of spoons and forks.', pr: 'آي نيد ا سيت أوف سبونز أند فوركس', ar: 'أنا محتاج طقم معالق وشوك.' },
+            { en: 'Are they made of steel?', pr: 'آر ذي ميد أوف ستيل', ar: 'هما من الستانلس؟' },
+            { en: 'Can you show me a smaller set?', pr: 'كان يو شو مي ا سموللر سيت', ar: 'ينفع تورّيني طقم أصغر؟' },
+            { en: 'That is enough. I will take it.', pr: 'آي ويل تيك إت', ar: 'ده كفاية. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
