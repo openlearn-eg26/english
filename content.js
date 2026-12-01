@@ -9935,6 +9935,57 @@ const lessons = [
             { en: 'They look good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'شكلهم حلو. هاخدهم.' },
         ],
     },
+    {
+        id: 'hairdryer',
+        number: 195,
+        title: 'شراء مجفف شعر',
+        subtitle: 'اسأل عن القوة والضمان',
+        intro: 'إنت في محل أجهزة كهربائية وعايز تشتري مجفف شعر. هتسأل عن القوة والضمان. الأسعار والأرقام في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أجهزة كهربائية وعايز تشتري مجفف شعر. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I need a hair dryer.", "I need hair a dryer.", "Need I a hair dryer."],
+                correct: 0,
+                explain: '"I need a hair dryer" يعني "أنا محتاج مجفف شعر". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a hair dryer.', pr: 'آي نيد ا هير درايير', ar: 'أنا محتاج مجفف شعر.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Do you want a small one?',
+                themAr: 'عايز واحد صغير؟',
+                choices: ["No, a strong one. Is there a warranty?", "No, a strong one. Is a there warranty?", "No, one a strong. Is there a warranty?"],
+                correct: 0,
+                explain: '"Is there a warranty" يعني "في ضمان". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'No, a strong one. Is there a warranty?', pr: 'إز ذير ا وورانتي', ar: 'لا، واحد قوي. في ضمان؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, there is a one year warranty.',
+                themAr: 'أيوه، في ضمان سنة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That is good. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام ده". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام ده؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is three hundred pounds.',
+                themAr: 'بتلاتمية جنيه.',
+                choices: ["Fine. I will take it.", "Fine. I take will it.", "Fine. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخده". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Fine. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a hair dryer.', pr: 'آي نيد ا هير درايير', ar: 'أنا محتاج مجفف شعر.' },
+            { en: 'No, a strong one. Is there a warranty?', pr: 'إز ذير ا وورانتي', ar: 'لا، واحد قوي. في ضمان؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام ده؟' },
+            { en: 'Fine. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
