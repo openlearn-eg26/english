@@ -9884,6 +9884,57 @@ const lessons = [
             { en: 'Wonderful. I will take it.', pr: 'آي ويل تيك إت', ar: 'رائع. هاخدها.' },
         ],
     },
+    {
+        id: 'sunglasses',
+        number: 194,
+        title: 'شراء نظارة شمس',
+        subtitle: 'اسأل عن اللون والسعر',
+        intro: 'إنت في محل نظارات وعايز تشتري نظارة شمس. هتسأل عن اللون والسعر. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل نظارات وعايز تشتري نظارة شمس. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I would like to buy sunglasses.", "I would like buy to sunglasses.", "I like would to buy sunglasses."],
+                correct: 0,
+                explain: '"I would like to buy sunglasses" يعني "أنا عايز أشتري نظارة شمس". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like to buy sunglasses.', pr: 'آي ود لايك تو باي صن جلاسيز', ar: 'أنا عايز أشتري نظارة شمس.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Which color do you prefer?',
+                themAr: 'تفضل أنهي لون؟',
+                choices: ["Black, please. How much are they?", "Black, please. How are much they?", "Black, please. Much how are they?"],
+                correct: 0,
+                explain: '"How much are they" يعني "بكام دول". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Black, please. How much are they?', pr: 'هاو ماتش آر ذاي', ar: 'لون أسود لو سمحت. بكام دول؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'They are two hundred pounds.',
+                themAr: 'دول بمايتين جنيه.',
+                choices: ["That is fine. Can I try them on?", "That is fine. I can try them on?", "That is fine. Can I them try on?"],
+                correct: 0,
+                explain: '"Can I try them on" يعني "أجربهم؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is fine. Can I try them on?', pr: 'كان آي تراي ذيم أون', ar: 'ماشي. أجربهم؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, of course. The mirror is here.',
+                themAr: 'أيوه طبعا. المراية هنا.',
+                choices: ["They look good. I will take them.", "They good look. I will take them.", "They look good. I them will take."],
+                correct: 0,
+                explain: '"I will take them" يعني "هاخدهم". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'They look good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'شكلهم حلو. هاخدهم.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like to buy sunglasses.', pr: 'آي ود لايك تو باي صن جلاسيز', ar: 'أنا عايز أشتري نظارة شمس.' },
+            { en: 'Black, please. How much are they?', pr: 'هاو ماتش آر ذاي', ar: 'لون أسود لو سمحت. بكام دول؟' },
+            { en: 'That is fine. Can I try them on?', pr: 'كان آي تراي ذيم أون', ar: 'ماشي. أجربهم؟' },
+            { en: 'They look good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'شكلهم حلو. هاخدهم.' },
+        ],
+    },
 ];
 
 const quiz = [
