@@ -12332,6 +12332,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'clothespins',
+        number: 242,
+        title: 'شراء مشابك غسيل',
+        subtitle: 'اسأل عن الخشب وعدد الباكو',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري مشابك غسيل. هتسأل عن الخشب وعدد المشابك في الباكو. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري مشابك غسيل. بتقول للبياع:',
+                them: 'Hello. Can I help you?',
+                themAr: 'أهلا. أقدر أساعدك؟',
+                choices: ["I would like some clothespins.", "I would like clothespins some.", "I like would some clothespins."],
+                correct: 0,
+                explain: '"I would like some clothespins." يعني "عايز شوية مشابك غسيل.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like some clothespins.', pr: 'آي ود لايك سام كلوزبينز', ar: 'عايز شوية مشابك غسيل.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'We have wooden clothespins.',
+                themAr: 'عندنا مشابك غسيل خشب.',
+                choices: ["How many are in a pack?", "How many in are a pack?", "Many how are in a pack?"],
+                correct: 0,
+                explain: '"How many are in a pack?" يعني "كام واحد في الباكو؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How many are in a pack?', pr: 'هاو ميني آر إن ا باك', ar: 'كام واحد في الباكو؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'There are twenty in a pack.',
+                themAr: 'في عشرين في الباكو.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty pounds.',
+                themAr: 'بعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like some clothespins.', pr: 'آي ود لايك سام كلوزبينز', ar: 'عايز شوية مشابك غسيل.' },
+            { en: 'How many are in a pack?', pr: 'هاو ميني آر إن ا باك', ar: 'كام واحد في الباكو؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
