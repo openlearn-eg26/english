@@ -9782,6 +9782,57 @@ const lessons = [
             { en: 'Excellent. I will take it, please.', pr: 'آي ويل تيك إت', ar: 'ممتاز. هاخدها لو سمحت.' },
         ],
     },
+    {
+        id: 'schoolbagshop',
+        number: 192,
+        title: 'شراء شنطة مدرسة',
+        subtitle: 'اسأل عن الشنطة والجيوب',
+        intro: 'الدراسة قربت وإنت في محل شنط وعايز تشتري شنطة مدرسة لابنك. هتسأل عن الوزن والجيوب. السن والعدد في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'الدراسة قربت وإنت في محل شنط وعايز تشتري شنطة مدرسة. بتقول للبياع:',
+                them: 'Welcome. What are you looking for?',
+                themAr: 'أهلا بيك. بتدور على إيه؟',
+                choices: ["I need a school bag for my son.", "I need a bag school for my son.", "I a school need bag for my son."],
+                correct: 0,
+                explain: '"I need a school bag" يعني "محتاج شنطة مدرسة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a school bag for my son.', pr: 'آي نيد ا سكول باج', ar: 'محتاج شنطة مدرسة لابني.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'How old is he?',
+                themAr: 'عنده كام سنة؟',
+                choices: ["He is eight years old. Is this bag heavy?", "He is eight years old. Is bag this heavy?", "He is years eight old. Is this bag heavy?"],
+                correct: 0,
+                explain: '"Is this bag heavy" يعني "الشنطة دي تقيلة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'He is eight years old. Is this bag heavy?', pr: 'إز ذيس باج هيفي', ar: 'عنده تمان سنين. الشنطة دي تقيلة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'No, it is very light.',
+                themAr: 'لا، خفيفة جدا.',
+                choices: ["Good. Does it have a lot of pockets?", "Good. Does have it a lot of pockets?", "Good. It does have a lot of pockets?"],
+                correct: 0,
+                explain: '"Does it have a lot of pockets" يعني "فيها جيوب كتير". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. Does it have a lot of pockets?', pr: 'داز إت هاف ا لوت أوف بوكتس', ar: 'كويس. فيها جيوب كتير؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it has five pockets.',
+                themAr: 'أيوه، فيها خمس جيوب.',
+                choices: ["Perfect. I will buy this one.", "Perfect. I will this one buy.", "Perfect. Will I buy this one."],
+                correct: 0,
+                explain: '"I will buy this one" يعني "هشتري دي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Perfect. I will buy this one.', pr: 'آي ويل باي ذيس وان', ar: 'تمام. هشتري دي.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a school bag for my son.', pr: 'آي نيد ا سكول باج', ar: 'محتاج شنطة مدرسة لابني.' },
+            { en: 'He is eight years old. Is this bag heavy?', pr: 'إز ذيس باج هيفي', ar: 'عنده تمان سنين. الشنطة دي تقيلة؟' },
+            { en: 'Good. Does it have a lot of pockets?', pr: 'داز إت هاف ا لوت أوف بوكتس', ar: 'كويس. فيها جيوب كتير؟' },
+            { en: 'Perfect. I will buy this one.', pr: 'آي ويل باي ذيس وان', ar: 'تمام. هشتري دي.' },
+        ],
+    },
 ];
 
 const quiz = [
