@@ -12995,6 +12995,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'sharpener',
+        number: 255,
+        title: 'شراء براية أقلام',
+        subtitle: 'اسأل عن العلبة',
+        intro: 'إنت في مكتبة وعايز تشتري براية أقلام. هتسأل عن العلبة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري برّاية أقلام. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a pencil sharpener, please.", "I want a sharpener pencil, please.", "I a want pencil sharpener, please."],
+                correct: 0,
+                explain: '"I want a pencil sharpener, please." يعني "عايز براية أقلام لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a pencil sharpener, please.', pr: 'آي وانت ا بنسل شاربنر بليز', ar: 'عايز براية أقلام لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This sharpener is made of metal.',
+                themAr: 'البراية دي مصنوعة من المعدن.',
+                choices: ["Does it have a box?", "Does it a have box?", "Does have it a box?"],
+                correct: 0,
+                explain: '"Does it have a box?" يعني "ليها علبة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it have a box?', pr: 'داز إت هاف ا بوكس', ar: 'ليها علبة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, shavings go into the box.',
+                themAr: 'أيوه، البرادة بتنزل في العلبة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is five pounds.',
+                themAr: 'بخمسة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a pencil sharpener, please.', pr: 'آي وانت ا بنسل شاربنر بليز', ar: 'عايز براية أقلام لو سمحت.' },
+            { en: 'Does it have a box?', pr: 'داز إت هاف ا بوكس', ar: 'ليها علبة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
