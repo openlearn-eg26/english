@@ -12026,6 +12026,57 @@ const lessons = [
             { en: 'Great. I will buy it.', pr: 'آي ويل باي إت', ar: 'ممتاز. هشتريه.' },
         ],
     },
+    {
+        id: 'trashbin',
+        number: 236,
+        title: 'شراء سلة زبالة',
+        subtitle: 'اسأل عن الغطا والحجم',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري سلة زبالة للمطبخ. هتسأل عن الغطا والحجم. الأرقام في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري سلة زبالة. بتقول للبياع:',
+                them: 'Hello. Are you looking for anything special?',
+                themAr: 'أهلا. بتدور على حاجة معينة؟',
+                choices: ["I need a trash bin for the kitchen.", "I need a trash for bin the kitchen.", "I a need trash bin for the kitchen."],
+                correct: 0,
+                explain: '"I need a trash bin for the kitchen." يعني "أنا محتاج سلة زبالة للمطبخ.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a trash bin for the kitchen.', pr: 'آي نيد ا تراش بن فور ذا كيتشن', ar: 'أنا محتاج سلة زبالة للمطبخ.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one has a lid with a pedal.',
+                themAr: 'دي ليها غطا بدواسة.',
+                choices: ["Is it easy to open?", "Is it to easy open?", "It is easy to open?"],
+                correct: 0,
+                explain: '"Is it easy to open?" يعني "سهلة في الفتح؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it easy to open?', pr: 'إز إت إيزي تو أوبن', ar: 'سهلة في الفتح؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, you just press with your foot.',
+                themAr: 'أيوه، بس بتدوس برجلك.',
+                choices: ["How big is it?", "How is big it?", "Big how is it?"],
+                correct: 0,
+                explain: '"How big is it?" يعني "حجمها قد إيه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How big is it?', pr: 'هاو بيج إز إت', ar: 'حجمها قد إيه؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It holds about twenty liters.',
+                themAr: 'بتشيل حوالي عشرين لتر.',
+                choices: ["That is perfect. I will take it.", "That is perfect. I take will it.", "That perfect is. I will take it."],
+                correct: 0,
+                explain: '"That is perfect. I will take it." يعني "ده تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is perfect. I will take it.', pr: 'آي ويل تيك إت', ar: 'ده تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a trash bin for the kitchen.', pr: 'آي نيد ا تراش بن فور ذا كيتشن', ar: 'أنا محتاج سلة زبالة للمطبخ.' },
+            { en: 'Is it easy to open?', pr: 'إز إت إيزي تو أوبن', ar: 'سهلة في الفتح؟' },
+            { en: 'How big is it?', pr: 'هاو بيج إز إت', ar: 'حجمها قد إيه؟' },
+            { en: 'That is perfect. I will take it.', pr: 'آي ويل تيك إت', ar: 'ده تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
