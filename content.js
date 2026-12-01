@@ -11822,6 +11822,57 @@ const lessons = [
             { en: 'Yes, please. I will pay now.', pr: 'آي ويل باي ناو', ar: 'أيوه من فضلك. هدفع دلوقتي.' },
         ],
     },
+    {
+        id: 'ovenmitts',
+        number: 232,
+        title: 'شراء قفاز فرن',
+        subtitle: 'اسأل عن الحماية واللون',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري قفاز فرن. هتسأل عن الحماية واللون. المواقف دي أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري قفاز فرن. بتقول للبياع:',
+                them: 'Hello. Do you need any help?',
+                themAr: 'أهلا. محتاج مساعدة؟',
+                choices: ["I want oven gloves, please.", "I want gloves oven, please.", "I oven want gloves, please."],
+                correct: 0,
+                explain: '"I want oven gloves, please." يعني "أنا عايز قفاز فرن من فضلك.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want oven gloves, please.', pr: 'آي وانت أفن جلافز بليز', ar: 'أنا عايز قفاز فرن من فضلك.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'These gloves are thick and soft.',
+                themAr: 'القفازات دي تخينة وناعمة.',
+                choices: ["Do they protect my hands?", "Do they my protect hands?", "They do protect my hands?"],
+                correct: 0,
+                explain: '"Do they protect my hands?" يعني "بتحمي إيدي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do they protect my hands?', pr: 'دو ذي بروتيكت ماي هاندز', ar: 'بتحمي إيدي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they are made for hot pots.',
+                themAr: 'أيوه، متعملة للحلل السخنة.',
+                choices: ["Do you have a pair in gray?", "Do you have a pair gray in?", "You do have a pair in gray?"],
+                correct: 0,
+                explain: '"Do you have a pair in gray?" يعني "عندك زوج رمادي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do you have a pair in gray?', pr: 'دو يو هاف ا باير إن جراي', ar: 'عندك زوج رمادي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, here is a gray pair.',
+                themAr: 'أيوه، اتفضل زوج رمادي.',
+                choices: ["Wonderful. I will take them.", "Wonderful. I take will them.", "Wonderful. Will I take them."],
+                correct: 0,
+                explain: '"Wonderful. I will take them." يعني "رائع. هاخدهم.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Wonderful. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'رائع. هاخدهم.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want oven gloves, please.', pr: 'آي وانت أفن جلافز بليز', ar: 'أنا عايز قفاز فرن من فضلك.' },
+            { en: 'Do they protect my hands?', pr: 'دو ذي بروتيكت ماي هاندز', ar: 'بتحمي إيدي؟' },
+            { en: 'Do you have a pair in gray?', pr: 'دو يو هاف ا باير إن جراي', ar: 'عندك زوج رمادي؟' },
+            { en: 'Wonderful. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'رائع. هاخدهم.' },
+        ],
+    },
 ];
 
 const quiz = [
