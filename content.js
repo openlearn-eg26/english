@@ -11210,6 +11210,57 @@ const lessons = [
             { en: 'That is enough. I will take it.', pr: 'آي ويل تيك إت', ar: 'ده كفاية. هاخده.' },
         ],
     },
+    {
+        id: 'teapot',
+        number: 220,
+        title: 'شراء براد شاي',
+        subtitle: 'اسأل عن الحجم والمصفاة',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري براد شاي. هتسأل عن الحجم والمصفاة. العدد في الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري براد شاي. بتقول للبياع:',
+                them: 'Good morning. How can I help?',
+                themAr: 'صباح الخير. أقدر أساعدك إزاي؟',
+                choices: ["I would like a teapot, please.", "I would like a please teapot.", "I like would a teapot, please."],
+                correct: 0,
+                explain: '"I would like a teapot, please." يعني "عايز براد شاي من فضلك.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like a teapot, please.', pr: 'آي ود لايك ا تيبوت بليز', ar: 'عايز براد شاي من فضلك.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This glass teapot is on sale today.',
+                themAr: 'براد الإزاز ده عليه تخفيض النهاردة.',
+                choices: ["Is it big enough for four cups?", "Is it enough big for four cups?", "It is big enough for four cups?"],
+                correct: 0,
+                explain: '"Is it big enough for four cups?" يعني "هو كبير كفاية لأربع أكواب؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it big enough for four cups?', pr: 'إز إت بيج إناف فور فور كابس', ar: 'هو كبير كفاية لأربع أكواب؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it holds about one liter.',
+                themAr: 'أيوه، بيشيل حوالي لتر.',
+                choices: ["Does it come with a small filter?", "Does it come a small with filter?", "It does come with a small filter?"],
+                correct: 0,
+                explain: '"Does it come with a small filter?" يعني "بييجي معاه مصفاة صغيرة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it come with a small filter?', pr: 'داز إت كام ويذ ا سمول فيلتر', ar: 'بييجي معاه مصفاة صغيرة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, the filter is inside.',
+                themAr: 'أيوه، المصفاة جواه.',
+                choices: ["Nice. I will pay now.", "Nice. I pay will now.", "Nice. Will I pay now."],
+                correct: 0,
+                explain: '"Nice. I will pay now." يعني "حلو. هدفع دلوقتي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Nice. I will pay now.', pr: 'آي ويل باي ناو', ar: 'حلو. هدفع دلوقتي.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like a teapot, please.', pr: 'آي ود لايك ا تيبوت بليز', ar: 'عايز براد شاي من فضلك.' },
+            { en: 'Is it big enough for four cups?', pr: 'إز إت بيج إناف فور فور كابس', ar: 'هو كبير كفاية لأربع أكواب؟' },
+            { en: 'Does it come with a small filter?', pr: 'داز إت كام ويذ ا سمول فيلتر', ar: 'بييجي معاه مصفاة صغيرة؟' },
+            { en: 'Nice. I will pay now.', pr: 'آي ويل باي ناو', ar: 'حلو. هدفع دلوقتي.' },
+        ],
+    },
 ];
 
 const quiz = [
