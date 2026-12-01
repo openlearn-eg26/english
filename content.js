@@ -10088,6 +10088,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخده.' },
         ],
     },
+    {
+        id: 'towelshop',
+        number: 198,
+        title: 'شراء فوطة حمام',
+        subtitle: 'اسأل عن الحجم واللون',
+        intro: 'إنت في محل مفروشات وعايز تشتري فوطة حمام. هتسأل عن الحجم واللون. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل مفروشات وعايز تشتري فوطة حمام. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I need a bath towel.", "I need bath a towel.", "Need I a bath towel."],
+                correct: 0,
+                explain: '"I need a bath towel" يعني "أنا محتاج فوطة حمام". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a bath towel.', pr: 'آي نيد ا باث تاول', ar: 'أنا محتاج فوطة حمام.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Which size do you want?',
+                themAr: 'عايز أنهي حجم؟',
+                choices: ["A large one. Do you have it in blue?", "A large one. Do you it have in blue?", "A one large. Do you have it in blue?"],
+                correct: 0,
+                explain: '"Do you have it in blue" يعني "عندك منها أزرق". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'A large one. Do you have it in blue?', pr: 'دو يو هاف إت إن بلو', ar: 'واحدة كبيرة. عندك منها أزرق؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, we have blue and white.',
+                themAr: 'أيوه، عندنا أزرق وأبيض.',
+                choices: ["Blue, please. How much is it?", "Blue, please. How is much it?", "Blue, please. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام دي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Blue, please. How much is it?', pr: 'هاو ماتش إز إت', ar: 'أزرق لو سمحت. بكام دي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is sixty pounds.',
+                themAr: 'بستين جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a bath towel.', pr: 'آي نيد ا باث تاول', ar: 'أنا محتاج فوطة حمام.' },
+            { en: 'A large one. Do you have it in blue?', pr: 'دو يو هاف إت إن بلو', ar: 'واحدة كبيرة. عندك منها أزرق؟' },
+            { en: 'Blue, please. How much is it?', pr: 'هاو ماتش إز إت', ar: 'أزرق لو سمحت. بكام دي؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
