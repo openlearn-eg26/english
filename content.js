@@ -10394,6 +10394,57 @@ const lessons = [
             { en: 'Good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'كويس. هاخده.' },
         ],
     },
+    {
+        id: 'eraser',
+        number: 204,
+        title: 'شراء أستيكة',
+        subtitle: 'اسأل عن اللون والكمية',
+        intro: 'إنت في مكتبة وعايز تشتري أستيكة. هتسأل عن اللون والكمية. الأسعار والأرقام في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري أستيكة. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I need two erasers.", "I need erasers two.", "Need I two erasers."],
+                correct: 0,
+                explain: '"I need two erasers" يعني "أنا محتاج أستيكتين". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need two erasers.', pr: 'آي نيد تو إريزرز', ar: 'أنا محتاج أستيكتين.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'What color do you want?',
+                themAr: 'عايز أنهي لون؟',
+                choices: ["White, please. Are they soft?", "White, please. Are soft they?", "Please white. Are they soft?"],
+                correct: 0,
+                explain: '"Are they soft" يعني "هما ناعمين". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'White, please. Are they soft?', pr: 'آر ذاي سوفت', ar: 'أبيض لو سمحت. هما ناعمين؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they are very soft.',
+                themAr: 'أيوه، ناعمين جدا.',
+                choices: ["That is good. How much are they?", "That is good. How are much they?", "That is good. Much how are they?"],
+                correct: 0,
+                explain: '"How much are they" يعني "بكام دول". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much are they?', pr: 'هاو ماتش آر ذاي', ar: 'ده كويس. بكام دول؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'They are six pounds.',
+                themAr: 'دول بستة جنيه.',
+                choices: ["Good. I will take them.", "Good. I them will take.", "Good. Will I take them."],
+                correct: 0,
+                explain: '"I will take them" يعني "هاخدهم". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'كويس. هاخدهم.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need two erasers.', pr: 'آي نيد تو إريزرز', ar: 'أنا محتاج أستيكتين.' },
+            { en: 'White, please. Are they soft?', pr: 'آر ذاي سوفت', ar: 'أبيض لو سمحت. هما ناعمين؟' },
+            { en: 'That is good. How much are they?', pr: 'هاو ماتش آر ذاي', ar: 'ده كويس. بكام دول؟' },
+            { en: 'Good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'كويس. هاخدهم.' },
+        ],
+    },
 ];
 
 const quiz = [
