@@ -10751,6 +10751,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'mirror',
+        number: 211,
+        title: 'شراء مراية',
+        subtitle: 'اسأل عن الحجم والإطار',
+        intro: 'إنت في محل مفروشات وعايز تشتري مراية للصالة. هتسأل عن الحجم والإطار. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل مفروشات وعايز تشتري مراية للصالة. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I want a mirror for the hall.", "I want mirror a for the hall.", "I a want mirror for the hall."],
+                correct: 0,
+                explain: '"I want a mirror for the hall" يعني "أنا عايز مراية للصالة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a mirror for the hall.', pr: 'آي وانت ا ميرور فور ذا هول', ar: 'أنا عايز مراية للصالة.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Which size do you want?',
+                themAr: 'عايز أنهي مقاس؟',
+                choices: ["A large one. Does it have a frame?", "A large one. Does have it a frame?", "A one large. Does it have a frame?"],
+                correct: 0,
+                explain: '"Does it have a frame" يعني "ليها إطار". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'A large one. Does it have a frame?', pr: 'داز إت هاف ا فريم', ar: 'واحدة كبيرة. ليها إطار؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it has a wooden frame.',
+                themAr: 'أيوه، ليها إطار خشب.',
+                choices: ["That is nice. How much is it?", "That is nice. How is much it?", "That is nice. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام دي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is nice. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده حلو. بكام دي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is one hundred and fifty pounds.',
+                themAr: 'بميت وخمسين جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a mirror for the hall.', pr: 'آي وانت ا ميرور فور ذا هول', ar: 'أنا عايز مراية للصالة.' },
+            { en: 'A large one. Does it have a frame?', pr: 'داز إت هاف ا فريم', ar: 'واحدة كبيرة. ليها إطار؟' },
+            { en: 'That is nice. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده حلو. بكام دي؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
