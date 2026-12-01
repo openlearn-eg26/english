@@ -9731,6 +9731,57 @@ const lessons = [
             { en: 'Okay. Can I pay by card?', pr: 'كان آي باي باي كارد', ar: 'تمام. ممكن أدفع بالكارت؟' },
         ],
     },
+    {
+        id: 'ceilingfan',
+        number: 191,
+        title: 'شراء مروحة سقف',
+        subtitle: 'اسأل عن المروحة والريموت',
+        intro: 'الجو حر وإنت في محل أجهزة وعايز تشتري مروحة سقف للصالة. هتسأل عن الصوت والريموت. الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'الجو حر وإنت في محل أجهزة وعايز تشتري مروحة سقف. بتقول للبياع:',
+                them: 'Hello. What can I get for you?',
+                themAr: 'أهلا. أجيبلك إيه؟',
+                choices: ["I want a ceiling fan for my living room.", "I want a fan ceiling for my living room.", "I a ceiling want fan for my living room."],
+                correct: 0,
+                explain: '"I want a ceiling fan" يعني "عايز مروحة سقف". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a ceiling fan for my living room.', pr: 'آي وانت ا سيلينج فان', ar: 'عايز مروحة سقف للصالة.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one has three speeds.',
+                themAr: 'دي ليها تلات سرعات.',
+                choices: ["Is it quiet? My room is small.", "Is quiet it? My room is small.", "Is it quiet? My is room small."],
+                correct: 0,
+                explain: '"Is it quiet" يعني "هي هادية". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it quiet? My room is small.', pr: 'إز إت كوايت', ar: 'هي هادية؟ أوضتي صغيرة.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is very quiet.',
+                themAr: 'أيوه، هادية جدا.',
+                choices: ["Good. Does it come with a remote control?", "Good. Does come it with a remote control?", "Good. It does come with a remote control?"],
+                correct: 0,
+                explain: '"Does it come with a remote control" يعني "جاية بريموت". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. Does it come with a remote control?', pr: 'داز إت كام ويذ ا ريموت كونترول', ar: 'كويس. جاية بريموت؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, and we can install it for you.',
+                themAr: 'أيوه، وممكن نركبها لك.',
+                choices: ["Excellent. I will take it, please.", "Excellent. I will it take, please.", "Excellent. Will I take it, please."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Excellent. I will take it, please.', pr: 'آي ويل تيك إت', ar: 'ممتاز. هاخدها لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a ceiling fan for my living room.', pr: 'آي وانت ا سيلينج فان', ar: 'عايز مروحة سقف للصالة.' },
+            { en: 'Is it quiet? My room is small.', pr: 'إز إت كوايت', ar: 'هي هادية؟ أوضتي صغيرة.' },
+            { en: 'Good. Does it come with a remote control?', pr: 'داز إت كام ويذ ا ريموت كونترول', ar: 'كويس. جاية بريموت؟' },
+            { en: 'Excellent. I will take it, please.', pr: 'آي ويل تيك إت', ar: 'ممتاز. هاخدها لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
