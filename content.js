@@ -13097,6 +13097,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'marker',
+        number: 257,
+        title: 'شراء قلم ماركر',
+        subtitle: 'اسأل عن الحبر',
+        intro: 'إنت في مكتبة وعايز تشتري قلم ماركر. هتسأل عن الحبر. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري قلم ماركر. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a marker pen, please.", "I want a pen marker, please.", "I a want marker pen, please."],
+                correct: 0,
+                explain: '"I want a marker pen, please." يعني "عايز قلم ماركر لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a marker pen, please.', pr: 'آي وانت ا ماركر بن بليز', ar: 'عايز قلم ماركر لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This marker is black.',
+                themAr: 'الماركر ده أسود.',
+                choices: ["Does it wash off?", "Does it off wash?", "Does wash it off?"],
+                correct: 0,
+                explain: '"Does it wash off?" يعني "بيتمسح؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it wash off?', pr: 'داز إت وُش أوف', ar: 'بيتمسح؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'No, the ink is permanent.',
+                themAr: 'لا، الحبر ثابت.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is eight pounds.',
+                themAr: 'بتمانية جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a marker pen, please.', pr: 'آي وانت ا ماركر بن بليز', ar: 'عايز قلم ماركر لو سمحت.' },
+            { en: 'Does it wash off?', pr: 'داز إت وُش أوف', ar: 'بيتمسح؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
