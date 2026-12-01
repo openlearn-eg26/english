@@ -10853,6 +10853,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'hangers',
+        number: 213,
+        title: 'شراء شماعات',
+        subtitle: 'اسأل عن العدد والخامة',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري شماعات للدولاب. هتسأل عن العدد والخامة. الأسعار والأرقام في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري شماعات للدولاب. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I need ten hangers.", "I need hangers ten.", "Need I ten hangers."],
+                correct: 0,
+                explain: '"I need ten hangers" يعني "أنا محتاج عشر شماعات". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need ten hangers.', pr: 'آي نيد تن هانجرز', ar: 'أنا محتاج عشر شماعات.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Do you want wooden ones?',
+                themAr: 'عايز اللي من الخشب؟',
+                choices: ["No, plastic ones. Are they strong?", "No, plastic ones. Are strong they?", "No, ones plastic. Are they strong?"],
+                correct: 0,
+                explain: '"Are they strong" يعني "هما قوايين". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'No, plastic ones. Are they strong?', pr: 'آر ذاي سترونج', ar: 'لا، بلاستيك. هما قوايين؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they are very strong.',
+                themAr: 'أيوه، قوايين جدا.',
+                choices: ["That is good. How much are they?", "That is good. How are much they?", "That is good. Much how are they?"],
+                correct: 0,
+                explain: '"How much are they" يعني "بكام دول". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much are they?', pr: 'هاو ماتش آر ذاي', ar: 'ده كويس. بكام دول؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'They are twenty pounds.',
+                themAr: 'دول بعشرين جنيه.',
+                choices: ["Good. I will take them.", "Good. I them will take.", "Good. Will I take them."],
+                correct: 0,
+                explain: '"I will take them" يعني "هاخدهم". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'كويس. هاخدهم.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need ten hangers.', pr: 'آي نيد تن هانجرز', ar: 'أنا محتاج عشر شماعات.' },
+            { en: 'No, plastic ones. Are they strong?', pr: 'آر ذاي سترونج', ar: 'لا، بلاستيك. هما قوايين؟' },
+            { en: 'That is good. How much are they?', pr: 'هاو ماتش آر ذاي', ar: 'ده كويس. بكام دول؟' },
+            { en: 'Good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'كويس. هاخدهم.' },
+        ],
+    },
 ];
 
 const quiz = [
