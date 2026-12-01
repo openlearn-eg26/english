@@ -11873,6 +11873,57 @@ const lessons = [
             { en: 'Wonderful. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'رائع. هاخدهم.' },
         ],
     },
+    {
+        id: 'apron',
+        number: 233,
+        title: 'شراء مريلة مطبخ',
+        subtitle: 'اسأل عن الغسيل والمقاس',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري مريلة مطبخ. هتسأل عن الغسيل والمقاس. المواقف دي أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري مريلة مطبخ. بتقول للبياع:',
+                them: 'Good afternoon. How may I help you?',
+                themAr: 'مساء الخير. أقدر أساعدك إزاي؟',
+                choices: ["I need an apron for cooking.", "I need an apron cooking for.", "I an need apron for cooking."],
+                correct: 0,
+                explain: '"I need an apron for cooking." يعني "أنا محتاج مريلة للطبخ.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need an apron for cooking.', pr: 'آي نيد أن إيبرون فور كوكينج', ar: 'أنا محتاج مريلة للطبخ.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This apron is long and clean.',
+                themAr: 'المريلة دي طويلة ونضيفة.',
+                choices: ["Is it easy to wash?", "Is it to easy wash?", "It is easy to wash?"],
+                correct: 0,
+                explain: '"Is it easy to wash?" يعني "سهلة في الغسيل؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it easy to wash?', pr: 'إز إت إيزي تو واش', ar: 'سهلة في الغسيل؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, you can wash it at home.',
+                themAr: 'أيوه، تقدر تغسلها في البيت.',
+                choices: ["Does it come in a bigger size?", "Does it come in a size bigger?", "It does come in a bigger size?"],
+                correct: 0,
+                explain: '"Does it come in a bigger size?" يعني "بتيجي بمقاس أكبر؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it come in a bigger size?', pr: 'داز إت كام إن ا بيجر سايز', ar: 'بتيجي بمقاس أكبر؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, here is a larger one.',
+                themAr: 'أيوه، اتفضل واحدة أكبر.',
+                choices: ["Thank you. I will take it.", "Thank you. I take will it.", "Thank you. Will I take it."],
+                correct: 0,
+                explain: '"Thank you. I will take it." يعني "شكرا. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will take it.', pr: 'آي ويل تيك إت', ar: 'شكرا. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need an apron for cooking.', pr: 'آي نيد أن إيبرون فور كوكينج', ar: 'أنا محتاج مريلة للطبخ.' },
+            { en: 'Is it easy to wash?', pr: 'إز إت إيزي تو واش', ar: 'سهلة في الغسيل؟' },
+            { en: 'Does it come in a bigger size?', pr: 'داز إت كام إن ا بيجر سايز', ar: 'بتيجي بمقاس أكبر؟' },
+            { en: 'Thank you. I will take it.', pr: 'آي ويل تيك إت', ar: 'شكرا. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
