@@ -10292,6 +10292,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'ruler',
+        number: 202,
+        title: 'شراء مسطرة',
+        subtitle: 'اسأل عن الطول والخامة',
+        intro: 'إنت في مكتبة وعايز تشتري مسطرة للمدرسة. هتسأل عن الطول والخامة. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري مسطرة للمدرسة. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I need a ruler for school.", "I need ruler a for school.", "Need I a ruler for school."],
+                correct: 0,
+                explain: '"I need a ruler for school" يعني "أنا محتاج مسطرة للمدرسة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a ruler for school.', pr: 'آي نيد ا رولر فور سكول', ar: 'أنا محتاج مسطرة للمدرسة.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'How long should it be?',
+                themAr: 'المفروض تبقى طولها كام؟',
+                choices: ["Thirty centimeters. Is it plastic?", "Thirty centimeters. Is plastic it?", "Centimeters thirty. Is it plastic?"],
+                correct: 0,
+                explain: '"Is it plastic" يعني "هي بلاستيك". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thirty centimeters. Is it plastic?', pr: 'إز إت بلاستيك', ar: 'تلاتين سنتي. هي بلاستيك؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is clear plastic.',
+                themAr: 'أيوه، بلاستيك شفاف.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That is good. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام دي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام دي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is five pounds.',
+                themAr: 'بخمسة جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a ruler for school.', pr: 'آي نيد ا رولر فور سكول', ar: 'أنا محتاج مسطرة للمدرسة.' },
+            { en: 'Thirty centimeters. Is it plastic?', pr: 'إز إت بلاستيك', ar: 'تلاتين سنتي. هي بلاستيك؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام دي؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
