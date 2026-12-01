@@ -10241,6 +10241,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'stapler',
+        number: 201,
+        title: 'شراء دباسة',
+        subtitle: 'اسأل عن الحجم والدبابيس',
+        intro: 'إنت في مكتبة وعايز تشتري دباسة للمكتب. هتسأل عن الحجم والدبابيس. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري دباسة للمكتب. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I want a stapler for my desk.", "I want stapler a for my desk.", "I a want stapler for my desk."],
+                correct: 0,
+                explain: '"I want a stapler for my desk" يعني "أنا عايز دباسة للمكتب بتاعي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a stapler for my desk.', pr: 'آي وانت ا ستيبلر فور ماي ديسك', ar: 'أنا عايز دباسة للمكتب بتاعي.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Do you need a big one?',
+                themAr: 'محتاج واحدة كبيرة؟',
+                choices: ["No, a small one. Do you have staples?", "No, a small one. Do you staples have?", "No, one a small. Do you have staples?"],
+                correct: 0,
+                explain: '"Do you have staples" يعني "عندك دبابيس". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'No, a small one. Do you have staples?', pr: 'دو يو هاف ستيبلز', ar: 'لا، واحدة صغيرة. عندك دبابيس؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, there is a box of staples.',
+                themAr: 'أيوه، في علبة دبابيس.',
+                choices: ["That is great. How much is it?", "That is great. How is much it?", "That is great. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام دي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is great. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده ممتاز. بكام دي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is fifteen pounds.',
+                themAr: 'بخمستاشر جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a stapler for my desk.', pr: 'آي وانت ا ستيبلر فور ماي ديسك', ar: 'أنا عايز دباسة للمكتب بتاعي.' },
+            { en: 'No, a small one. Do you have staples?', pr: 'دو يو هاف ستيبلز', ar: 'لا، واحدة صغيرة. عندك دبابيس؟' },
+            { en: 'That is great. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده ممتاز. بكام دي؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
