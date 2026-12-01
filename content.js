@@ -11108,6 +11108,57 @@ const lessons = [
             { en: 'Thank you. I will take six.', pr: 'آي ويل تيك سيكس', ar: 'شكرا. هاخد ست.' },
         ],
     },
+    {
+        id: 'mugs',
+        number: 218,
+        title: 'شراء أكواب للشاي',
+        subtitle: 'اسأل عن اللون والودان',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري أكواب للشاي. هتسأل عن اللون والودان. العدد في الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري أكواب للشاي. بتقول للبياع:',
+                them: 'Good afternoon. Can I help you?',
+                themAr: 'مساء الخير. أقدر أساعدك؟',
+                choices: ["I want four mugs for tea.", "I want mugs four for tea.", "I four want mugs for tea."],
+                correct: 0,
+                explain: '"I want four mugs for tea." يعني "أنا عايز أربع أكواب للشاي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want four mugs for tea.', pr: 'آي وانت فور مجز فور تي', ar: 'أنا عايز أربع أكواب للشاي.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'We have blue mugs and green mugs.',
+                themAr: 'عندنا أكواب زرقا وأكواب خضرا.',
+                choices: ["I like the blue ones. Are they new?", "I like the blue ones. Are new they?", "Like I the blue ones. Are they new?"],
+                correct: 0,
+                explain: '"I like the blue ones. Are they new?" يعني "عجبتني الزرقا. هي جديدة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I like the blue ones. Are they new?', pr: 'آي لايك ذا بلو وانز. آر ذي نيو', ar: 'عجبتني الزرقا. هي جديدة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they came this morning.',
+                themAr: 'أيوه، جم الصبح.',
+                choices: ["Do they have handles?", "Do have they handles?", "They do have handles?"],
+                correct: 0,
+                explain: '"Do they have handles?" يعني "ليها ودان؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do they have handles?', pr: 'دو ذي هاف هاندلز', ar: 'ليها ودان؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, every mug has a handle.',
+                themAr: 'أيوه، كل كوب ليه ودن.',
+                choices: ["Perfect. I will buy four.", "Perfect. I buy will four.", "Perfect. Will I buy four."],
+                correct: 0,
+                explain: '"Perfect. I will buy four." يعني "تمام. هشتري أربعة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Perfect. I will buy four.', pr: 'آي ويل باي فور', ar: 'تمام. هشتري أربعة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want four mugs for tea.', pr: 'آي وانت فور مجز فور تي', ar: 'أنا عايز أربع أكواب للشاي.' },
+            { en: 'I like the blue ones. Are they new?', pr: 'آي لايك ذا بلو وانز. آر ذي نيو', ar: 'عجبتني الزرقا. هي جديدة؟' },
+            { en: 'Do they have handles?', pr: 'دو ذي هاف هاندلز', ar: 'ليها ودان؟' },
+            { en: 'Perfect. I will buy four.', pr: 'آي ويل باي فور', ar: 'تمام. هشتري أربعة.' },
+        ],
+    },
 ];
 
 const quiz = [
