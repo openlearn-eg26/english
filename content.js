@@ -12638,6 +12638,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'fruitbowl',
+        number: 248,
+        title: 'شراء طبق فاكهة',
+        subtitle: 'اسأل عن الخامة والتنضيف',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري طبق فاكهة. هتسأل عن الخامة والتنضيف. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري طبق فاكهة. بتقول للبياع:',
+                them: 'Hello. May I help you?',
+                themAr: 'أهلا. أقدر أساعدك؟',
+                choices: ["I am looking for a fruit bowl.", "I am looking for a bowl fruit.", "I looking am for a fruit bowl."],
+                correct: 0,
+                explain: '"I am looking for a fruit bowl." يعني "أنا بدور على طبق فاكهة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am looking for a fruit bowl.', pr: 'آي أم لوكينج فور ا فروت بول', ar: 'أنا بدور على طبق فاكهة.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This bowl is made of glass.',
+                themAr: 'الطبق ده من الإزاز.',
+                choices: ["Is it easy to clean?", "Is it to easy clean?", "Is easy it to clean?"],
+                correct: 0,
+                explain: '"Is it easy to clean?" يعني "سهل تنضيفه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it easy to clean?', pr: 'إز إت إيزي تو كلين', ar: 'سهل تنضيفه؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, you can wash it with water.',
+                themAr: 'أيوه، تقدر تغسله بالمية.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is ninety pounds.',
+                themAr: 'بتسعين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for a fruit bowl.', pr: 'آي أم لوكينج فور ا فروت بول', ar: 'أنا بدور على طبق فاكهة.' },
+            { en: 'Is it easy to clean?', pr: 'إز إت إيزي تو كلين', ar: 'سهل تنضيفه؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
