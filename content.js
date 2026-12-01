@@ -11363,6 +11363,57 @@ const lessons = [
             { en: 'Good. I will buy two.', pr: 'آي ويل باي تو', ar: 'كويس. هشتري اتنين.' },
         ],
     },
+    {
+        id: 'grater',
+        number: 223,
+        title: 'شراء مبشرة',
+        subtitle: 'اسأل عن الوشين والاستخدام',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري مبشرة. هتسأل عن الوشين والاستخدام. المواقف دي أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري مبشرة. بتقول للبياع:',
+                them: 'Good evening. What can I show you?',
+                themAr: 'مساء الخير. أقدر أوريك إيه؟',
+                choices: ["I want a grater for cheese.", "I want a for grater cheese.", "I a want grater for cheese."],
+                correct: 0,
+                explain: '"I want a grater for cheese." يعني "أنا عايز مبشرة للجبنة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a grater for cheese.', pr: 'آي وانت ا جريتر فور تشيز', ar: 'أنا عايز مبشرة للجبنة.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This metal grater has two sides.',
+                themAr: 'المبشرة المعدن دي ليها وشين.',
+                choices: ["What is the small side for?", "What is the side small for?", "What the small side is for?"],
+                correct: 0,
+                explain: '"What is the small side for?" يعني "الوش الصغير ده بيتعمل لإيه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'What is the small side for?', pr: 'وات إز ذا سمول سايد فور', ar: 'الوش الصغير ده بيتعمل لإيه؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is for thin pieces of cheese.',
+                themAr: 'ده لشرايح رفيعة من الجبنة.',
+                choices: ["And the big side is for carrots?", "And the big side is carrots for?", "And big the side is for carrots?"],
+                correct: 0,
+                explain: '"And the big side is for carrots?" يعني "والوش الكبير للجزر؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'And the big side is for carrots?', pr: 'أند ذا بيج سايد إز فور كاروتس', ar: 'والوش الكبير للجزر؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Exactly. You can use both sides.',
+                themAr: 'بالظبط. تقدر تستخدم الوشين.',
+                choices: ["Wonderful. I will take it.", "Wonderful. I take will it.", "Wonderful. Will I take it."],
+                correct: 0,
+                explain: '"Wonderful. I will take it." يعني "رائع. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Wonderful. I will take it.', pr: 'آي ويل تيك إت', ar: 'رائع. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a grater for cheese.', pr: 'آي وانت ا جريتر فور تشيز', ar: 'أنا عايز مبشرة للجبنة.' },
+            { en: 'What is the small side for?', pr: 'وات إز ذا سمول سايد فور', ar: 'الوش الصغير ده بيتعمل لإيه؟' },
+            { en: 'And the big side is for carrots?', pr: 'أند ذا بيج سايد إز فور كاروتس', ar: 'والوش الكبير للجزر؟' },
+            { en: 'Wonderful. I will take it.', pr: 'آي ويل تيك إت', ar: 'رائع. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
