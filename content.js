@@ -11006,6 +11006,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخده.' },
         ],
     },
+    {
+        id: 'cookingpot',
+        number: 216,
+        title: 'شراء حلة للطبخ',
+        subtitle: 'اسأل عن الحجم والغطاء',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري حلة للطبخ. هتسأل عن الحجم والغطاء. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري حلة للطبخ. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I am looking for a cooking pot.", "I am looking a for cooking pot.", "I looking am for a cooking pot."],
+                correct: 0,
+                explain: '"I am looking for a cooking pot" يعني "أنا بدور على حلة للطبخ". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am looking for a cooking pot.', pr: 'آي أم لوكينج فور ا كوكينج بوت', ar: 'أنا بدور على حلة للطبخ.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'What size do you need?',
+                themAr: 'محتاج أنهي مقاس؟',
+                choices: ["A big one. Does it have a lid?", "A big one. Does have it a lid?", "A one big. Does it have a lid?"],
+                correct: 0,
+                explain: '"Does it have a lid" يعني "ليها غطا". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'A big one. Does it have a lid?', pr: 'داز إت هاف ا ليد', ar: 'واحدة كبيرة. ليها غطا؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, the lid is included.',
+                themAr: 'أيوه، الغطا موجود معاها.',
+                choices: ["That is great. How much is it?", "That is great. How is much it?", "That is great. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام دي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is great. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده ممتاز. بكام دي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is one hundred pounds.',
+                themAr: 'بمية جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for a cooking pot.', pr: 'آي أم لوكينج فور ا كوكينج بوت', ar: 'أنا بدور على حلة للطبخ.' },
+            { en: 'A big one. Does it have a lid?', pr: 'داز إت هاف ا ليد', ar: 'واحدة كبيرة. ليها غطا؟' },
+            { en: 'That is great. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده ممتاز. بكام دي؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
