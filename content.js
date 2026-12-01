@@ -11567,6 +11567,57 @@ const lessons = [
             { en: 'That is fine. I will take it.', pr: 'آي ويل تيك إت', ar: 'ده كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'spatula',
+        number: 227,
+        title: 'شراء ملعقة تقليب',
+        subtitle: 'اسأل عن الخامة والتنضيف',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري ملعقة تقليب. هتسأل عن الخامة والتنضيف. المواقف دي أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري ملعقة تقليب. بتقول للبياع:',
+                them: 'Good morning. Can I help you find something?',
+                themAr: 'صباح الخير. أقدر أساعدك تلاقي حاجة؟',
+                choices: ["I need a spatula for eggs.", "I need a for spatula eggs.", "I a need spatula for eggs."],
+                correct: 0,
+                explain: '"I need a spatula for eggs." يعني "أنا محتاج ملعقة تقليب للبيض.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a spatula for eggs.', pr: 'آي نيد ا سباتيولا فور إيجز', ar: 'أنا محتاج ملعقة تقليب للبيض.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This spatula is made of wood.',
+                themAr: 'الملعقة دي خشب.',
+                choices: ["Will it scratch my pan?", "Will it my scratch pan?", "It will scratch my pan?"],
+                correct: 0,
+                explain: '"Will it scratch my pan?" يعني "هتخربش الطاسة بتاعتي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Will it scratch my pan?', pr: 'ويل إت سكراتش ماي بان', ar: 'هتخربش الطاسة بتاعتي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'No, wood is soft and safe.',
+                themAr: 'لأ، الخشب ناعم وآمن.',
+                choices: ["Good. Is it easy to clean?", "Good. Is it to easy clean?", "Good. It is easy to clean?"],
+                correct: 0,
+                explain: '"Good. Is it easy to clean?" يعني "كويس. سهلة في التنضيف؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. Is it easy to clean?', pr: 'إز إت إيزي تو كلين', ar: 'كويس. سهلة في التنضيف؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, just wash it with soap.',
+                themAr: 'أيوه، بس اغسلها بالصابون.',
+                choices: ["Okay. I will buy two.", "Okay. I buy will two.", "Okay. Will I buy two."],
+                correct: 0,
+                explain: '"Okay. I will buy two." يعني "تمام. هشتري اتنين.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will buy two.', pr: 'آي ويل باي تو', ar: 'تمام. هشتري اتنين.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a spatula for eggs.', pr: 'آي نيد ا سباتيولا فور إيجز', ar: 'أنا محتاج ملعقة تقليب للبيض.' },
+            { en: 'Will it scratch my pan?', pr: 'ويل إت سكراتش ماي بان', ar: 'هتخربش الطاسة بتاعتي؟' },
+            { en: 'Good. Is it easy to clean?', pr: 'إز إت إيزي تو كلين', ar: 'كويس. سهلة في التنضيف؟' },
+            { en: 'Okay. I will buy two.', pr: 'آي ويل باي تو', ar: 'تمام. هشتري اتنين.' },
+        ],
+    },
 ];
 
 const quiz = [
