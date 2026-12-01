@@ -10496,6 +10496,57 @@ const lessons = [
             { en: 'Good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'كويس. هاخدهم.' },
         ],
     },
+    {
+        id: 'wallclock',
+        number: 206,
+        title: 'شراء ساعة حائط',
+        subtitle: 'اسأل عن الحجم والبطارية',
+        intro: 'إنت في محل هدايا وعايز تشتري ساعة حائط للصالة. هتسأل عن الحجم والبطارية. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل هدايا وعايز تشتري ساعة حائط للصالة. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I want a wall clock.", "I want wall a clock.", "I a want wall clock."],
+                correct: 0,
+                explain: '"I want a wall clock" يعني "أنا عايز ساعة حائط". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a wall clock.', pr: 'آي وانت ا وول كلوك', ar: 'أنا عايز ساعة حائط.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Do you want a big one?',
+                themAr: 'عايز واحدة كبيرة؟',
+                choices: ["Yes, a big one. Does it need a battery?", "Yes, a big one. Does need it a battery?", "Yes, one a big. Does it need a battery?"],
+                correct: 0,
+                explain: '"Does it need a battery" يعني "محتاجة بطارية". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, a big one. Does it need a battery?', pr: 'داز إت نيد ا باتري', ar: 'أيوه، واحدة كبيرة. محتاجة بطارية؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it needs one battery.',
+                themAr: 'أيوه، محتاجة بطارية واحدة.',
+                choices: ["That is fine. How much is it?", "That is fine. How is much it?", "That is fine. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام دي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is fine. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ماشي. بكام دي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is ninety pounds.',
+                themAr: 'بتسعين جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a wall clock.', pr: 'آي وانت ا وول كلوك', ar: 'أنا عايز ساعة حائط.' },
+            { en: 'Yes, a big one. Does it need a battery?', pr: 'داز إت نيد ا باتري', ar: 'أيوه، واحدة كبيرة. محتاجة بطارية؟' },
+            { en: 'That is fine. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ماشي. بكام دي؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
