@@ -12077,6 +12077,57 @@ const lessons = [
             { en: 'That is perfect. I will take it.', pr: 'آي ويل تيك إت', ar: 'ده تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'lunchbox',
+        number: 237,
+        title: 'شراء علبة أكل',
+        subtitle: 'اسأل عن الأمان والغطا',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري علبة أكل. هتسأل عن الأمان والغطا. المواقف دي أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري علبة أكل للمدرسة. بتقول للبياع:',
+                them: 'Good morning. What do you need today?',
+                themAr: 'صباح الخير. محتاج إيه النهاردة؟',
+                choices: ["I want a box for my lunch.", "I want a box for lunch my.", "I a want box for my lunch."],
+                correct: 0,
+                explain: '"I want a box for my lunch." يعني "أنا عايز علبة لغدايا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a box for my lunch.', pr: 'آي وانت ا بوكس فور ماي لانش', ar: 'أنا عايز علبة لغدايا.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This plastic box has two parts.',
+                themAr: 'العلبة البلاستيك دي فيها جزئين.',
+                choices: ["Is it safe for food?", "Is it for safe food?", "It is safe for food?"],
+                correct: 0,
+                explain: '"Is it safe for food?" يعني "آمنة للأكل؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it safe for food?', pr: 'إز إت سيف فور فود', ar: 'آمنة للأكل؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is made for food only.',
+                themAr: 'أيوه، متعملة للأكل بس.',
+                choices: ["Does the lid close tightly?", "Does the lid tightly close?", "The lid does close tightly?"],
+                correct: 0,
+                explain: '"Does the lid close tightly?" يعني "الغطا بيتقفل كويس؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does the lid close tightly?', pr: 'داز ذا ليد كلوز تايتلي', ar: 'الغطا بيتقفل كويس؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it closes very well.',
+                themAr: 'أيوه، بيتقفل كويس جدا.',
+                choices: ["Excellent. I will take it.", "Excellent. I take will it.", "Excellent. Will I take it."],
+                correct: 0,
+                explain: '"Excellent. I will take it." يعني "ممتاز. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Excellent. I will take it.', pr: 'آي ويل تيك إت', ar: 'ممتاز. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a box for my lunch.', pr: 'آي وانت ا بوكس فور ماي لانش', ar: 'أنا عايز علبة لغدايا.' },
+            { en: 'Is it safe for food?', pr: 'إز إت سيف فور فود', ar: 'آمنة للأكل؟' },
+            { en: 'Does the lid close tightly?', pr: 'داز ذا ليد كلوز تايتلي', ar: 'الغطا بيتقفل كويس؟' },
+            { en: 'Excellent. I will take it.', pr: 'آي ويل تيك إت', ar: 'ممتاز. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
