@@ -11261,6 +11261,57 @@ const lessons = [
             { en: 'Nice. I will pay now.', pr: 'آي ويل باي ناو', ar: 'حلو. هدفع دلوقتي.' },
         ],
     },
+    {
+        id: 'cuttingboard',
+        number: 221,
+        title: 'شراء لوح تقطيع',
+        subtitle: 'اسأل عن الخامة والغسيل',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري لوح تقطيع للخضار. هتسأل عن الخامة والغسيل. المواقف دي أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري لوح تقطيع. بتقول للبياع:',
+                them: 'Welcome. What would you like?',
+                themAr: 'أهلا بيك. تحب إيه؟',
+                choices: ["I need a cutting board for vegetables.", "I need a cutting for board vegetables.", "I a need cutting board for vegetables."],
+                correct: 0,
+                explain: '"I need a cutting board for vegetables." يعني "أنا محتاج لوح تقطيع للخضار.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a cutting board for vegetables.', pr: 'آي نيد ا كاتينج بورد فور فيجتابلز', ar: 'أنا محتاج لوح تقطيع للخضار.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This wooden board is very good.',
+                themAr: 'اللوح الخشب ده كويس قوي.',
+                choices: ["It looks heavy. Is it easy to wash?", "It looks heavy. Is it to easy wash?", "Heavy it looks. Is it easy to wash?"],
+                correct: 0,
+                explain: '"It looks heavy. Is it easy to wash?" يعني "شكله تقيل. سهل يتغسل؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'It looks heavy. Is it easy to wash?', pr: 'إز إت إيزي تو واش', ar: 'شكله تقيل. سهل يتغسل؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, just use water and soap.',
+                themAr: 'أيوه، بس استخدم مية وصابون.',
+                choices: ["Do you have a thinner one?", "Do you have one a thinner?", "You do have a thinner one?"],
+                correct: 0,
+                explain: '"Do you have a thinner one?" يعني "عندك واحد أرفع؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do you have a thinner one?', pr: 'دو يو هاف ا ثينر وان', ar: 'عندك واحد أرفع؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, here is a thin plastic one.',
+                themAr: 'أيوه، اتفضل واحد بلاستيك رفيع.',
+                choices: ["Great. I will take this one.", "Great. I take will this one.", "Great. Will I take this one."],
+                correct: 0,
+                explain: '"Great. I will take this one." يعني "ممتاز. هاخد ده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Great. I will take this one.', pr: 'آي ويل تيك ديس وان', ar: 'ممتاز. هاخد ده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a cutting board for vegetables.', pr: 'آي نيد ا كاتينج بورد فور فيجتابلز', ar: 'أنا محتاج لوح تقطيع للخضار.' },
+            { en: 'It looks heavy. Is it easy to wash?', pr: 'إز إت إيزي تو واش', ar: 'شكله تقيل. سهل يتغسل؟' },
+            { en: 'Do you have a thinner one?', pr: 'دو يو هاف ا ثينر وان', ar: 'عندك واحد أرفع؟' },
+            { en: 'Great. I will take this one.', pr: 'آي ويل تيك ديس وان', ar: 'ممتاز. هاخد ده.' },
+        ],
+    },
 ];
 
 const quiz = [
