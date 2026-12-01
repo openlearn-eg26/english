@@ -13148,6 +13148,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'envelopes',
+        number: 258,
+        title: 'شراء ظروف جوابات',
+        subtitle: 'اسأل عن العدد',
+        intro: 'إنت في مكتبة وعايز تشتري ظروف جوابات. هتسأل عن العدد. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري ظروف جوابات. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want some envelopes, please.", "I want envelopes some, please.", "I some want envelopes, please."],
+                correct: 0,
+                explain: '"I want some envelopes, please." يعني "عايز شوية ظروف لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want some envelopes, please.', pr: 'آي وانت سام إنفيلوبس بليز', ar: 'عايز شوية ظروف لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This pack has fifty envelopes.',
+                themAr: 'الباكو ده فيه خمسين ظرف.',
+                choices: ["Do you have a smaller pack?", "Do you a have smaller pack?", "Do you have pack a smaller?"],
+                correct: 0,
+                explain: '"Do you have a smaller pack?" يعني "عندك باكو أصغر؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do you have a smaller pack?', pr: 'دو يو هاف ا سمولر باك', ar: 'عندك باكو أصغر؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, this pack has ten.',
+                themAr: 'أيوه، الباكو ده فيه عشرة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is six pounds.',
+                themAr: 'بستة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want some envelopes, please.', pr: 'آي وانت سام إنفيلوبس بليز', ar: 'عايز شوية ظروف لو سمحت.' },
+            { en: 'Do you have a smaller pack?', pr: 'دو يو هاف ا سمولر باك', ar: 'عندك باكو أصغر؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
