@@ -9833,6 +9833,57 @@ const lessons = [
             { en: 'Perfect. I will buy this one.', pr: 'آي ويل باي ذيس وان', ar: 'تمام. هشتري دي.' },
         ],
     },
+    {
+        id: 'fryingpan',
+        number: 193,
+        title: 'شراء طاسة للمطبخ',
+        subtitle: 'اسأل عن المقاس والنوع',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري طاسة. هتسأل عن المقاس وإنها مش بتلزق. الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري طاسة. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I am looking for a frying pan.", "I am looking for a pan frying.", "I looking am for a frying pan."],
+                correct: 0,
+                explain: '"I am looking for a frying pan" يعني "أنا بدور على طاسة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am looking for a frying pan.', pr: 'آي أم لوكينج فور ا فرايينج بان', ar: 'أنا بدور على طاسة.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Which size would you like?',
+                themAr: 'تحب أنهي مقاس؟',
+                choices: ["A medium one. Is it non-stick?", "A medium one. Is non-stick it?", "A one medium. Is it non-stick?"],
+                correct: 0,
+                explain: '"Is it non-stick" يعني "هي مش بتلزق". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'A medium one. Is it non-stick?', pr: 'إز إت نون ستيك', ar: 'مقاس وسط. هي مش بتلزق؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, nothing sticks to it.',
+                themAr: 'أيوه، مفيش حاجة بتلزق فيها.',
+                choices: ["That is great. Can I use it on gas?", "That is great. Can I it use on gas?", "That is great. I can use it on gas?"],
+                correct: 0,
+                explain: '"Can I use it on gas" يعني "أستخدمها على البوتجاز". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is great. Can I use it on gas?', pr: 'كان آي يوز إت أون جاس', ar: 'ده ممتاز. أستخدمها على البوتجاز؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Of course, you can use it on any stove.',
+                themAr: 'طبعا، تقدر تستخدمها على أي بوتجاز.',
+                choices: ["Wonderful. I will take it.", "Wonderful. I it will take.", "Wonderful. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Wonderful. I will take it.', pr: 'آي ويل تيك إت', ar: 'رائع. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for a frying pan.', pr: 'آي أم لوكينج فور ا فرايينج بان', ar: 'أنا بدور على طاسة.' },
+            { en: 'A medium one. Is it non-stick?', pr: 'إز إت نون ستيك', ar: 'مقاس وسط. هي مش بتلزق؟' },
+            { en: 'That is great. Can I use it on gas?', pr: 'كان آي يوز إت أون جاس', ar: 'ده ممتاز. أستخدمها على البوتجاز؟' },
+            { en: 'Wonderful. I will take it.', pr: 'آي ويل تيك إت', ar: 'رائع. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
