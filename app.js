@@ -345,6 +345,7 @@
     Object.assign(AUDIO_MAP, {"I want an ironing board, please.": "0487aa0569", "This board is light and folds flat.": "54a1c9f630", "Can I change the height?": "99b19111a6", "Yes, it has three heights.": "4d54a2f7e3"});
     Object.assign(AUDIO_MAP, {"I want laundry powder, please.": "92097391b3", "This box is two kilos.": "fdd409ed4c", "Do you have a smaller box?": "6c63667ad0", "Yes, this one is one kilo.": "52f903e443"});
     Object.assign(AUDIO_MAP, {"I want a hairbrush, please.": "bdcbbcad84", "This brush is made of wood.": "ca645e2f58", "Do you have a plastic one?": "db5cc84056", "Yes, this one is plastic.": "82035231b6"});
+    Object.assign(AUDIO_MAP, {"I want a nail clipper, please.": "ec5be355b4", "This clipper is small and sharp.": "07b029dc74", "Does it come with a cover?": "05eddd85bf", "Yes, it comes with a cover.": "c4b9742c79"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1197,7 +1198,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٢٥٣ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٢٥٤ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
