@@ -332,6 +332,7 @@
     Object.assign(AUDIO_MAP, {"Hello. Can I help you with anything?": "3ad7644204", "I am looking for a water bottle.": "4a6c3132df", "This bottle keeps water cold.": "2059972acd", "How many hours does it keep it cold?": "8edc752b57", "It keeps it cold for ten hours.": "52b4c75d47", "That is great. Is it heavy?": "9908012c78", "Good. I will buy one.": "bb79d1e306"});
     Object.assign(AUDIO_MAP, {"Hello. What are you looking for today?": "e08c5e8fb2", "I need a thermos for tea.": "52e9eec7b2", "This thermos holds one liter.": "367f611c3f", "Does it keep tea hot?": "36ce1dd372", "Yes, it stays hot for twelve hours.": "21ff152f73"});
     Object.assign(AUDIO_MAP, {"I want a padlock for my cabinet.": "8df76c2dc2", "This padlock comes with two keys.": "070ef9ae64", "Is it strong?": "2b4e42f467", "Yes, it is made of steel.": "a438d1d9db"});
+    Object.assign(AUDIO_MAP, {"I need a dustpan, please.": "af3a5836a4", "This dustpan comes with a small brush.": "2f4f57ea5e", "Is the handle long?": "b1b540c313", "Yes, the handle is long.": "8bbe213186"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1182,7 +1183,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٢٤٠ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٢٤١ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
