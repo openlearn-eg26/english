@@ -10037,6 +10037,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'beltshop',
+        number: 197,
+        title: 'شراء حزام',
+        subtitle: 'اسأل عن المقاس والخامة',
+        intro: 'إنت في محل ملابس وعايز تشتري حزام. هتسأل عن المقاس والخامة. الأسعار والأرقام في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل ملابس وعايز تشتري حزام. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I am looking for a belt.", "I am looking a for belt.", "I looking am for a belt."],
+                correct: 0,
+                explain: '"I am looking for a belt" يعني "أنا بدور على حزام". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am looking for a belt.', pr: 'آي أم لوكينج فور ا بيلت', ar: 'أنا بدور على حزام.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'What size are you?',
+                themAr: 'مقاسك كام؟',
+                choices: ["I am size thirty-two. Is it leather?", "I am size thirty-two. Is leather it?", "I size am thirty-two. Is it leather?"],
+                correct: 0,
+                explain: '"Is it leather" يعني "هو جلد". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am size thirty-two. Is it leather?', pr: 'إز إت ليذر', ar: 'مقاسي اتنين وتلاتين. هو جلد؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is real leather.',
+                themAr: 'أيوه، جلد طبيعي.',
+                choices: ["That is nice. How much is it?", "That is nice. How is much it?", "That is nice. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام ده". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is nice. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده حلو. بكام ده؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is eighty pounds.',
+                themAr: 'بتمانين جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخده". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for a belt.', pr: 'آي أم لوكينج فور ا بيلت', ar: 'أنا بدور على حزام.' },
+            { en: 'I am size thirty-two. Is it leather?', pr: 'إز إت ليذر', ar: 'مقاسي اتنين وتلاتين. هو جلد؟' },
+            { en: 'That is nice. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده حلو. بكام ده؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
