@@ -323,6 +323,7 @@
     Object.assign(AUDIO_MAP, {"Welcome to our shop. What do you need?": "070e967f99", "I need a peeler for potatoes.": "7b0d079719", "This peeler is easy to hold.": "cb4a9950e4", "Is the blade sharp?": "9fb1edba0f", "Yes, so please be careful.": "09cd6d2344", "I will. Does it have a cover?": "56680bab25", "Yes, a small plastic cover.": "c17de8f5df"});
     Object.assign(AUDIO_MAP, {"Good evening. Are you looking for anything?": "07c6a643eb", "I am looking for kitchen tongs.": "1d7417440b", "These tongs are good for salad.": "bf3c7303e3", "Can they hold hot food too?": "efc407b208", "Yes, they are made of steel.": "eefeb7458f", "Are they easy to open and close?": "8a7de19b66", "Yes, just press and release.": "e877d08aa2", "Great. I will buy them.": "c7721a2c58"});
     Object.assign(AUDIO_MAP, {"Good morning. What would you like today?": "003d14ba84", "I would like a rolling pin.": "983ecb9bb9", "This wooden one is very popular.": "5d8b7f08a7", "How long is it?": "99dad87903", "It is about forty centimeters.": "b9a56759f3", "That is a good size for dough.": "75c1834bc9", "Exactly. Would you like to buy it?": "625997bc62", "Yes, please. I will pay now.": "72da6d8e5c"});
+    Object.assign(AUDIO_MAP, {"Hello. Do you need any help?": "28abfe3b93", "I want oven gloves, please.": "53f7370207", "These gloves are thick and soft.": "7560a3ddb5", "Do they protect my hands?": "222b28facf", "Yes, they are made for hot pots.": "21799b800d", "Do you have a pair in gray?": "e3540808cc", "Yes, here is a gray pair.": "08eef9adca", "Wonderful. I will take them.": "97f27f8db8"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1173,7 +1174,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٢٣١ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٢٣٢ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
