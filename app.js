@@ -290,6 +290,7 @@
     Object.assign(AUDIO_MAP, {"I want a scarf for winter.": "ff3ae3c7a1", "Do you prefer wool or cotton?": "c18203def4", "Wool, please. Is it long?": "4ec82a1f39", "Yes, it is very long.": "a44ef1fa71", "That is perfect. What is the price?": "2f807ea39f", "It is one hundred pounds.": "13e2213cdf", "Good. I will take it.": "af6640b121"});
     Object.assign(AUDIO_MAP, {"I am looking for a belt.": "85bc139280", "I am size thirty-two. Is it leather?": "9810cbc75b", "Yes, it is real leather.": "17e8a03712", "It is eighty pounds.": "62156df715"});
     Object.assign(AUDIO_MAP, {"I need a bath towel.": "a5c0a54267", "A large one. Do you have it in blue?": "656751af7f", "Yes, we have blue and white.": "7562aa9ca7", "Blue, please. How much is it?": "310aad3a0d"});
+    Object.assign(AUDIO_MAP, {"I want house slippers.": "b57115405e", "What size do you wear?": "982d2d851c", "I wear size forty-two. Are they comfortable?": "7dbed173bf", "Yes, they are very soft.": "bffaba3b8a", "That is good. How much are they?": "7b38c4b19c", "They are forty pounds.": "fe7b602965", "Fine. I will take them.": "44dc27e881"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1140,7 +1141,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ١٩٨ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ١٩٩ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
