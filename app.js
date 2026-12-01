@@ -1055,9 +1055,11 @@
 
     function progressView() {
         const st = stats();
+        const guest = !!window.LangCloud && window.LangCloud.state() !== 'in';
         app.innerHTML = '';
-        app.appendChild(pageHead('حسابي وتقدمي', 'ملخص اللي عملته، واسمك، ونسخة احتياطية من تقدمك. كله محفوظ على المتصفح ده.'));
+        app.appendChild(pageHead('حسابي وتقدمي', guest ? 'إنت بتتعلم كضيف: تقدمك الحالي مش بيتحفظ. سجّل دخولك بإيميل عشان يتحفظ ويتزامن بين أجهزتك.' : 'ملخص اللي عملته، واسمك، ونسخة احتياطية من تقدمك. كله محفوظ على المتصفح ده.'));
         const main = el('div', 'main-col');
+        if (guest) { const sp = window.LangCloud.panel(el, add, btn, window.__lang); sp.id = 'signin-panel'; main.appendChild(sp); }
         const row = el('div', 'stats');
         add(row, stat(st.done + '/' + lessons.length, 'دروس خلصتها'), stat(st.acc === null ? '-' : st.acc + '%', 'دقة من أول مرة'), stat(st.right, 'إجابات صح من أول مرة'), stat(st.fixed, 'أخطاء اتصححت'));
         main.appendChild(row);
@@ -1109,14 +1111,14 @@
         const nameLab = el('label', 'field-label', 'الاسم اللي يظهر لك'); nameLab.htmlFor = 'pname';
         const name = el('input', 'search'); name.id = 'pname'; name.maxLength = 30; name.value = P.profile.name; name.placeholder = 'اكتب اسمك الأول';
         const msg = el('p', 'caption', ''); msg.setAttribute('aria-live', 'polite');
-        const saveB = btn('حفظ الاسم', 'primary', () => { P.profile.name = name.value.trim().slice(0, 30); save(); av.textContent = (P.profile.name || '؟').charAt(0); msg.textContent = 'اتحفظ على المتصفح ده.'; });
+        const saveB = btn('حفظ الاسم', 'primary', () => { P.profile.name = name.value.trim().slice(0, 30); save(); av.textContent = (P.profile.name || '؟').charAt(0); msg.textContent = guest ? 'الاسم مش هيتحفظ غير لما تسجّل دخولك.' : 'اتحفظ على المتصفح ده.'; });
         add(g, av, nameLab, name, saveB, msg);
         main.appendChild(g);
 
-        if (window.LangCloud) main.appendChild(window.LangCloud.panel(el, add, btn, window.__lang));
+        if (window.LangCloud && !guest) main.appendChild(window.LangCloud.panel(el, add, btn, window.__lang));
         const ex = el('section', 'group card-box');
         add(ex, el('h2', null, 'انقل تقدمك لجهاز تاني'));
-        ex.appendChild(el('p', null, 'تقدّمك محفوظ داخل ذاكرة هذا المتصفح فقط، وقد يُحذف لو مسحت بيانات التصفح. نزّل نسخة احتياطية كملف، واستوردها لاستعادتها على نفس الجهاز أو على جهاز تاني.'));
+        ex.appendChild(el('p', null, guest ? 'تقدمك في الجلسة دي مش محفوظ، وهيضيع لو قفلت الصفحة. نزّل نسخة احتياطية كملف لو عايز تحتفظ بيه، أو سجّل دخولك عشان يتحفظ.' : 'تقدّمك محفوظ داخل ذاكرة هذا المتصفح فقط، وقد يُحذف لو مسحت بيانات التصفح. نزّل نسخة احتياطية كملف، واستوردها لاستعادتها على نفس الجهاز أو على جهاز تاني.'));
         const act = el('div', 'actions');
         const exMsg = el('p', 'caption', ''); exMsg.setAttribute('aria-live', 'polite');
         const dl = btn('نزّل ملف التقدم', 'secondary', () => {
