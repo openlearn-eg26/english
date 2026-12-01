@@ -12842,6 +12842,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'detergent',
+        number: 252,
+        title: 'شراء مسحوق غسيل',
+        subtitle: 'اسأل عن الحجم',
+        intro: 'إنت في سوبر ماركت وعايز تشتري مسحوق غسيل. هتسأل عن الحجم. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في سوبر ماركت وعايز تشتري مسحوق غسيل. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want laundry powder, please.", "I want powder laundry, please.", "I laundry want powder, please."],
+                correct: 0,
+                explain: '"I want laundry powder, please." يعني "عايز مسحوق غسيل لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want laundry powder, please.', pr: 'آي وانت لاندري باودر بليز', ar: 'عايز مسحوق غسيل لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This box is two kilos.',
+                themAr: 'العلبة دي اتنين كيلو.',
+                choices: ["Do you have a smaller box?", "Do you a have smaller box?", "Do you have box a smaller?"],
+                correct: 0,
+                explain: '"Do you have a smaller box?" يعني "عندك علبة أصغر؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do you have a smaller box?', pr: 'دو يو هاف ا سمولر بوكس', ar: 'عندك علبة أصغر؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, this one is one kilo.',
+                themAr: 'أيوه، دي كيلو واحد.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is forty pounds.',
+                themAr: 'بأربعين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want laundry powder, please.', pr: 'آي وانت لاندري باودر بليز', ar: 'عايز مسحوق غسيل لو سمحت.' },
+            { en: 'Do you have a smaller box?', pr: 'دو يو هاف ا سمولر بوكس', ar: 'عندك علبة أصغر؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
