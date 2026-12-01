@@ -12281,6 +12281,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'dustpan',
+        number: 241,
+        title: 'شراء جاروف زبالة',
+        subtitle: 'اسأل عن الفرشة والمقبض',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري جاروف زبالة. هتسأل عن الفرشة والمقبض. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري جاروف زبالة. بتقول للبياع:',
+                them: 'Hello. What do you need?',
+                themAr: 'أهلا. محتاج إيه؟',
+                choices: ["I need a dustpan, please.", "I need dustpan a, please.", "I a need dustpan, please."],
+                correct: 0,
+                explain: '"I need a dustpan, please." يعني "محتاج جاروف زبالة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a dustpan, please.', pr: 'آي نيد ا داستبان بليز', ar: 'محتاج جاروف زبالة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This dustpan comes with a small brush.',
+                themAr: 'الجاروف ده معاه فرشة صغيرة.',
+                choices: ["Is the handle long?", "Is the long handle?", "Is long the handle?"],
+                correct: 0,
+                explain: '"Is the handle long?" يعني "هل المقبض طويل؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the handle long?', pr: 'إز ذا هاندل لونج', ar: 'هل المقبض طويل؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, the handle is long.',
+                themAr: 'أيوه، المقبض طويل.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is thirty pounds.',
+                themAr: 'بتلاتين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a dustpan, please.', pr: 'آي نيد ا داستبان بليز', ar: 'محتاج جاروف زبالة لو سمحت.' },
+            { en: 'Is the handle long?', pr: 'إز ذا هاندل لونج', ar: 'هل المقبض طويل؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
