@@ -10955,6 +10955,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'tablecloth',
+        number: 215,
+        title: 'شراء مفرش سفرة',
+        subtitle: 'اسأل عن اللون والمقاس',
+        intro: 'إنت في محل مفروشات وعايز تشتري مفرش لسفرة الأكل. هتسأل عن اللون والمقاس. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل مفروشات وعايز تشتري مفرش لسفرة الأكل. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I want a tablecloth for the dining table.", "I want tablecloth a for the dining table.", "I a want tablecloth for the dining table."],
+                correct: 0,
+                explain: '"I want a tablecloth for the dining table" يعني "أنا عايز مفرش لسفرة الأكل". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a tablecloth for the dining table.', pr: 'آي وانت ا تيبلكلوث فور ذا دايننج تيبل', ar: 'أنا عايز مفرش لسفرة الأكل.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Which color do you like?',
+                themAr: 'بتحب أنهي لون؟',
+                choices: ["White, please. Is it long enough?", "White, please. Is long it enough?", "White, please. Is it enough long?"],
+                correct: 0,
+                explain: '"Is it long enough" يعني "هو طويل كفاية". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'White, please. Is it long enough?', pr: 'إز إت لونج إنف', ar: 'أبيض لو سمحت. هو طويل كفاية؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it fits a big table.',
+                themAr: 'أيوه، بيناسب ترابيزة كبيرة.',
+                choices: ["That is perfect. How much is it?", "That is perfect. How is much it?", "That is perfect. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام ده". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is perfect. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده مثالي. بكام ده؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is eighty pounds.',
+                themAr: 'بتمانين جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخده". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a tablecloth for the dining table.', pr: 'آي وانت ا تيبلكلوث فور ذا دايننج تيبل', ar: 'أنا عايز مفرش لسفرة الأكل.' },
+            { en: 'White, please. Is it long enough?', pr: 'إز إت لونج إنف', ar: 'أبيض لو سمحت. هو طويل كفاية؟' },
+            { en: 'That is perfect. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده مثالي. بكام ده؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
