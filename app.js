@@ -302,6 +302,7 @@
     Object.assign(AUDIO_MAP, {"I am looking for a bucket.": "cc86e026b1", "Yes, a big one. Do you have a red one?": "fbf1f6dd21", "Yes, we have a red one.": "e639db14ee"});
     Object.assign(AUDIO_MAP, {"I need a lamp for my desk.": "5b9f9d64d6", "Yes, a small one. Is the light bright?": "16726677d4", "Yes, it is very bright.": "b2cc3cfd9b", "It is forty pounds.": "a5cfbe9f9b"});
     Object.assign(AUDIO_MAP, {"I need a mat for my door.": "d3cbc48528", "What size do you want?": "1fce3ad7f1", "A small one. Do you have a gray one?": "6a8522c1d2", "Yes, we have a gray one.": "64fbea13a0"});
+    Object.assign(AUDIO_MAP, {"I want a mirror for the hall.": "f970980e61", "A large one. Does it have a frame?": "408605a00e", "Yes, it has a wooden frame.": "e02bfe1a9b", "It is one hundred and fifty pounds.": "f2d63703ec"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1152,7 +1153,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٢١٠ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٢١١ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
