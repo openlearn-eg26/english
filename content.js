@@ -12485,6 +12485,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'soapdish',
+        number: 245,
+        title: 'شراء حامل صابون',
+        subtitle: 'اسأل عن الخامة والفتحات',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري حامل صابون. هتسأل عن الخامة والفتحات. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري حامل صابون. بتقول للبياع:',
+                them: 'Hello. How can I help?',
+                themAr: 'أهلا. أقدر أساعد إزاي؟',
+                choices: ["I am looking for a soap dish.", "I am looking for a dish soap.", "I looking am for a soap dish."],
+                correct: 0,
+                explain: '"I am looking for a soap dish." يعني "أنا بدور على حامل صابون.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am looking for a soap dish.', pr: 'آي أم لوكينج فور ا سوب ديش', ar: 'أنا بدور على حامل صابون.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This soap dish is made of plastic.',
+                themAr: 'حامل الصابون ده من البلاستيك.',
+                choices: ["Does it have holes for water?", "Does it have water for holes?", "Does have it holes for water?"],
+                correct: 0,
+                explain: '"Does it have holes for water?" يعني "فيه فتحات للمية؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it have holes for water?', pr: 'داز إت هاف هولز فور واتر', ar: 'فيه فتحات للمية؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, the water goes out easily.',
+                themAr: 'أيوه، المية بتخرج بسهولة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is fifteen pounds.',
+                themAr: 'بخمستاشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for a soap dish.', pr: 'آي أم لوكينج فور ا سوب ديش', ar: 'أنا بدور على حامل صابون.' },
+            { en: 'Does it have holes for water?', pr: 'داز إت هاف هولز فور واتر', ar: 'فيه فتحات للمية؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
