@@ -12383,6 +12383,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'shoerack',
+        number: 243,
+        title: 'شراء رف جزم',
+        subtitle: 'اسأل عن السعة والتركيب',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري رف جزم. هتسأل عن السعة والتركيب. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري رف جزم. بتقول للبياع:',
+                them: 'Hello. What are you looking for?',
+                themAr: 'أهلا. بتدور على إيه؟',
+                choices: ["I need a shoe rack for my door.", "I need a shoe rack my for door.", "I a need shoe rack for my door."],
+                correct: 0,
+                explain: '"I need a shoe rack for my door." يعني "محتاج رف جزم لبابي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a shoe rack for my door.', pr: 'آي نيد ا شو راك فور ماي دور', ar: 'محتاج رف جزم لبابي.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This shoe rack holds six pairs.',
+                themAr: 'رف الجزم ده بيشيل ست أزواج.',
+                choices: ["Is it easy to put together?", "Is it easy to together put?", "Is easy it to put together?"],
+                correct: 0,
+                explain: '"Is it easy to put together?" يعني "سهل تركيبه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it easy to put together?', pr: 'إز إت إيزي تو بوت توجيذر', ar: 'سهل تركيبه؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is very easy.',
+                themAr: 'أيوه، سهل قوي.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is eighty pounds.',
+                themAr: 'بتمانين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a shoe rack for my door.', pr: 'آي نيد ا شو راك فور ماي دور', ar: 'محتاج رف جزم لبابي.' },
+            { en: 'Is it easy to put together?', pr: 'إز إت إيزي تو بوت توجيذر', ar: 'سهل تركيبه؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
