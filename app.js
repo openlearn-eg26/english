@@ -334,6 +334,7 @@
     Object.assign(AUDIO_MAP, {"I want a padlock for my cabinet.": "8df76c2dc2", "This padlock comes with two keys.": "070ef9ae64", "Is it strong?": "2b4e42f467", "Yes, it is made of steel.": "a438d1d9db"});
     Object.assign(AUDIO_MAP, {"I need a dustpan, please.": "af3a5836a4", "This dustpan comes with a small brush.": "2f4f57ea5e", "Is the handle long?": "b1b540c313", "Yes, the handle is long.": "8bbe213186"});
     Object.assign(AUDIO_MAP, {"I would like some clothespins.": "5695e539e5", "We have wooden clothespins.": "236ee906ef", "How many are in a pack?": "9e8d797581", "There are twenty in a pack.": "6466b22a08"});
+    Object.assign(AUDIO_MAP, {"I need a shoe rack for my door.": "dd04e34513", "This shoe rack holds six pairs.": "7f2fcfd443", "Is it easy to put together?": "fa619fc698", "Yes, it is very easy.": "3a2375da44"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1184,7 +1185,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٢٤٢ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٢٤٣ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
