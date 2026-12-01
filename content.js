@@ -11516,6 +11516,57 @@ const lessons = [
             { en: 'Great. I will buy it.', pr: 'آي ويل باي إت', ar: 'ممتاز. هشتريها.' },
         ],
     },
+    {
+        id: 'ladle',
+        number: 226,
+        title: 'شراء مغرفة للشوربة',
+        subtitle: 'اسأل عن المقبض والخامة',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري مغرفة للشوربة. هتسأل عن المقبض والخامة. المواقف دي أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري مغرفة للشوربة. بتقول للبياع:',
+                them: 'Hello, my friend. How can I help you?',
+                themAr: 'أهلا يا صديقي. أقدر أساعدك إزاي؟',
+                choices: ["I want a ladle for soup.", "I want a for ladle soup.", "I a want ladle for soup."],
+                correct: 0,
+                explain: '"I want a ladle for soup." يعني "أنا عايز مغرفة للشوربة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a ladle for soup.', pr: 'آي وانت ا ليدل فور سوب', ar: 'أنا عايز مغرفة للشوربة.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This ladle is long and light.',
+                themAr: 'المغرفة دي طويلة وخفيفة.',
+                choices: ["Is the handle made of plastic?", "Is the handle plastic made of?", "The handle is made of plastic?"],
+                correct: 0,
+                explain: '"Is the handle made of plastic?" يعني "المقبض بلاستيك؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the handle made of plastic?', pr: 'إز ذا هاندل ميد أوف بلاستيك', ar: 'المقبض بلاستيك؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'No, it is made of steel.',
+                themAr: 'لأ، ده ستانلس.',
+                choices: ["Will it get hot in the pot?", "Will it hot get in the pot?", "It will get hot in the pot?"],
+                correct: 0,
+                explain: '"Will it get hot in the pot?" يعني "هتسخن في الحلة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Will it get hot in the pot?', pr: 'ويل إت جيت هوت إن ذا بوت', ar: 'هتسخن في الحلة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'A little, but the handle is long.',
+                themAr: 'شوية، بس المقبض طويل.',
+                choices: ["That is fine. I will take it.", "That is fine. I take will it.", "That fine is. I will take it."],
+                correct: 0,
+                explain: '"That is fine. I will take it." يعني "ده كويس. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is fine. I will take it.', pr: 'آي ويل تيك إت', ar: 'ده كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a ladle for soup.', pr: 'آي وانت ا ليدل فور سوب', ar: 'أنا عايز مغرفة للشوربة.' },
+            { en: 'Is the handle made of plastic?', pr: 'إز ذا هاندل ميد أوف بلاستيك', ar: 'المقبض بلاستيك؟' },
+            { en: 'Will it get hot in the pot?', pr: 'ويل إت جيت هوت إن ذا بوت', ar: 'هتسخن في الحلة؟' },
+            { en: 'That is fine. I will take it.', pr: 'آي ويل تيك إت', ar: 'ده كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
