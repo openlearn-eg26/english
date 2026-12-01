@@ -10904,6 +10904,57 @@ const lessons = [
             { en: 'Good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'كويس. هاخدهم.' },
         ],
     },
+    {
+        id: 'sponge',
+        number: 214,
+        title: 'شراء إسفنجة للأطباق',
+        subtitle: 'اسأل عن النوع والسعر',
+        intro: 'إنت في سوبر ماركت وعايز تشتري إسفنجة لغسيل الأطباق. هتسأل عن النوع والسعر. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في سوبر ماركت وعايز تشتري إسفنجة لغسيل الأطباق. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I need a sponge for the dishes.", "I need sponge a for the dishes.", "Need I a sponge for the dishes."],
+                correct: 0,
+                explain: '"I need a sponge for the dishes" يعني "أنا محتاج إسفنجة للأطباق". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a sponge for the dishes.', pr: 'آي نيد ا سبونج فور ذا ديشيز', ar: 'أنا محتاج إسفنجة للأطباق.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Do you want a soft one?',
+                themAr: 'عايز واحدة ناعمة؟',
+                choices: ["Yes, a soft one. Is it big?", "Yes, a soft one. Is big it?", "Yes, one a soft. Is it big?"],
+                correct: 0,
+                explain: '"Is it big" يعني "هي كبيرة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, a soft one. Is it big?', pr: 'إز إت بيج', ar: 'أيوه، واحدة ناعمة. هي كبيرة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is quite big.',
+                themAr: 'أيوه، كبيرة نوعا ما.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That is good. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام دي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام دي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is four pounds.',
+                themAr: 'بأربعة جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a sponge for the dishes.', pr: 'آي نيد ا سبونج فور ذا ديشيز', ar: 'أنا محتاج إسفنجة للأطباق.' },
+            { en: 'Yes, a soft one. Is it big?', pr: 'إز إت بيج', ar: 'أيوه، واحدة ناعمة. هي كبيرة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام دي؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
