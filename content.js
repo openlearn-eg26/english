@@ -10547,6 +10547,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'broom',
+        number: 207,
+        title: 'شراء مقشة',
+        subtitle: 'اسأل عن الطول والخامة',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري مقشة. هتسأل عن الطول والخامة. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري مقشة. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I need a broom.", "I need broom a.", "Need I a broom."],
+                correct: 0,
+                explain: '"I need a broom" يعني "أنا محتاج مقشة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a broom.', pr: 'آي نيد ا بروم', ar: 'أنا محتاج مقشة.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Do you want a long one?',
+                themAr: 'عايز واحدة طويلة؟',
+                choices: ["Yes, a long one. Is it strong?", "Yes, a long one. Is strong it?", "Yes, one a long. Is it strong?"],
+                correct: 0,
+                explain: '"Is it strong" يعني "هي قوية". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, a long one. Is it strong?', pr: 'إز إت سترونج', ar: 'أيوه، واحدة طويلة. هي قوية؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is very strong.',
+                themAr: 'أيوه، قوية جدا.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That is good. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام دي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام دي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty-five pounds.',
+                themAr: 'بخمسة وعشرين جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a broom.', pr: 'آي نيد ا بروم', ar: 'أنا محتاج مقشة.' },
+            { en: 'Yes, a long one. Is it strong?', pr: 'إز إت سترونج', ar: 'أيوه، واحدة طويلة. هي قوية؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام دي؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
