@@ -12587,6 +12587,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'tissuebox',
+        number: 247,
+        title: 'شراء علبة مناديل',
+        subtitle: 'اسأل عن الخامة والحجم',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري علبة مناديل. هتسأل عن الخامة والحجم. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري علبة مناديل. بتقول للبياع:',
+                them: 'Hello. What do you need today?',
+                themAr: 'أهلا. محتاج إيه النهارده؟',
+                choices: ["I would like a tissue box.", "I would like a box tissue.", "I like would a tissue box."],
+                correct: 0,
+                explain: '"I would like a tissue box." يعني "عايز علبة مناديل.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like a tissue box.', pr: 'آي ود لايك ا تيشو بوكس', ar: 'عايز علبة مناديل.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This box is made of wood.',
+                themAr: 'العلبة دي من الخشب.',
+                choices: ["Is it big enough for a large pack?", "Is it enough big for a large pack?", "Is big it enough for a large pack?"],
+                correct: 0,
+                explain: '"Is it big enough for a large pack?" يعني "كبيرة كفاية لباكو كبير؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it big enough for a large pack?', pr: 'إز إت بيج إناف', ar: 'كبيرة كفاية لباكو كبير؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, a large pack fits easily.',
+                themAr: 'أيوه، الباكو الكبير بيدخل بسهولة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is sixty pounds.',
+                themAr: 'بستين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like a tissue box.', pr: 'آي ود لايك ا تيشو بوكس', ar: 'عايز علبة مناديل.' },
+            { en: 'Is it big enough for a large pack?', pr: 'إز إت بيج إناف', ar: 'كبيرة كفاية لباكو كبير؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
