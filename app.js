@@ -44,7 +44,7 @@
         return out;
     }
     let P = Store.read();
-    function save() { Store.write(P); if (window.LangCloud) window.LangCloud.push(); }
+    function save() { const c = window.LangCloud; if (c && c.state() !== 'in') return; Store.write(P); if (c) c.push(); }
     function today() { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
     function markDay() { const t = today(); if (P.days.indexOf(t) < 0) P.days.push(t); }
 
@@ -1266,7 +1266,6 @@
     }
     function route() {
         Speech.stop();
-        if (window.LangCloud && window.LangCloud.state() !== 'in') { gateView(); return; }
         document.body.classList.remove('is-gated');
         if (!tourSeen()) setTimeout(showTour, 0);
         const hash = location.hash.replace(/^#\/?/, '');
@@ -1292,6 +1291,12 @@
         finishRoute(section);
     }
     function finishRoute(section, keepScroll) {
+        const gst = window.LangCloud && window.LangCloud.state();
+        if ((gst === 'out' || gst === 'error') && section !== 'progress' && !document.getElementById('guest-note')) {
+            const gn = el('section', 'group card-box'); gn.id = 'guest-note';
+            add(gn, el('p', null, 'إنت بتتعلم كضيف: كل الدروس والتدريبات شغالة، بس تقدمك مش بيتحفظ. لو عايز تقدمك يتحفظ، سجّل دخولك بإيميل.'), btn('سجّل عشان تحفظ تقدمك', 'primary', () => { location.hash = '#/progress'; }));
+            app.insertBefore(gn, app.firstChild);
+        }
         navLinks.forEach((a) => { if (a.dataset.nav === section) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
         document.body.classList.toggle('is-home', section === 'home');
         if (!keepScroll) window.scrollTo(0, 0);
