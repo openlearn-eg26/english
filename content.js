@@ -12434,6 +12434,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'keyholder',
+        number: 244,
+        title: 'شراء شماعة مفاتيح',
+        subtitle: 'اسأل عن الخطاطيف والخامة',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري شماعة مفاتيح. هتسأل عن الخطاطيف والخامة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري شماعة مفاتيح. بتقول للبياع:',
+                them: 'Hello. Do you need help?',
+                themAr: 'أهلا. محتاج مساعدة؟',
+                choices: ["I want a key holder for the wall.", "I want a key holder the for wall.", "I a want key holder for the wall."],
+                correct: 0,
+                explain: '"I want a key holder for the wall." يعني "عايز شماعة مفاتيح للحيطة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a key holder for the wall.', pr: 'آي وانت ا كي هولدر فور ذا وول', ar: 'عايز شماعة مفاتيح للحيطة.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This key holder has five hooks.',
+                themAr: 'شماعة المفاتيح دي فيها خمس خطاطيف.',
+                choices: ["Is it made of wood?", "Is it of made wood?", "Is made it of wood?"],
+                correct: 0,
+                explain: '"Is it made of wood?" يعني "هي من الخشب؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it made of wood?', pr: 'إز إت ميد أوف وود', ar: 'هي من الخشب؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is made of wood.',
+                themAr: 'أيوه، من الخشب.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is forty pounds.',
+                themAr: 'بأربعين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a key holder for the wall.', pr: 'آي وانت ا كي هولدر فور ذا وول', ar: 'عايز شماعة مفاتيح للحيطة.' },
+            { en: 'Is it made of wood?', pr: 'إز إت ميد أوف وود', ar: 'هي من الخشب؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
