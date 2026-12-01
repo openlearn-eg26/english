@@ -9986,6 +9986,57 @@ const lessons = [
             { en: 'Fine. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'scarfshop',
+        number: 196,
+        title: 'شراء كوفية للشتا',
+        subtitle: 'اسأل عن الخامة والمقاس',
+        intro: 'إنت في محل ملابس وعايز تشتري كوفية للشتا. هتسأل عن الخامة والمقاس. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل ملابس وعايز تشتري كوفية للشتا. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I want a scarf for winter.", "I want scarf a for winter.", "I a want scarf for winter."],
+                correct: 0,
+                explain: '"I want a scarf for winter" يعني "أنا عايز كوفية للشتا". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a scarf for winter.', pr: 'آي وانت ا سكارف فور وينتر', ar: 'أنا عايز كوفية للشتا.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Do you prefer wool or cotton?',
+                themAr: 'تفضل صوف ولا قطن؟',
+                choices: ["Wool, please. Is it long?", "Wool, please. Is long it?", "Wool, please. It is long?"],
+                correct: 0,
+                explain: '"Is it long" يعني "هي طويلة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Wool, please. Is it long?', pr: 'إز إت لونج', ar: 'صوف لو سمحت. هي طويلة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is very long.',
+                themAr: 'أيوه، طويلة جدا.',
+                choices: ["That is perfect. What is the price?", "That is perfect. What the is price?", "That is perfect. Is what the price?"],
+                correct: 0,
+                explain: '"What is the price" يعني "السعر كام". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is perfect. What is the price?', pr: 'وات إز ذا برايس', ar: 'ده مثالي. السعر كام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is one hundred pounds.',
+                themAr: 'بمية جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a scarf for winter.', pr: 'آي وانت ا سكارف فور وينتر', ar: 'أنا عايز كوفية للشتا.' },
+            { en: 'Wool, please. Is it long?', pr: 'إز إت لونج', ar: 'صوف لو سمحت. هي طويلة؟' },
+            { en: 'That is perfect. What is the price?', pr: 'وات إز ذا برايس', ar: 'ده مثالي. السعر كام؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
