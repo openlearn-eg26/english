@@ -10802,6 +10802,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'laundrybasket',
+        number: 212,
+        title: 'شراء سلة غسيل',
+        subtitle: 'اسأل عن الحجم والغطاء',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري سلة غسيل. هتسأل عن الحجم والغطاء. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري سلة غسيل. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I need a laundry basket.", "I need laundry a basket.", "Need I a laundry basket."],
+                correct: 0,
+                explain: '"I need a laundry basket" يعني "أنا محتاج سلة غسيل". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a laundry basket.', pr: 'آي نيد ا لاندري باسكت', ar: 'أنا محتاج سلة غسيل.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Which size do you want?',
+                themAr: 'عايز أنهي مقاس؟',
+                choices: ["A big one. Does it have a lid?", "A big one. Does have it a lid?", "A one big. Does it have a lid?"],
+                correct: 0,
+                explain: '"Does it have a lid" يعني "ليها غطا". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'A big one. Does it have a lid?', pr: 'داز إت هاف ا ليد', ar: 'واحدة كبيرة. ليها غطا؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it has a lid.',
+                themAr: 'أيوه، ليها غطا.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That is good. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام دي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام دي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is seventy pounds.',
+                themAr: 'بسبعين جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a laundry basket.', pr: 'آي نيد ا لاندري باسكت', ar: 'أنا محتاج سلة غسيل.' },
+            { en: 'A big one. Does it have a lid?', pr: 'داز إت هاف ا ليد', ar: 'واحدة كبيرة. ليها غطا؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام دي؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
