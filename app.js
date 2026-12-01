@@ -298,6 +298,7 @@
     Object.assign(AUDIO_MAP, {"I need two erasers.": "be60258995", "What color do you want?": "631df1690e", "White, please. Are they soft?": "78358b4733", "They are six pounds.": "4888900a57"});
     Object.assign(AUDIO_MAP, {"I want a box of pencils.": "781d8507d2", "How many pencils do you need?": "5516f38239", "Twelve, please. Are they dark?": "e4cd39ad3a", "Yes, they are very dark.": "98de060a7d", "They are eight pounds.": "3ad4292d35"});
     Object.assign(AUDIO_MAP, {"I want a wall clock.": "6eecaf2d98", "Do you want a big one?": "6ebd5c1f41", "Yes, a big one. Does it need a battery?": "b608800bbf", "Yes, it needs one battery.": "7e1b75527a", "It is ninety pounds.": "cc0183f29c"});
+    Object.assign(AUDIO_MAP, {"I need a broom.": "51aa4e5838", "Do you want a long one?": "9403c8f62e", "Yes, a long one. Is it strong?": "dbf67d591b", "Yes, it is very strong.": "4318473133", "It is twenty-five pounds.": "50f70c3b6e"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1148,7 +1149,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٢٠٦ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٢٠٧ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
