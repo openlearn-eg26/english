@@ -11720,6 +11720,57 @@ const lessons = [
             { en: 'Perfect. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'tongs',
+        number: 230,
+        title: 'شراء ملقاط للأكل',
+        subtitle: 'اسأل عن الاستخدام والخامة',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري ملقاط للأكل. هتسأل عن الاستخدام والخامة. المواقف دي أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري ملقاط للأكل. بتقول للبياع:',
+                them: 'Good evening. Are you looking for anything?',
+                themAr: 'مساء الخير. بتدور على حاجة؟',
+                choices: ["I am looking for kitchen tongs.", "I am looking for tongs kitchen.", "I looking am for kitchen tongs."],
+                correct: 0,
+                explain: '"I am looking for kitchen tongs." يعني "أنا بدور على ملقاط مطبخ.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am looking for kitchen tongs.', pr: 'آي أم لوكينج فور كيتشن تونجز', ar: 'أنا بدور على ملقاط مطبخ.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'These tongs are good for salad.',
+                themAr: 'الملقاط ده كويس للسلطة.',
+                choices: ["Can they hold hot food too?", "Can they hot hold food too?", "They can hold hot food too?"],
+                correct: 0,
+                explain: '"Can they hold hot food too?" يعني "ينفع يمسك أكل سخن كمان؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can they hold hot food too?', pr: 'كان ذي هولد هوت فود تو', ar: 'ينفع يمسك أكل سخن كمان؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they are made of steel.',
+                themAr: 'أيوه، هما من الستانلس.',
+                choices: ["Are they easy to open and close?", "Are they easy to and open close?", "They are easy to open and close?"],
+                correct: 0,
+                explain: '"Are they easy to open and close?" يعني "سهل يتفتح ويتقفل؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Are they easy to open and close?', pr: 'آر ذي إيزي تو أوبن أند كلوز', ar: 'سهل يتفتح ويتقفل؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, just press and release.',
+                themAr: 'أيوه، بس اضغط وسيب.',
+                choices: ["Great. I will buy them.", "Great. I buy will them.", "Great. Will I buy them."],
+                correct: 0,
+                explain: '"Great. I will buy them." يعني "ممتاز. هشتريه.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Great. I will buy them.', pr: 'آي ويل باي ذيم', ar: 'ممتاز. هشتريه.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for kitchen tongs.', pr: 'آي أم لوكينج فور كيتشن تونجز', ar: 'أنا بدور على ملقاط مطبخ.' },
+            { en: 'Can they hold hot food too?', pr: 'كان ذي هولد هوت فود تو', ar: 'ينفع يمسك أكل سخن كمان؟' },
+            { en: 'Are they easy to open and close?', pr: 'آر ذي إيزي تو أوبن أند كلوز', ar: 'سهل يتفتح ويتقفل؟' },
+            { en: 'Great. I will buy them.', pr: 'آي ويل باي ذيم', ar: 'ممتاز. هشتريه.' },
+        ],
+    },
 ];
 
 const quiz = [
