@@ -12689,6 +12689,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'saltshaker',
+        number: 249,
+        title: 'شراء مملحة',
+        subtitle: 'اسأل عن الغطا والتعبئة',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري مملحة. هتسأل عن الغطا والتعبئة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري مملحة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a salt shaker, please.", "I want a shaker salt, please.", "I a want salt shaker, please."],
+                correct: 0,
+                explain: '"I want a salt shaker, please." يعني "عايز مملحة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a salt shaker, please.', pr: 'آي وانت ا سولت شيكر بليز', ar: 'عايز مملحة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This shaker has a small lid.',
+                themAr: 'المملحة دي ليها غطا صغير.',
+                choices: ["Is it easy to fill?", "Is it to easy fill?", "Is easy it to fill?"],
+                correct: 0,
+                explain: '"Is it easy to fill?" يعني "سهل تعبئتها؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it easy to fill?', pr: 'إز إت إيزي تو فيل', ar: 'سهل تعبئتها؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, the lid opens easily.',
+                themAr: 'أيوه، الغطا بيتفتح بسهولة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twelve pounds.',
+                themAr: 'باتناشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a salt shaker, please.', pr: 'آي وانت ا سولت شيكر بليز', ar: 'عايز مملحة لو سمحت.' },
+            { en: 'Is it easy to fill?', pr: 'إز إت إيزي تو فيل', ar: 'سهل تعبئتها؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
