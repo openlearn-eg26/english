@@ -11771,6 +11771,57 @@ const lessons = [
             { en: 'Great. I will buy them.', pr: 'آي ويل باي ذيم', ar: 'ممتاز. هشتريه.' },
         ],
     },
+    {
+        id: 'rollingpin',
+        number: 231,
+        title: 'شراء شوبك',
+        subtitle: 'اسأل عن الطول والمقاس',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري شوبك. هتسأل عن الطول والمقاس. الأرقام في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري شوبك. بتقول للبياع:',
+                them: 'Good morning. What would you like today?',
+                themAr: 'صباح الخير. تحب إيه النهاردة؟',
+                choices: ["I would like a rolling pin.", "I would like a pin rolling.", "I like would a rolling pin."],
+                correct: 0,
+                explain: '"I would like a rolling pin." يعني "أنا عايز شوبك.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like a rolling pin.', pr: 'آي ود لايك ا رولينج بن', ar: 'أنا عايز شوبك.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This wooden one is very popular.',
+                themAr: 'الخشب ده مشهور قوي.',
+                choices: ["How long is it?", "How is long it?", "Long how is it?"],
+                correct: 0,
+                explain: '"How long is it?" يعني "طوله كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How long is it?', pr: 'هاو لونج إز إت', ar: 'طوله كام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is about forty centimeters.',
+                themAr: 'حوالي أربعين سنتي.',
+                choices: ["That is a good size for dough.", "That is a size good for dough.", "That a good is size for dough."],
+                correct: 0,
+                explain: '"That is a good size for dough." يعني "ده مقاس كويس للعجين.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is a good size for dough.', pr: 'ذات إز ا جود سايز فور دو', ar: 'ده مقاس كويس للعجين.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Exactly. Would you like to buy it?',
+                themAr: 'بالظبط. تحب تشتريه؟',
+                choices: ["Yes, please. I will pay now.", "Yes, please. I pay will now.", "Yes, please. Will I pay now."],
+                correct: 0,
+                explain: '"Yes, please. I will pay now." يعني "أيوه من فضلك. هدفع دلوقتي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, please. I will pay now.', pr: 'آي ويل باي ناو', ar: 'أيوه من فضلك. هدفع دلوقتي.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like a rolling pin.', pr: 'آي ود لايك ا رولينج بن', ar: 'أنا عايز شوبك.' },
+            { en: 'How long is it?', pr: 'هاو لونج إز إت', ar: 'طوله كام؟' },
+            { en: 'That is a good size for dough.', pr: 'ذات إز ا جود سايز فور دو', ar: 'ده مقاس كويس للعجين.' },
+            { en: 'Yes, please. I will pay now.', pr: 'آي ويل باي ناو', ar: 'أيوه من فضلك. هدفع دلوقتي.' },
+        ],
+    },
 ];
 
 const quiz = [
