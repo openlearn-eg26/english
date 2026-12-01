@@ -10343,6 +10343,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'scissors',
+        number: 203,
+        title: 'شراء مقص',
+        subtitle: 'اسأل عن الحجم والنوع',
+        intro: 'إنت في مكتبة وعايز تشتري مقص للورق. هتسأل عن الحجم والنوع. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري مقص للورق. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I am looking for scissors.", "I am looking scissors for.", "I looking am for scissors."],
+                correct: 0,
+                explain: '"I am looking for scissors" يعني "أنا بدور على مقص". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am looking for scissors.', pr: 'آي أم لوكينج فور سيزرز', ar: 'أنا بدور على مقص.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Do you need them for paper?',
+                themAr: 'محتاجه للورق؟',
+                choices: ["Yes, for paper. Are they sharp?", "Yes, for paper. Are sharp they?", "Yes, paper for. Are they sharp?"],
+                correct: 0,
+                explain: '"Are they sharp" يعني "هو حاد". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, for paper. Are they sharp?', pr: 'آر ذاي شارب', ar: 'أيوه، للورق. هو حاد؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they cut very well.',
+                themAr: 'أيوه، بيقطع كويس جدا.',
+                choices: ["That is good. How much are they?", "That is good. How are much they?", "That is good. Much how are they?"],
+                correct: 0,
+                explain: '"How much are they" يعني "بكام ده". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much are they?', pr: 'هاو ماتش آر ذاي', ar: 'ده كويس. بكام ده؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'They are ten pounds.',
+                themAr: 'بعشرة جنيه.',
+                choices: ["Good. I will take them.", "Good. I them will take.", "Good. Will I take them."],
+                correct: 0,
+                explain: '"I will take them" يعني "هاخده". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'كويس. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for scissors.', pr: 'آي أم لوكينج فور سيزرز', ar: 'أنا بدور على مقص.' },
+            { en: 'Yes, for paper. Are they sharp?', pr: 'آر ذاي شارب', ar: 'أيوه، للورق. هو حاد؟' },
+            { en: 'That is good. How much are they?', pr: 'هاو ماتش آر ذاي', ar: 'ده كويس. بكام ده؟' },
+            { en: 'Good. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'كويس. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
