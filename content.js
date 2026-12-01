@@ -10598,6 +10598,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'bucket',
+        number: 208,
+        title: 'شراء جردل',
+        subtitle: 'اسأل عن الحجم واللون',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري جردل. هتسأل عن الحجم واللون. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري جردل. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I am looking for a bucket.", "I am looking a for bucket.", "I looking am for a bucket."],
+                correct: 0,
+                explain: '"I am looking for a bucket" يعني "أنا بدور على جردل". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am looking for a bucket.', pr: 'آي أم لوكينج فور ا باكيت', ar: 'أنا بدور على جردل.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Do you want a big one?',
+                themAr: 'عايز واحد كبير؟',
+                choices: ["Yes, a big one. Do you have a red one?", "Yes, a big one. Do you a red have one?", "Yes, one a big. Do you have a red one?"],
+                correct: 0,
+                explain: '"Do you have a red one" يعني "عندك واحد أحمر". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, a big one. Do you have a red one?', pr: 'دو يو هاف ا ريد وان', ar: 'أيوه، واحد كبير. عندك واحد أحمر؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, we have a red one.',
+                themAr: 'أيوه، عندنا واحد أحمر.',
+                choices: ["That is great. How much is it?", "That is great. How is much it?", "That is great. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام ده". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is great. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده ممتاز. بكام ده؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is thirty pounds.',
+                themAr: 'بتلاتين جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخده". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for a bucket.', pr: 'آي أم لوكينج فور ا باكيت', ar: 'أنا بدور على جردل.' },
+            { en: 'Yes, a big one. Do you have a red one?', pr: 'دو يو هاف ا ريد وان', ar: 'أيوه، واحد كبير. عندك واحد أحمر؟' },
+            { en: 'That is great. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده ممتاز. بكام ده؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
