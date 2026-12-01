@@ -10190,6 +10190,57 @@ const lessons = [
             { en: 'Fine. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'تمام. هاخدهم.' },
         ],
     },
+    {
+        id: 'calculator',
+        number: 200,
+        title: 'شراء آلة حاسبة',
+        subtitle: 'اسأل عن النوع والبطارية',
+        intro: 'إنت في مكتبة وعايز تشتري آلة حاسبة. هتسأل عن النوع والبطارية. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري آلة حاسبة. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I need a calculator.", "I need calculator a.", "Need I a calculator."],
+                correct: 0,
+                explain: '"I need a calculator" يعني "أنا محتاج آلة حاسبة". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a calculator.', pr: 'آي نيد ا كالكيوليتر', ar: 'أنا محتاج آلة حاسبة.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Do you want a simple one?',
+                themAr: 'عايز واحدة بسيطة؟',
+                choices: ["Yes, a simple one. Does it have a battery?", "Yes, a simple one. Does have it a battery?", "Yes, one a simple. Does it have a battery?"],
+                correct: 0,
+                explain: '"Does it have a battery" يعني "فيها بطارية". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, a simple one. Does it have a battery?', pr: 'داز إت هاف ا باتري', ar: 'أيوه، واحدة بسيطة. فيها بطارية؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it works with a battery.',
+                themAr: 'أيوه، بتشتغل ببطارية.',
+                choices: ["That is fine. How much is it?", "That is fine. How is much it?", "That is fine. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام دي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is fine. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ماشي. بكام دي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty pounds.',
+                themAr: 'بعشرين جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a calculator.', pr: 'آي نيد ا كالكيوليتر', ar: 'أنا محتاج آلة حاسبة.' },
+            { en: 'Yes, a simple one. Does it have a battery?', pr: 'داز إت هاف ا باتري', ar: 'أيوه، واحدة بسيطة. فيها بطارية؟' },
+            { en: 'That is fine. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ماشي. بكام دي؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
