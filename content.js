@@ -11669,6 +11669,57 @@ const lessons = [
             { en: 'That is fair. I will take it.', pr: 'آي ويل تيك إت', ar: 'ده معقول. هاخده.' },
         ],
     },
+    {
+        id: 'peeler',
+        number: 229,
+        title: 'شراء مقشرة خضار',
+        subtitle: 'اسأل عن الشفرة والغطا',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري مقشرة خضار. هتسأل عن الشفرة والغطا. المواقف دي أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري مقشرة خضار. بتقول للبياع:',
+                them: 'Welcome to our shop. What do you need?',
+                themAr: 'أهلا بيك في محلنا. محتاج إيه؟',
+                choices: ["I need a peeler for potatoes.", "I need a for peeler potatoes.", "I a need peeler for potatoes."],
+                correct: 0,
+                explain: '"I need a peeler for potatoes." يعني "أنا محتاج مقشرة للبطاطس.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a peeler for potatoes.', pr: 'آي نيد ا بيلر فور بوتيتوز', ar: 'أنا محتاج مقشرة للبطاطس.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This peeler is easy to hold.',
+                themAr: 'المقشرة دي سهلة في المسك.',
+                choices: ["Is the blade sharp?", "Is the sharp blade?", "The blade is sharp?"],
+                correct: 0,
+                explain: '"Is the blade sharp?" يعني "الشفرة حادة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the blade sharp?', pr: 'إز ذا بليد شارب', ar: 'الشفرة حادة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, so please be careful.',
+                themAr: 'أيوه، فخلي بالك.',
+                choices: ["I will. Does it have a cover?", "I will. Does have it a cover?", "I will. It does have a cover?"],
+                correct: 0,
+                explain: '"I will. Does it have a cover?" يعني "هاخد بالي. ليها غطا؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I will. Does it have a cover?', pr: 'داز إت هاف ا كافر', ar: 'هاخد بالي. ليها غطا؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, a small plastic cover.',
+                themAr: 'أيوه، غطا بلاستيك صغير.',
+                choices: ["Perfect. I will take it.", "Perfect. I take will it.", "Perfect. Will I take it."],
+                correct: 0,
+                explain: '"Perfect. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Perfect. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a peeler for potatoes.', pr: 'آي نيد ا بيلر فور بوتيتوز', ar: 'أنا محتاج مقشرة للبطاطس.' },
+            { en: 'Is the blade sharp?', pr: 'إز ذا بليد شارب', ar: 'الشفرة حادة؟' },
+            { en: 'I will. Does it have a cover?', pr: 'داز إت هاف ا كافر', ar: 'هاخد بالي. ليها غطا؟' },
+            { en: 'Perfect. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
