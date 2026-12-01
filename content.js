@@ -10649,6 +10649,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخده.' },
         ],
     },
+    {
+        id: 'desklamp',
+        number: 209,
+        title: 'شراء لمبة مكتب',
+        subtitle: 'اسأل عن النور والسعر',
+        intro: 'إنت في محل أجهزة كهربائية وعايز تشتري لمبة مكتب للمذاكرة. هتسأل عن النوع والسعر. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أجهزة كهربائية وعايز تشتري لمبة مكتب للمذاكرة. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I need a lamp for my desk.", "I need lamp a for my desk.", "Need I a lamp for my desk."],
+                correct: 0,
+                explain: '"I need a lamp for my desk" يعني "أنا محتاج لمبة للمكتب بتاعي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a lamp for my desk.', pr: 'آي نيد ا لامب فور ماي ديسك', ar: 'أنا محتاج لمبة للمكتب بتاعي.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Do you want a small one?',
+                themAr: 'عايز واحدة صغيرة؟',
+                choices: ["Yes, a small one. Is the light bright?", "Yes, a small one. Is bright the light?", "Yes, one a small. Is the light bright?"],
+                correct: 0,
+                explain: '"Is the light bright" يعني "النور قوي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, a small one. Is the light bright?', pr: 'إز ذا لايت برايت', ar: 'أيوه، واحدة صغيرة. النور قوي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is very bright.',
+                themAr: 'أيوه، قوي جدا.',
+                choices: ["That is great. How much is it?", "That is great. How is much it?", "That is great. Much how is it?"],
+                correct: 0,
+                explain: '"How much is it" يعني "بكام دي". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is great. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده ممتاز. بكام دي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is forty pounds.',
+                themAr: 'بأربعين جنيه.',
+                choices: ["Good. I will take it.", "Good. I take will it.", "Good. Will I take it."],
+                correct: 0,
+                explain: '"I will take it" يعني "هاخدها". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a lamp for my desk.', pr: 'آي نيد ا لامب فور ماي ديسك', ar: 'أنا محتاج لمبة للمكتب بتاعي.' },
+            { en: 'Yes, a small one. Is the light bright?', pr: 'إز ذا لايت برايت', ar: 'أيوه، واحدة صغيرة. النور قوي؟' },
+            { en: 'That is great. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده ممتاز. بكام دي؟' },
+            { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
