@@ -12179,6 +12179,57 @@ const lessons = [
             { en: 'Good. I will buy one.', pr: 'آي ويل باي وان', ar: 'كويس. هشتري واحدة.' },
         ],
     },
+    {
+        id: 'thermos',
+        number: 239,
+        title: 'شراء ترمس شاي',
+        subtitle: 'اسأل عن السخونية والسعر',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري ترمس شاي. هتسأل عن السخونية والسعر. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري ترمس شاي. بتقول للبياع:',
+                them: 'Hello. What are you looking for today?',
+                themAr: 'أهلا. بتدور على إيه النهارده؟',
+                choices: ["I need a thermos for tea.", "I need a thermos tea for.", "I a need thermos for tea."],
+                correct: 0,
+                explain: '"I need a thermos for tea." يعني "أنا محتاج ترمس للشاي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a thermos for tea.', pr: 'آي نيد ا ثيرموس فور تي', ar: 'أنا محتاج ترمس للشاي.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This thermos holds one liter.',
+                themAr: 'الترمس ده بيشيل لتر.',
+                choices: ["Does it keep tea hot?", "Does keep it tea hot?", "It does keep hot tea?"],
+                correct: 0,
+                explain: '"Does it keep tea hot?" يعني "بيحافظ على الشاي سخن؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it keep tea hot?', pr: 'داز إت كيب تي هوت', ar: 'بيحافظ على الشاي سخن؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it stays hot for twelve hours.',
+                themAr: 'أيوه، بيفضل سخن اتناشر ساعة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is two hundred pounds.',
+                themAr: 'بمتين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a thermos for tea.', pr: 'آي نيد ا ثيرموس فور تي', ar: 'أنا محتاج ترمس للشاي.' },
+            { en: 'Does it keep tea hot?', pr: 'داز إت كيب تي هوت', ar: 'بيحافظ على الشاي سخن؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
