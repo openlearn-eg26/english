@@ -12893,6 +12893,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'hairbrush',
+        number: 253,
+        title: 'شراء فرشاة شعر',
+        subtitle: 'اسأل عن الخامة',
+        intro: 'إنت في صيدلية وعايز تشتري فرشاة شعر. هتسأل عن الخامة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في صيدلية وعايز تشتري فرشاة شعر. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a hairbrush, please.", "I want a brush hair, please.", "I a want hairbrush, please."],
+                correct: 0,
+                explain: '"I want a hairbrush, please." يعني "عايز فرشاة شعر لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a hairbrush, please.', pr: 'آي وانت ا هير براش بليز', ar: 'عايز فرشاة شعر لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This brush is made of wood.',
+                themAr: 'الفرشاة دي مصنوعة من الخشب.',
+                choices: ["Do you have a plastic one?", "Do you a have plastic one?", "Do you have one plastic?"],
+                correct: 0,
+                explain: '"Do you have a plastic one?" يعني "عندك واحدة بلاستيك؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do you have a plastic one?', pr: 'دو يو هاف ا بلاستيك وان', ar: 'عندك واحدة بلاستيك؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, this one is plastic.',
+                themAr: 'أيوه، دي بلاستيك.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is thirty pounds.',
+                themAr: 'بتلاتين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a hairbrush, please.', pr: 'آي وانت ا هير براش بليز', ar: 'عايز فرشاة شعر لو سمحت.' },
+            { en: 'Do you have a plastic one?', pr: 'دو يو هاف ا بلاستيك وان', ar: 'عندك واحدة بلاستيك؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
