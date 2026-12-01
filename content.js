@@ -12944,6 +12944,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'nailclipper',
+        number: 254,
+        title: 'شراء قصافة أضافر',
+        subtitle: 'اسأل عن الغطا',
+        intro: 'إنت في صيدلية وعايز تشتري قصافة أضافر. هتسأل عن الغطا. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في صيدلية وعايز تشتري قصافة أضافر. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a nail clipper, please.", "I want a clipper nail, please.", "I a want nail clipper, please."],
+                correct: 0,
+                explain: '"I want a nail clipper, please." يعني "عايز قصافة أضافر لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a nail clipper, please.', pr: 'آي وانت ا نيل كليبر بليز', ar: 'عايز قصافة أضافر لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This clipper is small and sharp.',
+                themAr: 'القصافة دي صغيرة وحادة.',
+                choices: ["Does it come with a cover?", "Does it with come a cover?", "Does come it with a cover?"],
+                correct: 0,
+                explain: '"Does it come with a cover?" يعني "بتيجي بغطا؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it come with a cover?', pr: 'داز إت كام ويذ ا كافر', ar: 'بتيجي بغطا؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it comes with a cover.',
+                themAr: 'أيوه، بتيجي بغطا.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty pounds.',
+                themAr: 'بعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a nail clipper, please.', pr: 'آي وانت ا نيل كليبر بليز', ar: 'عايز قصافة أضافر لو سمحت.' },
+            { en: 'Does it come with a cover?', pr: 'داز إت كام ويذ ا كافر', ar: 'بتيجي بغطا؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
