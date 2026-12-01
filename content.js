@@ -11414,6 +11414,57 @@ const lessons = [
             { en: 'Wonderful. I will take it.', pr: 'آي ويل تيك إت', ar: 'رائع. هاخدها.' },
         ],
     },
+    {
+        id: 'colander',
+        number: 224,
+        title: 'شراء مصفاة للمكرونة',
+        subtitle: 'اسأل عن الودان والمية السخنة',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري مصفاة للمكرونة. هتسأل عن الودان والمية السخنة. المواقف دي أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري مصفاة للمكرونة. بتقول للبياع:',
+                them: 'Hello. Is there anything you need?',
+                themAr: 'أهلا. محتاج حاجة؟',
+                choices: ["I am looking for a colander for pasta.", "I am looking for a pasta for colander.", "I looking am for a colander for pasta."],
+                correct: 0,
+                explain: '"I am looking for a colander for pasta." يعني "أنا بدور على مصفاة للمكرونة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am looking for a colander for pasta.', pr: 'آي أم لوكينج فور ا كولندر فور باستا', ar: 'أنا بدور على مصفاة للمكرونة.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This steel colander is a good choice.',
+                themAr: 'المصفاة الستانلس دي اختيار كويس.',
+                choices: ["Does it have two handles?", "Does have it two handles?", "It does have two handles?"],
+                correct: 0,
+                explain: '"Does it have two handles?" يعني "ليها ودنين؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it have two handles?', pr: 'داز إت هاف تو هاندلز', ar: 'ليها ودنين؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, so it is easy to carry.',
+                themAr: 'أيوه، فسهلة في الشيل.',
+                choices: ["Is it safe with hot water?", "Is it with safe hot water?", "It is safe with hot water?"],
+                correct: 0,
+                explain: '"Is it safe with hot water?" يعني "آمنة مع المية السخنة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it safe with hot water?', pr: 'إز إت سيف ويذ هوت واتر', ar: 'آمنة مع المية السخنة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is made for that.',
+                themAr: 'أيوه، متصنعة لده.',
+                choices: ["Perfect. I will take it.", "Perfect. I take will it.", "Perfect. Will I take it."],
+                correct: 0,
+                explain: '"Perfect. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Perfect. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for a colander for pasta.', pr: 'آي أم لوكينج فور ا كولندر فور باستا', ar: 'أنا بدور على مصفاة للمكرونة.' },
+            { en: 'Does it have two handles?', pr: 'داز إت هاف تو هاندلز', ar: 'ليها ودنين؟' },
+            { en: 'Is it safe with hot water?', pr: 'إز إت سيف ويذ هوت واتر', ar: 'آمنة مع المية السخنة؟' },
+            { en: 'Perfect. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
