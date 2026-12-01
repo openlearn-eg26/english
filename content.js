@@ -11618,6 +11618,57 @@ const lessons = [
             { en: 'Okay. I will buy two.', pr: 'آي ويل باي تو', ar: 'تمام. هشتري اتنين.' },
         ],
     },
+    {
+        id: 'whisk',
+        number: 228,
+        title: 'شراء مضرب بيض',
+        subtitle: 'اسأل عن الحجم والسعر',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري مضرب بيض. هتسأل عن الحجم والسعر. الأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري مضرب بيض. بتقول للبياع:',
+                them: 'Hi. What are you looking for today?',
+                themAr: 'أهلا. بتدور على إيه النهاردة؟',
+                choices: ["I want a whisk for cakes.", "I want a for whisk cakes.", "I a want whisk for cakes."],
+                correct: 0,
+                explain: '"I want a whisk for cakes." يعني "أنا عايز مضرب بيض للكيك.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a whisk for cakes.', pr: 'آي وانت ا ويسك فور كيكس', ar: 'أنا عايز مضرب بيض للكيك.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This whisk is small but strong.',
+                themAr: 'المضرب ده صغير بس قوي.',
+                choices: ["Is there a bigger one?", "Is there one a bigger?", "There is a bigger one?"],
+                correct: 0,
+                explain: '"Is there a bigger one?" يعني "فيه واحد أكبر؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is there a bigger one?', pr: 'إز ذير ا بيجر وان', ar: 'فيه واحد أكبر؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, this one is bigger.',
+                themAr: 'أيوه، ده أكبر.',
+                choices: ["It looks good. How much is it?", "It looks good. How is much it?", "It good looks. How much is it?"],
+                correct: 0,
+                explain: '"It looks good. How much is it?" يعني "شكله حلو. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'It looks good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'شكله حلو. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is fifty pounds.',
+                themAr: 'بخمسين جنيه.',
+                choices: ["That is fair. I will take it.", "That is fair. I take will it.", "That fair is. I will take it."],
+                correct: 0,
+                explain: '"That is fair. I will take it." يعني "ده معقول. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is fair. I will take it.', pr: 'آي ويل تيك إت', ar: 'ده معقول. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a whisk for cakes.', pr: 'آي وانت ا ويسك فور كيكس', ar: 'أنا عايز مضرب بيض للكيك.' },
+            { en: 'Is there a bigger one?', pr: 'إز ذير ا بيجر وان', ar: 'فيه واحد أكبر؟' },
+            { en: 'It looks good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'شكله حلو. بكام؟' },
+            { en: 'That is fair. I will take it.', pr: 'آي ويل تيك إت', ar: 'ده معقول. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
