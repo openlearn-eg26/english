@@ -11465,6 +11465,57 @@ const lessons = [
             { en: 'Perfect. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'bakingtray',
+        number: 225,
+        title: 'شراء صينية فرن',
+        subtitle: 'اسأل عن المقاس',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري صينية فرن. هتسأل عن المقاس. المواقف دي أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري صينية فرن. بتقول للبياع:',
+                them: 'Good afternoon. What are you after?',
+                themAr: 'مساء الخير. بتدور على إيه؟',
+                choices: ["I need a baking tray for the oven.", "I need a baking for tray the oven.", "I need baking a tray for the oven."],
+                correct: 0,
+                explain: '"I need a baking tray for the oven." يعني "أنا محتاج صينية فرن.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a baking tray for the oven.', pr: 'آي نيد ا بيكينج ترى فور ذي أفن', ar: 'أنا محتاج صينية فرن.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one is large and flat.',
+                themAr: 'دي كبيرة ومسطحة.',
+                choices: ["Will it fit in a small oven?", "Will it fit in a oven small?", "It will fit in a small oven?"],
+                correct: 0,
+                explain: '"Will it fit in a small oven?" يعني "هتدخل في فرن صغير؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Will it fit in a small oven?', pr: 'ويل إت فيت إن ا سمول أفن', ar: 'هتدخل في فرن صغير؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'I am not sure. Please measure it.',
+                themAr: 'مش متأكد. من فضلك قيسها.',
+                choices: ["Do you have a medium size?", "Do you have a size medium?", "You do have a medium size?"],
+                correct: 0,
+                explain: '"Do you have a medium size?" يعني "عندك مقاس متوسط؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do you have a medium size?', pr: 'دو يو هاف ا ميديم سايز', ar: 'عندك مقاس متوسط؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, this one is medium.',
+                themAr: 'أيوه، دي متوسطة.',
+                choices: ["Great. I will buy it.", "Great. I buy will it.", "Great. Will I buy it."],
+                correct: 0,
+                explain: '"Great. I will buy it." يعني "ممتاز. هشتريها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Great. I will buy it.', pr: 'آي ويل باي إت', ar: 'ممتاز. هشتريها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a baking tray for the oven.', pr: 'آي نيد ا بيكينج ترى فور ذي أفن', ar: 'أنا محتاج صينية فرن.' },
+            { en: 'Will it fit in a small oven?', pr: 'ويل إت فيت إن ا سمول أفن', ar: 'هتدخل في فرن صغير؟' },
+            { en: 'Do you have a medium size?', pr: 'دو يو هاف ا ميديم سايز', ar: 'عندك مقاس متوسط؟' },
+            { en: 'Great. I will buy it.', pr: 'آي ويل باي إت', ar: 'ممتاز. هشتريها.' },
+        ],
+    },
 ];
 
 const quiz = [
