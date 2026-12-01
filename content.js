@@ -10139,6 +10139,57 @@ const lessons = [
             { en: 'Good. I will take it.', pr: 'آي ويل تيك إت', ar: 'كويس. هاخدها.' },
         ],
     },
+    {
+        id: 'slippers',
+        number: 199,
+        title: 'شراء شبشب',
+        subtitle: 'اسأل عن المقاس والراحة',
+        intro: 'إنت في محل أحذية وعايز تشتري شبشب للبيت. هتسأل عن المقاس والراحة. الأسعار والأرقام في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أحذية وعايز تشتري شبشب للبيت. بتقول للبياع:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I want house slippers.", "I want slippers house.", "Want I house slippers."],
+                correct: 0,
+                explain: '"I want house slippers" يعني "أنا عايز شبشب للبيت". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want house slippers.', pr: 'آي وانت هاوس سليبرز', ar: 'أنا عايز شبشب للبيت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'What size do you wear?',
+                themAr: 'بتلبس مقاس كام؟',
+                choices: ["I wear size forty-two. Are they comfortable?", "I wear size forty-two. Are comfortable they?", "I size wear forty-two. Are they comfortable?"],
+                correct: 0,
+                explain: '"Are they comfortable" يعني "هما مريحين". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I wear size forty-two. Are they comfortable?', pr: 'آر ذاي كمفرتابل', ar: 'مقاسي اتنين وأربعين. هما مريحين؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they are very soft.',
+                themAr: 'أيوه، ناعمين جدا.',
+                choices: ["That is good. How much are they?", "That is good. How are much they?", "That is good. Much how are they?"],
+                correct: 0,
+                explain: '"How much are they" يعني "بكام دول". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much are they?', pr: 'هاو ماتش آر ذاي', ar: 'ده كويس. بكام دول؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'They are forty pounds.',
+                themAr: 'دول بأربعين جنيه.',
+                choices: ["Fine. I will take them.", "Fine. I them will take.", "Fine. Will I take them."],
+                correct: 0,
+                explain: '"I will take them" يعني "هاخدهم". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Fine. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'تمام. هاخدهم.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want house slippers.', pr: 'آي وانت هاوس سليبرز', ar: 'أنا عايز شبشب للبيت.' },
+            { en: 'I wear size forty-two. Are they comfortable?', pr: 'آر ذاي كمفرتابل', ar: 'مقاسي اتنين وأربعين. هما مريحين؟' },
+            { en: 'That is good. How much are they?', pr: 'هاو ماتش آر ذاي', ar: 'ده كويس. بكام دول؟' },
+            { en: 'Fine. I will take them.', pr: 'آي ويل تيك ذيم', ar: 'تمام. هاخدهم.' },
+        ],
+    },
 ];
 
 const quiz = [
