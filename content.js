@@ -12740,6 +12740,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'mop',
+        number: 250,
+        title: 'شراء ممسحة',
+        subtitle: 'اسأل عن العصاية والغسيل',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري ممسحة. هتسأل عن العصاية والغسيل. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري مساحة أرضيات (ممسحة). بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a mop, please.", "I want mop a, please.", "I a want mop, please."],
+                correct: 0,
+                explain: '"I want a mop, please." يعني "عايز ممسحة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a mop, please.', pr: 'آي وانت ا ماب بليز', ar: 'عايز ممسحة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This mop has a long handle.',
+                themAr: 'الممسحة دي ليها عصاية طويلة.',
+                choices: ["Can I wash the head?", "Can I the wash head?", "Can wash I the head?"],
+                correct: 0,
+                explain: '"Can I wash the head?" يعني "أقدر أغسل الراس؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I wash the head?', pr: 'كان آي وُش ذا هيد', ar: 'أقدر أغسل الراس؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, you can wash it with water.',
+                themAr: 'أيوه، تقدر تغسلها بالمياه.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is fifteen pounds.',
+                themAr: 'بخمستاشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a mop, please.', pr: 'آي وانت ا ماب بليز', ar: 'عايز ممسحة لو سمحت.' },
+            { en: 'Can I wash the head?', pr: 'كان آي وُش ذا هيد', ar: 'أقدر أغسل الراس؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
