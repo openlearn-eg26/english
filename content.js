@@ -11975,6 +11975,57 @@ const lessons = [
             { en: 'Good. I will buy it.', pr: 'آي ويل باي إت', ar: 'كويس. هشتريه.' },
         ],
     },
+    {
+        id: 'dishrack',
+        number: 235,
+        title: 'شراء حامل أطباق',
+        subtitle: 'اسأل عن المكان والصينية',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري حامل أطباق. هتسأل عن المكان والصينية. المواقف دي أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري حامل أطباق. بتقول للبياع:',
+                them: 'Welcome. Can I show you something?',
+                themAr: 'أهلا بيك. أقدر أوريك حاجة؟',
+                choices: ["I need a rack for my dishes.", "I need a rack for dishes my.", "I a need rack for my dishes."],
+                correct: 0,
+                explain: '"I need a rack for my dishes." يعني "أنا محتاج حامل للأطباق بتاعتي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a rack for my dishes.', pr: 'آي نيد ا راك فور ماي ديشز', ar: 'أنا محتاج حامل للأطباق بتاعتي.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This rack is made of metal.',
+                themAr: 'الحامل ده معدن.',
+                choices: ["Will it fit next to my sink?", "Will it fit my next to sink?", "It will fit next to my sink?"],
+                correct: 0,
+                explain: '"Will it fit next to my sink?" يعني "هيتحط جنب الحوض بتاعي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Will it fit next to my sink?', pr: 'ويل إت فيت نكست تو ماي سينك', ar: 'هيتحط جنب الحوض بتاعي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is quite narrow, so yes.',
+                themAr: 'هو ضيق شوية، فأيوه.',
+                choices: ["Does it have a tray for water?", "Does it have a water for tray?", "It does have a tray for water?"],
+                correct: 0,
+                explain: '"Does it have a tray for water?" يعني "ليه صينية للمية؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it have a tray for water?', pr: 'داز إت هاف ا ترى فور واتر', ar: 'ليه صينية للمية؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, the tray is under it.',
+                themAr: 'أيوه، الصينية تحته.',
+                choices: ["Great. I will buy it.", "Great. I buy will it.", "Great. Will I buy it."],
+                correct: 0,
+                explain: '"Great. I will buy it." يعني "ممتاز. هشتريه.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Great. I will buy it.', pr: 'آي ويل باي إت', ar: 'ممتاز. هشتريه.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a rack for my dishes.', pr: 'آي نيد ا راك فور ماي ديشز', ar: 'أنا محتاج حامل للأطباق بتاعتي.' },
+            { en: 'Will it fit next to my sink?', pr: 'ويل إت فيت نكست تو ماي سينك', ar: 'هيتحط جنب الحوض بتاعي؟' },
+            { en: 'Does it have a tray for water?', pr: 'داز إت هاف ا ترى فور واتر', ar: 'ليه صينية للمية؟' },
+            { en: 'Great. I will buy it.', pr: 'آي ويل باي إت', ar: 'ممتاز. هشتريه.' },
+        ],
+    },
 ];
 
 const quiz = [
