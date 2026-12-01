@@ -11924,6 +11924,57 @@ const lessons = [
             { en: 'Thank you. I will take it.', pr: 'آي ويل تيك إت', ar: 'شكرا. هاخدها.' },
         ],
     },
+    {
+        id: 'kitchenscale',
+        number: 234,
+        title: 'شراء ميزان مطبخ',
+        subtitle: 'اسأل عن البطاريات والوزن',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري ميزان مطبخ. هتسأل عن البطاريات والوزن. الأرقام في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري ميزان مطبخ. بتقول للبياع:',
+                them: 'Hi. What are you looking for?',
+                themAr: 'أهلا. بتدور على إيه؟',
+                choices: ["I want a kitchen scale for baking.", "I want a scale kitchen for baking.", "I want a kitchen for scale baking."],
+                correct: 0,
+                explain: '"I want a kitchen scale for baking." يعني "أنا عايز ميزان مطبخ للخبيز.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a kitchen scale for baking.', pr: 'آي وانت ا كيتشن سكيل فور بيكينج', ar: 'أنا عايز ميزان مطبخ للخبيز.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This digital scale is very accurate.',
+                themAr: 'الميزان الديجيتال ده دقيق قوي.',
+                choices: ["Does it use batteries?", "Does it batteries use?", "It does use batteries?"],
+                correct: 0,
+                explain: '"Does it use batteries?" يعني "بيشتغل ببطاريات؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it use batteries?', pr: 'داز إت يوز باتريز', ar: 'بيشتغل ببطاريات؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, and two batteries are included.',
+                themAr: 'أيوه، وفيه بطاريتين معاه.',
+                choices: ["Can it weigh up to five kilos?", "Can it weigh to up five kilos?", "It can weigh up to five kilos?"],
+                correct: 0,
+                explain: '"Can it weigh up to five kilos?" يعني "ينفع يوزن لحد خمس كيلو؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can it weigh up to five kilos?', pr: 'كان إت واي أب تو فايف كيلوز', ar: 'ينفع يوزن لحد خمس كيلو؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, five kilos is the maximum.',
+                themAr: 'أيوه، خمس كيلو هو الأقصى.',
+                choices: ["Good. I will buy it.", "Good. I buy will it.", "Good. Will I buy it."],
+                correct: 0,
+                explain: '"Good. I will buy it." يعني "كويس. هشتريه.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will buy it.', pr: 'آي ويل باي إت', ar: 'كويس. هشتريه.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a kitchen scale for baking.', pr: 'آي وانت ا كيتشن سكيل فور بيكينج', ar: 'أنا عايز ميزان مطبخ للخبيز.' },
+            { en: 'Does it use batteries?', pr: 'داز إت يوز باتريز', ar: 'بيشتغل ببطاريات؟' },
+            { en: 'Can it weigh up to five kilos?', pr: 'كان إت واي أب تو فايف كيلوز', ar: 'ينفع يوزن لحد خمس كيلو؟' },
+            { en: 'Good. I will buy it.', pr: 'آي ويل باي إت', ar: 'كويس. هشتريه.' },
+        ],
+    },
 ];
 
 const quiz = [
