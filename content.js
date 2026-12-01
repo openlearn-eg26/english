@@ -12536,6 +12536,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'toothbrushholder',
+        number: 246,
+        title: 'شراء حامل فرش أسنان',
+        subtitle: 'اسأل عن السعة والتثبيت',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري حامل فرش أسنان. هتسأل عن السعة والتثبيت. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري حامل فرش أسنان. بتقول للبياع:',
+                them: 'Hello. Can I help you find something?',
+                themAr: 'أهلا. أقدر أساعدك تلاقي حاجة؟',
+                choices: ["I need a toothbrush holder.", "I need a holder toothbrush.", "I a need toothbrush holder."],
+                correct: 0,
+                explain: '"I need a toothbrush holder." يعني "محتاج حامل فرش أسنان.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a toothbrush holder.', pr: 'آي نيد ا توثبراش هولدر', ar: 'محتاج حامل فرش أسنان.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This holder fits four toothbrushes.',
+                themAr: 'الحامل ده بيشيل أربع فرش أسنان.',
+                choices: ["Does it stick to the wall?", "Does it to stick the wall?", "Does stick it to the wall?"],
+                correct: 0,
+                explain: '"Does it stick to the wall?" يعني "بيتلزق في الحيطة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it stick to the wall?', pr: 'داز إت ستيك تو ذا وول', ar: 'بيتلزق في الحيطة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it has a strong sticker.',
+                themAr: 'أيوه، فيه لاصق قوي.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty-five pounds.',
+                themAr: 'بخمسة وعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a toothbrush holder.', pr: 'آي نيد ا توثبراش هولدر', ar: 'محتاج حامل فرش أسنان.' },
+            { en: 'Does it stick to the wall?', pr: 'داز إت ستيك تو ذا وول', ar: 'بيتلزق في الحيطة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
