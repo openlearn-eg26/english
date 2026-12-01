@@ -11312,6 +11312,57 @@ const lessons = [
             { en: 'Great. I will take this one.', pr: 'آي ويل تيك ديس وان', ar: 'ممتاز. هاخد ده.' },
         ],
     },
+    {
+        id: 'canopener',
+        number: 222,
+        title: 'شراء فتاحة علب',
+        subtitle: 'اسأل عن الاستخدام والعمر',
+        intro: 'إنت في محل أدوات مطبخ وعايز تشتري فتاحة علب. هتسأل عن الاستخدام والعمر. العدد في الموقف ده مثال للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مطبخ وعايز تشتري فتاحة علب. بتقول للبياع:',
+                them: 'Hi there. Are you looking for something?',
+                themAr: 'أهلا. بتدور على حاجة؟',
+                choices: ["Yes, I need a can opener.", "Yes, I need a opener can.", "Yes, need I a can opener."],
+                correct: 0,
+                explain: '"Yes, I need a can opener." يعني "أيوه، محتاج فتاحة علب.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, I need a can opener.', pr: 'ياس آي نيد ا كان أوبنر', ar: 'أيوه، محتاج فتاحة علب.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one is simple and cheap.',
+                themAr: 'دي بسيطة ورخيصة.',
+                choices: ["Is it easy to use?", "Is it to easy use?", "It is easy to use?"],
+                correct: 0,
+                explain: '"Is it easy to use?" يعني "سهلة في الاستخدام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it easy to use?', pr: 'إز إت إيزي تو يوز', ar: 'سهلة في الاستخدام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, you just turn the handle.',
+                themAr: 'أيوه، بس بتلف المقبض.',
+                choices: ["How long does it last?", "How long it does last?", "Long how does it last?"],
+                correct: 0,
+                explain: '"How long does it last?" يعني "بتعيش قد إيه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How long does it last?', pr: 'هاو لونج داز إت لاست', ar: 'بتعيش قد إيه؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It lasts for many years.',
+                themAr: 'بتعيش سنين كتير.',
+                choices: ["Good. I will buy two.", "Good. I buy will two.", "Good. Will I buy two."],
+                correct: 0,
+                explain: '"Good. I will buy two." يعني "كويس. هشتري اتنين.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will buy two.', pr: 'آي ويل باي تو', ar: 'كويس. هشتري اتنين.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I need a can opener.', pr: 'ياس آي نيد ا كان أوبنر', ar: 'أيوه، محتاج فتاحة علب.' },
+            { en: 'Is it easy to use?', pr: 'إز إت إيزي تو يوز', ar: 'سهلة في الاستخدام؟' },
+            { en: 'How long does it last?', pr: 'هاو لونج داز إت لاست', ar: 'بتعيش قد إيه؟' },
+            { en: 'Good. I will buy two.', pr: 'آي ويل باي تو', ar: 'كويس. هشتري اتنين.' },
+        ],
+    },
 ];
 
 const quiz = [
