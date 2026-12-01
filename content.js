@@ -12128,6 +12128,57 @@ const lessons = [
             { en: 'Excellent. I will take it.', pr: 'آي ويل تيك إت', ar: 'ممتاز. هاخدها.' },
         ],
     },
+    {
+        id: 'waterbottle',
+        number: 238,
+        title: 'شراء زجاجة مية',
+        subtitle: 'اسأل عن التبريد والوزن',
+        intro: 'إنت في محل أدوات منزلية وعايز تشتري زجاجة مية. هتسأل عن التبريد والوزن. الأرقام في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات منزلية وعايز تشتري زجاجة مية. بتقول للبياع:',
+                them: 'Hello. Can I help you with anything?',
+                themAr: 'أهلا. أقدر أساعدك في حاجة؟',
+                choices: ["I am looking for a water bottle.", "I am looking for a bottle water.", "I looking am for a water bottle."],
+                correct: 0,
+                explain: '"I am looking for a water bottle." يعني "أنا بدور على زجاجة مية.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am looking for a water bottle.', pr: 'آي أم لوكينج فور ا واتر بوتل', ar: 'أنا بدور على زجاجة مية.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This bottle keeps water cold.',
+                themAr: 'الزجاجة دي بتحافظ على المية باردة.',
+                choices: ["How many hours does it keep it cold?", "How many hours it does keep it cold?", "Many how hours does it keep it cold?"],
+                correct: 0,
+                explain: '"How many hours does it keep it cold?" يعني "بتحافظ عليها باردة كام ساعة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How many hours does it keep it cold?', pr: 'هاو ميني أورز داز إت كيب إت كولد', ar: 'بتحافظ عليها باردة كام ساعة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It keeps it cold for ten hours.',
+                themAr: 'بتحافظ عليها باردة عشر ساعات.',
+                choices: ["That is great. Is it heavy?", "That is great. Is heavy it?", "That great is. Is it heavy?"],
+                correct: 0,
+                explain: '"That is great. Is it heavy?" يعني "ده ممتاز. تقيلة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is great. Is it heavy?', pr: 'إز إت هيفي', ar: 'ده ممتاز. تقيلة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'No, it is very light.',
+                themAr: 'لأ، خفيفة قوي.',
+                choices: ["Good. I will buy one.", "Good. I buy will one.", "Good. Will I buy one."],
+                correct: 0,
+                explain: '"Good. I will buy one." يعني "كويس. هشتري واحدة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will buy one.', pr: 'آي ويل باي وان', ar: 'كويس. هشتري واحدة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for a water bottle.', pr: 'آي أم لوكينج فور ا واتر بوتل', ar: 'أنا بدور على زجاجة مية.' },
+            { en: 'How many hours does it keep it cold?', pr: 'هاو ميني أورز داز إت كيب إت كولد', ar: 'بتحافظ عليها باردة كام ساعة؟' },
+            { en: 'That is great. Is it heavy?', pr: 'إز إت هيفي', ar: 'ده ممتاز. تقيلة؟' },
+            { en: 'Good. I will buy one.', pr: 'آي ويل باي وان', ar: 'كويس. هشتري واحدة.' },
+        ],
+    },
 ];
 
 const quiz = [
