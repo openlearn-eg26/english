@@ -300,6 +300,7 @@
     Object.assign(AUDIO_MAP, {"I want a wall clock.": "6eecaf2d98", "Do you want a big one?": "6ebd5c1f41", "Yes, a big one. Does it need a battery?": "b608800bbf", "Yes, it needs one battery.": "7e1b75527a", "It is ninety pounds.": "cc0183f29c"});
     Object.assign(AUDIO_MAP, {"I need a broom.": "51aa4e5838", "Do you want a long one?": "9403c8f62e", "Yes, a long one. Is it strong?": "dbf67d591b", "Yes, it is very strong.": "4318473133", "It is twenty-five pounds.": "50f70c3b6e"});
     Object.assign(AUDIO_MAP, {"I am looking for a bucket.": "cc86e026b1", "Yes, a big one. Do you have a red one?": "fbf1f6dd21", "Yes, we have a red one.": "e639db14ee"});
+    Object.assign(AUDIO_MAP, {"I need a lamp for my desk.": "5b9f9d64d6", "Yes, a small one. Is the light bright?": "16726677d4", "Yes, it is very bright.": "b2cc3cfd9b", "It is forty pounds.": "a5cfbe9f9b"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1150,7 +1151,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٢٠٨ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٢٠٩ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
