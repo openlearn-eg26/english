@@ -13964,6 +13964,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'papertray',
+        number: 274,
+        title: 'شراء صينية أوراق',
+        subtitle: 'اسأل عن الأدوار',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري صينية أوراق للمكتب. هتسأل عن الأدوار. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري صينية أوراق للمكتب. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a paper tray, please.", "I want a tray paper, please.", "I a want paper tray, please."],
+                correct: 0,
+                explain: '"I want a paper tray, please." يعني "عايز صينية أوراق لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a paper tray, please.', pr: 'آي وانت ا بيبر تراي بليز', ar: 'عايز صينية أوراق لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This tray has three levels.',
+                themAr: 'الصينية دي فيها تلات أدوار.',
+                choices: ["Can I put them on top of each other?", "Can I put them each on top of other?", "Can I them put on top of each other?"],
+                correct: 0,
+                explain: '"Can I put them on top of each other?" يعني "أقدر أحطهم فوق بعض؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I put them on top of each other?', pr: 'كان آي بوت ذيم أون توب أوف إيتش أذر', ar: 'أقدر أحطهم فوق بعض؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they stack easily.',
+                themAr: 'أيوه، بيتحطوا فوق بعض بسهولة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is fifty pounds.',
+                themAr: 'بخمسين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a paper tray, please.', pr: 'آي وانت ا بيبر تراي بليز', ar: 'عايز صينية أوراق لو سمحت.' },
+            { en: 'Can I put them on top of each other?', pr: 'كان آي بوت ذيم أون توب أوف إيتش أذر', ar: 'أقدر أحطهم فوق بعض؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
