@@ -16259,6 +16259,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'tapemeasure',
+        number: 319,
+        title: 'شراء متر قياس',
+        subtitle: 'اسأل عن الطول',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري متر قياس. هتسأل لو تقدر تقيس بيه ترابيزة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري متر قياس. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a tape measure, please.", "I want please a tape measure.", "I a want tape measure, please."],
+                correct: 0,
+                explain: '"I want a tape measure, please." يعني "عايز متر قياس لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a tape measure, please.', pr: 'آي وانت ا تيب ميجر بليز', ar: 'عايز متر قياس لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This tape is yellow and long.',
+                themAr: 'المتر ده أصفر وطويل.',
+                choices: ["Can I measure a table with it?", "Can I measure a table it with?", "Can measure I a table with it?"],
+                correct: 0,
+                explain: '"Can I measure a table with it?" يعني "أقدر أقيس بيه ترابيزة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I measure a table with it?', pr: 'كان آي ميجر ا تيبل ويذ إت', ar: 'أقدر أقيس بيه ترابيزة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is three meters long.',
+                themAr: 'أيوه، طوله تلات متر.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is sixteen pounds.',
+                themAr: 'بستاشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a tape measure, please.', pr: 'آي وانت ا تيب ميجر بليز', ar: 'عايز متر قياس لو سمحت.' },
+            { en: 'Can I measure a table with it?', pr: 'كان آي ميجر ا تيبل ويذ إت', ar: 'أقدر أقيس بيه ترابيزة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
