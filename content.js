@@ -13250,6 +13250,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'pencilcase',
+        number: 260,
+        title: 'شراء مقلمة',
+        subtitle: 'اسأل عن الحجم',
+        intro: 'إنت في مكتبة وعايز تشتري مقلمة. هتسأل عن الحجم. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري مقلمة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a pencil case, please.", "I want a case pencil, please.", "I a want pencil case, please."],
+                correct: 0,
+                explain: '"I want a pencil case, please." يعني "عايز مقلمة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a pencil case, please.', pr: 'آي وانت ا بنسل كيس بليز', ar: 'عايز مقلمة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This case has a zipper.',
+                themAr: 'المقلمة دي ليها سوستة.',
+                choices: ["Is it big enough for ten pens?", "Is it big enough for pens ten?", "Is big it enough for ten pens?"],
+                correct: 0,
+                explain: '"Is it big enough for ten pens?" يعني "هي كبيرة كفاية لعشرة أقلام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it big enough for ten pens?', pr: 'إز إت بيج إيناف فور تن بينز', ar: 'هي كبيرة كفاية لعشرة أقلام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it holds many pens.',
+                themAr: 'أيوه، بتشيل أقلام كتير.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is fourteen pounds.',
+                themAr: 'بأربعتاشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a pencil case, please.', pr: 'آي وانت ا بنسل كيس بليز', ar: 'عايز مقلمة لو سمحت.' },
+            { en: 'Is it big enough for ten pens?', pr: 'إز إت بيج إيناف فور تن بينز', ar: 'هي كبيرة كفاية لعشرة أقلام؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
