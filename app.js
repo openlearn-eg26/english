@@ -399,6 +399,7 @@
     Object.assign(AUDIO_MAP, {"I want a name tag, please.": "d2e07da6be", "This name tag is white and clean.": "4f51bf4379", "Can I write my name on it?": "854b7819e4", "Yes, it has a small pin.": "7a54b05c9a"});
     Object.assign(AUDIO_MAP, {"I want a photo album, please.": "5de01352f0", "This album is big and green.": "a6834e1e27", "Can I put many photos in it?": "fe5d27dc0e", "Yes, it has fifty pages.": "2d25872b1d"});
     Object.assign(AUDIO_MAP, {"I want a small globe, please.": "2fddc0e0b1", "This globe is round and blue.": "bd023c87a0", "Can I turn it with my hand?": "c3be642db3", "Yes, it turns slowly.": "322c2e7c9f"});
+    Object.assign(AUDIO_MAP, {"I want a magnifying glass, please.": "b49b3d1927", "This glass is round and clear.": "2de1bb61b6", "Can I read small words with it?": "6dbf24a8ad", "Yes, it makes them bigger.": "e20d4e615d"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1251,7 +1252,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٣٠٧ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٣٠٨ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
