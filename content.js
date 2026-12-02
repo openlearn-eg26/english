@@ -13454,6 +13454,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'whiteboard',
+        number: 264,
+        title: 'شراء سبورة بيضا',
+        subtitle: 'اسأل عن المسح',
+        intro: 'إنت في مكتبة وعايز تشتري سبورة بيضا صغيرة. هتسأل عن المسح. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري سبورة بيضا صغيرة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a small whiteboard, please.", "I want a whiteboard small, please.", "I a want small whiteboard, please."],
+                correct: 0,
+                explain: '"I want a small whiteboard, please." يعني "عايز سبورة بيضا صغيرة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a small whiteboard, please.', pr: 'آي وانت ا سمول وايتبورد بليز', ar: 'عايز سبورة بيضا صغيرة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This board comes with a marker.',
+                themAr: 'السبورة دي بتيجي مع قلم.',
+                choices: ["Can I erase it easily?", "Can I it erase easily?", "Can erase I it easily?"],
+                correct: 0,
+                explain: '"Can I erase it easily?" يعني "أقدر أمسحها بسهولة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I erase it easily?', pr: 'كان آي إيريز إت إيزيلي', ar: 'أقدر أمسحها بسهولة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, you can wipe it with a cloth.',
+                themAr: 'أيوه، تقدر تمسحها بقطعة قماش.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is thirty pounds.',
+                themAr: 'بتلاتين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a small whiteboard, please.', pr: 'آي وانت ا سمول وايتبورد بليز', ar: 'عايز سبورة بيضا صغيرة لو سمحت.' },
+            { en: 'Can I erase it easily?', pr: 'كان آي إيريز إت إيزيلي', ar: 'أقدر أمسحها بسهولة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
