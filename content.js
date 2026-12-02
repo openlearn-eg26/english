@@ -15341,6 +15341,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'pageflags',
+        number: 301,
+        title: 'شراء علامات صفحات',
+        subtitle: 'اسأل عن اللزق',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري علامات ملونة للصفحات. هتسأل لو تقدر تلزقها وتنقلها. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري علامات ملونة للصفحات. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want page flags, please.", "I want please page flags.", "I page want flags, please."],
+                correct: 0,
+                explain: '"I want page flags, please." يعني "عايز علامات صفحات لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want page flags, please.', pr: 'آي وانت بيج فلاجز بليز', ar: 'عايز علامات صفحات لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'These flags are thin and colorful.',
+                themAr: 'العلامات دي رفيعة وملونة.',
+                choices: ["Can I stick them on a page?", "Can I stick on them a page?", "Can stick I them on a page?"],
+                correct: 0,
+                explain: '"Can I stick them on a page?" يعني "أقدر ألزقهم على صفحة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I stick them on a page?', pr: 'كان آي ستيك ذيم أون ا بيج', ar: 'أقدر ألزقهم على صفحة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, and you can move them.',
+                themAr: 'أيوه، وتقدر تنقلهم.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is fifteen pounds.',
+                themAr: 'بخمستاشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want page flags, please.', pr: 'آي وانت بيج فلاجز بليز', ar: 'عايز علامات صفحات لو سمحت.' },
+            { en: 'Can I stick them on a page?', pr: 'كان آي ستيك ذيم أون ا بيج', ar: 'أقدر ألزقهم على صفحة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
