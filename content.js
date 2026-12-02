@@ -14678,6 +14678,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'graphpaper',
+        number: 288,
+        title: 'شراء ورق مربعات',
+        subtitle: 'اسأل عن الخطوط',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري ورق مربعات للرسم. هتسأل عن الخطوط. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري ورق مربعات للرسم. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want graph paper, please.", "I want please graph paper.", "I graph want paper, please."],
+                correct: 0,
+                explain: '"I want graph paper, please." يعني "عايز ورق مربعات لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want graph paper, please.', pr: 'آي وانت جراف بيبر بليز', ar: 'عايز ورق مربعات لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This graph paper has small squares.',
+                themAr: 'ورق المربعات ده فيه مربعات صغيرة.',
+                choices: ["Is it good for drawing lines?", "Is it for good drawing lines?", "Is good it for drawing lines?"],
+                correct: 0,
+                explain: '"Is it good for drawing lines?" يعني "هل هو كويس لرسم الخطوط؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it good for drawing lines?', pr: 'إز إت جود فور درواينج لاينز', ar: 'هل هو كويس لرسم الخطوط؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, the lines are straight.',
+                themAr: 'أيوه، الخطوط مستقيمة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is forty pounds.',
+                themAr: 'بأربعين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want graph paper, please.', pr: 'آي وانت جراف بيبر بليز', ar: 'عايز ورق مربعات لو سمحت.' },
+            { en: 'Is it good for drawing lines?', pr: 'إز إت جود فور درواينج لاينز', ar: 'هل هو كويس لرسم الخطوط؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
