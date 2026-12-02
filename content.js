@@ -15392,6 +15392,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'ribbon',
+        number: 302,
+        title: 'شراء شريط هدايا',
+        subtitle: 'اسأل عن الطول',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري شريط هدايا. هتسأل لو طوله كفاية لعلبة كبيرة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري شريط هدايا. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a gift ribbon, please.", "I want a ribbon gift, please.", "I a want gift ribbon, please."],
+                correct: 0,
+                explain: '"I want a gift ribbon, please." يعني "عايز شريط هدايا لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a gift ribbon, please.', pr: 'آي وانت ا جيفت ريبن بليز', ar: 'عايز شريط هدايا لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This ribbon is red and shiny.',
+                themAr: 'الشريط ده أحمر ولامع.',
+                choices: ["Is it long enough for a big box?", "Is it enough long for a big box?", "Is long it enough for a big box?"],
+                correct: 0,
+                explain: '"Is it long enough for a big box?" يعني "هل هو طويل كفاية لعلبة كبيرة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it long enough for a big box?', pr: 'إز إت لونج إينف فور ا بيج بوكس', ar: 'هل هو طويل كفاية لعلبة كبيرة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is two meters long.',
+                themAr: 'أيوه، طوله متران.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twelve pounds.',
+                themAr: 'باتناشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a gift ribbon, please.', pr: 'آي وانت ا جيفت ريبن بليز', ar: 'عايز شريط هدايا لو سمحت.' },
+            { en: 'Is it long enough for a big box?', pr: 'إز إت لونج إينف فور ا بيج بوكس', ar: 'هل هو طويل كفاية لعلبة كبيرة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
