@@ -14729,6 +14729,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'tracingpaper',
+        number: 289,
+        title: 'شراء ورق شفاف',
+        subtitle: 'اسأل عن النسخ',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري ورق شفاف للنسخ. هتسأل لو تقدر تشوف الصورة من خلاله. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري ورق شفاف للنسخ. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want tracing paper, please.", "I want please tracing paper.", "I tracing want paper, please."],
+                correct: 0,
+                explain: '"I want tracing paper, please." يعني "عايز ورق شفاف للنسخ لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want tracing paper, please.', pr: 'آي وانت تريسينج بيبر بليز', ar: 'عايز ورق شفاف للنسخ لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This tracing paper is thin and clear.',
+                themAr: 'الورق الشفاف ده رفيع وواضح.',
+                choices: ["Can I see a picture through it?", "Can I see through a picture it?", "Can see I a picture through it?"],
+                correct: 0,
+                explain: '"Can I see a picture through it?" يعني "أقدر أشوف صورة من خلاله؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I see a picture through it?', pr: 'كان آي سي ا بكتشر ثرو إت', ar: 'أقدر أشوف صورة من خلاله؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, then you can copy the lines.',
+                themAr: 'أيوه، وبعدين تقدر تنسخ الخطوط.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty pounds.',
+                themAr: 'بعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want tracing paper, please.', pr: 'آي وانت تريسينج بيبر بليز', ar: 'عايز ورق شفاف للنسخ لو سمحت.' },
+            { en: 'Can I see a picture through it?', pr: 'كان آي سي ا بكتشر ثرو إت', ar: 'أقدر أشوف صورة من خلاله؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
