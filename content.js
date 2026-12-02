@@ -13301,6 +13301,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'paperclips',
+        number: 261,
+        title: 'شراء دبابيس ورق',
+        subtitle: 'اسأل عن الحجم',
+        intro: 'إنت في مكتبة وعايز تشتري دبابيس ورق. هتسأل عن الحجم. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري دبابيس ورق. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want some paper clips, please.", "I want some clips paper, please.", "I some want paper clips, please."],
+                correct: 0,
+                explain: '"I want some paper clips, please." يعني "عايز شوية دبابيس ورق لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want some paper clips, please.', pr: 'آي وانت سام بيبر كليبس بليز', ar: 'عايز شوية دبابيس ورق لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This box has one hundred clips.',
+                themAr: 'العلبة دي فيها مية دبوس.',
+                choices: ["Are they big or small?", "Are they or big small?", "They are big or small?"],
+                correct: 0,
+                explain: '"Are they big or small?" يعني "هما كبار ولا صغيرين؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Are they big or small?', pr: 'آر ذاي بيج أور سمول', ar: 'هما كبار ولا صغيرين؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'They are small.',
+                themAr: 'هما صغيرين.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is three pounds.',
+                themAr: 'بتلاتة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want some paper clips, please.', pr: 'آي وانت سام بيبر كليبس بليز', ar: 'عايز شوية دبابيس ورق لو سمحت.' },
+            { en: 'Are they big or small?', pr: 'آر ذاي بيج أور سمول', ar: 'هما كبار ولا صغيرين؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
