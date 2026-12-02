@@ -14423,6 +14423,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'watercolors',
+        number: 283,
+        title: 'شراء ألوان مائية',
+        subtitle: 'اسأل عن الميه',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري ألوان مائية. هتسأل لو محتاج ميه. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري ألوان مائية. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want watercolors, please.", "I want please watercolors.", "I watercolors want, please."],
+                correct: 0,
+                explain: '"I want watercolors, please." يعني "عايز ألوان مائية لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want watercolors, please.', pr: 'آي وانت واتر كالرز بليز', ar: 'عايز ألوان مائية لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This set has eight colors and a brush.',
+                themAr: 'الطقم ده فيه تمن ألوان وفرشاة.',
+                choices: ["Do I need water to use them?", "Do I water need to use them?", "Do need I water to use them?"],
+                correct: 0,
+                explain: '"Do I need water to use them?" يعني "محتاج ميه عشان أستخدمهم؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do I need water to use them?', pr: 'دو آي نيد واتر تو يوز ذيم', ar: 'محتاج ميه عشان أستخدمهم؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, just a little water.',
+                themAr: 'أيوه، شوية ميه بس.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is seventy pounds.',
+                themAr: 'بسبعين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want watercolors, please.', pr: 'آي وانت واتر كالرز بليز', ar: 'عايز ألوان مائية لو سمحت.' },
+            { en: 'Do I need water to use them?', pr: 'دو آي نيد واتر تو يوز ذيم', ar: 'محتاج ميه عشان أستخدمهم؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
