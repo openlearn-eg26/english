@@ -14219,6 +14219,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'magnets',
+        number: 279,
+        title: 'شراء مغناطيس',
+        subtitle: 'اسأل عن المعدن',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري مغناطيس صغير للوحة. هتسأل لو بيلزق في المعدن. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري مغناطيس صغير للوحة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want magnets, please.", "I want please magnets.", "I magnets want, please."],
+                correct: 0,
+                explain: '"I want magnets, please." يعني "عايز مغناطيس لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want magnets, please.', pr: 'آي وانت ماجنتس بليز', ar: 'عايز مغناطيس لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'These magnets are round and small.',
+                themAr: 'المغناطيس ده دايري وصغير.',
+                choices: ["Do they stick to metal?", "Do they to stick metal?", "Do stick they to metal?"],
+                correct: 0,
+                explain: '"Do they stick to metal?" يعني "هل بيلزق في المعدن؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do they stick to metal?', pr: 'دو ذاي ستيك تو ميتال', ar: 'هل بيلزق في المعدن؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they hold on tight.',
+                themAr: 'أيوه، بيتمسك جامد.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is fifty pounds.',
+                themAr: 'بخمسين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want magnets, please.', pr: 'آي وانت ماجنتس بليز', ar: 'عايز مغناطيس لو سمحت.' },
+            { en: 'Do they stick to metal?', pr: 'دو ذاي ستيك تو ميتال', ar: 'هل بيلزق في المعدن؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
