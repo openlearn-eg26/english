@@ -16055,6 +16055,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'screencloth',
+        number: 315,
+        title: 'شراء قماشة للشاشة',
+        subtitle: 'اسأل عن التنضيف',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري قماشة لتنضيف الشاشة. هتسأل لو تقدر تنضف بيها شاشتك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري قطعة قماش لتنضيف الشاشة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a screen cloth, please.", "I want please a screen cloth.", "I a want screen cloth, please."],
+                correct: 0,
+                explain: '"I want a screen cloth, please." يعني "عايز قماشة للشاشة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a screen cloth, please.', pr: 'آي وانت ا سكرين كلوث بليز', ar: 'عايز قماشة للشاشة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This cloth is soft and dry.',
+                themAr: 'القماشة دي ناعمة وناشفة.',
+                choices: ["Can I clean my screen with it?", "Can I clean my screen it with?", "Can clean I my screen with it?"],
+                correct: 0,
+                explain: '"Can I clean my screen with it?" يعني "أقدر أنضف بيها شاشتي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I clean my screen with it?', pr: 'كان آي كلين ماي سكرين ويذ إت', ar: 'أقدر أنضف بيها شاشتي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it does not scratch.',
+                themAr: 'أيوه، مابتخربشش.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is eight pounds.',
+                themAr: 'بتمنية جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a screen cloth, please.', pr: 'آي وانت ا سكرين كلوث بليز', ar: 'عايز قماشة للشاشة لو سمحت.' },
+            { en: 'Can I clean my screen with it?', pr: 'كان آي كلين ماي سكرين ويذ إت', ar: 'أقدر أنضف بيها شاشتي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
