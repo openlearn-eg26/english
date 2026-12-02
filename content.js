@@ -16361,6 +16361,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'corkboard',
+        number: 321,
+        title: 'شراء لوح فلين',
+        subtitle: 'اسأل عن الدبابيس',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري لوح فلين للحائط. هتسأل لو تقدر تدبس عليه ورق. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري لوح فلين للحائط. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a cork board, please.", "I want please a cork board.", "I a want cork board, please."],
+                correct: 0,
+                explain: '"I want a cork board, please." يعني "عايز لوح فلين لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a cork board, please.', pr: 'آي وانت ا كورك بورد بليز', ar: 'عايز لوح فلين لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This board is brown and light.',
+                themAr: 'اللوح ده بني وخفيف.',
+                choices: ["Can I pin papers on it?", "Can I pin papers it on?", "Can pin I papers on it?"],
+                correct: 0,
+                explain: '"Can I pin papers on it?" يعني "أقدر أدبس عليه ورق؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I pin papers on it?', pr: 'كان آي بن بيبرز أون إت', ar: 'أقدر أدبس عليه ورق؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, pins go in easily.',
+                themAr: 'أيوه، الدبابيس بتدخل بسهولة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty-five pounds.',
+                themAr: 'بخمسة وعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a cork board, please.', pr: 'آي وانت ا كورك بورد بليز', ar: 'عايز لوح فلين لو سمحت.' },
+            { en: 'Can I pin papers on it?', pr: 'كان آي بن بيبرز أون إت', ar: 'أقدر أدبس عليه ورق؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
