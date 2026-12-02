@@ -15188,6 +15188,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'penrefill',
+        number: 298,
+        title: 'شراء حبر احتياطي للقلم',
+        subtitle: 'اسأل عن المقاس',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري حبر احتياطي للقلم. هتسأل لو بيركب في قلمك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري حبر احتياطي للقلم. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a pen refill, please.", "I want please a pen refill.", "I a want pen refill, please."],
+                correct: 0,
+                explain: '"I want a pen refill, please." يعني "عايز حبر احتياطي للقلم لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a pen refill, please.', pr: 'آي وانت ا بن ريفيل بليز', ar: 'عايز حبر احتياطي للقلم لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This refill is blue.',
+                themAr: 'الحبر الاحتياطي ده أزرق.',
+                choices: ["Does it fit my pen?", "Does it my pen fit?", "Does fit it my pen?"],
+                correct: 0,
+                explain: '"Does it fit my pen?" يعني "هل بيركب في قلمي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it fit my pen?', pr: 'داز إت فيت ماي بن', ar: 'هل بيركب في قلمي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it fits most pens.',
+                themAr: 'أيوه، بيركب في أغلب الأقلام.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is ten pounds.',
+                themAr: 'بعشرة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a pen refill, please.', pr: 'آي وانت ا بن ريفيل بليز', ar: 'عايز حبر احتياطي للقلم لو سمحت.' },
+            { en: 'Does it fit my pen?', pr: 'داز إت فيت ماي بن', ar: 'هل بيركب في قلمي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
