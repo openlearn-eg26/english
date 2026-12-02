@@ -16208,6 +16208,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'pocketmirror',
+        number: 318,
+        title: 'شراء مراية جيب',
+        subtitle: 'اسأل عن الحجم',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري مراية جيب صغيرة. هتسأل لو تقدر تشيلها في جيبك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري مراية جيب صغيرة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a pocket mirror, please.", "I want please a pocket mirror.", "I a want pocket mirror, please."],
+                correct: 0,
+                explain: '"I want a pocket mirror, please." يعني "عايز مراية جيب لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a pocket mirror, please.', pr: 'آي وانت ا بوكيت ميرور بليز', ar: 'عايز مراية جيب لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This mirror is small and round.',
+                themAr: 'المراية دي صغيرة ومدورة.',
+                choices: ["Can I carry it in my pocket?", "Can I carry it my pocket in?", "Can carry I it in my pocket?"],
+                correct: 0,
+                explain: '"Can I carry it in my pocket?" يعني "أقدر أشيلها في جيبي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I carry it in my pocket?', pr: 'كان آي كاري إت إن ماي بوكيت', ar: 'أقدر أشيلها في جيبي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is very light.',
+                themAr: 'أيوه، هي خفيفة جدا.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is thirteen pounds.',
+                themAr: 'بتلتاشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a pocket mirror, please.', pr: 'آي وانت ا بوكيت ميرور بليز', ar: 'عايز مراية جيب لو سمحت.' },
+            { en: 'Can I carry it in my pocket?', pr: 'كان آي كاري إت إن ماي بوكيت', ar: 'أقدر أشيلها في جيبي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
