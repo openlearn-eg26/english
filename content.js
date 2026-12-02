@@ -14372,6 +14372,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'paintbrush',
+        number: 282,
+        title: 'شراء فرشاة رسم',
+        subtitle: 'اسأل عن التفاصيل',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري فرشاة رسم. هتسأل عن التفاصيل الصغيرة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري فرشاة رسم. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a paintbrush, please.", "I want please a paintbrush.", "I a want paintbrush, please."],
+                correct: 0,
+                explain: '"I want a paintbrush, please." يعني "عايز فرشاة رسم لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a paintbrush, please.', pr: 'آي وانت ا بينتبراش بليز', ar: 'عايز فرشاة رسم لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This paintbrush has soft hair.',
+                themAr: 'فرشاة الرسم دي شعرها ناعم.',
+                choices: ["Is it good for small details?", "Is it for good small details?", "Is good it for small details?"],
+                correct: 0,
+                explain: '"Is it good for small details?" يعني "هل هي كويسة للتفاصيل الصغيرة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it good for small details?', pr: 'إز إت جود فور سمول ديتيلز', ar: 'هل هي كويسة للتفاصيل الصغيرة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, the tip is thin.',
+                themAr: 'أيوه، الطرف رفيع.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty pounds.',
+                themAr: 'بعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a paintbrush, please.', pr: 'آي وانت ا بينتبراش بليز', ar: 'عايز فرشاة رسم لو سمحت.' },
+            { en: 'Is it good for small details?', pr: 'إز إت جود فور سمول ديتيلز', ar: 'هل هي كويسة للتفاصيل الصغيرة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
