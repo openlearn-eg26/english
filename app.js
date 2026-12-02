@@ -351,6 +351,7 @@
     Object.assign(AUDIO_MAP, {"I want a marker pen, please.": "102bf8a100", "This marker is black.": "91d4d1d804", "Does it wash off?": "9a88436290", "No, the ink is permanent.": "ecf496751b", "It is eight pounds.": "88411bda46"});
     Object.assign(AUDIO_MAP, {"I want some envelopes, please.": "644308c63c", "This pack has fifty envelopes.": "46f6a1eb24", "Do you have a smaller pack?": "3b6fe62113", "Yes, this pack has ten.": "58fd34cde1", "It is six pounds.": "021d8c6fa3"});
     Object.assign(AUDIO_MAP, {"I want some tape, please.": "f7bbdf0f75", "This tape is clear.": "b13b99bcf1"});
+    Object.assign(AUDIO_MAP, {"I want a pencil case, please.": "3c28bb1002", "This case has a zipper.": "0315fcad73", "Is it big enough for ten pens?": "e3e86c0999", "Yes, it holds many pens.": "735aa3f2af", "It is fourteen pounds.": "c437bdffa2"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1203,7 +1204,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٢٥٩ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٢٦٠ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
