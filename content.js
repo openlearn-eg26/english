@@ -15290,6 +15290,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'greetingcards',
+        number: 300,
+        title: 'شراء كروت تهنئة',
+        subtitle: 'اسأل عن الكتابة جوه',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري كروت تهنئة. هتسأل لو الداخل فاضي. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري كروت تهنئة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want greeting cards, please.", "I want please greeting cards.", "I greeting want cards, please."],
+                correct: 0,
+                explain: '"I want greeting cards, please." يعني "عايز كروت تهنئة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want greeting cards, please.', pr: 'آي وانت جريتينج كاردز بليز', ar: 'عايز كروت تهنئة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'These cards come with envelopes.',
+                themAr: 'الكروت دي بتيجي مع ظروف.',
+                choices: ["Is the inside empty?", "Is the empty inside?", "Is inside the empty?"],
+                correct: 0,
+                explain: '"Is the inside empty?" يعني "هل الداخل فاضي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the inside empty?', pr: 'إز ذا إنسايد إمبتي', ar: 'هل الداخل فاضي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, you can write your own words.',
+                themAr: 'أيوه، تقدر تكتب كلامك بنفسك.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty pounds.',
+                themAr: 'بعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want greeting cards, please.', pr: 'آي وانت جريتينج كاردز بليز', ar: 'عايز كروت تهنئة لو سمحت.' },
+            { en: 'Is the inside empty?', pr: 'إز ذا إنسايد إمبتي', ar: 'هل الداخل فاضي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
