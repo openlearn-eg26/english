@@ -16412,6 +16412,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'papercutter',
+        number: 322,
+        title: 'شراء قطاعة ورق',
+        subtitle: 'اسأل عن الورق السميك',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري قطاعة ورق. هتسأل لو تقدر تقطع بيها ورق سميك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري قطاعة ورق. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a paper cutter, please.", "I want please a paper cutter.", "I a want paper cutter, please."],
+                correct: 0,
+                explain: '"I want a paper cutter, please." يعني "عايز قطاعة ورق لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a paper cutter, please.', pr: 'آي وانت ا بيبر كاتر بليز', ar: 'عايز قطاعة ورق لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This cutter is small and blue.',
+                themAr: 'القطاعة دي صغيرة وزرقا.',
+                choices: ["Can I cut thick paper with it?", "Can I cut thick paper it with?", "Can cut I thick paper with it?"],
+                correct: 0,
+                explain: '"Can I cut thick paper with it?" يعني "أقدر أقطع بيها ورق سميك؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I cut thick paper with it?', pr: 'كان آي كت ثيك بيبر ويذ إت', ar: 'أقدر أقطع بيها ورق سميك؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it cuts straight lines.',
+                themAr: 'أيوه، بتقطع خطوط مستقيمة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is eighteen pounds.',
+                themAr: 'بتمانتاشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a paper cutter, please.', pr: 'آي وانت ا بيبر كاتر بليز', ar: 'عايز قطاعة ورق لو سمحت.' },
+            { en: 'Can I cut thick paper with it?', pr: 'كان آي كت ثيك بيبر ويذ إت', ar: 'أقدر أقطع بيها ورق سميك؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
