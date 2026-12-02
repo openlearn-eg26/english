@@ -16157,6 +16157,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'deskclock',
+        number: 317,
+        title: 'شراء ساعة مكتب',
+        subtitle: 'اسأل عن الأرقام',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري ساعة مكتب. هتسأل لو تقدر تقرا الأرقام بسهولة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري ساعة مكتب. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a desk clock, please.", "I want please a desk clock.", "I a want desk clock, please."],
+                correct: 0,
+                explain: '"I want a desk clock, please." يعني "عايز ساعة مكتب لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a desk clock, please.', pr: 'آي وانت ا ديسك كلوك بليز', ar: 'عايز ساعة مكتب لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This clock is small and quiet.',
+                themAr: 'الساعة دي صغيرة وهادية.',
+                choices: ["Can I read the numbers easily?", "Can I read easily the numbers?", "Can read I the numbers easily?"],
+                correct: 0,
+                explain: '"Can I read the numbers easily?" يعني "أقدر أقرا الأرقام بسهولة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I read the numbers easily?', pr: 'كان آي ريد ذا نامبرز إيزيلي', ar: 'أقدر أقرا الأرقام بسهولة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, the numbers are big.',
+                themAr: 'أيوه، الأرقام كبيرة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is thirty-five pounds.',
+                themAr: 'بخمسة وتلاتين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a desk clock, please.', pr: 'آي وانت ا ديسك كلوك بليز', ar: 'عايز ساعة مكتب لو سمحت.' },
+            { en: 'Can I read the numbers easily?', pr: 'كان آي ريد ذا نامبرز إيزيلي', ar: 'أقدر أقرا الأرقام بسهولة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
