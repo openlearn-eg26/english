@@ -14168,6 +14168,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'pushpins',
+        number: 278,
+        title: 'شراء دبابيس لوحة',
+        subtitle: 'اسأل عن الاستخدام',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري دبابيس لوحة إعلانات. هتسأل عن استخدامها. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري دبابيس لوحة إعلانات. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want push pins, please.", "I want please push pins.", "I push want pins, please."],
+                correct: 0,
+                explain: '"I want push pins, please." يعني "عايز دبابيس لوحة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want push pins, please.', pr: 'آي وانت بوش بينز بليز', ar: 'عايز دبابيس لوحة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'These push pins have red and blue tops.',
+                themAr: 'الدبابيس دي رؤوسها حمرا وزرقا.',
+                choices: ["Can I use them on a wall board?", "Can I use them on a board wall?", "Can use I them on a wall board?"],
+                correct: 0,
+                explain: '"Can I use them on a wall board?" يعني "أقدر أستخدمهم على لوحة حيطة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I use them on a wall board?', pr: 'كان آي يوز ذيم أون ا وول بورد', ar: 'أقدر أستخدمهم على لوحة حيطة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they are easy to push in.',
+                themAr: 'أيوه، سهل تضغط عليهم.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty pounds.',
+                themAr: 'بعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want push pins, please.', pr: 'آي وانت بوش بينز بليز', ar: 'عايز دبابيس لوحة لو سمحت.' },
+            { en: 'Can I use them on a wall board?', pr: 'كان آي يوز ذيم أون ا وول بورد', ar: 'أقدر أستخدمهم على لوحة حيطة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
