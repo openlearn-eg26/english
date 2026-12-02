@@ -14780,6 +14780,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'stamppad',
+        number: 290,
+        title: 'شراء مخدة حبر',
+        subtitle: 'اسأل عن الختم',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري مخدة حبر للختم. هتسأل إزاي تستخدمها. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري مخدة حبر للختم. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want an ink pad, please.", "I want please an ink pad.", "I an want ink pad, please."],
+                correct: 0,
+                explain: '"I want an ink pad, please." يعني "عايز مخدة حبر لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want an ink pad, please.', pr: 'آي وانت إن إنك باد بليز', ar: 'عايز مخدة حبر لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This ink pad is blue.',
+                themAr: 'مخدة الحبر دي زرقا.',
+                choices: ["Can I use it with my stamp?", "Can I use with it my stamp?", "Can use I it with my stamp?"],
+                correct: 0,
+                explain: '"Can I use it with my stamp?" يعني "أقدر أستخدمها مع الختم بتاعي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I use it with my stamp?', pr: 'كان آي يوز إت ويذ ماي ستامب', ar: 'أقدر أستخدمها مع الختم بتاعي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, press the stamp on it first.',
+                themAr: 'أيوه، اضغط الختم عليها الأول.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is thirty pounds.',
+                themAr: 'بتلاتين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want an ink pad, please.', pr: 'آي وانت إن إنك باد بليز', ar: 'عايز مخدة حبر لو سمحت.' },
+            { en: 'Can I use it with my stamp?', pr: 'كان آي يوز إت ويذ ماي ستامب', ar: 'أقدر أستخدمها مع الختم بتاعي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
