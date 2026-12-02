@@ -14474,6 +14474,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'palette',
+        number: 284,
+        title: 'شراء لوحة ألوان',
+        subtitle: 'اسأل عن الخلط',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري لوحة خلط ألوان. هتسأل عن خلط الألوان. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري لوحة خلط ألوان. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a palette, please.", "I want please a palette.", "I a want palette, please."],
+                correct: 0,
+                explain: '"I want a palette, please." يعني "عايز لوحة خلط ألوان لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a palette, please.', pr: 'آي وانت ا باليت بليز', ar: 'عايز لوحة خلط ألوان لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This palette has ten small wells.',
+                themAr: 'لوحة الألوان دي فيها عشر حفر صغيرة.',
+                choices: ["Can I mix colors in it?", "Can I mix in colors it?", "Can mix I colors in it?"],
+                correct: 0,
+                explain: '"Can I mix colors in it?" يعني "أقدر أخلط ألوان فيها؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I mix colors in it?', pr: 'كان آي ميكس كالرز إن إت', ar: 'أقدر أخلط ألوان فيها؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, and it is easy to clean.',
+                themAr: 'أيوه، وسهل تنضفها.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is forty pounds.',
+                themAr: 'بأربعين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a palette, please.', pr: 'آي وانت ا باليت بليز', ar: 'عايز لوحة خلط ألوان لو سمحت.' },
+            { en: 'Can I mix colors in it?', pr: 'كان آي ميكس كالرز إن إت', ar: 'أقدر أخلط ألوان فيها؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
