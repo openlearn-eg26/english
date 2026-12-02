@@ -14525,6 +14525,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'crayons',
+        number: 285,
+        title: 'شراء أقلام شمع',
+        subtitle: 'اسأل عن الأمان',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري أقلام شمع للأطفال. هتسأل لو آمنة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري أقلام شمع للأطفال. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want crayons, please.", "I want please crayons.", "I crayons want, please."],
+                correct: 0,
+                explain: '"I want crayons, please." يعني "عايز أقلام شمع لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want crayons, please.', pr: 'آي وانت كرايونز بليز', ar: 'عايز أقلام شمع لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'These crayons are thick and short.',
+                themAr: 'أقلام الشمع دي تخينة وقصيرة.',
+                choices: ["Are they safe for children?", "Are they for safe children?", "Are safe they for children?"],
+                correct: 0,
+                explain: '"Are they safe for children?" يعني "هل هي آمنة للأطفال؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Are they safe for children?', pr: 'آر ذاي سيف فور تشيلدرن', ar: 'هل هي آمنة للأطفال؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they are not dangerous.',
+                themAr: 'أيوه، مش خطيرة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is thirty pounds.',
+                themAr: 'بتلاتين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want crayons, please.', pr: 'آي وانت كرايونز بليز', ar: 'عايز أقلام شمع لو سمحت.' },
+            { en: 'Are they safe for children?', pr: 'آر ذاي سيف فور تشيلدرن', ar: 'هل هي آمنة للأطفال؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
