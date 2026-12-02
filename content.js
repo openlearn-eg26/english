@@ -15647,6 +15647,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'globe',
+        number: 307,
+        title: 'شراء كرة أرضية صغيرة',
+        subtitle: 'اسأل عن اللف',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري كرة أرضية صغيرة للمكتب. هتسأل لو تقدر تلفها بإيدك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري كرة أرضية صغيرة للمكتب. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a small globe, please.", "I want please a small globe.", "I a want small globe, please."],
+                correct: 0,
+                explain: '"I want a small globe, please." يعني "عايز كرة أرضية صغيرة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a small globe, please.', pr: 'آي وانت ا سمول جلوب بليز', ar: 'عايز كرة أرضية صغيرة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This globe is round and blue.',
+                themAr: 'الكرة الأرضية دي مدورة وزرقا.',
+                choices: ["Can I turn it with my hand?", "Can I turn it my hand with?", "Can turn I it with my hand?"],
+                correct: 0,
+                explain: '"Can I turn it with my hand?" يعني "أقدر ألفها بإيدي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I turn it with my hand?', pr: 'كان آي تيرن إت ويذ ماي هاند', ar: 'أقدر ألفها بإيدي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it turns slowly.',
+                themAr: 'أيوه، بتلف ببطء.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is forty pounds.',
+                themAr: 'بأربعين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a small globe, please.', pr: 'آي وانت ا سمول جلوب بليز', ar: 'عايز كرة أرضية صغيرة لو سمحت.' },
+            { en: 'Can I turn it with my hand?', pr: 'كان آي تيرن إت ويذ ماي هاند', ar: 'أقدر ألفها بإيدي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
