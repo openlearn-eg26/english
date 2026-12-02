@@ -13403,6 +13403,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'notepad',
+        number: 263,
+        title: 'شراء دفتر ملاحظات',
+        subtitle: 'اسأل عن الصفحات',
+        intro: 'إنت في مكتبة وعايز تشتري دفتر ملاحظات صغير. هتسأل عن الصفحات. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري دفتر ملاحظات صغير. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a small notepad, please.", "I want a notepad small, please.", "I a want small notepad, please."],
+                correct: 0,
+                explain: '"I want a small notepad, please." يعني "عايز دفتر ملاحظات صغير لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a small notepad, please.', pr: 'آي وانت ا سمول نوتباد بليز', ar: 'عايز دفتر ملاحظات صغير لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This notepad has fifty pages.',
+                themAr: 'الدفتر ده فيه خمسين صفحة.',
+                choices: ["Are the pages lined?", "Are lined the pages?", "The pages are lined?"],
+                correct: 0,
+                explain: '"Are the pages lined?" يعني "الصفحات مسطرة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Are the pages lined?', pr: 'آر ذا بيجيز لايند', ar: 'الصفحات مسطرة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, every page is lined.',
+                themAr: 'أيوه، كل صفحة مسطرة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is nine pounds.',
+                themAr: 'بتسعة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a small notepad, please.', pr: 'آي وانت ا سمول نوتباد بليز', ar: 'عايز دفتر ملاحظات صغير لو سمحت.' },
+            { en: 'Are the pages lined?', pr: 'آر ذا بيجيز لايند', ar: 'الصفحات مسطرة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
