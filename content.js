@@ -14882,6 +14882,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'dividers',
+        number: 292,
+        title: 'شراء فواصل ملفات',
+        subtitle: 'اسأل عن الألسنة',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري فواصل للملفات. هتسأل عن الكتابة على الألسنة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري فواصل للملفات. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want file dividers, please.", "I want please file dividers.", "I file want dividers, please."],
+                correct: 0,
+                explain: '"I want file dividers, please." يعني "عايز فواصل ملفات لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want file dividers, please.', pr: 'آي وانت فايل ديفايدرز بليز', ar: 'عايز فواصل ملفات لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This set has five colored dividers.',
+                themAr: 'الطقم ده فيه خمس فواصل ملونة.',
+                choices: ["Can I write on the tabs?", "Can I write tabs on the?", "Can write I on the tabs?"],
+                correct: 0,
+                explain: '"Can I write on the tabs?" يعني "أقدر أكتب على الألسنة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I write on the tabs?', pr: 'كان آي رايت أون ذا تابز', ar: 'أقدر أكتب على الألسنة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, there is a space for names.',
+                themAr: 'أيوه، فيه مكان للأسماء.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty pounds.',
+                themAr: 'بعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want file dividers, please.', pr: 'آي وانت فايل ديفايدرز بليز', ar: 'عايز فواصل ملفات لو سمحت.' },
+            { en: 'Can I write on the tabs?', pr: 'كان آي رايت أون ذا تابز', ar: 'أقدر أكتب على الألسنة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
