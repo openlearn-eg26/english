@@ -14270,6 +14270,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'colorpencils',
+        number: 280,
+        title: 'شراء أقلام تلوين',
+        subtitle: 'اسأل عن الرسم',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري أقلام تلوين خشب. هتسأل لو كويسة للرسم. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري أقلام تلوين خشب. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want colored pencils, please.", "I want please colored pencils.", "I colored want pencils, please."],
+                correct: 0,
+                explain: '"I want colored pencils, please." يعني "عايز أقلام تلوين خشب لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want colored pencils, please.', pr: 'آي وانت كالرد بنسلز بليز', ar: 'عايز أقلام تلوين خشب لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This box has twelve colors.',
+                themAr: 'العلبة دي فيها اتناشر لون.',
+                choices: ["Are they good for drawing?", "Are they for good drawing?", "Are good they for drawing?"],
+                correct: 0,
+                explain: '"Are they good for drawing?" يعني "هل هم كويسين للرسم؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Are they good for drawing?', pr: 'آر ذاي جود فور درواينج', ar: 'هل هم كويسين للرسم؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, the colors are bright.',
+                themAr: 'أيوه، الألوان زاهية.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is sixty pounds.',
+                themAr: 'بستين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want colored pencils, please.', pr: 'آي وانت كالرد بنسلز بليز', ar: 'عايز أقلام تلوين خشب لو سمحت.' },
+            { en: 'Are they good for drawing?', pr: 'آر ذاي جود فور درواينج', ar: 'هل هم كويسين للرسم؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
