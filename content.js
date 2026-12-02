@@ -14117,6 +14117,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'rubberbands',
+        number: 277,
+        title: 'شراء أستيك مطاط',
+        subtitle: 'اسأل عن القوة',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري أستيك مطاط لتجميع الورق. هتسأل عن قوته. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري أستيك مطاط لتجميع الورق. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want rubber bands, please.", "I want please rubber bands.", "I rubber want bands, please."],
+                correct: 0,
+                explain: '"I want rubber bands, please." يعني "عايز أستيك مطاط لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want rubber bands, please.', pr: 'آي وانت رابر باندز بليز', ar: 'عايز أستيك مطاط لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'These rubber bands come in a bag.',
+                themAr: 'الأستيك ده بييجي في كيس.',
+                choices: ["Are they strong enough for papers?", "Are they enough strong for papers?", "Are strong they enough for papers?"],
+                correct: 0,
+                explain: '"Are they strong enough for papers?" يعني "هل هم قويين كفاية للورق؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Are they strong enough for papers?', pr: 'آر ذاي سترونج إنَف فور بيبرز', ar: 'هل هم قويين كفاية للورق؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they hold papers well.',
+                themAr: 'أيوه، بيمسكوا الورق كويس.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is thirty pounds.',
+                themAr: 'بتلاتين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want rubber bands, please.', pr: 'آي وانت رابر باندز بليز', ar: 'عايز أستيك مطاط لو سمحت.' },
+            { en: 'Are they strong enough for papers?', pr: 'آر ذاي سترونج إنَف فور بيبرز', ar: 'هل هم قويين كفاية للورق؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
