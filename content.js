@@ -13862,6 +13862,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'studycards',
+        number: 272,
+        title: 'شراء كروت مذاكرة',
+        subtitle: 'اسأل عن الشكل',
+        intro: 'إنت في مكتبة وعايز تشتري كروت مذاكرة. هتسأل عن الشكل. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري كروت مذاكرة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want some study cards, please.", "I want some cards study, please.", "I some want study cards, please."],
+                correct: 0,
+                explain: '"I want some study cards, please." يعني "عايز كروت مذاكرة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want some study cards, please.', pr: 'آي وانت سام ستادي كاردز بليز', ar: 'عايز كروت مذاكرة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This pack has one hundred cards.',
+                themAr: 'الباكو ده فيه مية كارت.',
+                choices: ["Are they lined or plain?", "Are they or lined plain?", "They are lined or plain?"],
+                correct: 0,
+                explain: '"Are they lined or plain?" يعني "مسطرين ولا سادة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Are they lined or plain?', pr: 'آر ذاي لايند أور بلين', ar: 'مسطرين ولا سادة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'They are plain.',
+                themAr: 'هما سادة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twelve pounds.',
+                themAr: 'باتناشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want some study cards, please.', pr: 'آي وانت سام ستادي كاردز بليز', ar: 'عايز كروت مذاكرة لو سمحت.' },
+            { en: 'Are they lined or plain?', pr: 'آر ذاي لايند أور بلين', ar: 'مسطرين ولا سادة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
