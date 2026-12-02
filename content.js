@@ -13607,6 +13607,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'bookmark',
+        number: 267,
+        title: 'شراء فاصل كتاب',
+        subtitle: 'اسأل عن الخامة',
+        intro: 'إنت في مكتبة وعايز تشتري فاصل كتاب. هتسأل عن الخامة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري فاصل كتاب. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a bookmark, please.", "I want a mark book, please.", "I a want bookmark, please."],
+                correct: 0,
+                explain: '"I want a bookmark, please." يعني "عايز فاصل كتاب لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a bookmark, please.', pr: 'آي وانت ا بوكمارك بليز', ar: 'عايز فاصل كتاب لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This bookmark is made of paper.',
+                themAr: 'الفاصل ده مصنوع من الورق.',
+                choices: ["Do you have a metal one?", "Do you a have metal one?", "Do you have one metal?"],
+                correct: 0,
+                explain: '"Do you have a metal one?" يعني "عندك واحد معدن؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do you have a metal one?', pr: 'دو يو هاف ا ميتال وان', ar: 'عندك واحد معدن؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, we have a metal one.',
+                themAr: 'أيوه، عندنا واحد معدن.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is five pounds.',
+                themAr: 'بخمسة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a bookmark, please.', pr: 'آي وانت ا بوكمارك بليز', ar: 'عايز فاصل كتاب لو سمحت.' },
+            { en: 'Do you have a metal one?', pr: 'دو يو هاف ا ميتال وان', ar: 'عندك واحد معدن؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
