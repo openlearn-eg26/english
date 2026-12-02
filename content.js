@@ -16514,6 +16514,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'bookstand',
+        number: 324,
+        title: 'شراء حامل كتاب',
+        subtitle: 'اسأل عن القراءة',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري حامل كتاب للقراءة. هتسأل لو تقدر تقرا عليه كتاب كبير. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري حامل كتاب للقراءة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a book stand, please.", "I want please a book stand.", "I a want book stand, please."],
+                correct: 0,
+                explain: '"I want a book stand, please." يعني "عايز حامل كتاب لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a book stand, please.', pr: 'آي وانت ا بوك ستاند بليز', ar: 'عايز حامل كتاب لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This stand is wooden and wide.',
+                themAr: 'الحامل ده خشب وعريض.',
+                choices: ["Can I read a big book on it?", "Can I read a big book it on?", "Can read I a big book on it?"],
+                correct: 0,
+                explain: '"Can I read a big book on it?" يعني "أقدر أقرا عليه كتاب كبير؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I read a big book on it?', pr: 'كان آي ريد ا بيج بوك أون إت', ar: 'أقدر أقرا عليه كتاب كبير؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it holds the pages open.',
+                themAr: 'أيوه، بيخلي الصفحات مفتوحة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty-six pounds.',
+                themAr: 'بستة وعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a book stand, please.', pr: 'آي وانت ا بوك ستاند بليز', ar: 'عايز حامل كتاب لو سمحت.' },
+            { en: 'Can I read a big book on it?', pr: 'كان آي ريد ا بيج بوك أون إت', ar: 'أقدر أقرا عليه كتاب كبير؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
