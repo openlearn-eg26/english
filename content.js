@@ -13709,6 +13709,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'holepunch',
+        number: 269,
+        title: 'شراء خرامة ورق',
+        subtitle: 'اسأل عن عدد الورق',
+        intro: 'إنت في مكتبة وعايز تشتري خرامة ورق. هتسأل عن عدد الورق. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري خرامة ورق. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a hole punch, please.", "I want a punch hole, please.", "I a want hole punch, please."],
+                correct: 0,
+                explain: '"I want a hole punch, please." يعني "عايز خرامة ورق لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a hole punch, please.', pr: 'آي وانت ا هول بانش بليز', ar: 'عايز خرامة ورق لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This punch makes two holes.',
+                themAr: 'الخرامة دي بتعمل خرمين.',
+                choices: ["How many pages can it punch?", "How many can it pages punch?", "How pages many can it punch?"],
+                correct: 0,
+                explain: '"How many pages can it punch?" يعني "بتخرم كام ورقة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How many pages can it punch?', pr: 'هاو ميني بيجيز كان إت بانش', ar: 'بتخرم كام ورقة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It can punch ten pages.',
+                themAr: 'بتخرم عشر ورقات.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty pounds.',
+                themAr: 'بعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a hole punch, please.', pr: 'آي وانت ا هول بانش بليز', ar: 'عايز خرامة ورق لو سمحت.' },
+            { en: 'How many pages can it punch?', pr: 'هاو ميني بيجيز كان إت بانش', ar: 'بتخرم كام ورقة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
