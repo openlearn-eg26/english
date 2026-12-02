@@ -13760,6 +13760,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'shredder',
+        number: 270,
+        title: 'شراء آلة تقطيع ورق',
+        subtitle: 'اسأل عن السلة',
+        intro: 'إنت في مكتبة وعايز تشتري آلة تقطيع ورق صغيرة. هتسأل عن السلة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري آلة تقطيع ورق صغيرة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a small paper shredder, please.", "I want a paper small shredder, please.", "I a want small paper shredder, please."],
+                correct: 0,
+                explain: '"I want a small paper shredder, please." يعني "عايز آلة تقطيع ورق صغيرة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a small paper shredder, please.', pr: 'آي وانت ا سمول بيبر شريدر بليز', ar: 'عايز آلة تقطيع ورق صغيرة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This shredder is quiet.',
+                themAr: 'الآلة دي هادية.',
+                choices: ["Does it need a bag?", "Does it a need bag?", "Does need it a bag?"],
+                correct: 0,
+                explain: '"Does it need a bag?" يعني "محتاجة كيس؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it need a bag?', pr: 'داز إت نيد ا باج', ar: 'محتاجة كيس؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it has a basket inside.',
+                themAr: 'أيوه، فيها سلة جوه.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is three hundred pounds.',
+                themAr: 'بتلتمية جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a small paper shredder, please.', pr: 'آي وانت ا سمول بيبر شريدر بليز', ar: 'عايز آلة تقطيع ورق صغيرة لو سمحت.' },
+            { en: 'Does it need a bag?', pr: 'داز إت نيد ا باج', ar: 'محتاجة كيس؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
