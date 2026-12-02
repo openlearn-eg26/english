@@ -14576,6 +14576,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'protractor',
+        number: 286,
+        title: 'شراء منقلة',
+        subtitle: 'اسأل عن الزوايا',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري منقلة لقياس الزوايا. هتسأل عن القياس. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري منقلة لقياس الزوايا. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a protractor, please.", "I want please a protractor.", "I a want protractor, please."],
+                correct: 0,
+                explain: '"I want a protractor, please." يعني "عايز منقلة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a protractor, please.', pr: 'آي وانت ا بروتراكتر بليز', ar: 'عايز منقلة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This protractor is clear and flat.',
+                themAr: 'المنقلة دي شفافة ومسطحة.',
+                choices: ["Can I measure angles with it?", "Can I measure with angles it?", "Can measure I angles with it?"],
+                correct: 0,
+                explain: '"Can I measure angles with it?" يعني "أقدر أقيس بيها زوايا؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I measure angles with it?', pr: 'كان آي ميجر أنجلز ويذ إت', ar: 'أقدر أقيس بيها زوايا؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, the numbers are easy to read.',
+                themAr: 'أيوه، الأرقام سهلة في القراءة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is ten pounds.',
+                themAr: 'بعشرة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a protractor, please.', pr: 'آي وانت ا بروتراكتر بليز', ar: 'عايز منقلة لو سمحت.' },
+            { en: 'Can I measure angles with it?', pr: 'كان آي ميجر أنجلز ويذ إت', ar: 'أقدر أقيس بيها زوايا؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
