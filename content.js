@@ -15698,6 +15698,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'magnifier',
+        number: 308,
+        title: 'شراء عدسة مكبرة',
+        subtitle: 'اسأل عن الكلام الصغير',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري عدسة مكبرة. هتسأل لو تقدر تقرا بيها كلام صغير. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري عدسة مكبرة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a magnifying glass, please.", "I want please a magnifying glass.", "I a want magnifying glass, please."],
+                correct: 0,
+                explain: '"I want a magnifying glass, please." يعني "عايز عدسة مكبرة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a magnifying glass, please.', pr: 'آي وانت ا ماجنيفايينج جلاس بليز', ar: 'عايز عدسة مكبرة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This glass is round and clear.',
+                themAr: 'العدسة دي مدورة وصافية.',
+                choices: ["Can I read small words with it?", "Can I read small words it with?", "Can read I small words with it?"],
+                correct: 0,
+                explain: '"Can I read small words with it?" يعني "أقدر أقرا بيها كلام صغير؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I read small words with it?', pr: 'كان آي ريد سمول ووردز ويذ إت', ar: 'أقدر أقرا بيها كلام صغير؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it makes them bigger.',
+                themAr: 'أيوه، بتكبّرهم.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty pounds.',
+                themAr: 'بعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a magnifying glass, please.', pr: 'آي وانت ا ماجنيفايينج جلاس بليز', ar: 'عايز عدسة مكبرة لو سمحت.' },
+            { en: 'Can I read small words with it?', pr: 'كان آي ريد سمول ووردز ويذ إت', ar: 'أقدر أقرا بيها كلام صغير؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
