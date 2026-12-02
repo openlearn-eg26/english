@@ -15443,6 +15443,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'lanyard',
+        number: 303,
+        title: 'شراء حبل تعليق كارت',
+        subtitle: 'اسأل عن المشبك',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري حبل لتعليق الكارت في الرقبة. هتسأل لو تقدر تعلّق عليه كارت. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري حبل لتعليق الكارت في الرقبة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a lanyard, please.", "I want please a lanyard.", "I a want lanyard, please."],
+                correct: 0,
+                explain: '"I want a lanyard, please." يعني "عايز حبل تعليق كارت لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a lanyard, please.', pr: 'آي وانت ا لانيارد بليز', ar: 'عايز حبل تعليق كارت لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This lanyard is blue and soft.',
+                themAr: 'الحبل ده أزرق وناعم.',
+                choices: ["Can I hang a card on it?", "Can I hang on it a card?", "Can hang I a card on it?"],
+                correct: 0,
+                explain: '"Can I hang a card on it?" يعني "أقدر أعلّق عليه كارت؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I hang a card on it?', pr: 'كان آي هانج ا كارد أون إت', ar: 'أقدر أعلّق عليه كارت؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it has a small clip.',
+                themAr: 'أيوه، فيه مشبك صغير.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is nine pounds.',
+                themAr: 'بتسعة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a lanyard, please.', pr: 'آي وانت ا لانيارد بليز', ar: 'عايز حبل تعليق كارت لو سمحت.' },
+            { en: 'Can I hang a card on it?', pr: 'كان آي هانج ا كارد أون إت', ar: 'أقدر أعلّق عليه كارت؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
