@@ -15596,6 +15596,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'photoalbum',
+        number: 306,
+        title: 'شراء ألبوم صور',
+        subtitle: 'اسأل عن الصفحات',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري ألبوم صور. هتسأل لو تقدر تحط فيه صور كتير. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري ألبوم صور. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a photo album, please.", "I want please a photo album.", "I a want photo album, please."],
+                correct: 0,
+                explain: '"I want a photo album, please." يعني "عايز ألبوم صور لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a photo album, please.', pr: 'آي وانت ا فوتو ألبوم بليز', ar: 'عايز ألبوم صور لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This album is big and green.',
+                themAr: 'الألبوم ده كبير وأخضر.',
+                choices: ["Can I put many photos in it?", "Can I put in it many photos?", "Can put I many photos in it?"],
+                correct: 0,
+                explain: '"Can I put many photos in it?" يعني "أقدر أحط فيه صور كتير؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I put many photos in it?', pr: 'كان آي بوت ميني فوتوز إن إت', ar: 'أقدر أحط فيه صور كتير؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it has fifty pages.',
+                themAr: 'أيوه، فيه خمسين صفحة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is thirty pounds.',
+                themAr: 'بتلاتين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a photo album, please.', pr: 'آي وانت ا فوتو ألبوم بليز', ar: 'عايز ألبوم صور لو سمحت.' },
+            { en: 'Can I put many photos in it?', pr: 'كان آي بوت ميني فوتوز إن إت', ar: 'أقدر أحط فيه صور كتير؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
