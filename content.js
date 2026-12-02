@@ -13658,6 +13658,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'gluestick',
+        number: 268,
+        title: 'شراء غرا ورق',
+        subtitle: 'اسأل عن النشاف',
+        intro: 'إنت في مكتبة وعايز تشتري غرا ورق. هتسأل عن النشاف. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري غرا ورق. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a glue stick, please.", "I want a stick glue, please.", "I a want glue stick, please."],
+                correct: 0,
+                explain: '"I want a glue stick, please." يعني "عايز غرا ورق لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a glue stick, please.', pr: 'آي وانت ا جلو ستيك بليز', ar: 'عايز غرا ورق لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This glue stick is big.',
+                themAr: 'الغرا ده كبير.',
+                choices: ["Does it dry fast?", "Does it fast dry?", "Does dry it fast?"],
+                correct: 0,
+                explain: '"Does it dry fast?" يعني "بيناشف بسرعة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it dry fast?', pr: 'داز إت دراي فاست', ar: 'بيناشف بسرعة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it dries in one minute.',
+                themAr: 'أيوه، بينشف في دقيقة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is six pounds.',
+                themAr: 'بستة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a glue stick, please.', pr: 'آي وانت ا جلو ستيك بليز', ar: 'عايز غرا ورق لو سمحت.' },
+            { en: 'Does it dry fast?', pr: 'داز إت دراي فاست', ar: 'بيناشف بسرعة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
