@@ -15800,6 +15800,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'flashdrive',
+        number: 310,
+        title: 'شراء فلاشة',
+        subtitle: 'اسأل عن حفظ الملفات',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري فلاشة. هتسأل لو تقدر تحفظ عليها ملفاتك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري فلاشة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a flash drive, please.", "I want please a flash drive.", "I a want flash drive, please."],
+                correct: 0,
+                explain: '"I want a flash drive, please." يعني "عايز فلاشة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a flash drive, please.', pr: 'آي وانت ا فلاش درايف بليز', ar: 'عايز فلاشة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This flash drive is small and black.',
+                themAr: 'الفلاشة دي صغيرة وسودا.',
+                choices: ["Can I save my files on it?", "Can I save on it my files?", "Can save I my files on it?"],
+                correct: 0,
+                explain: '"Can I save my files on it?" يعني "أقدر أحفظ عليها ملفاتي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I save my files on it?', pr: 'كان آي سيف ماي فايلز أون إت', ar: 'أقدر أحفظ عليها ملفاتي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it holds many files.',
+                themAr: 'أيوه، بتشيل ملفات كتير.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is eighty pounds.',
+                themAr: 'بتمانين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a flash drive, please.', pr: 'آي وانت ا فلاش درايف بليز', ar: 'عايز فلاشة لو سمحت.' },
+            { en: 'Can I save my files on it?', pr: 'كان آي سيف ماي فايلز أون إت', ar: 'أقدر أحفظ عليها ملفاتي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
