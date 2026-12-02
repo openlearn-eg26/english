@@ -358,6 +358,7 @@
     Object.assign(AUDIO_MAP, {"I want a small whiteboard, please.": "fb1885fb57", "This board comes with a marker.": "16dcb38a0a", "Can I erase it easily?": "a78669c8f8", "Yes, you can wipe it with a cloth.": "ebfb3d5077"});
     Object.assign(AUDIO_MAP, {"I want a clipboard, please.": "229c183039", "This clipboard is made of plastic.": "c209d70b25", "It is eleven pounds.": "46aabb75db"});
     Object.assign(AUDIO_MAP, {"I want a diary, please.": "a9f48a1a9b", "This diary has a red cover.": "f972bf7bbf", "Do you have a black one?": "1ce4438446", "Yes, we have a black one.": "5d74b025f9"});
+    Object.assign(AUDIO_MAP, {"I want a bookmark, please.": "74d0df7f0a", "This bookmark is made of paper.": "0a70470b82", "Do you have a metal one?": "186bfb7588", "Yes, we have a metal one.": "12ebb809c4"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1210,7 +1211,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٢٦٦ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٢٦٧ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
