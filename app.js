@@ -387,6 +387,7 @@
     Object.assign(AUDIO_MAP, {"I want correction tape, please.": "84a0906eb3", "This correction tape is white.": "742ab7c231", "Can I write over it?": "3e6466603b", "Yes, you can use it now.": "6400a79530"});
     Object.assign(AUDIO_MAP, {"I want a desk mat, please.": "e20358c1cb", "This desk mat is big and soft.": "6029968204", "Will it protect my desk?": "b54d631714", "Yes, it does not slide.": "96d6919a70"});
     Object.assign(AUDIO_MAP, {"I want bookends, please.": "d864591229", "These bookends are made of metal.": "62549eeb52", "Can they hold heavy books?": "d7dd25feb4"});
+    Object.assign(AUDIO_MAP, {"I want a desk organizer, please.": "8b643ce899", "This organizer has four small boxes.": "b10e66b4da", "Can I put my pens and clips in it?": "b647f39bac", "Yes, everything has its own place.": "3449dd8c02"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1239,7 +1240,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٢٩٥ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٢٩٦ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
