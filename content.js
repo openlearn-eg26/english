@@ -15851,6 +15851,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'mousepad',
+        number: 311,
+        title: 'شراء ماوس باد',
+        subtitle: 'اسأل عن المكتب',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري ماوس باد. هتسأل لو تقدر تستخدمه على مكتبك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري ماوس باد. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a mouse pad, please.", "I want please a mouse pad.", "I a want mouse pad, please."],
+                correct: 0,
+                explain: '"I want a mouse pad, please." يعني "عايز ماوس باد لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a mouse pad, please.', pr: 'آي وانت ا ماوس باد بليز', ar: 'عايز ماوس باد لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This mouse pad is flat and soft.',
+                themAr: 'الماوس باد ده مسطح وناعم.',
+                choices: ["Can I use it on my desk?", "Can I use it my desk on?", "Can use I it on my desk?"],
+                correct: 0,
+                explain: '"Can I use it on my desk?" يعني "أقدر أستخدمه على مكتبي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I use it on my desk?', pr: 'كان آي يوز إت أون ماي ديسك', ar: 'أقدر أستخدمه على مكتبي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it does not slide.',
+                themAr: 'أيوه، مابيتزحلقش.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is fourteen pounds.',
+                themAr: 'بأربعتاشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a mouse pad, please.', pr: 'آي وانت ا ماوس باد بليز', ar: 'عايز ماوس باد لو سمحت.' },
+            { en: 'Can I use it on my desk?', pr: 'كان آي يوز إت أون ماي ديسك', ar: 'أقدر أستخدمه على مكتبي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
