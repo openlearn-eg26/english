@@ -16565,6 +16565,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'paperweight',
+        number: 325,
+        title: 'شراء تقالة ورق',
+        subtitle: 'اسأل عن التثبيت',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري تقالة ورق. هتسأل لو تقدر تثبّت ورقك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري تقالة ورق. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a paperweight, please.", "I want please a paperweight.", "I a want paperweight, please."],
+                correct: 0,
+                explain: '"I want a paperweight, please." يعني "عايز تقالة ورق لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a paperweight, please.', pr: 'آي وانت ا بيبروِيت بليز', ar: 'عايز تقالة ورق لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This paperweight is round and clear.',
+                themAr: 'التقالة دي مدورة وشفافة.',
+                choices: ["Can it hold my papers down?", "Can it hold down my papers?", "Can hold it my papers down?"],
+                correct: 0,
+                explain: '"Can it hold my papers down?" يعني "تقدر تثبّت ورقي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can it hold my papers down?', pr: 'كان إت هولد ماي بيبرز داون', ar: 'تقدر تثبّت ورقي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is heavy enough.',
+                themAr: 'أيوه، هي تقيلة كفاية.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty-one pounds.',
+                themAr: 'بواحد وعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a paperweight, please.', pr: 'آي وانت ا بيبروِيت بليز', ar: 'عايز تقالة ورق لو سمحت.' },
+            { en: 'Can it hold my papers down?', pr: 'كان إت هولد ماي بيبرز داون', ar: 'تقدر تثبّت ورقي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
