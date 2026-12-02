@@ -15035,6 +15035,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'bookends',
+        number: 295,
+        title: 'شراء حاملين كتب',
+        subtitle: 'اسأل عن الكتب التقيلة',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري حاملين كتب للرف. هتسأل لو يشيلوا كتب تقيلة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري حاملين كتب للرف. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want bookends, please.", "I want please bookends.", "I bookends want, please."],
+                correct: 0,
+                explain: '"I want bookends, please." يعني "عايز حاملين كتب لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want bookends, please.', pr: 'آي وانت بوك إندز بليز', ar: 'عايز حاملين كتب لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'These bookends are made of metal.',
+                themAr: 'حاملين الكتب دول مصنوعين من المعدن.',
+                choices: ["Can they hold heavy books?", "Can they heavy hold books?", "Can hold they heavy books?"],
+                correct: 0,
+                explain: '"Can they hold heavy books?" يعني "هل يقدروا يشيلوا كتب تقيلة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can they hold heavy books?', pr: 'كان ذاي هولد هيفي بوكس', ar: 'هل يقدروا يشيلوا كتب تقيلة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they are very strong.',
+                themAr: 'أيوه، قويين جدا.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is seventy pounds.',
+                themAr: 'بسبعين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want bookends, please.', pr: 'آي وانت بوك إندز بليز', ar: 'عايز حاملين كتب لو سمحت.' },
+            { en: 'Can they hold heavy books?', pr: 'كان ذاي هولد هيفي بوكس', ar: 'هل يقدروا يشيلوا كتب تقيلة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
