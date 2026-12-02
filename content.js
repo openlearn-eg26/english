@@ -14627,6 +14627,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'drawingcompass',
+        number: 287,
+        title: 'شراء برجل رسم',
+        subtitle: 'اسأل عن الدواير',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري برجل لرسم الدواير. هتسأل عن رسم الدايرة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري برجل لرسم الدواير. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a drawing compass, please.", "I want please a drawing compass.", "I a want drawing compass, please."],
+                correct: 0,
+                explain: '"I want a drawing compass, please." يعني "عايز برجل رسم لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a drawing compass, please.', pr: 'آي وانت ا درواينج كمباس بليز', ar: 'عايز برجل رسم لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This compass is made of metal.',
+                themAr: 'البرجل ده مصنوع من المعدن.',
+                choices: ["Can I draw a circle with it?", "Can I draw with a circle it?", "Can draw I a circle with it?"],
+                correct: 0,
+                explain: '"Can I draw a circle with it?" يعني "أقدر أرسم بيه دايرة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I draw a circle with it?', pr: 'كان آي درو ا سيركل ويذ إت', ar: 'أقدر أرسم بيه دايرة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, put the sharp end on the paper.',
+                themAr: 'أيوه، حط الطرف الحاد على الورقة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is fifteen pounds.',
+                themAr: 'بخمستاشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a drawing compass, please.', pr: 'آي وانت ا درواينج كمباس بليز', ar: 'عايز برجل رسم لو سمحت.' },
+            { en: 'Can I draw a circle with it?', pr: 'كان آي درو ا سيركل ويذ إت', ar: 'أقدر أرسم بيه دايرة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
