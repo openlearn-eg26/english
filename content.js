@@ -15494,6 +15494,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'keychain',
+        number: 304,
+        title: 'شراء ميدالية مفاتيح',
+        subtitle: 'اسأل عن الحلقة',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري ميدالية مفاتيح. هتسأل لو تقدر تحط عليها مفاتيحك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري ميدالية مفاتيح. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a keychain, please.", "I want please a keychain.", "I a want keychain, please."],
+                correct: 0,
+                explain: '"I want a keychain, please." يعني "عايز ميدالية مفاتيح لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a keychain, please.', pr: 'آي وانت ا كي تشين بليز', ar: 'عايز ميدالية مفاتيح لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This keychain is small and strong.',
+                themAr: 'الميدالية دي صغيرة ومتينة.',
+                choices: ["Can I put my keys on it?", "Can I put on it my keys?", "Can put I my keys on it?"],
+                correct: 0,
+                explain: '"Can I put my keys on it?" يعني "أقدر أحط عليها مفاتيحي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I put my keys on it?', pr: 'كان آي بوت ماي كيز أون إت', ar: 'أقدر أحط عليها مفاتيحي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it has a metal ring.',
+                themAr: 'أيوه، فيها حلقة معدن.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is seven pounds.',
+                themAr: 'بسبعة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a keychain, please.', pr: 'آي وانت ا كي تشين بليز', ar: 'عايز ميدالية مفاتيح لو سمحت.' },
+            { en: 'Can I put my keys on it?', pr: 'كان آي بوت ماي كيز أون إت', ar: 'أقدر أحط عليها مفاتيحي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
