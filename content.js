@@ -14984,6 +14984,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'deskmat',
+        number: 294,
+        title: 'شراء مفرش مكتب',
+        subtitle: 'اسأل عن الحماية',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري مفرش مكتب. هتسأل لو بيحمي المكتب. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري مفرش مكتب. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a desk mat, please.", "I want please a desk mat.", "I a want desk mat, please."],
+                correct: 0,
+                explain: '"I want a desk mat, please." يعني "عايز مفرش مكتب لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a desk mat, please.', pr: 'آي وانت ا ديسك مات بليز', ar: 'عايز مفرش مكتب لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This desk mat is big and soft.',
+                themAr: 'مفرش المكتب ده كبير وناعم.',
+                choices: ["Will it protect my desk?", "Will it my desk protect?", "Will protect it my desk?"],
+                correct: 0,
+                explain: '"Will it protect my desk?" يعني "هل هيحمي مكتبي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Will it protect my desk?', pr: 'ويل إت بروتكت ماي ديسك', ar: 'هل هيحمي مكتبي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it does not slide.',
+                themAr: 'أيوه، مبيتزحلقش.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is eighty pounds.',
+                themAr: 'بتمانين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a desk mat, please.', pr: 'آي وانت ا ديسك مات بليز', ar: 'عايز مفرش مكتب لو سمحت.' },
+            { en: 'Will it protect my desk?', pr: 'ويل إت بروتكت ماي ديسك', ar: 'هل هيحمي مكتبي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
