@@ -404,6 +404,7 @@
     Object.assign(AUDIO_MAP, {"I want a flash drive, please.": "70fa4b7a41", "This flash drive is small and black.": "62842964d5", "Can I save my files on it?": "9a76ba5d61", "Yes, it holds many files.": "6d507895bb"});
     Object.assign(AUDIO_MAP, {"I want a mouse pad, please.": "9d3396ed72", "This mouse pad is flat and soft.": "4a6e607440", "Can I use it on my desk?": "f4f7853f92"});
     Object.assign(AUDIO_MAP, {"I want a phone stand, please.": "5e0a38e2d1", "This stand is light and strong.": "7598683867", "Can I put my phone on it?": "544ac2aab7", "Yes, it holds the phone well.": "e4751d4b78"});
+    Object.assign(AUDIO_MAP, {"I want a webcam, please.": "7002c94d47", "This webcam is small and light.": "974cb3b781", "Can I put it on my screen?": "1c05825dcd", "Yes, it has a clip.": "2d70ba76de"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1256,7 +1257,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٣١٢ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٣١٣ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
