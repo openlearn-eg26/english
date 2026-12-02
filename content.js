@@ -16463,6 +16463,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'fountainpen',
+        number: 323,
+        title: 'شراء قلم حبر',
+        subtitle: 'اسأل عن الحبر',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري قلم حبر فاونتن. هتسأل لو تقدر تحط فيه حبر أزرق. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري قلم حبر فاونتن. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a fountain pen, please.", "I want please a fountain pen.", "I a want fountain pen, please."],
+                correct: 0,
+                explain: '"I want a fountain pen, please." يعني "عايز قلم حبر فاونتن لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a fountain pen, please.', pr: 'آي وانت ا فاونتن بن بليز', ar: 'عايز قلم حبر فاونتن لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This pen is black and heavy.',
+                themAr: 'القلم ده أسود وتقيل.',
+                choices: ["Can I use blue ink in it?", "Can I use blue in it ink?", "Can use I blue ink in it?"],
+                correct: 0,
+                explain: '"Can I use blue ink in it?" يعني "أقدر أحط فيه حبر أزرق؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I use blue ink in it?', pr: 'كان آي يوز بلو إنك إن إت', ar: 'أقدر أحط فيه حبر أزرق؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, you can change the ink.',
+                themAr: 'أيوه، تقدر تغير الحبر.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is forty-five pounds.',
+                themAr: 'بخمسة وأربعين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a fountain pen, please.', pr: 'آي وانت ا فاونتن بن بليز', ar: 'عايز قلم حبر فاونتن لو سمحت.' },
+            { en: 'Can I use blue ink in it?', pr: 'كان آي يوز بلو إنك إن إت', ar: 'أقدر أحط فيه حبر أزرق؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
