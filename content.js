@@ -16004,6 +16004,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'laptopsleeve',
+        number: 314,
+        title: 'شراء غطاء لابتوب',
+        subtitle: 'اسأل عن المقاس',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري غطاء لابتوب. هتسأل لو لابتوبك هيدخل فيه. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري غطاء لابتوب. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a laptop sleeve, please.", "I want please a laptop sleeve.", "I a want laptop sleeve, please."],
+                correct: 0,
+                explain: '"I want a laptop sleeve, please." يعني "عايز غطاء لابتوب لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a laptop sleeve, please.', pr: 'آي وانت ا لابتوب سليف بليز', ar: 'عايز غطاء لابتوب لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This sleeve is gray and thick.',
+                themAr: 'الغطاء ده رمادي وسميك.',
+                choices: ["Will my laptop fit in it?", "Will my laptop fit it in?", "Will fit my laptop in it?"],
+                correct: 0,
+                explain: '"Will my laptop fit in it?" يعني "اللابتوب بتاعي هيدخل فيه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Will my laptop fit in it?', pr: 'ويل ماي لابتوب فيت إن إت', ar: 'اللابتوب بتاعي هيدخل فيه؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it fits a small laptop.',
+                themAr: 'أيوه، بيناسب لابتوب صغير.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is sixty pounds.',
+                themAr: 'بستين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a laptop sleeve, please.', pr: 'آي وانت ا لابتوب سليف بليز', ar: 'عايز غطاء لابتوب لو سمحت.' },
+            { en: 'Will my laptop fit in it?', pr: 'ويل ماي لابتوب فيت إن إت', ar: 'اللابتوب بتاعي هيدخل فيه؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
