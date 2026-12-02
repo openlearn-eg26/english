@@ -15953,6 +15953,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'webcam',
+        number: 313,
+        title: 'شراء كاميرا ويب',
+        subtitle: 'اسأل عن الشاشة',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري كاميرا ويب. هتسأل لو تقدر تحطها على شاشتك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري كاميرا ويب. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a webcam, please.", "I want please a webcam.", "I a want webcam, please."],
+                correct: 0,
+                explain: '"I want a webcam, please." يعني "عايز كاميرا ويب لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a webcam, please.', pr: 'آي وانت ا ويب كام بليز', ar: 'عايز كاميرا ويب لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This webcam is small and light.',
+                themAr: 'كاميرا الويب دي صغيرة وخفيفة.',
+                choices: ["Can I put it on my screen?", "Can I put it my screen on?", "Can put I it on my screen?"],
+                correct: 0,
+                explain: '"Can I put it on my screen?" يعني "أقدر أحطها على شاشتي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I put it on my screen?', pr: 'كان آي بوت إت أون ماي سكرين', ar: 'أقدر أحطها على شاشتي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it has a clip.',
+                themAr: 'أيوه، فيها مشبك.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is ninety pounds.',
+                themAr: 'بتسعين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a webcam, please.', pr: 'آي وانت ا ويب كام بليز', ar: 'عايز كاميرا ويب لو سمحت.' },
+            { en: 'Can I put it on my screen?', pr: 'كان آي بوت إت أون ماي سكرين', ar: 'أقدر أحطها على شاشتي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
