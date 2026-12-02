@@ -15749,6 +15749,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'stickers',
+        number: 309,
+        title: 'شراء ملصقات',
+        subtitle: 'اسأل عن اللزق على الكراسة',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري ملصقات صغيرة. هتسأل لو تقدر تحطها على كراستك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري ملصقات صغيرة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want some stickers, please.", "I want please some stickers.", "I some want stickers, please."],
+                correct: 0,
+                explain: '"I want some stickers, please." يعني "عايز ملصقات لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want some stickers, please.', pr: 'آي وانت سام ستيكرز بليز', ar: 'عايز ملصقات لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'These stickers are small and shiny.',
+                themAr: 'الملصقات دي صغيرة ولامعة.',
+                choices: ["Can I put them on my notebook?", "Can I put them my notebook on?", "Can put I them on my notebook?"],
+                correct: 0,
+                explain: '"Can I put them on my notebook?" يعني "أقدر أحطهم على كراستي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I put them on my notebook?', pr: 'كان آي بوت ذيم أون ماي نوتبوك', ar: 'أقدر أحطهم على كراستي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, they stay on well.',
+                themAr: 'أيوه، بيثبتوا كويس.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is five pounds.',
+                themAr: 'بخمسة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want some stickers, please.', pr: 'آي وانت سام ستيكرز بليز', ar: 'عايز ملصقات لو سمحت.' },
+            { en: 'Can I put them on my notebook?', pr: 'كان آي بوت ذيم أون ماي نوتبوك', ar: 'أقدر أحطهم على كراستي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
