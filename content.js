@@ -16106,6 +16106,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'stressball',
+        number: 316,
+        title: 'شراء كرة ضغط',
+        subtitle: 'اسأل عن الضغط بالإيد',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري كرة ضغط لليد. هتسأل لو تقدر تضغط عليها بإيدك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري كرة ضغط لليد. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a stress ball, please.", "I want please a stress ball.", "I a want stress ball, please."],
+                correct: 0,
+                explain: '"I want a stress ball, please." يعني "عايز كرة ضغط لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a stress ball, please.', pr: 'آي وانت ا ستريس بول بليز', ar: 'عايز كرة ضغط لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This ball is soft and round.',
+                themAr: 'الكرة دي ناعمة ومدورة.',
+                choices: ["Can I squeeze it with my hand?", "Can I squeeze it my hand with?", "Can squeeze I it with my hand?"],
+                correct: 0,
+                explain: '"Can I squeeze it with my hand?" يعني "أقدر أضغط عليها بإيدي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I squeeze it with my hand?', pr: 'كان آي سكويز إت ويذ ماي هاند', ar: 'أقدر أضغط عليها بإيدي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it goes back to its shape.',
+                themAr: 'أيوه، بترجع لشكلها.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is ten pounds.',
+                themAr: 'بعشرة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a stress ball, please.', pr: 'آي وانت ا ستريس بول بليز', ar: 'عايز كرة ضغط لو سمحت.' },
+            { en: 'Can I squeeze it with my hand?', pr: 'كان آي سكويز إت ويذ ماي هاند', ar: 'أقدر أضغط عليها بإيدي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
