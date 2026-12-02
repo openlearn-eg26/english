@@ -14321,6 +14321,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'sketchbook',
+        number: 281,
+        title: 'شراء كراسة رسم',
+        subtitle: 'اسأل عن الورق',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري كراسة رسم. هتسأل عن الورق. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري كراسة رسم. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a sketchbook, please.", "I want please a sketchbook.", "I a want sketchbook, please."],
+                correct: 0,
+                explain: '"I want a sketchbook, please." يعني "عايز كراسة رسم لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a sketchbook, please.', pr: 'آي وانت ا سكتش بوك بليز', ar: 'عايز كراسة رسم لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This sketchbook has thick pages.',
+                themAr: 'كراسة الرسم دي صفحاتها سميكة.',
+                choices: ["Can I draw with a pen on them?", "Can I draw with pen a on them?", "Can draw I with a pen on them?"],
+                correct: 0,
+                explain: '"Can I draw with a pen on them?" يعني "أقدر أرسم عليها بقلم حبر؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I draw with a pen on them?', pr: 'كان آي درو ويذ ا بن أون ذيم', ar: 'أقدر أرسم عليها بقلم حبر؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, the paper is smooth.',
+                themAr: 'أيوه، الورق ناعم.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is eighty pounds.',
+                themAr: 'بتمانين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a sketchbook, please.', pr: 'آي وانت ا سكتش بوك بليز', ar: 'عايز كراسة رسم لو سمحت.' },
+            { en: 'Can I draw with a pen on them?', pr: 'كان آي درو ويذ ا بن أون ذيم', ar: 'أقدر أرسم عليها بقلم حبر؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
