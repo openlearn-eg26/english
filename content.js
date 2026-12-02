@@ -14831,6 +14831,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'laminating',
+        number: 291,
+        title: 'شراء أكياس تغليف',
+        subtitle: 'اسأل عن الحماية',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري أكياس تغليف للورق. هتسأل عن الحماية. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري أكياس تغليف للورق. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want laminating pouches, please.", "I want please laminating pouches.", "I laminating want pouches, please."],
+                correct: 0,
+                explain: '"I want laminating pouches, please." يعني "عايز أكياس تغليف لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want laminating pouches, please.', pr: 'آي وانت لامينيتينج باوتشز بليز', ar: 'عايز أكياس تغليف لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'These pouches are for A4 paper.',
+                themAr: 'الأكياس دي لورق إيه فور.',
+                choices: ["Do they keep papers clean?", "Do they papers keep clean?", "Do keep they papers clean?"],
+                correct: 0,
+                explain: '"Do they keep papers clean?" يعني "هل بتحافظ على الورق نضيف؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do they keep papers clean?', pr: 'دو ذاي كيب بيبرز كلين', ar: 'هل بتحافظ على الورق نضيف؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, and they protect from water.',
+                themAr: 'أيوه، وبتحمي من الميه.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is forty pounds.',
+                themAr: 'بأربعين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want laminating pouches, please.', pr: 'آي وانت لامينيتينج باوتشز بليز', ar: 'عايز أكياس تغليف لو سمحت.' },
+            { en: 'Do they keep papers clean?', pr: 'دو ذاي كيب بيبرز كلين', ar: 'هل بتحافظ على الورق نضيف؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
