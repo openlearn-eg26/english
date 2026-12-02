@@ -14933,6 +14933,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'correctiontape',
+        number: 293,
+        title: 'شراء شريط تصحيح',
+        subtitle: 'اسأل عن الكتابة فوقه',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري شريط تصحيح للأخطاء. هتسأل لو تقدر تكتب فوقه. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري شريط تصحيح للأخطاء. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want correction tape, please.", "I want please correction tape.", "I correction want tape, please."],
+                correct: 0,
+                explain: '"I want correction tape, please." يعني "عايز شريط تصحيح لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want correction tape, please.', pr: 'آي وانت كوريكشن تيب بليز', ar: 'عايز شريط تصحيح لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This correction tape is white.',
+                themAr: 'شريط التصحيح ده أبيض.',
+                choices: ["Can I write over it?", "Can I write it over?", "Can write I over it?"],
+                correct: 0,
+                explain: '"Can I write over it?" يعني "أقدر أكتب فوقه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I write over it?', pr: 'كان آي رايت أوفر إت', ar: 'أقدر أكتب فوقه؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, you can use it now.',
+                themAr: 'أيوه، تقدر تستخدمه دلوقتي.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is fifteen pounds.',
+                themAr: 'بخمستاشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want correction tape, please.', pr: 'آي وانت كوريكشن تيب بليز', ar: 'عايز شريط تصحيح لو سمحت.' },
+            { en: 'Can I write over it?', pr: 'كان آي رايت أوفر إت', ar: 'أقدر أكتب فوقه؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
