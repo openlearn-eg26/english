@@ -13811,6 +13811,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'binder',
+        number: 271,
+        title: 'شراء كلاسير',
+        subtitle: 'اسأل عن السعة',
+        intro: 'إنت في مكتبة وعايز تشتري كلاسير. هتسأل عن السعة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري كلاسير. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a ring binder, please.", "I want a binder ring, please.", "I a want ring binder, please."],
+                correct: 0,
+                explain: '"I want a ring binder, please." يعني "عايز كلاسير لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a ring binder, please.', pr: 'آي وانت ا رينج بايندر بليز', ar: 'عايز كلاسير لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This binder has four rings.',
+                themAr: 'الكلاسير ده فيه أربع حلقات.',
+                choices: ["Can it hold many pages?", "Can it many hold pages?", "Can hold it many pages?"],
+                correct: 0,
+                explain: '"Can it hold many pages?" يعني "بيشيل ورق كتير؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can it hold many pages?', pr: 'كان إت هولد ميني بيجيز', ar: 'بيشيل ورق كتير؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it holds two hundred pages.',
+                themAr: 'أيوه، بيشيل ميتين ورقة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is eighteen pounds.',
+                themAr: 'بتمانتاشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a ring binder, please.', pr: 'آي وانت ا رينج بايندر بليز', ar: 'عايز كلاسير لو سمحت.' },
+            { en: 'Can it hold many pages?', pr: 'كان إت هولد ميني بيجيز', ar: 'بيشيل ورق كتير؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
