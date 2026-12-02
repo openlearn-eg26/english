@@ -13352,6 +13352,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'highlighter',
+        number: 262,
+        title: 'شراء قلم هايلايتر',
+        subtitle: 'اسأل عن اللون',
+        intro: 'إنت في مكتبة وعايز تشتري قلم هايلايتر. هتسأل عن اللون. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في مكتبة وعايز تشتري قلم هايلايتر. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a highlighter, please.", "I want a lighter high, please.", "I a want highlighter, please."],
+                correct: 0,
+                explain: '"I want a highlighter, please." يعني "عايز قلم هايلايتر لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a highlighter, please.', pr: 'آي وانت ا هايلايتر بليز', ar: 'عايز قلم هايلايتر لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This highlighter is yellow.',
+                themAr: 'الهايلايتر ده أصفر.',
+                choices: ["Do you have a green one?", "Do you a have green one?", "Do you have one green?"],
+                correct: 0,
+                explain: '"Do you have a green one?" يعني "عندك واحد أخضر؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do you have a green one?', pr: 'دو يو هاف ا جرين وان', ar: 'عندك واحد أخضر؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, we have a green one.',
+                themAr: 'أيوه، عندنا واحد أخضر.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is seven pounds.',
+                themAr: 'بسبعة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a highlighter, please.', pr: 'آي وانت ا هايلايتر بليز', ar: 'عايز قلم هايلايتر لو سمحت.' },
+            { en: 'Do you have a green one?', pr: 'دو يو هاف ا جرين وان', ar: 'عندك واحد أخضر؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
