@@ -402,6 +402,7 @@
     Object.assign(AUDIO_MAP, {"I want a magnifying glass, please.": "b49b3d1927", "This glass is round and clear.": "2de1bb61b6", "Can I read small words with it?": "6dbf24a8ad", "Yes, it makes them bigger.": "e20d4e615d"});
     Object.assign(AUDIO_MAP, {"I want some stickers, please.": "80df813e1f", "These stickers are small and shiny.": "16a7532be0", "Can I put them on my notebook?": "e17f7d8c83", "Yes, they stay on well.": "2ff2157a50"});
     Object.assign(AUDIO_MAP, {"I want a flash drive, please.": "70fa4b7a41", "This flash drive is small and black.": "62842964d5", "Can I save my files on it?": "9a76ba5d61", "Yes, it holds many files.": "6d507895bb"});
+    Object.assign(AUDIO_MAP, {"I want a mouse pad, please.": "9d3396ed72", "This mouse pad is flat and soft.": "4a6e607440", "Can I use it on my desk?": "f4f7853f92"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1254,7 +1255,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٣١٠ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٣١١ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
