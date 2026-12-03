@@ -18554,6 +18554,57 @@ const lessons = [
             { en: 'Fine. I will come back later.', pr: 'فاين. آي ويل كام باك ليتر', ar: 'تمام. هرجع بعدين.' },
         ],
     },
+    {
+        id: 'findaddress',
+        number: 364,
+        title: 'الدليفري مش لاقي العنوان',
+        subtitle: 'اوصف العنوان',
+        intro: 'الدليفري اتصل بيك ومش لاقي العمارة. هتوصفله المكان، وتقوله إنت واقف فين. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'الدليفري اتصل بيك ومش لاقي العمارة. بتقوله:',
+                them: 'Hello. I cannot find your building.',
+                themAr: 'أهلا. مش لاقي العمارة بتاعتك.',
+                choices: ["It is next to the pharmacy.", "It is next the to pharmacy.", "It next is to the pharmacy."],
+                correct: 0,
+                explain: '"It is next to the pharmacy." يعني "جنب الصيدلية.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'It is next to the pharmacy.', pr: 'إت إز نيكست تو ذا فارماسي', ar: 'جنب الصيدلية.' },
+            },
+            {
+                scene: 'الدليفري بيقولك:',
+                them: 'Is there a shop on the corner?',
+                themAr: 'فيه محل على الناصية؟',
+                choices: ["Yes, a small supermarket.", "Yes, a supermarket small.", "Yes, small a supermarket."],
+                correct: 0,
+                explain: '"Yes, a small supermarket." يعني "أيوه، سوبر ماركت صغير.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, a small supermarket.', pr: 'يس، ا سمول سوبر ماركت', ar: 'أيوه، سوبر ماركت صغير.' },
+            },
+            {
+                scene: 'الدليفري بيقولك:',
+                them: 'I see it now.',
+                themAr: 'شفتها دلوقتي.',
+                choices: ["I am standing at the door.", "I am standing at door the.", "I standing am at the door."],
+                correct: 0,
+                explain: '"I am standing at the door." يعني "أنا واقف على الباب.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am standing at the door.', pr: 'آي آم ستاندينج آت ذا دور', ar: 'أنا واقف على الباب.' },
+            },
+            {
+                scene: 'الدليفري بيقولك:',
+                them: 'I will be there in five minutes.',
+                themAr: 'هكون هناك في خمس دقايق.',
+                choices: ["Thanks. See you soon.", "Thanks. See soon you.", "Thanks. You see soon."],
+                correct: 0,
+                explain: '"Thanks. See you soon." يعني "شكرا. أشوفك قريب.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thanks. See you soon.', pr: 'ثانكس. سي يو سون', ar: 'شكرا. أشوفك قريب.' },
+            },
+        ],
+        phrases: [
+            { en: 'It is next to the pharmacy.', pr: 'إت إز نيكست تو ذا فارماسي', ar: 'جنب الصيدلية.' },
+            { en: 'Yes, a small supermarket.', pr: 'يس، ا سمول سوبر ماركت', ar: 'أيوه، سوبر ماركت صغير.' },
+            { en: 'I am standing at the door.', pr: 'آي آم ستاندينج آت ذا دور', ar: 'أنا واقف على الباب.' },
+            { en: 'Thanks. See you soon.', pr: 'ثانكس. سي يو سون', ar: 'شكرا. أشوفك قريب.' },
+        ],
+    },
 ];
 
 const quiz = [
