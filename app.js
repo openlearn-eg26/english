@@ -434,6 +434,7 @@
     Object.assign(AUDIO_MAP, {"I want a wrist rest for my keyboard, please.": "77e7812b66", "This one is memory foam.": "62a2d22c84", "Is it comfortable?": "ea18aacf46"});
     Object.assign(AUDIO_MAP, {"I want a USB hub, please.": "fbdef6a5fa", "This one has four ports.": "9bb4250ca9", "Does it work with any computer?": "37d1a122b1", "Yes, it works with any computer.": "35dc210ccb"});
     Object.assign(AUDIO_MAP, {"I want a desk bell, please.": "21ee47f222", "This one is silver.": "861407ec16", "Does it ring loudly?": "343ebbef5a", "Yes, it has a clear ring.": "ba51b131ad"});
+    Object.assign(AUDIO_MAP, {"I want a book light, please.": "4cfa03690b", "This one clips on your book.": "2195729134", "Is the light bright?": "a35c09c073", "Yes, and it is soft on the eyes.": "3ec4d3451a"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1286,7 +1287,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٣٤٢ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٣٤٣ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
