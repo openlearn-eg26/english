@@ -20033,6 +20033,57 @@ const lessons = [
             { en: 'Thank you. What time is boarding?', pr: 'ثانك يو. وات تايم إز بوردينج', ar: 'شكرًا. البوردنج الساعة كام؟' },
         ],
     },
+    {
+        id: 'taxiride',
+        number: 393,
+        title: 'مشوار بالتاكسي',
+        subtitle: 'قول العنوان واسأل عن الأجرة',
+        intro: 'وقفت تاكسي وعايز تروح محطة القطر، وبعدها تقف عند الصيدلية. هتقول العنوان، وتسأل عن الأجرة، وتطلب وقفة قصيرة في السكة. الأجرة والوقت في الحوار أمثلة خيالية للتدريب بس.',
+        steps: [
+            {
+                scene: 'وقفت تاكسي بالليل وعايز تروح محطة القطر. السواق بيسألك:',
+                them: 'Good evening. Where are you going?',
+                themAr: 'مساء الخير. رايح فين؟',
+                choices: ["To the train station, please.", "To the station train, please.", "The to train station, please."],
+                correct: 0,
+                explain: '"To the train station, please." يعني "لمحطة القطر، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'To the train station, please.', pr: 'تو ذا ترين ستيشن، بليز', ar: 'لمحطة القطر، لو سمحت.' },
+            },
+            {
+                scene: 'السواق بيقولك:',
+                them: 'The station is about twenty minutes from here.',
+                themAr: 'المحطة على بعد حوالي عشرين دقيقة من هنا.',
+                choices: ["How much is the fare?", "How much the fare is?", "How is much the fare?"],
+                correct: 0,
+                explain: '"How much is the fare?" يعني "الأجرة كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is the fare?', pr: 'هاو ماتش إز ذا فير', ar: 'الأجرة كام؟' },
+            },
+            {
+                scene: 'السواق بيقولك:',
+                them: 'The fare is about eighty pounds.',
+                themAr: 'الأجرة حوالي تمنين جنيه.',
+                choices: ["Can you stop at the pharmacy on the way?", "Can you stop at the pharmacy in the way?", "Can you at stop the pharmacy on the way?"],
+                correct: 0,
+                explain: '"Can you stop at the pharmacy on the way?" يعني "تقدر تقف عند الصيدلية في السكة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can you stop at the pharmacy on the way?', pr: 'كان يو ستوب آت ذا فارماسي أون ذا وي', ar: 'تقدر تقف عند الصيدلية في السكة؟' },
+            },
+            {
+                scene: 'السواق بيقولك:',
+                them: 'Yes. There is one on the next street.',
+                themAr: 'أيوه. في واحدة في الشارع اللي بعده.',
+                choices: ["Thank you. Please stop there for five minutes.", "Thank you. Please stop there for minutes five.", "Thank you. Please there stop for five minutes."],
+                correct: 0,
+                explain: '"Thank you. Please stop there for five minutes." يعني "شكرًا. استنى هناك خمس دقايق، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. Please stop there for five minutes.', pr: 'ثانك يو. بليز ستوب ذير فور فايف مينيتس', ar: 'شكرًا. استنى هناك خمس دقايق، لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'To the train station, please.', pr: 'تو ذا ترين ستيشن، بليز', ar: 'لمحطة القطر، لو سمحت.' },
+            { en: 'How much is the fare?', pr: 'هاو ماتش إز ذا فير', ar: 'الأجرة كام؟' },
+            { en: 'Can you stop at the pharmacy on the way?', pr: 'كان يو ستوب آت ذا فارماسي أون ذا وي', ar: 'تقدر تقف عند الصيدلية في السكة؟' },
+            { en: 'Thank you. Please stop there for five minutes.', pr: 'ثانك يو. بليز ستوب ذير فور فايف مينيتس', ar: 'شكرًا. استنى هناك خمس دقايق، لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
