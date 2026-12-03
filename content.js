@@ -17381,6 +17381,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'usbhub',
+        number: 341,
+        title: 'شراء موزع USB',
+        subtitle: 'اسأل عن الفتحات',
+        intro: 'إنت في محل كمبيوتر وعايز تشتري موزع USB. هتسأل لو بيشتغل مع أي كمبيوتر. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل كمبيوتر وعايز تشتري موزع USB. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a USB hub, please.", "I want please a USB hub.", "I a want USB hub, please."],
+                correct: 0,
+                explain: '"I want a USB hub, please." يعني "عايز موزع USB لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a USB hub, please.', pr: 'آي وانت ا يو إس بي هب بليز', ar: 'عايز موزع USB لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one has four ports.',
+                themAr: 'اللي ده فيه أربع فتحات.',
+                choices: ["Does it work with any computer?", "Does it work with computer any?", "Does work it with any computer?"],
+                correct: 0,
+                explain: '"Does it work with any computer?" يعني "بيشتغل مع أي كمبيوتر؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it work with any computer?', pr: 'داز إت وورك ويذ إني كومبيوتر', ar: 'بيشتغل مع أي كمبيوتر؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it works with any computer.',
+                themAr: 'أيوه، بيشتغل مع أي كمبيوتر.',
+                choices: ["How much is it?", "How is much it?", "How much it is?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is one hundred pounds.',
+                themAr: 'بمية جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a USB hub, please.', pr: 'آي وانت ا يو إس بي هب بليز', ar: 'عايز موزع USB لو سمحت.' },
+            { en: 'Does it work with any computer?', pr: 'داز إت وورك ويذ إني كومبيوتر', ar: 'بيشتغل مع أي كمبيوتر؟' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
