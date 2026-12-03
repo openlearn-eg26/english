@@ -19268,6 +19268,57 @@ const lessons = [
             { en: 'Please send the technician before noon.', pr: 'بليز سيند ذا تكنيشيان بيفور نون', ar: 'لو سمحت ابعته قبل الضهر.' },
         ],
     },
+    {
+        id: 'idcard',
+        number: 378,
+        title: 'جددت البطاقة',
+        subtitle: 'روح مكتب الحكومة',
+        intro: 'رحت مكتب الحكومة تجدد البطاقة. هتقول عايز إيه، وتوري البطاقة القديمة، وتسأل عن المضايا والتوقيع. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'رحت مكتب الحكومة تجدد البطاقة. الموظف بيقولك:',
+                them: 'Good morning. What do you need?',
+                themAr: 'صباح الخير. محتاج إيه؟',
+                choices: ["I would like to renew my ID card.", "I would like to renew my card ID.", "I would like renew to my ID card."],
+                correct: 0,
+                explain: '"I would like to renew my ID card." يعني "عايز أجدد البطاقة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like to renew my ID card.', pr: 'آي وود لايك تو رينيو ماي آي دي كارد', ar: 'عايز أجدد البطاقة.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'Do you have the old card with you?',
+                themAr: 'معاك البطاقة القديمة؟',
+                choices: ["Yes, and a copy of it.", "Yes, and a copy from it.", "Yes, and copy a of it."],
+                correct: 0,
+                explain: '"Yes, and a copy of it." يعني "أيوه، وصورة منها كمان.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, and a copy of it.', pr: 'يس، آند ا كوبي أوف إت', ar: 'أيوه، وصورة منها كمان.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Fill in this form, please.',
+                themAr: 'املا الفورم ده، لو سمحت.',
+                choices: ["Where should I sign?", "Where I should sign?", "Where should sign I?"],
+                correct: 0,
+                explain: '"Where should I sign?" يعني "أمضي فين؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Where should I sign?', pr: 'وير شود آي ساين', ar: 'أمضي فين؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'At the bottom of the page.',
+                themAr: 'في آخر الصفحة.',
+                choices: ["How many days will it take?", "How many days it will take?", "How many will days it take?"],
+                correct: 0,
+                explain: '"How many days will it take?" يعني "هتاخد كام يوم؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How many days will it take?', pr: 'هاو ماني دايز ويل إت تيك', ar: 'هتاخد كام يوم؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like to renew my ID card.', pr: 'آي وود لايك تو رينيو ماي آي دي كارد', ar: 'عايز أجدد البطاقة.' },
+            { en: 'Yes, and a copy of it.', pr: 'يس، آند ا كوبي أوف إت', ar: 'أيوه، وصورة منها كمان.' },
+            { en: 'Where should I sign?', pr: 'وير شود آي ساين', ar: 'أمضي فين؟' },
+            { en: 'How many days will it take?', pr: 'هاو ماني دايز ويل إت تيك', ar: 'هتاخد كام يوم؟' },
+        ],
+    },
 ];
 
 const quiz = [
