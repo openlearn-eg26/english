@@ -16667,6 +16667,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'coaster',
+        number: 327,
+        title: 'شراء حامل كوباية',
+        subtitle: 'اسأل عن المكتب النضيف',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري حامل كوباية للمكتب. هتسأل لو تقدر تحط عليه كوبايتك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري حامل كوباية للمكتب. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a cup coaster, please.", "I want please a cup coaster.", "I a want cup coaster, please."],
+                correct: 0,
+                explain: '"I want a cup coaster, please." يعني "عايز حامل كوباية لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a cup coaster, please.', pr: 'آي وانت ا كاب كوستر بليز', ar: 'عايز حامل كوباية لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This coaster is round and soft.',
+                themAr: 'الحامل ده مدور وناعم.',
+                choices: ["Can I put my cup on it?", "Can I put my cup it on?", "Can put I my cup on it?"],
+                correct: 0,
+                explain: '"Can I put my cup on it?" يعني "أقدر أحط عليه كوبايتي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I put my cup on it?', pr: 'كان آي بوت ماي كاب أون إت', ar: 'أقدر أحط عليه كوبايتي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it keeps the desk clean.',
+                themAr: 'أيوه، بيخلي المكتب نضيف.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is three pounds.',
+                themAr: 'بتلاتة جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a cup coaster, please.', pr: 'آي وانت ا كاب كوستر بليز', ar: 'عايز حامل كوباية لو سمحت.' },
+            { en: 'Can I put my cup on it?', pr: 'كان آي بوت ماي كاب أون إت', ar: 'أقدر أحط عليه كوبايتي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
