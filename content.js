@@ -19727,6 +19727,57 @@ const lessons = [
             { en: 'Yes, please. The same shape is fine.', pr: 'يس، بليز. ذا سيم شيب إز فاين', ar: 'أيوه، لو سمحت. نفس الشكل مناسب.' },
         ],
     },
+    {
+        id: 'keycopy',
+        number: 387,
+        title: 'مفتاح احتياطي',
+        subtitle: 'اعمل نسخة من المفتاح',
+        intro: 'معاك مفتاح باب شقتك ورحت الكشك تعمل نسخة احتياطية. هتشرح عايز إيه، وتحدد المفتاح، وتطلب نسختين، وتوافق على السعر. الأسعار في الحوار أمثلة خيالية للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت الكشك اللي بينسخ المفاتيح، ومعاك مفتاح الباب وعايز نسخة زيادة. الراجل بيقولك:',
+                them: 'Good morning. What can I copy for you?',
+                themAr: 'صباح الخير. أنسخلك إيه؟',
+                choices: ["I need a spare key for my flat.", "I need a key spare for my flat.", "Need I a spare key for my flat."],
+                correct: 0,
+                explain: '"I need a spare key for my flat." يعني "محتاج مفتاح احتياطي لشقتي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a spare key for my flat.', pr: 'آي نيد ا سبير كي فور ماي فلات', ar: 'محتاج مفتاح احتياطي لشقتي.' },
+            },
+            {
+                scene: 'الراجل بيسألك:',
+                them: 'Which key do you want to copy?',
+                themAr: 'عايز تنسخ أنهي مفتاح؟',
+                choices: ["The front door key, please.", "The front key door, please.", "Front the door key, please."],
+                correct: 0,
+                explain: '"The front door key, please." يعني "مفتاح باب الشقة، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The front door key, please.', pr: 'ذا فرونت دور كي، بليز', ar: 'مفتاح باب الشقة، لو سمحت.' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'This key takes ten minutes.',
+                themAr: 'المفتاح ده بياخد عشر دقايق.',
+                choices: ["Can you make two copies?", "Can you make two copy?", "Can you two make copies?"],
+                correct: 0,
+                explain: '"Can you make two copies?" يعني "تقدر تعمل نسختين؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can you make two copies?', pr: 'كان يو ميك تو كوبيز', ar: 'تقدر تعمل نسختين؟' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'Two copies cost sixty pounds.',
+                themAr: 'نسختين بستين جنيه.',
+                choices: ["That is fine. Please make two.", "That fine is. Please make two.", "That is fine. Please two make."],
+                correct: 0,
+                explain: '"That is fine. Please make two." يعني "ده مناسب. اعمل اتنين، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is fine. Please make two.', pr: 'ذات إز فاين. بليز ميك تو', ar: 'ده مناسب. اعمل اتنين، لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a spare key for my flat.', pr: 'آي نيد ا سبير كي فور ماي فلات', ar: 'محتاج مفتاح احتياطي لشقتي.' },
+            { en: 'The front door key, please.', pr: 'ذا فرونت دور كي، بليز', ar: 'مفتاح باب الشقة، لو سمحت.' },
+            { en: 'Can you make two copies?', pr: 'كان يو ميك تو كوبيز', ar: 'تقدر تعمل نسختين؟' },
+            { en: 'That is fine. Please make two.', pr: 'ذات إز فاين. بليز ميك تو', ar: 'ده مناسب. اعمل اتنين، لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
