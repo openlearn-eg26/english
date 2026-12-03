@@ -17687,6 +17687,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'headphonestand',
+        number: 347,
+        title: 'شراء حامل سماعة',
+        subtitle: 'اسأل عن القاعدة',
+        intro: 'إنت في محل كمبيوتر وعايز تشتري حامل سماعة. هتسأل لو القاعدة تقيلة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل كمبيوتر وعايز تشتري حامل سماعة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a headphone stand, please.", "I want please a headphone stand.", "I a want headphone stand, please."],
+                correct: 0,
+                explain: '"I want a headphone stand, please." يعني "عايز حامل سماعة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a headphone stand, please.', pr: 'آي وانت ا هيدفون ستاند بليز', ar: 'عايز حامل سماعة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one is wood.',
+                themAr: 'اللي ده خشب.',
+                choices: ["Is it stable?", "Is stable it?", "It is stable?"],
+                correct: 0,
+                explain: '"Is it stable?" يعني "هو ثابت؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it stable?', pr: 'إز إت ستيبل', ar: 'هو ثابت؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it will not fall.',
+                themAr: 'أيوه، مش هيقع.',
+                choices: ["How much is it?", "How is much it?", "How much it is?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is one hundred and fifty pounds.',
+                themAr: 'بمية وخمسين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a headphone stand, please.', pr: 'آي وانت ا هيدفون ستاند بليز', ar: 'عايز حامل سماعة لو سمحت.' },
+            { en: 'Is it stable?', pr: 'إز إت ستيبل', ar: 'هو ثابت؟' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
