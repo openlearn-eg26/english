@@ -450,6 +450,7 @@
     Object.assign(AUDIO_MAP, {"Delivery!": "b5d73a5d5b", "Who is it?": "5930063ae3", "I have a package for you.": "f3c812c5bc", "I will open the door.": "c8b98bd6a7", "Please sign here.": "0f830d7c2f", "Do I need to pay anything?": "83a2026f5b", "No, it is already paid.": "64d47d5d31"});
     Object.assign(AUDIO_MAP, {"This one is three thousand pounds.": "8b2b191e83", "Can I pay in instalments?": "e3735c3996", "Yes, over six months.": "88d3f38277", "How much is the first payment?": "ef80c9c19f", "Five hundred pounds.": "dea346ffc6", "Do I need a deposit?": "a587659de1", "No, just your ID.": "aea9fa387c", "Okay. Let me think about it.": "6efadfca8c"});
     Object.assign(AUDIO_MAP, {"I am here to pick up my order.": "34e30ab631", "What is your order number?": "4ca52d23a0", "Here is my order number.": "ecfcfa6594", "I will check it for you.": "0380b15133", "Do I need to show my ID?": "321009c034", "Here it is.": "7f5577b1c8"});
+    Object.assign(AUDIO_MAP, {"I need a spare key, please.": "d8a9251981", "Do you have the original?": "a9215655f7", "Yes, here it is.": "41bd9e3947", "It will take ten minutes.": "7407db5e12", "How much does it cost?": "937807866f", "Twenty pounds.": "ad85225c0e", "Fine. I will wait.": "f6fedbfe0a"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1302,7 +1303,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٣٥٨ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٣٥٩ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
