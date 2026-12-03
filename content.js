@@ -18248,6 +18248,57 @@ const lessons = [
             { en: 'Okay. Let me think about it.', pr: 'أوكي. ليت مي ثينك أباونت إت', ar: 'تمام. خليني أفكر.' },
         ],
     },
+    {
+        id: 'pickuporder',
+        number: 358,
+        title: 'استلام الطلب من الفرع',
+        subtitle: 'اسأل عن رقم الطلب',
+        intro: 'إنت طلبت حاجة أونلاين ورحت الفرع تستلمها. هتسأل عن رقم الأوردر، وهل محتاج توريهم البطاقة. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في الفرع وعايز تستلم الأوردر اللي طلبته أونلاين. بتقول للموظف:',
+                them: 'Hello. Can I help you?',
+                themAr: 'أهلا. أقدر أساعدك؟',
+                choices: ["I am here to pick up my order.", "I am here pick to up my order.", "I here am to pick up my order."],
+                correct: 0,
+                explain: '"I am here to pick up my order." يعني "جاي أستلم الأوردر بتاعي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am here to pick up my order.', pr: 'آي آم هير تو بيك أب ماي أوردر', ar: 'جاي أستلم الأوردر بتاعي.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'What is your order number?',
+                themAr: 'رقم الأوردر كام؟',
+                choices: ["Here is my order number.", "Here is my number order.", "Here my is order number."],
+                correct: 0,
+                explain: '"Here is my order number." يعني "اتفضل، ده رقم الأوردر.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Here is my order number.', pr: 'هير إز ماي أوردر نامبر', ar: 'اتفضل، ده رقم الأوردر.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'I will check it for you.',
+                themAr: 'هشوفهولك.',
+                choices: ["Do I need to show my ID?", "Do I need to show ID my?", "Do need I to show my ID?"],
+                correct: 0,
+                explain: '"Do I need to show my ID?" يعني "محتاج أوريهم البطاقة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do I need to show my ID?', pr: 'دو آي نيد تو شو ماي آي دي', ar: 'محتاج أوريهم البطاقة؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Yes, please.',
+                themAr: 'أيوه لو سمحت.',
+                choices: ["Here it is.", "Here is it.", "It here is."],
+                correct: 0,
+                explain: '"Here it is." يعني "اتفضل.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Here it is.', pr: 'هير إت إز', ar: 'اتفضل.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am here to pick up my order.', pr: 'آي آم هير تو بيك أب ماي أوردر', ar: 'جاي أستلم الأوردر بتاعي.' },
+            { en: 'Here is my order number.', pr: 'هير إز ماي أوردر نامبر', ar: 'اتفضل، ده رقم الأوردر.' },
+            { en: 'Do I need to show my ID?', pr: 'دو آي نيد تو شو ماي آي دي', ar: 'محتاج أوريهم البطاقة؟' },
+            { en: 'Here it is.', pr: 'هير إت إز', ar: 'اتفضل.' },
+        ],
+    },
 ];
 
 const quiz = [
