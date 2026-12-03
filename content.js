@@ -17483,6 +17483,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'booklight',
+        number: 343,
+        title: 'شراء لمبة قراءة',
+        subtitle: 'اسأل عن النور',
+        intro: 'إنت في محل مكتبة وعايز تشتري لمبة قراءة. هتسأل لو النور قوي. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل مكتبة وعايز تشتري لمبة قراءة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a book light, please.", "I want please a book light.", "I a want book light, please."],
+                correct: 0,
+                explain: '"I want a book light, please." يعني "عايز لمبة قراءة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a book light, please.', pr: 'آي وانت ا بوك لايت بليز', ar: 'عايز لمبة قراءة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one clips on your book.',
+                themAr: 'دي بتتعلق على الكتاب.',
+                choices: ["Is the light bright?", "Is the bright light?", "Is light the bright?"],
+                correct: 0,
+                explain: '"Is the light bright?" يعني "النور قوي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the light bright?', pr: 'إز ذا لايت برايت', ar: 'النور قوي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, and it is soft on the eyes.',
+                themAr: 'أيوه، ومريح للعين.',
+                choices: ["How much is it?", "How is much it?", "How much it is?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is seventy pounds.',
+                themAr: 'بسبعين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a book light, please.', pr: 'آي وانت ا بوك لايت بليز', ar: 'عايز لمبة قراءة لو سمحت.' },
+            { en: 'Is the light bright?', pr: 'إز ذا لايت برايت', ar: 'النور قوي؟' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
