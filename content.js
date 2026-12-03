@@ -21410,6 +21410,57 @@ const lessons = [
             { en: 'Thank you. I will call before the due date.', pr: 'ثانك يو. آي ويل كول بيفور ذي دو ديت', ar: 'شكرًا. هكلم قبل ميعاد الإرجاع.' },
         ],
     },
+    {
+        id: 'schoolfees',
+        number: 420,
+        title: 'مصاريف المدرسة',
+        subtitle: 'ادفع المصاريف في الإدارة',
+        intro: 'رحت إدارة المدرسة تدفع مصاريف الترم. هتقول عايز تدفع، وتقول ابنك في سنة كام، وتسأل لو ينفع على قسطين، وتطلب إيصال. المبلغ في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت إدارة المدرسة تدفع المصاريف:',
+                them: 'Good morning. School office. How can I help you?',
+                themAr: 'صباح الخير. إدارة المدرسة. أساعدك إزاي؟',
+                choices: ["I want to pay the school fees for this term.", "I want to pay the school fees for term this.", "I want to pay for this term the school fees."],
+                correct: 0,
+                explain: '"I want to pay the school fees for this term." يعني "عايز أدفع مصاريف المدرسة للترم ده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want to pay the school fees for this term.', pr: 'آي وانت تو باي ذي سكول فيز فور ذيس تيرم', ar: 'عايز أدفع مصاريف المدرسة للترم ده.' },
+            },
+            {
+                scene: 'الموظف بيسأل ابنك في سنة كام:',
+                them: 'Which class is your son in?',
+                themAr: 'ابنك في سنة كام؟',
+                choices: ["My son is in the third grade.", "My son is in grade the third.", "My son in is the third grade."],
+                correct: 0,
+                explain: '"My son is in the third grade." يعني "ابني في الصف التالت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'My son is in the third grade.', pr: 'ماي صن إز إن ذي ثيرد جريد', ar: 'ابني في الصف التالت.' },
+            },
+            {
+                scene: 'قالك المصاريف كام، وإنت بتسأل عن التقسيط:',
+                them: 'The fees are three thousand pounds.',
+                themAr: 'المصاريف بتلات آلاف جنيه.',
+                choices: ["Can I pay the fees in two parts?", "Can I pay the fees in parts two?", "Can pay I the fees in two parts?"],
+                correct: 0,
+                explain: '"Can I pay the fees in two parts?" يعني "أقدر أدفع المصاريف على قسطين؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I pay the fees in two parts?', pr: 'كان آي باي ذي فيز إن تو بارتس', ar: 'أقدر أدفع المصاريف على قسطين؟' },
+            },
+            {
+                scene: 'وافقت على الميعاد وطلبت إيصال:',
+                them: 'Yes. The first part is due this week.',
+                themAr: 'أيوه. القسط الأول مطلوب الأسبوع ده.',
+                choices: ["Please give me a receipt for the payment.", "Please give me a receipt to the payment.", "Please give a receipt me for the payment."],
+                correct: 0,
+                explain: '"Please give me a receipt for the payment." يعني "اديني إيصال بالدفع لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Please give me a receipt for the payment.', pr: 'بليز جيف مي أ ريسيت فور ذي بيمنت', ar: 'اديني إيصال بالدفع لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to pay the school fees for this term.', pr: 'آي وانت تو باي ذي سكول فيز فور ذيس تيرم', ar: 'عايز أدفع مصاريف المدرسة للترم ده.' },
+            { en: 'My son is in the third grade.', pr: 'ماي صن إز إن ذي ثيرد جريد', ar: 'ابني في الصف التالت.' },
+            { en: 'Can I pay the fees in two parts?', pr: 'كان آي باي ذي فيز إن تو بارتس', ar: 'أقدر أدفع المصاريف على قسطين؟' },
+            { en: 'Please give me a receipt for the payment.', pr: 'بليز جيف مي أ ريسيت فور ذي بيمنت', ar: 'اديني إيصال بالدفع لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
