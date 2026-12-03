@@ -20441,6 +20441,57 @@ const lessons = [
             { en: 'Can I join the evening class?', pr: 'كان آي جوين ذي إيفنينج كلاس', ar: 'أقدر أدخل حصة بالليل؟' },
         ],
     },
+    {
+        id: 'lostproperty',
+        number: 401,
+        title: 'مكتب المفقودات',
+        subtitle: 'اسأل عن شنطة ضاعت',
+        intro: 'نسيت شنطتك في الأتوبيس، ورحت مكتب المفقودات تسأل عنها. هتقول إيه اللي حصل، وتوصف الأتوبيس، وتوصف الشنطة، ولما تلاقيها تشكر. الحوار تدريب على الكلام بس.',
+        steps: [
+            {
+                scene: 'نسيت شنطتك في الأتوبيس الصبح، ورحت مكتب المفقودات. الموظف بيسألك:',
+                them: 'Good afternoon. What are you looking for?',
+                themAr: 'مساء الخير. بتدور على إيه؟',
+                choices: ["I left my bag on the bus this morning.", "I left my bag in the bus this morning.", "I left my bag on the bus morning this."],
+                correct: 0,
+                explain: '"I left my bag on the bus this morning." يعني "نسيت شنطتي في الأتوبيس الصبح.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I left my bag on the bus this morning.', pr: 'آي ليفت ماي باج أون ذا باص ذيس مورنينج', ar: 'نسيت شنطتي في الأتوبيس الصبح.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'Which bus did you take?',
+                themAr: 'ركبت أنهي أتوبيس؟',
+                choices: ["The number ten bus from the station.", "The number ten bus of the station.", "The ten number bus from the station."],
+                correct: 0,
+                explain: '"The number ten bus from the station." يعني "أتوبيس رقم عشرة من المحطة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The number ten bus from the station.', pr: 'ذا نامبر تن باص فروم ذا ستيشن', ar: 'أتوبيس رقم عشرة من المحطة.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'What colour is the bag?',
+                themAr: 'الشنطة لونها إيه؟',
+                choices: ["The bag is small and black.", "The bag is small and black colour.", "The bag small is and black."],
+                correct: 0,
+                explain: '"The bag is small and black." يعني "الشنطة صغيرة ولونها أسود.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The bag is small and black.', pr: 'ذا باج إز سمول آند بلاك', ar: 'الشنطة صغيرة ولونها أسود.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'We have one bag here. Is this yours?',
+                themAr: 'عندنا شنطة هنا. دي بتاعتك؟',
+                choices: ["Yes. That is my bag. Thank you.", "Yes. That is bag my. Thank you.", "Yes. That my is bag. Thank you."],
+                correct: 0,
+                explain: '"Yes. That is my bag. Thank you." يعني "أيوه. دي شنطتي. شكرًا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. That is my bag. Thank you.', pr: 'يس. ذات إز ماي باج. ثانك يو', ar: 'أيوه. دي شنطتي. شكرًا.' },
+            },
+        ],
+        phrases: [
+            { en: 'I left my bag on the bus this morning.', pr: 'آي ليفت ماي باج أون ذا باص ذيس مورنينج', ar: 'نسيت شنطتي في الأتوبيس الصبح.' },
+            { en: 'The number ten bus from the station.', pr: 'ذا نامبر تن باص فروم ذا ستيشن', ar: 'أتوبيس رقم عشرة من المحطة.' },
+            { en: 'The bag is small and black.', pr: 'ذا باج إز سمول آند بلاك', ar: 'الشنطة صغيرة ولونها أسود.' },
+            { en: 'Yes. That is my bag. Thank you.', pr: 'يس. ذات إز ماي باج. ثانك يو', ar: 'أيوه. دي شنطتي. شكرًا.' },
+        ],
+    },
 ];
 
 const quiz = [
