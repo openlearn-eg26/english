@@ -19421,6 +19421,57 @@ const lessons = [
             { en: 'Thank you. Here is my number.', pr: 'ثانك يو. هير إز ماي نامبر', ar: 'شكرا. اهو رقمي.' },
         ],
     },
+    {
+        id: 'rentflat',
+        number: 381,
+        title: 'شقة للإيجار',
+        subtitle: 'اسأل صاحب الشقة',
+        intro: 'شفت إعلان شقة للإيجار واتصلت بصاحبها. هتسأل إذا كانت لسه فاضية، وتعرف الإيجار كام، وتسأل إذا كانت مفروشة، وتحدد معاد تشوفها. الأرقام في الحوار أمثلة خيالية للتدريب بس.',
+        steps: [
+            {
+                scene: 'شفت إعلان شقة للإيجار، واتصلت بصاحبها. هو رد:',
+                them: 'Hello. Are you calling about the flat?',
+                themAr: 'أهلا. بتتكلم عن الشقة؟',
+                choices: ["Yes. Is the flat still for rent?", "Yes. Is the flat for still rent?", "Yes. Is for rent the flat still?"],
+                correct: 0,
+                explain: '"Yes. Is the flat still for rent?" يعني "أيوه. الشقة لسه للإيجار؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. Is the flat still for rent?', pr: 'يس. إز ذا فلات ستيل فور رينت', ar: 'أيوه. الشقة لسه للإيجار؟' },
+            },
+            {
+                scene: 'صاحب الشقة بيقولك:',
+                them: 'It is. It is on the third floor.',
+                themAr: 'أيوه. هي في الدور التالت.',
+                choices: ["How much is the rent?", "How much the rent is?", "How much is rent the?"],
+                correct: 0,
+                explain: '"How much is the rent?" يعني "الإيجار كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is the rent?', pr: 'هاو ماتش إز ذا رينت', ar: 'الإيجار كام؟' },
+            },
+            {
+                scene: 'صاحب الشقة بيقولك:',
+                them: 'Four thousand pounds a month.',
+                themAr: 'أربعة آلاف جنيه في الشهر.',
+                choices: ["Is it furnished?", "Is it furnishing?", "It is furnished?"],
+                correct: 0,
+                explain: '"Is it furnished?" يعني "هي مفروشة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it furnished?', pr: 'إز إت فيرنيشد', ar: 'هي مفروشة؟' },
+            },
+            {
+                scene: 'صاحب الشقة بيقولك:',
+                them: 'Yes, fully furnished.',
+                themAr: 'أيوه، مفروشة بالكامل.',
+                choices: ["Can I see it tomorrow?", "Can I see it the tomorrow?", "Can I tomorrow see it?"],
+                correct: 0,
+                explain: '"Can I see it tomorrow?" يعني "أقدر أشوفها بكرة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I see it tomorrow?', pr: 'كان آي سي إت تومورو', ar: 'أقدر أشوفها بكرة؟' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. Is the flat still for rent?', pr: 'يس. إز ذا فلات ستيل فور رينت', ar: 'أيوه. الشقة لسه للإيجار؟' },
+            { en: 'How much is the rent?', pr: 'هاو ماتش إز ذا رينت', ar: 'الإيجار كام؟' },
+            { en: 'Is it furnished?', pr: 'إز إت فيرنيشد', ar: 'هي مفروشة؟' },
+            { en: 'Can I see it tomorrow?', pr: 'كان آي سي إت تومورو', ar: 'أقدر أشوفها بكرة؟' },
+        ],
+    },
 ];
 
 const quiz = [
