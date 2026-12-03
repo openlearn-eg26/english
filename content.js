@@ -19982,6 +19982,57 @@ const lessons = [
             { en: 'Thank you. That is very helpful.', pr: 'ثانك يو. ذات إز فيري هيلبفول', ar: 'شكرًا. ده مفيد جدًا.' },
         ],
     },
+    {
+        id: 'airportcheckin',
+        number: 392,
+        title: 'تسجيل الوصول في المطار',
+        subtitle: 'اسأل عن الشنط والكرسي',
+        intro: 'رحت شباك تسجيل الوصول في المطار. هتسلم الباسبور والتذكرة، وتسجل شنطة، وتطلب كرسي جانب الشباك، وتسأل عن ميعاد البوردنج. الحوار تدريب على الكلام، مش معلومات حقيقية عن أي رحلة.',
+        steps: [
+            {
+                scene: 'رحت شباك تسجيل الوصول في المطار قبل الرحلات. الموظف بيقولك:',
+                them: 'Good morning. May I see your passport?',
+                themAr: 'صباح الخير. ممكن أشوف الباسبور؟',
+                choices: ["Here is my passport and my ticket.", "Here is my passport and ticket my.", "Here my is passport and my ticket."],
+                correct: 0,
+                explain: '"Here is my passport and my ticket." يعني "اتفضل الباسبور والتذكرة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Here is my passport and my ticket.', pr: 'هير إز ماي باسبورت آند ماي تيكيت', ar: 'اتفضل الباسبور والتذكرة.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'Do you have any bags to check in?',
+                themAr: 'عندك شنط تسجلها؟',
+                choices: ["Yes. One bag, please.", "Yes. One please bag.", "Yes. Bag one, please."],
+                correct: 0,
+                explain: '"Yes. One bag, please." يعني "أيوه. شنطة واحدة، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. One bag, please.', pr: 'يس. وان باج، بليز', ar: 'أيوه. شنطة واحدة، لو سمحت.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Please put the bag on the belt.',
+                themAr: 'حط الشنطة على السير، لو سمحت.',
+                choices: ["Can I have a window seat?", "Can I have a seat window?", "Can I a have window seat?"],
+                correct: 0,
+                explain: '"Can I have a window seat?" يعني "أقدر آخد كرسي جانب الشباك؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I have a window seat?', pr: 'كان آي هاف ا ويندو سيت', ar: 'أقدر آخد كرسي جانب الشباك؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Yes. Your seat is next to the window.',
+                themAr: 'أيوه. كرسيك جنب الشباك.',
+                choices: ["Thank you. What time is boarding?", "Thank you. What time boarding is?", "Thank you. What is time boarding?"],
+                correct: 0,
+                explain: '"Thank you. What time is boarding?" يعني "شكرًا. البوردنج الساعة كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. What time is boarding?', pr: 'ثانك يو. وات تايم إز بوردينج', ar: 'شكرًا. البوردنج الساعة كام؟' },
+            },
+        ],
+        phrases: [
+            { en: 'Here is my passport and my ticket.', pr: 'هير إز ماي باسبورت آند ماي تيكيت', ar: 'اتفضل الباسبور والتذكرة.' },
+            { en: 'Yes. One bag, please.', pr: 'يس. وان باج، بليز', ar: 'أيوه. شنطة واحدة، لو سمحت.' },
+            { en: 'Can I have a window seat?', pr: 'كان آي هاف ا ويندو سيت', ar: 'أقدر آخد كرسي جانب الشباك؟' },
+            { en: 'Thank you. What time is boarding?', pr: 'ثانك يو. وات تايم إز بوردينج', ar: 'شكرًا. البوردنج الساعة كام؟' },
+        ],
+    },
 ];
 
 const quiz = [
