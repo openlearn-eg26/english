@@ -21461,6 +21461,57 @@ const lessons = [
             { en: 'Please give me a receipt for the payment.', pr: 'بليز جيف مي أ ريسيت فور ذي بيمنت', ar: 'اديني إيصال بالدفع لو سمحت.' },
         ],
     },
+    {
+        id: 'parentmeeting',
+        number: 421,
+        title: 'اجتماع أولياء الأمور',
+        subtitle: 'اسأل عن مستوى ابنك',
+        intro: 'رحت اجتماع أولياء الأمور في مدرسة ابنك. هتشكر المدرس، وتسأل عن مستوى ابنك والواجب، وتسأل عن القراءة في البيت، وتنهي الاجتماع بشكر. الوقت في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت اجتماع أولياء الأمور في المدرسة:',
+                them: 'Good afternoon. Thank you for coming to the meeting.',
+                themAr: 'مساء الخير. شكرًا إنك جيت الاجتماع.',
+                choices: ["Thank you for having me. How is my son doing at school?", "Thank you for me having. How is my son doing at school?", "Thank you for having me. How is doing my son at school?"],
+                correct: 0,
+                explain: '"Thank you for having me. How is my son doing at school?" يعني "شكرًا إنك استقبلتني. ابني ماشي إزاي في المدرسة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you for having me. How is my son doing at school?', pr: 'ثانك يو فور هافينج مي. هاو إز ماي صن دوينج آت سكول', ar: 'شكرًا إنك استقبلتني. ابني ماشي إزاي في المدرسة؟' },
+            },
+            {
+                scene: 'المدرس بيتكلم عن مستوى ابنك:',
+                them: 'Your son is doing well in his lessons.',
+                themAr: 'ابنك كويس في دروسه.',
+                choices: ["Does my son finish his homework every day?", "Does my son his homework finish every day?", "Does finish my son his homework every day?"],
+                correct: 0,
+                explain: '"Does my son finish his homework every day?" يعني "ابني بيخلص واجبه كل يوم؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does my son finish his homework every day?', pr: 'داز ماي صن فينيش هيز هوم وورك إيفري داي', ar: 'ابني بيخلص واجبه كل يوم؟' },
+            },
+            {
+                scene: 'سألت عن الواجب:',
+                them: 'Yes. Your son finishes the homework before dinner.',
+                themAr: 'أيوه. ابنك بيخلص الواجب قبل العشا.',
+                choices: ["Should my son practice his reading more at home?", "Should my son his reading practice more at home?", "Should my son practice his more reading at home?"],
+                correct: 0,
+                explain: '"Should my son practice his reading more at home?" يعني "ابني يتمرن على القراءة أكتر في البيت؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Should my son practice his reading more at home?', pr: 'شود ماي صن براكتيس هيز ريدينج مور آت هوم', ar: 'ابني يتمرن على القراءة أكتر في البيت؟' },
+            },
+            {
+                scene: 'المدرس رد على سؤال القراءة وبتنهي الاجتماع:',
+                them: 'Yes. Please ask your son to read for twenty minutes every night.',
+                themAr: 'أيوه. من فضلك قول لابنك يقرأ عشرين دقيقة كل ليلة.',
+                choices: ["Thank you for your time. I will visit the school again next month.", "Thank you for time your. I will visit the school again next month.", "Thank you for your time. I will visit again the school next month."],
+                correct: 0,
+                explain: '"Thank you for your time. I will visit the school again next month." يعني "شكرًا على وقتك. هزور المدرسة تاني الشهر الجاي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you for your time. I will visit the school again next month.', pr: 'ثانك يو فور يور تايم. آي ويل فيزيت ذي سكول أجين نكست مانث', ar: 'شكرًا على وقتك. هزور المدرسة تاني الشهر الجاي.' },
+            },
+        ],
+        phrases: [
+            { en: 'Thank you for having me. How is my son doing at school?', pr: 'ثانك يو فور هافينج مي. هاو إز ماي صن دوينج آت سكول', ar: 'شكرًا إنك استقبلتني. ابني ماشي إزاي في المدرسة؟' },
+            { en: 'Does my son finish his homework every day?', pr: 'داز ماي صن فينيش هيز هوم وورك إيفري داي', ar: 'ابني بيخلص واجبه كل يوم؟' },
+            { en: 'Should my son practice his reading more at home?', pr: 'شود ماي صن براكتيس هيز ريدينج مور آت هوم', ar: 'ابني يتمرن على القراءة أكتر في البيت؟' },
+            { en: 'Thank you for your time. I will visit the school again next month.', pr: 'ثانك يو فور يور تايم. آي ويل فيزيت ذي سكول أجين نكست مانث', ar: 'شكرًا على وقتك. هزور المدرسة تاني الشهر الجاي.' },
+        ],
+    },
 ];
 
 const quiz = [
