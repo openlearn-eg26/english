@@ -18707,6 +18707,57 @@ const lessons = [
             { en: 'It works. Thank you.', pr: 'إت ووركس. ثانك يو', ar: 'شغالة. شكرا.' },
         ],
     },
+    {
+        id: 'metrostation',
+        number: 367,
+        title: 'محطة المترو فين',
+        subtitle: 'اسأل عن الطريق',
+        intro: 'إنت في الشارع ومش عارف توصل لمحطة المترو، فبتسأل راجل واقف جنبك. هتسأل عن الطريق وتعرف المسافة والمدخل. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في الشارع ومش عارف المترو فين. راجل واقف جنبك بيبصلك:',
+                them: 'Yes? Do you need help?',
+                themAr: 'أيوه؟ محتاج مساعدة؟',
+                choices: ["Excuse me. Where is the metro station?", "Excuse me. Where the metro station is?", "Excuse me. The metro station where is?"],
+                correct: 0,
+                explain: '"Excuse me. Where is the metro station?" يعني "لو سمحت. محطة المترو فين؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Excuse me. Where is the metro station?', pr: 'إكسكيوز مي. وير إز ذا مترو ستيشن', ar: 'لو سمحت. محطة المترو فين؟' },
+            },
+            {
+                scene: 'الراجل بيشرحلك الطريق:',
+                them: 'Walk straight and take the second right.',
+                themAr: 'امشي على طول وخد تاني يمين.',
+                choices: ["How long does it take on foot?", "How long it does take on foot?", "How long does take it on foot?"],
+                correct: 0,
+                explain: '"How long does it take on foot?" يعني "الطريق بياخد قد إيه مشي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How long does it take on foot?', pr: 'هاو لونج داز إت تيك أون فوت', ar: 'الطريق بياخد قد إيه مشي؟' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'Ten minutes, more or less.',
+                themAr: 'عشر دقايق، زي ما هي.',
+                choices: ["Is there an entrance on the other side?", "Is there an entrance the other on side?", "Is an entrance there on the other side?"],
+                correct: 0,
+                explain: '"Is there an entrance on the other side?" يعني "فيه مدخل في الناحية التانية؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is there an entrance on the other side?', pr: 'إز ذير ان إنترانس أون ذي أذر سايد', ar: 'فيه مدخل في الناحية التانية؟' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'Yes, near the bakery.',
+                themAr: 'أيوه، جنب الفرن.',
+                choices: ["Great. I will go that way.", "Great. I will go way that.", "Great. I go will that way."],
+                correct: 0,
+                explain: '"Great. I will go that way." يعني "تمام. هروح من هناك.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Great. I will go that way.', pr: 'جريت. آي ويل جو ذات وي', ar: 'تمام. هروح من هناك.' },
+            },
+        ],
+        phrases: [
+            { en: 'Excuse me. Where is the metro station?', pr: 'إكسكيوز مي. وير إز ذا مترو ستيشن', ar: 'لو سمحت. محطة المترو فين؟' },
+            { en: 'How long does it take on foot?', pr: 'هاو لونج داز إت تيك أون فوت', ar: 'الطريق بياخد قد إيه مشي؟' },
+            { en: 'Is there an entrance on the other side?', pr: 'إز ذير ان إنترانس أون ذي أذر سايد', ar: 'فيه مدخل في الناحية التانية؟' },
+            { en: 'Great. I will go that way.', pr: 'جريت. آي ويل جو ذات وي', ar: 'تمام. هروح من هناك.' },
+        ],
+    },
 ];
 
 const quiz = [
