@@ -17585,6 +17585,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'laptopstand',
+        number: 345,
+        title: 'شراء حامل لابتوب',
+        subtitle: 'اسأل لو بيتطوى',
+        intro: 'إنت في محل كمبيوتر وعايز تشتري حامل لابتوب. هتسأل لو بيتطوى مسطح. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل كمبيوتر وعايز تشتري حامل لابتوب. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a laptop stand, please.", "I want please a laptop stand.", "I a want laptop stand, please."],
+                correct: 0,
+                explain: '"I want a laptop stand, please." يعني "عايز حامل لابتوب لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a laptop stand, please.', pr: 'آي وانت ا لابتوب ستاند بليز', ar: 'عايز حامل لابتوب لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one is aluminum.',
+                themAr: 'اللي ده ألومنيوم.',
+                choices: ["Does it fold flat?", "Does it flat fold?", "Does fold it flat?"],
+                correct: 0,
+                explain: '"Does it fold flat?" يعني "بيتطوى مسطح؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it fold flat?', pr: 'داز إت فولد فلات', ar: 'بيتطوى مسطح؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it folds flat.',
+                themAr: 'أيوه، بيتطوى مسطح.',
+                choices: ["How much is it?", "How is much it?", "How much it is?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is one hundred and eighty pounds.',
+                themAr: 'بمية وتمانين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a laptop stand, please.', pr: 'آي وانت ا لابتوب ستاند بليز', ar: 'عايز حامل لابتوب لو سمحت.' },
+            { en: 'Does it fold flat?', pr: 'داز إت فولد فلات', ar: 'بيتطوى مسطح؟' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
