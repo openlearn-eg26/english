@@ -20747,6 +20747,57 @@ const lessons = [
             { en: 'No, thank you. That is all.', pr: 'نو، ثانك يو. ذات إز أول', ar: 'لأ شكرًا. كده تمام.' },
         ],
     },
+    {
+        id: 'vetclinic',
+        number: 407,
+        title: 'عيادة بيطرية',
+        subtitle: 'احجز كشف لقطتك',
+        intro: 'قطتك بطلت تاكل كويس، فرحت العيادة البيطرية تحجز كشف. هتقول المشكلة، وتسأل عن الميعاد، وتوافق على الوقت، وتسأل عن الدفع. السعر في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت العيادة البيطرية ومعاك قطتك:',
+                them: 'Good morning. How can I help your cat today?',
+                themAr: 'صباح الخير. أساعدك إزاي في القطة؟',
+                choices: ["My cat is not eating well.", "My cat not is eating well.", "My cat is not well eating."],
+                correct: 0,
+                explain: '"My cat is not eating well." يعني "قطتي بطلت تاكل كويس.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'My cat is not eating well.', pr: 'ماي كات إز نوت إيتينج ويل', ar: 'قطتي بطلت تاكل كويس.' },
+            },
+            {
+                scene: 'الموظف قالك ممكن يشوفوا القطة النهاردة، وإنت بتسأل عن الميعاد:',
+                them: 'We can see the cat this afternoon.',
+                themAr: 'نقدر نشوف القطة بعد الضهر النهاردة.',
+                choices: ["What time is the appointment?", "What time the appointment is?", "What appointment time is?"],
+                correct: 0,
+                explain: '"What time is the appointment?" يعني "الميعاد الساعة كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'What time is the appointment?', pr: 'وات تايم إز ذي أبوينتمنت', ar: 'الميعاد الساعة كام؟' },
+            },
+            {
+                scene: 'قالك الميعاد، وإنت موافق:',
+                them: 'The appointment is at four in the afternoon.',
+                themAr: 'الميعاد الساعة أربعة بعد الضهر.',
+                choices: ["That works for me. Thank you.", "That for me works. Thank you.", "That works me for. Thank you."],
+                correct: 0,
+                explain: '"That works for me. Thank you." يعني "ده مناسب ليا. شكرًا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That works for me. Thank you.', pr: 'ذات ويركس فور مي. ثانك يو', ar: 'ده مناسب ليا. شكرًا.' },
+            },
+            {
+                scene: 'قبل ما تمشي، سألت عن حساب الكشف:',
+                them: 'The visit costs two hundred pounds.',
+                themAr: 'الكشف بميتين جنيه.',
+                choices: ["Is the payment at the desk?", "Is the desk at the payment?", "Is the payment the desk at?"],
+                correct: 0,
+                explain: '"Is the payment at the desk?" يعني "الدفع عند الاستقبال؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the payment at the desk?', pr: 'إز ذي بيمنت آت ذي ديسك', ar: 'الدفع عند الاستقبال؟' },
+            },
+        ],
+        phrases: [
+            { en: 'My cat is not eating well.', pr: 'ماي كات إز نوت إيتينج ويل', ar: 'قطتي بطلت تاكل كويس.' },
+            { en: 'What time is the appointment?', pr: 'وات تايم إز ذي أبوينتمنت', ar: 'الميعاد الساعة كام؟' },
+            { en: 'That works for me. Thank you.', pr: 'ذات ويركس فور مي. ثانك يو', ar: 'ده مناسب ليا. شكرًا.' },
+            { en: 'Is the payment at the desk?', pr: 'إز ذي بيمنت آت ذي ديسك', ar: 'الدفع عند الاستقبال؟' },
+        ],
+    },
 ];
 
 const quiz = [
