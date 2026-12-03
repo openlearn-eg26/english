@@ -20645,6 +20645,57 @@ const lessons = [
             { en: 'Thank you. That would help a lot.', pr: 'ثانك يو. ذات وود هيلب ا لوت', ar: 'شكرًا. ده هيساعد كتير.' },
         ],
     },
+    {
+        id: 'electricitycard',
+        number: 405,
+        title: 'شحن عداد الكهرباء',
+        subtitle: 'اطلب رصيد للعداد',
+        intro: 'رحت الكشك تشحن عداد الكهرباء قبل ما الرصيد يخلص. هتقول محتاج رصيد قد إيه، وتسأل إزاي تستخدم الكارت، وتاخد الإيصال. المبلغ في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت الكشك تشحن عداد الكهرباء. الموظف بيسألك:',
+                them: 'Good morning. Are you topping up the meter?',
+                themAr: 'صباح الخير. جاي تشحن العداد؟',
+                choices: ["Yes. I need credit for the electricity meter.", "Yes. I need credit to the electricity meter.", "Yes. I need credit for the meter electricity."],
+                correct: 0,
+                explain: '"Yes. I need credit for the electricity meter." يعني "أيوه. محتاج رصيد لعداد الكهرباء.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. I need credit for the electricity meter.', pr: 'يس. آي نيد كريديت فور ذي إلكتريستي ميتر', ar: 'أيوه. محتاج رصيد لعداد الكهرباء.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'How much credit do you need?',
+                themAr: 'محتاج رصيد قد إيه؟',
+                choices: ["Two hundred pounds, please.", "Two hundred pound, please.", "Two pounds hundred, please."],
+                correct: 0,
+                explain: '"Two hundred pounds, please." يعني "ميتين جنيه، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Two hundred pounds, please.', pr: 'تو هاندرد باوندز، بليز', ar: 'ميتين جنيه، لو سمحت.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Put the card in the machine here.',
+                themAr: 'حط الكارت في الماكينة هنا.',
+                choices: ["How do I use the card?", "How I do use the card?", "How do I use card the?"],
+                correct: 0,
+                explain: '"How do I use the card?" يعني "أستخدم الكارت إزاي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How do I use the card?', pr: 'هاو دو آي يوز ذا كارد', ar: 'أستخدم الكارت إزاي؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'The number is printed on the receipt.',
+                themAr: 'الرقم مطبوع على الإيصال.',
+                choices: ["Thank you. I will keep the receipt.", "Thank you. I will keep receipt the.", "Thank you. I keep will the receipt."],
+                correct: 0,
+                explain: '"Thank you. I will keep the receipt." يعني "شكرًا. هحتفظ بالإيصال.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will keep the receipt.', pr: 'ثانك يو. آي ويل كيب ذا ريسيت', ar: 'شكرًا. هحتفظ بالإيصال.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. I need credit for the electricity meter.', pr: 'يس. آي نيد كريديت فور ذي إلكتريستي ميتر', ar: 'أيوه. محتاج رصيد لعداد الكهرباء.' },
+            { en: 'Two hundred pounds, please.', pr: 'تو هاندرد باوندز، بليز', ar: 'ميتين جنيه، لو سمحت.' },
+            { en: 'How do I use the card?', pr: 'هاو دو آي يوز ذا كارد', ar: 'أستخدم الكارت إزاي؟' },
+            { en: 'Thank you. I will keep the receipt.', pr: 'ثانك يو. آي ويل كيب ذا ريسيت', ar: 'شكرًا. هحتفظ بالإيصال.' },
+        ],
+    },
 ];
 
 const quiz = [
