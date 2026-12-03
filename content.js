@@ -16718,6 +16718,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'wastebasket',
+        number: 328,
+        title: 'شراء سلة مهملات',
+        subtitle: 'اسأل عن المكان تحت المكتب',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري سلة مهملات صغيرة للمكتب. هتسأل لو تقدر تحطها تحت مكتبك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري سلة مهملات صغيرة للمكتب. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a small wastebasket, please.", "I want please a small wastebasket.", "I a want small wastebasket, please."],
+                correct: 0,
+                explain: '"I want a small wastebasket, please." يعني "عايز سلة مهملات صغيرة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a small wastebasket, please.', pr: 'آي وانت ا سمول ويستباسكت بليز', ar: 'عايز سلة مهملات صغيرة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This basket is gray and light.',
+                themAr: 'السلة دي رمادي وخفيفة.',
+                choices: ["Can I put it under my desk?", "Can I put it my desk under?", "Can put I it under my desk?"],
+                correct: 0,
+                explain: '"Can I put it under my desk?" يعني "أقدر أحطها تحت مكتبي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I put it under my desk?', pr: 'كان آي بوت إت أندر ماي ديسك', ar: 'أقدر أحطها تحت مكتبي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is not tall.',
+                themAr: 'أيوه، مش طويلة.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twelve pounds.',
+                themAr: 'باتناشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a small wastebasket, please.', pr: 'آي وانت ا سمول ويستباسكت بليز', ar: 'عايز سلة مهملات صغيرة لو سمحت.' },
+            { en: 'Can I put it under my desk?', pr: 'كان آي بوت إت أندر ماي ديسك', ar: 'أقدر أحطها تحت مكتبي؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
