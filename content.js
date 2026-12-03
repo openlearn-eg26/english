@@ -21206,6 +21206,57 @@ const lessons = [
             { en: 'Thank you. Please print two copies.', pr: 'ثانك يو. بليز برينت تو كوبيز', ar: 'شكرًا. اطبع نسختين لو سمحت.' },
         ],
     },
+    {
+        id: 'buystamps',
+        number: 416,
+        title: 'شراء طوابع',
+        subtitle: 'ابعت جواب من البريد',
+        intro: 'معاك جوابات محتاجة طوابع، فرحت مكتب البريد. هتقول عايز كام طابع، وتختار محلي ولا دولي، وتسأل عن صندوق البريد، وتشكر الموظف. السعر في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت مكتب البريد تجيب طوابع:',
+                them: 'Good morning. What can I do for you at the post office?',
+                themAr: 'صباح الخير. أعملك إيه في مكتب البريد؟',
+                choices: ["I need five stamps for these letters.", "I need five stamps to these letters.", "I need stamps five for these letters."],
+                correct: 0,
+                explain: '"I need five stamps for these letters." يعني "محتاج خمس طوابع للجوابات دي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need five stamps for these letters.', pr: 'آي نيد فايف ستامبس فور ذيز ليترز', ar: 'محتاج خمس طوابع للجوابات دي.' },
+            },
+            {
+                scene: 'الموظف بيسأل عن نوع الطوابع:',
+                them: 'Do you want local or international stamps?',
+                themAr: 'عايز طوابع محلية ولا دولية؟',
+                choices: ["Two international stamps and three local stamps.", "Two stamps international and three stamps local.", "Two international and three local stamps stamps."],
+                correct: 0,
+                explain: '"Two international stamps and three local stamps." يعني "طابعين دوليين وتلاتة محليين.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Two international stamps and three local stamps.', pr: 'تو إنترناشونال ستامبس آند ثري لوكال ستامبس', ar: 'طابعين دوليين وتلاتة محليين.' },
+            },
+            {
+                scene: 'قالك السعر، وإنت بتسأل عن صندوق البريد:',
+                them: 'The stamps cost forty pounds.',
+                themAr: 'الطوابع بأربعين جنيه.',
+                choices: ["Where can I post the letters?", "Where I can post the letters?", "Where can post I the letters?"],
+                correct: 0,
+                explain: '"Where can I post the letters?" يعني "أبعت الجوابات من فين؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Where can I post the letters?', pr: 'وير كان آي بوست ذي ليترز', ar: 'أبعت الجوابات من فين؟' },
+            },
+            {
+                scene: 'قالك الصندوق فين، وإنت شكرته:',
+                them: 'The post box is outside the door.',
+                themAr: 'صندوق البريد بره الباب.',
+                choices: ["Thank you. I will post the letters now.", "Thank you. I will post now the letters.", "Thank you. I post will the letters now."],
+                correct: 0,
+                explain: '"Thank you. I will post the letters now." يعني "شكرًا. هبعت الجوابات دلوقتي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will post the letters now.', pr: 'ثانك يو. آي ويل بوست ذي ليترز ناو', ar: 'شكرًا. هبعت الجوابات دلوقتي.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need five stamps for these letters.', pr: 'آي نيد فايف ستامبس فور ذيز ليترز', ar: 'محتاج خمس طوابع للجوابات دي.' },
+            { en: 'Two international stamps and three local stamps.', pr: 'تو إنترناشونال ستامبس آند ثري لوكال ستامبس', ar: 'طابعين دوليين وتلاتة محليين.' },
+            { en: 'Where can I post the letters?', pr: 'وير كان آي بوست ذي ليترز', ar: 'أبعت الجوابات من فين؟' },
+            { en: 'Thank you. I will post the letters now.', pr: 'ثانك يو. آي ويل بوست ذي ليترز ناو', ar: 'شكرًا. هبعت الجوابات دلوقتي.' },
+        ],
+    },
 ];
 
 const quiz = [
