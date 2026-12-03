@@ -19574,6 +19574,57 @@ const lessons = [
             { en: 'Thanks for your help.', pr: 'ثانكس فور يور هيلب', ar: 'شكرا على مساعدتك.' },
         ],
     },
+    {
+        id: 'phonecharge',
+        number: 384,
+        title: 'الموبايل مش بيشحن',
+        subtitle: 'روح محل الصيانة',
+        intro: 'الموبايل مش بيشحن، ودخلت محل صيانة. هتقول المشكلة، وتقول جربت إيه، وتطلب تنضيف مدخل الشحن، وتستنى في المحل. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'الموبايل مش بيشحن، ودخلت محل صيانة. الفني بيقولك:',
+                them: 'Good afternoon. What is the problem?',
+                themAr: 'مساء الخير. المشكلة إيه؟',
+                choices: ["My phone will not charge.", "My phone will not charging.", "My phone not will charge."],
+                correct: 0,
+                explain: '"My phone will not charge." يعني "الموبايل مش بيشحن.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'My phone will not charge.', pr: 'ماي فون ويل نوت تشارج', ar: 'الموبايل مش بيشحن.' },
+            },
+            {
+                scene: 'الفني بيسألك:',
+                them: 'Is the cable working?',
+                themAr: 'الكابل شغال؟',
+                choices: ["I tried a new cable this morning.", "I tried a cable new this morning.", "I try a new cable this morning."],
+                correct: 0,
+                explain: '"I tried a new cable this morning." يعني "جربت كابل جديد الصبح.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I tried a new cable this morning.', pr: 'آي ترايد ا نيو كيبل ذيس مورنينج', ar: 'جربت كابل جديد الصبح.' },
+            },
+            {
+                scene: 'الفني بيقولك:',
+                them: 'The charging port is dirty.',
+                themAr: 'مدخل الشحن فيه تراب.',
+                choices: ["Can you clean the charging port?", "Can you clean the port charging?", "Can you the clean charging port?"],
+                correct: 0,
+                explain: '"Can you clean the charging port?" يعني "تقدر تنضف مدخل الشحن؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can you clean the charging port?', pr: 'كان يو كلين ذا تشارجينج بورت', ar: 'تقدر تنضف مدخل الشحن؟' },
+            },
+            {
+                scene: 'الفني بيقولك:',
+                them: 'Ten minutes, no more.',
+                themAr: 'عشر دقايق، مش أكتر.',
+                choices: ["I will wait in the shop.", "I will wait in shop the.", "I will in wait the shop."],
+                correct: 0,
+                explain: '"I will wait in the shop." يعني "هستنى في المحل.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I will wait in the shop.', pr: 'آي ويل ويت إن ذا شوب', ar: 'هستنى في المحل.' },
+            },
+        ],
+        phrases: [
+            { en: 'My phone will not charge.', pr: 'ماي فون ويل نوت تشارج', ar: 'الموبايل مش بيشحن.' },
+            { en: 'I tried a new cable this morning.', pr: 'آي ترايد ا نيو كيبل ذيس مورنينج', ar: 'جربت كابل جديد الصبح.' },
+            { en: 'Can you clean the charging port?', pr: 'كان يو كلين ذا تشارجينج بورت', ar: 'تقدر تنضف مدخل الشحن؟' },
+            { en: 'I will wait in the shop.', pr: 'آي ويل ويت إن ذا شوب', ar: 'هستنى في المحل.' },
+        ],
+    },
 ];
 
 const quiz = [
