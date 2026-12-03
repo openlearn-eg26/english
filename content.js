@@ -20696,6 +20696,57 @@ const lessons = [
             { en: 'Thank you. I will keep the receipt.', pr: 'ثانك يو. آي ويل كيب ذا ريسيت', ar: 'شكرًا. هحتفظ بالإيصال.' },
         ],
     },
+    {
+        id: 'fishmarket',
+        number: 406,
+        title: 'سوق السمك',
+        subtitle: 'اشتري كيلو سمك',
+        intro: 'رحت سوق السمك تشتري كيلو سمك. هتقول عايز كيلو، وتوافق على السعر، وتطلب تنضيف السمك، وتقفل الحساب. السعر في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت سوق السمك ووقفت عند البائع:',
+                them: 'Good morning. What can I get you today?',
+                themAr: 'صباح الخير. أجيبلك إيه النهاردة؟',
+                choices: ["I need one kilo of fish, please.", "I need one kilo fish of, please.", "I need kilo one of fish, please."],
+                correct: 0,
+                explain: '"I need one kilo of fish, please." يعني "محتاج كيلو سمك لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need one kilo of fish, please.', pr: 'آي نيد وان كيلو أوف فيش، بليز', ar: 'محتاج كيلو سمك لو سمحت.' },
+            },
+            {
+                scene: 'البائع قالك سعر السمك، وإنت موافق:',
+                them: 'The fish is eighty pounds a kilo.',
+                themAr: 'السمك بتمانين جنيه الكيلو.',
+                choices: ["That is fine. Please weigh one kilo.", "That is fine. Please one kilo weigh.", "That fine is. Please weigh kilo one."],
+                correct: 0,
+                explain: '"That is fine. Please weigh one kilo." يعني "ده تمام. زن كيلو لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is fine. Please weigh one kilo.', pr: 'ذات إز فاين. بليز وي ون كيلو', ar: 'ده تمام. زن كيلو لو سمحت.' },
+            },
+            {
+                scene: 'البائع سألك لو عايز السمك منظف:',
+                them: 'Would you like the fish cleaned?',
+                themAr: 'تحب أنضفلك السمك؟',
+                choices: ["Yes. Please clean the fish for me.", "Yes. Please clean for me the fish.", "Yes. Please the fish clean for me."],
+                correct: 0,
+                explain: '"Yes. Please clean the fish for me." يعني "أيوه. نضّفلي السمك لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. Please clean the fish for me.', pr: 'يس. بليز كلين ذي فيش فور مي', ar: 'أيوه. نضّفلي السمك لو سمحت.' },
+            },
+            {
+                scene: 'خلصت وإنت بتدفع، البائع بيسألك لو محتاج حاجة تانية:',
+                them: 'Anything else for you today?',
+                themAr: 'في حاجة تانية لحضرتك النهاردة؟',
+                choices: ["No, thank you. That is all.", "No, thank you. That all is.", "No, thank you. That is all of."],
+                correct: 0,
+                explain: '"No, thank you. That is all." يعني "لأ شكرًا. كده تمام.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'No, thank you. That is all.', pr: 'نو، ثانك يو. ذات إز أول', ar: 'لأ شكرًا. كده تمام.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need one kilo of fish, please.', pr: 'آي نيد وان كيلو أوف فيش، بليز', ar: 'محتاج كيلو سمك لو سمحت.' },
+            { en: 'That is fine. Please weigh one kilo.', pr: 'ذات إز فاين. بليز وي ون كيلو', ar: 'ده تمام. زن كيلو لو سمحت.' },
+            { en: 'Yes. Please clean the fish for me.', pr: 'يس. بليز كلين ذي فيش فور مي', ar: 'أيوه. نضّفلي السمك لو سمحت.' },
+            { en: 'No, thank you. That is all.', pr: 'نو، ثانك يو. ذات إز أول', ar: 'لأ شكرًا. كده تمام.' },
+        ],
+    },
 ];
 
 const quiz = [
