@@ -20186,6 +20186,57 @@ const lessons = [
             { en: 'That is very kind. Good night.', pr: 'ذات إز فيري كايند. جود نايت', ar: 'ده لطف كبير. تصبح على خير.' },
         ],
     },
+    {
+        id: 'butcher',
+        number: 396,
+        title: 'عند الجزار',
+        subtitle: 'اطلب بالكيلو والجرام',
+        intro: 'رحت الجزار تشتري فراخ ومفروم. هتطلب بالكيلو والجرام، وتقول عايز الفراخ متقطعة، وتسمع السعر، وتدفع. الأوزان والأسعار في الحوار أمثلة خيالية للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت الجزار تشتري فراخ. الجزار بيسألك:',
+                them: 'Good morning. What can I get you?',
+                themAr: 'صباح الخير. أخدمك بإيه؟',
+                choices: ["One kilo of chicken, please.", "One kilo from chicken, please.", "One of kilo chicken, please."],
+                correct: 0,
+                explain: '"One kilo of chicken, please." يعني "كيلو فراخ، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'One kilo of chicken, please.', pr: 'وان كيلو أوف تشيكن، بليز', ar: 'كيلو فراخ، لو سمحت.' },
+            },
+            {
+                scene: 'الجزار بيسألك:',
+                them: 'Do you want the chicken cut into pieces?',
+                themAr: 'تحب أقطعلك الفراخ؟',
+                choices: ["Yes, please. Cut into small pieces.", "Yes, please. Cut into pieces small.", "Yes, please. Cut in small pieces."],
+                correct: 0,
+                explain: '"Yes, please. Cut into small pieces." يعني "أيوه، لو سمحت. قطعها حتت صغيرة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, please. Cut into small pieces.', pr: 'يس، بليز. كات إنتو سمول بيسيز', ar: 'أيوه، لو سمحت. قطعها حتت صغيرة.' },
+            },
+            {
+                scene: 'الجزار بيسألك:',
+                them: 'Anything else today?',
+                themAr: 'حاجة تانية النهاردة؟',
+                choices: ["Two hundred grams of mince, please.", "Two hundred grams from mince, please.", "Two grams hundred of mince, please."],
+                correct: 0,
+                explain: '"Two hundred grams of mince, please." يعني "ميتين جرام مفروم، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Two hundred grams of mince, please.', pr: 'تو هاندرد جرامز أوف مينس، بليز', ar: 'ميتين جرام مفروم، لو سمحت.' },
+            },
+            {
+                scene: 'الجزار بيقولك:',
+                them: 'That is two hundred and fifty pounds.',
+                themAr: 'ده بميتين وخمسين جنيه.',
+                choices: ["Here you are. Have a good day.", "Here you are. Have a day good.", "Here are you. Have a good day."],
+                correct: 0,
+                explain: '"Here you are. Have a good day." يعني "اتفضل. يوم سعيد.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Here you are. Have a good day.', pr: 'هير يو آر. هاف ا جود داي', ar: 'اتفضل. يوم سعيد.' },
+            },
+        ],
+        phrases: [
+            { en: 'One kilo of chicken, please.', pr: 'وان كيلو أوف تشيكن، بليز', ar: 'كيلو فراخ، لو سمحت.' },
+            { en: 'Yes, please. Cut into small pieces.', pr: 'يس، بليز. كات إنتو سمول بيسيز', ar: 'أيوه، لو سمحت. قطعها حتت صغيرة.' },
+            { en: 'Two hundred grams of mince, please.', pr: 'تو هاندرد جرامز أوف مينس، بليز', ar: 'ميتين جرام مفروم، لو سمحت.' },
+            { en: 'Here you are. Have a good day.', pr: 'هير يو آر. هاف ا جود داي', ar: 'اتفضل. يوم سعيد.' },
+        ],
+    },
 ];
 
 const quiz = [
