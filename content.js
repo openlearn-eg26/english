@@ -16820,6 +16820,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'tapedispenser',
+        number: 330,
+        title: 'شراء حامل شريط لاصق',
+        subtitle: 'اسأل عن القطع',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري حامل شريط لاصق. هتسأل لو تقدر تقطع الشريط بإيد واحدة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري حامل شريط لاصق. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a tape dispenser, please.", "I want please a tape dispenser.", "I a want tape dispenser, please."],
+                correct: 0,
+                explain: '"I want a tape dispenser, please." يعني "عايز حامل شريط لاصق لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a tape dispenser, please.', pr: 'آي وانت ا تيب ديسبنسر بليز', ar: 'عايز حامل شريط لاصق لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This dispenser is heavy and black.',
+                themAr: 'الحامل ده تقيل وأسود.',
+                choices: ["Can I cut the tape with one hand?", "Can I cut the tape with hand one?", "Can cut I the tape with one hand?"],
+                correct: 0,
+                explain: '"Can I cut the tape with one hand?" يعني "أقدر أقطع الشريط بإيد واحدة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I cut the tape with one hand?', pr: 'كان آي كت ذا تيب ويذ وان هاند', ar: 'أقدر أقطع الشريط بإيد واحدة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it has a cutter.',
+                themAr: 'أيوه، فيه قاطع.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty-two pounds.',
+                themAr: 'باتنين وعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a tape dispenser, please.', pr: 'آي وانت ا تيب ديسبنسر بليز', ar: 'عايز حامل شريط لاصق لو سمحت.' },
+            { en: 'Can I cut the tape with one hand?', pr: 'كان آي كت ذا تيب ويذ وان هاند', ar: 'أقدر أقطع الشريط بإيد واحدة؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
