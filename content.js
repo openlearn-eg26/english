@@ -21053,6 +21053,57 @@ const lessons = [
             { en: 'Thank you. I will wait at home in the morning.', pr: 'ثانك يو. آي ويل ويت آت هوم إن ذي مورنينج', ar: 'شكرًا. هستنى في البيت الصبح.' },
         ],
     },
+    {
+        id: 'schoolbus',
+        number: 413,
+        title: 'أتوبيس المدرسة',
+        subtitle: 'اسأل عن خط الأتوبيس',
+        intro: 'ابنك محتاج يروح المدرسة بالأتوبيس، فاتصلت بمكتب النقل المدرسي. هتسأل عن الخط، وتقول ساكن فين، وتسأل عن ميعاد الرجوع، وتعرف قيمة الاشتراك. السعر في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'اتصلت بمكتب النقل المدرسي:',
+                them: 'Good morning. School transport office. How can I help?',
+                themAr: 'صباح الخير. مكتب النقل المدرسي. أساعدك إزاي؟',
+                choices: ["I want to ask about the bus to the school.", "I want to ask about the bus to school the.", "I want to about the bus ask to the school."],
+                correct: 0,
+                explain: '"I want to ask about the bus to the school." يعني "عايز أسأل عن الأتوبيس اللي بيروح المدرسة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want to ask about the bus to the school.', pr: 'آي وانت تو آسك أباونت ذي باص تو ذي سكول', ar: 'عايز أسأل عن الأتوبيس اللي بيروح المدرسة.' },
+            },
+            {
+                scene: 'الموظف بيسأل إنت ساكن فين:',
+                them: 'Which area do you live in?',
+                themAr: 'ساكن في منطقة إيه؟',
+                choices: ["I live near the main square.", "I live near the square main.", "I live the main near square."],
+                correct: 0,
+                explain: '"I live near the main square." يعني "ساكن جنب الميدان الرئيسي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I live near the main square.', pr: 'آي ليف نيير ذي مين سكوير', ar: 'ساكن جنب الميدان الرئيسي.' },
+            },
+            {
+                scene: 'قالك ميعاد الأتوبيس الصبح، وإنت بتسأل عن الرجوع:',
+                them: 'The bus picks up the children at seven.',
+                themAr: 'الأتوبيس بياخد الأطفال الساعة سبعة.',
+                choices: ["What time does the bus come back?", "What time the bus does come back?", "What time does come back the bus?"],
+                correct: 0,
+                explain: '"What time does the bus come back?" يعني "الأتوبيس بيرجع الساعة كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'What time does the bus come back?', pr: 'وات تايم داز ذي باص كم باك', ar: 'الأتوبيس بيرجع الساعة كام؟' },
+            },
+            {
+                scene: 'سألت عن الاشتراك الشهري:',
+                them: 'The monthly fee is three hundred pounds.',
+                themAr: 'الاشتراك الشهري بتلاتميت جنيه.',
+                choices: ["Please send me the bus route by message.", "Please me send the bus route by message.", "Please send the bus route me by message."],
+                correct: 0,
+                explain: '"Please send me the bus route by message." يعني "ابعتلي خط سير الأتوبيس في رسالة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Please send me the bus route by message.', pr: 'بليز سيند مي ذي باص روت باي ميسيج', ar: 'ابعتلي خط سير الأتوبيس في رسالة لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to ask about the bus to the school.', pr: 'آي وانت تو آسك أباونت ذي باص تو ذي سكول', ar: 'عايز أسأل عن الأتوبيس اللي بيروح المدرسة.' },
+            { en: 'I live near the main square.', pr: 'آي ليف نيير ذي مين سكوير', ar: 'ساكن جنب الميدان الرئيسي.' },
+            { en: 'What time does the bus come back?', pr: 'وات تايم داز ذي باص كم باك', ar: 'الأتوبيس بيرجع الساعة كام؟' },
+            { en: 'Please send me the bus route by message.', pr: 'بليز سيند مي ذي باص روت باي ميسيج', ar: 'ابعتلي خط سير الأتوبيس في رسالة لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
