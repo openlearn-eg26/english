@@ -18962,6 +18962,57 @@ const lessons = [
             { en: 'Yes. Happy birthday, Omar.', pr: 'يس. هابي بيرثداي، عمر', ar: 'أيوه. كل سنة وأنت طيب يا عمر.' },
         ],
     },
+    {
+        id: 'market',
+        number: 372,
+        title: 'في سوق الخضار',
+        subtitle: 'اسأل عن سعر الكيلو',
+        intro: 'إنت في سوق الخضار بتشتري طماطم. هتسأل عن سعر الكيلو، وتفاصل شوية، وتطلب الكمية. الأسعار في الحوار أمثلة خيالية للتدريب بس، مش أسعار حقيقية.',
+        steps: [
+            {
+                scene: 'إنت في سوق الخضار الصبح. البياع بيقولك:',
+                them: 'Morning. What would you like?',
+                themAr: 'صباح الخير. تحب تاخد إيه؟',
+                choices: ["How much is a kilo of tomatoes?", "How much a kilo of tomatoes is?", "How much is a kilo from tomatoes?"],
+                correct: 0,
+                explain: '"How much is a kilo of tomatoes?" يعني "كيلو الطماطم بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is a kilo of tomatoes?', pr: 'هاو ماتش إز ا كيلو أوف توميتوز', ar: 'كيلو الطماطم بكام؟' },
+            },
+            {
+                scene: 'البياع بيرد:',
+                them: 'Fifteen pounds a kilo.',
+                themAr: 'خمستاشر جنيه الكيلو.',
+                choices: ["Can you make it cheaper?", "Can you make it cheap?", "Can you it make cheaper?"],
+                correct: 0,
+                explain: '"Can you make it cheaper?" يعني "تقدر تنزلها شوية؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can you make it cheaper?', pr: 'كان يو ميك إت تشيبر', ar: 'تقدر تنزلها شوية؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is very good quality.',
+                themAr: 'ده نوع ممتاز.',
+                choices: ["Okay. Give me two kilos.", "Okay. Give me two kilo.", "Okay. Give two me kilos."],
+                correct: 0,
+                explain: '"Okay. Give me two kilos." يعني "تمام. اديني كيلوين.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. Give me two kilos.', pr: 'أوكي. جيف مي تو كيلوز', ar: 'تمام. اديني كيلوين.' },
+            },
+            {
+                scene: 'البياع بيسألك:',
+                them: 'Would you like some cucumbers?',
+                themAr: 'تحب تاخد خيار كمان؟',
+                choices: ["No, that is enough. Thanks.", "No, that is enough. Thank you you.", "No, that enough is. Thanks."],
+                correct: 0,
+                explain: '"No, that is enough. Thanks." يعني "لأ، كده كفاية. شكرا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'No, that is enough. Thanks.', pr: 'نو، ذات إز إناف. ثانكس', ar: 'لأ، كده كفاية. شكرا.' },
+            },
+        ],
+        phrases: [
+            { en: 'How much is a kilo of tomatoes?', pr: 'هاو ماتش إز ا كيلو أوف توميتوز', ar: 'كيلو الطماطم بكام؟' },
+            { en: 'Can you make it cheaper?', pr: 'كان يو ميك إت تشيبر', ar: 'تقدر تنزلها شوية؟' },
+            { en: 'Okay. Give me two kilos.', pr: 'أوكي. جيف مي تو كيلوز', ar: 'تمام. اديني كيلوين.' },
+            { en: 'No, that is enough. Thanks.', pr: 'نو، ذات إز إناف. ثانكس', ar: 'لأ، كده كفاية. شكرا.' },
+        ],
+    },
 ];
 
 const quiz = [
