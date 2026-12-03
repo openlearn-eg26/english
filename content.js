@@ -20594,6 +20594,57 @@ const lessons = [
             { en: 'Fine. I will send the box today.', pr: 'فاين. آي ويل سيند ذا بوكس توداي', ar: 'تمام. هبعت الكرتونة النهاردة.' },
         ],
     },
+    {
+        id: 'hotelcomplaint',
+        number: 404,
+        title: 'شكوى في الفندق',
+        subtitle: 'التكييف مش شغال',
+        intro: 'التكييف في أوضتك في الفندق مش شغال، واتكلمت مع الاستقبال. هتقول المشكلة، وتسأل هياخدوا وقت قد إيه، وتسأل عن تغيير الأوضة. الحوار تدريب على الكلام بس.',
+        steps: [
+            {
+                scene: 'في الفندق، التكييف في أوضتك مش شغال، واتصلت بالاستقبال. الموظف بيسألك:',
+                them: 'Good evening. Is everything all right?',
+                themAr: 'مساء الخير. كل حاجة تمام؟',
+                choices: ["The air conditioning is not working.", "The air conditioning is not work.", "The conditioning air is not working."],
+                correct: 0,
+                explain: '"The air conditioning is not working." يعني "التكييف مش شغال.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The air conditioning is not working.', pr: 'ذي إير كونديشنينج إز نوت ويركينج', ar: 'التكييف مش شغال.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'I am sorry. I will send someone up.',
+                themAr: 'أنا آسف. هبعت حد يطلعلك.',
+                choices: ["How long will that take?", "How long that will take?", "How long will take that?"],
+                correct: 0,
+                explain: '"How long will that take?" يعني "ده هياخد وقت قد إيه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How long will that take?', pr: 'هاو لونج ويل ذات تيك', ar: 'ده هياخد وقت قد إيه؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'About fifteen minutes.',
+                themAr: 'حوالي ربع ساعة.',
+                choices: ["Can I change rooms if it cannot be fixed?", "Can I change rooms if it cannot fix?", "Can I rooms change if it cannot be fixed?"],
+                correct: 0,
+                explain: '"Can I change rooms if it cannot be fixed?" يعني "أقدر أغيّر الأوضة لو مش اتصلح؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I change rooms if it cannot be fixed?', pr: 'كان آي تشينج رومز إف إت كانوت بي فيكست', ar: 'أقدر أغيّر الأوضة لو مش اتصلح؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Yes. We have another room on the same floor.',
+                themAr: 'أيوه. عندنا أوضة تانية في نفس الدور.',
+                choices: ["Thank you. That would help a lot.", "Thank you. That would a lot help.", "Thank you. That help would a lot."],
+                correct: 0,
+                explain: '"Thank you. That would help a lot." يعني "شكرًا. ده هيساعد كتير.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. That would help a lot.', pr: 'ثانك يو. ذات وود هيلب ا لوت', ar: 'شكرًا. ده هيساعد كتير.' },
+            },
+        ],
+        phrases: [
+            { en: 'The air conditioning is not working.', pr: 'ذي إير كونديشنينج إز نوت ويركينج', ar: 'التكييف مش شغال.' },
+            { en: 'How long will that take?', pr: 'هاو لونج ويل ذات تيك', ar: 'ده هياخد وقت قد إيه؟' },
+            { en: 'Can I change rooms if it cannot be fixed?', pr: 'كان آي تشينج رومز إف إت كانوت بي فيكست', ar: 'أقدر أغيّر الأوضة لو مش اتصلح؟' },
+            { en: 'Thank you. That would help a lot.', pr: 'ثانك يو. ذات وود هيلب ا لوت', ar: 'شكرًا. ده هيساعد كتير.' },
+        ],
+    },
 ];
 
 const quiz = [
