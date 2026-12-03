@@ -19370,6 +19370,57 @@ const lessons = [
             { en: 'Sure. I will write them down.', pr: 'شور. آي ويل رايت ذيم داون', ar: 'أكيد. هكتبهم لك.' },
         ],
     },
+    {
+        id: 'police',
+        number: 380,
+        title: 'بلّغ عن موبايل مسروق',
+        subtitle: 'روح قسم الشرطة',
+        intro: 'الموبايل اتسرق منك في الأتوبيس، ورحت قسم الشرطة تبلغ. هتقول عايز تبلغ إيه، وتحكي حصل فين، وتدي رقم الموبايل. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'الموبايل اتسرق منك في الأتوبيس، ورحت قسم الشرطة. الضابط بيقولك:',
+                them: 'Good evening. Tell me what happened.',
+                themAr: 'مساء الخير. قولي إيه اللي حصل.',
+                choices: ["I want to report a stolen phone.", "I want to report a phone stolen is.", "I want report to a stolen phone."],
+                correct: 0,
+                explain: '"I want to report a stolen phone." يعني "عايز أبلغ عن موبايل مسروق.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want to report a stolen phone.', pr: 'آي وانت تو ريپورت ا ستولن فون', ar: 'عايز أبلغ عن موبايل مسروق.' },
+            },
+            {
+                scene: 'الضابط بيسألك:',
+                them: 'Where did it happen?',
+                themAr: 'حصل فين؟',
+                choices: ["On the bus, about an hour ago.", "On the bus, about an hour before.", "On bus the, about an hour ago."],
+                correct: 0,
+                explain: '"On the bus, about an hour ago." يعني "في الأتوبيس، من حوالي ساعة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'On the bus, about an hour ago.', pr: 'أون ذا باص، أباوت ان آور أجو', ar: 'في الأتوبيس، من حوالي ساعة.' },
+            },
+            {
+                scene: 'الضابط بيسألك:',
+                them: 'Do you have the phone\'s number?',
+                themAr: 'معاك رقم الموبايل؟',
+                choices: ["Yes. It is written on this paper.", "Yes. It is wrote on this paper.", "Yes. It written is on this paper."],
+                correct: 0,
+                explain: '"Yes. It is written on this paper." يعني "أيوه، مكتوب في الورقة دي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. It is written on this paper.', pr: 'يس. إت إز ريتم أون ذيس بيبر', ar: 'أيوه، مكتوب في الورقة دي.' },
+            },
+            {
+                scene: 'الضابط بيقولك:',
+                them: 'We will call you when we find it.',
+                themAr: 'هنكلمك لما نلاقيه.',
+                choices: ["Thank you. Here is my number.", "Thank you. Here my is number.", "Thank you. Here is number my."],
+                correct: 0,
+                explain: '"Thank you. Here is my number." يعني "شكرا. اهو رقمي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. Here is my number.', pr: 'ثانك يو. هير إز ماي نامبر', ar: 'شكرا. اهو رقمي.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to report a stolen phone.', pr: 'آي وانت تو ريپورت ا ستولن فون', ar: 'عايز أبلغ عن موبايل مسروق.' },
+            { en: 'On the bus, about an hour ago.', pr: 'أون ذا باص، أباوت ان آور أجو', ar: 'في الأتوبيس، من حوالي ساعة.' },
+            { en: 'Yes. It is written on this paper.', pr: 'يس. إت إز ريتم أون ذيس بيبر', ar: 'أيوه، مكتوب في الورقة دي.' },
+            { en: 'Thank you. Here is my number.', pr: 'ثانك يو. هير إز ماي نامبر', ar: 'شكرا. اهو رقمي.' },
+        ],
+    },
 ];
 
 const quiz = [
