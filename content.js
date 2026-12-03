@@ -18809,6 +18809,57 @@ const lessons = [
             { en: 'Please let me know when he comes.', pr: 'بليز ليت مي نو وين هيف كامز', ar: 'لو سمحت قولي لما يجي.' },
         ],
     },
+    {
+        id: 'gascylinder',
+        number: 369,
+        title: 'اطلب أنبوبة غاز',
+        subtitle: 'كلم شركة الغاز',
+        intro: 'خلص الغاز في البيت، واتصلت بشركة الغاز تطلب أنبوبة. هتقول عايز إيه، وتدي العنوان، وتتفق على مكالمة قبل التسليم. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'اتصلت بشركة الغاز عشان توصلك أنبوبة. الموظف رد:',
+                them: 'Gas company. Good afternoon.',
+                themAr: 'شركة الغاز. مساء الخير.',
+                choices: ["I need a gas cylinder, please.", "I need a cylinder gas, please.", "I need please a gas cylinder."],
+                correct: 0,
+                explain: '"I need a gas cylinder, please." يعني "عايز أنبوبة غاز، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a gas cylinder, please.', pr: 'آي نيد ا جاس سيليندر، بليز', ar: 'عايز أنبوبة غاز، لو سمحت.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'What is the address?',
+                themAr: 'العنوان إيه؟',
+                choices: ["Building seven, third floor.", "Building seven, floor third.", "Building seven, three floor."],
+                correct: 0,
+                explain: '"Building seven, third floor." يعني "عمارة سبعة، الدور التالت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Building seven, third floor.', pr: 'بيلدينج سفن، ثيرد فلور', ar: 'عمارة سبعة، الدور التالت.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'The man will come in an hour.',
+                themAr: 'الراجل هيجي بعد ساعة.',
+                choices: ["Can he call me before he arrives?", "Can he call me before arrives he?", "Can he me call before he arrives?"],
+                correct: 0,
+                explain: '"Can he call me before he arrives?" يعني "يقدر يكلمني قبل ما يوصل؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can he call me before he arrives?', pr: 'كان هي كول مي بيفور هي أرايڤز', ar: 'يقدر يكلمني قبل ما يوصل؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Yes. What is your number?',
+                themAr: 'أيوه. رقمك كام؟',
+                choices: ["I will send it in a message.", "I will send it on a message.", "I will it send in a message."],
+                correct: 0,
+                explain: '"I will send it in a message." يعني "هبعتهولك في رسالة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I will send it in a message.', pr: 'آي ويل سيند إت إن ا ميسيج', ar: 'هبعتهولك في رسالة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a gas cylinder, please.', pr: 'آي نيد ا جاس سيليندر، بليز', ar: 'عايز أنبوبة غاز، لو سمحت.' },
+            { en: 'Building seven, third floor.', pr: 'بيلدينج سفن، ثيرد فلور', ar: 'عمارة سبعة، الدور التالت.' },
+            { en: 'Can he call me before he arrives?', pr: 'كان هي كول مي بيفور هي أرايڤز', ar: 'يقدر يكلمني قبل ما يوصل؟' },
+            { en: 'I will send it in a message.', pr: 'آي ويل سيند إت إن ا ميسيج', ar: 'هبعتهولك في رسالة.' },
+        ],
+    },
 ];
 
 const quiz = [
