@@ -19217,6 +19217,57 @@ const lessons = [
             { en: 'Okay. Here is the money.', pr: 'أوكي. هير إز ذا موني', ar: 'تمام. اهو الفلوس.' },
         ],
     },
+    {
+        id: 'watercompany',
+        number: 377,
+        title: 'المية قطعت',
+        subtitle: 'كلم شركة المية',
+        intro: 'المية قطعت من الصبح، واتصلت بشركة المية تشتكي. هتشرح المشكلة، وتجاوب عن الفاتورة، وتتفق على ميعاد الزيارة. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'المية قطعت من الصبح، واتصلت بشركة المية. الموظف رد:',
+                them: 'Water company. Good morning.',
+                themAr: 'شركة المية. صباح الخير.',
+                choices: ["We have no water since morning.", "We have no water from morning.", "We no have water since morning."],
+                correct: 0,
+                explain: '"We have no water since morning." يعني "مفيش مية عندنا من الصبح.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'We have no water since morning.', pr: 'وي هاف نو ووتر سنس مورنينج', ar: 'مفيش مية عندنا من الصبح.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'Did you pay the bill?',
+                themAr: 'دفعت الفاتورة؟',
+                choices: ["Yes, I paid it last week.", "Yes, I paid it the last week.", "Yes, I pay it last week."],
+                correct: 0,
+                explain: '"Yes, I paid it last week." يعني "أيوه، دفعتها الأسبوع اللي فات.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, I paid it last week.', pr: 'يس، آي بيد إت لاست ويك', ar: 'أيوه، دفعتها الأسبوع اللي فات.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'We will send someone today.',
+                themAr: 'هنبعت حد النهاردة.',
+                choices: ["What is your building number?", "What is your number building?", "What your building number is?"],
+                correct: 0,
+                explain: '"What is your building number?" يعني "رقم العمارة كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'What is your building number?', pr: 'وات إز يور بيلدينج نامبر', ar: 'رقم العمارة كام؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'It is building twelve.',
+                themAr: 'عمارة اتناشر.',
+                choices: ["Please send the technician before noon.", "Please send the technician before the noon.", "Please technician send before noon."],
+                correct: 0,
+                explain: '"Please send the technician before noon." يعني "لو سمحت ابعته قبل الضهر.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Please send the technician before noon.', pr: 'بليز سيند ذا تكنيشيان بيفور نون', ar: 'لو سمحت ابعته قبل الضهر.' },
+            },
+        ],
+        phrases: [
+            { en: 'We have no water since morning.', pr: 'وي هاف نو ووتر سنس مورنينج', ar: 'مفيش مية عندنا من الصبح.' },
+            { en: 'Yes, I paid it last week.', pr: 'يس، آي بيد إت لاست ويك', ar: 'أيوه، دفعتها الأسبوع اللي فات.' },
+            { en: 'What is your building number?', pr: 'وات إز يور بيلدينج نامبر', ar: 'رقم العمارة كام؟' },
+            { en: 'Please send the technician before noon.', pr: 'بليز سيند ذا تكنيشيان بيفور نون', ar: 'لو سمحت ابعته قبل الضهر.' },
+        ],
+    },
 ];
 
 const quiz = [
