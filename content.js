@@ -19064,6 +19064,57 @@ const lessons = [
             { en: 'Can you lower the price a little?', pr: 'كان يو لوير ذا برايس ا ليتل', ar: 'تقدر تنزل السعر شوية؟' },
         ],
     },
+    {
+        id: 'drill',
+        number: 374,
+        title: 'استلفت شلاقة',
+        subtitle: 'اطلب من جارك',
+        intro: 'عايز تعلّق رف ومحتاج شلاقة، فخبطت على جارك تطلبها منه. هتطلب الشلاقة، وتتفق على الوقت، وتوعد ترجعها. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'عايز تعلّق رف في البيت ومحتاج شلاقة، فخبطت على جارك. هو فتح وقال:',
+                them: 'Hello. Is everything okay?',
+                themAr: 'أهلا. كل حاجة تمام؟',
+                choices: ["Can I borrow your drill for an hour?", "Can I borrow your drill to an hour?", "Can I lend your drill for an hour?"],
+                correct: 0,
+                explain: '"Can I borrow your drill for an hour?" يعني "أقدر أستلف الشلاقة بتاعتك ساعة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I borrow your drill for an hour?', pr: 'كان آي بورو يور دريل فور ان آور', ar: 'أقدر أستلف الشلاقة بتاعتك ساعة؟' },
+            },
+            {
+                scene: 'جارك بيرد:',
+                them: 'Of course. Do you need it now?',
+                themAr: 'طبعا. محتاجها دلوقتي؟',
+                choices: ["Yes, if you are not using it.", "Yes, if you not are using it.", "Yes, if you are not use it."],
+                correct: 0,
+                explain: '"Yes, if you are not using it." يعني "أيوه، لو مش بتستخدمها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, if you are not using it.', pr: 'يس، إف يو آر نوت يوزينج إت', ar: 'أيوه، لو مش بتستخدمها.' },
+            },
+            {
+                scene: 'جارك بيقولك:',
+                them: 'I will bring it down.',
+                themAr: 'هنزلها لك.',
+                choices: ["Thanks a lot. I will return it tonight.", "Thanks a lot. I will return it in tonight.", "Thanks a lot. I will it return tonight."],
+                correct: 0,
+                explain: '"Thanks a lot. I will return it tonight." يعني "شكرا جدا. هرجعها النهاردة بالليل.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thanks a lot. I will return it tonight.', pr: 'ثانكس ا لوت. آي ويل ريترن إت تونايت', ar: 'شكرا جدا. هرجعها النهاردة بالليل.' },
+            },
+            {
+                scene: 'جارك بيسألك:',
+                them: 'Do you need the box of bits too?',
+                themAr: 'محتاج علبة البتات كمان؟',
+                choices: ["Yes, that would help.", "Yes, that would helps.", "Yes, that help would."],
+                correct: 0,
+                explain: '"Yes, that would help." يعني "أيوه، ده هيساعد.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, that would help.', pr: 'يس، ذات وود هيلب', ar: 'أيوه، ده هيساعد.' },
+            },
+        ],
+        phrases: [
+            { en: 'Can I borrow your drill for an hour?', pr: 'كان آي بورو يور دريل فور ان آور', ar: 'أقدر أستلف الشلاقة بتاعتك ساعة؟' },
+            { en: 'Yes, if you are not using it.', pr: 'يس، إف يو آر نوت يوزينج إت', ar: 'أيوه، لو مش بتستخدمها.' },
+            { en: 'Thanks a lot. I will return it tonight.', pr: 'ثانكس ا لوت. آي ويل ريترن إت تونايت', ar: 'شكرا جدا. هرجعها النهاردة بالليل.' },
+            { en: 'Yes, that would help.', pr: 'يس، ذات وود هيلب', ar: 'أيوه، ده هيساعد.' },
+        ],
+    },
 ];
 
 const quiz = [
