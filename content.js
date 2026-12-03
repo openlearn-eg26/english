@@ -21257,6 +21257,57 @@ const lessons = [
             { en: 'Thank you. I will post the letters now.', pr: 'ثانك يو. آي ويل بوست ذي ليترز ناو', ar: 'شكرًا. هبعت الجوابات دلوقتي.' },
         ],
     },
+    {
+        id: 'phoneunlock',
+        number: 417,
+        title: 'فتح قفل الموبايل',
+        subtitle: 'اسأل محل الموبايلات',
+        intro: 'موبايلك متجاب من بره ومحتاج فتح قفل، فرحت محل موبايلات. هتطلب فتح القفل، وتقول الجهاز متجاب منين، وتسأل عن المدة والسعر، وتطلب إنهم يكلموك لما يخلص. السعر في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت محل موبايلات عشان تفتح قفل جهازك:',
+                them: 'Good morning. What can I help you with today?',
+                themAr: 'صباح الخير. أساعدك في إيه النهاردة؟',
+                choices: ["Can you unlock this phone for me?", "Can you unlock this phone to me?", "Can you for me this phone unlock?"],
+                correct: 0,
+                explain: '"Can you unlock this phone for me?" يعني "تقدر تفتح قفل الموبايل ده ليا؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can you unlock this phone for me?', pr: 'كان يو أنلوك ذيس فون فور مي', ar: 'تقدر تفتح قفل الموبايل ده ليا؟' },
+            },
+            {
+                scene: 'الموظف بيسأل الجهاز متجاب منين:',
+                them: 'Where was the phone bought?',
+                themAr: 'الموبايل متجاب منين؟',
+                choices: ["The phone was bought in another country.", "The phone was bought in country another.", "The phone bought was in another country."],
+                correct: 0,
+                explain: '"The phone was bought in another country." يعني "الموبايل متجاب من بلد تانية.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The phone was bought in another country.', pr: 'ذي فون واز بوت إن أناذر كانتري', ar: 'الموبايل متجاب من بلد تانية.' },
+            },
+            {
+                scene: 'قالك المدة، وإنت بتسأل عن السعر:',
+                them: 'It takes two days to unlock the phone.',
+                themAr: 'فتح القفل بياخد يومين.',
+                choices: ["How much does the unlock cost?", "How much the unlock does cost?", "How much does cost the unlock?"],
+                correct: 0,
+                explain: '"How much does the unlock cost?" يعني "فتح القفل بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much does the unlock cost?', pr: 'هاو ماتش داز ذي أنلوك كوست', ar: 'فتح القفل بكام؟' },
+            },
+            {
+                scene: 'اتفقت معاه إنه يكلمك لما يخلص:',
+                them: 'The unlock costs one hundred pounds.',
+                themAr: 'فتح القفل بمية جنيه.',
+                choices: ["Please call me when the phone is ready.", "Please call me when the phone ready is.", "Please me call when the phone is ready."],
+                correct: 0,
+                explain: '"Please call me when the phone is ready." يعني "كلمني لما الموبايل يبقى جاهز لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Please call me when the phone is ready.', pr: 'بليز كول مي وين ذي فون إز ريدي', ar: 'كلمني لما الموبايل يبقى جاهز لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'Can you unlock this phone for me?', pr: 'كان يو أنلوك ذيس فون فور مي', ar: 'تقدر تفتح قفل الموبايل ده ليا؟' },
+            { en: 'The phone was bought in another country.', pr: 'ذي فون واز بوت إن أناذر كانتري', ar: 'الموبايل متجاب من بلد تانية.' },
+            { en: 'How much does the unlock cost?', pr: 'هاو ماتش داز ذي أنلوك كوست', ar: 'فتح القفل بكام؟' },
+            { en: 'Please call me when the phone is ready.', pr: 'بليز كول مي وين ذي فون إز ريدي', ar: 'كلمني لما الموبايل يبقى جاهز لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
