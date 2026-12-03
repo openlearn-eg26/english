@@ -20084,6 +20084,57 @@ const lessons = [
             { en: 'Thank you. Please stop there for five minutes.', pr: 'ثانك يو. بليز ستوب ذير فور فايف مينيتس', ar: 'شكرًا. استنى هناك خمس دقايق، لو سمحت.' },
         ],
     },
+    {
+        id: 'landlordfix',
+        number: 394,
+        title: 'صاحب الشقة والسباك',
+        subtitle: 'اتفق على ميعاد التصليح',
+        intro: 'الحنفية في المطبخ بتنقط، واتكلمت مع صاحب الشقة عشان يبعت سباك. هتشرح المشكلة، وتسأل عن ميعاد السباك، وتسأل إذا لازم تستنى في البيت. الحوار تدريب على الكلام، مش نصيحة عن إصلاح السباكة.',
+        steps: [
+            {
+                scene: 'صاحب الشقة بيسألك عن الشقة. بيقولك:',
+                them: 'Hello. Is everything fine in the flat?',
+                themAr: 'أهلاً. كل حاجة تمام في الشقة؟',
+                choices: ["The tap in the kitchen is leaking.", "The tap in the kitchen is leak.", "The tap is in kitchen the leaking."],
+                correct: 0,
+                explain: '"The tap in the kitchen is leaking." يعني "الحنفية اللي في المطبخ بتنقط.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The tap in the kitchen is leaking.', pr: 'ذا تاب إن ذا كيتشن إز ليكينج', ar: 'الحنفية اللي في المطبخ بتنقط.' },
+            },
+            {
+                scene: 'صاحب الشقة بيقولك:',
+                them: 'I can send a plumber tomorrow morning.',
+                themAr: 'أقدر أبعت سباك بكرة الصبح.',
+                choices: ["What time will the plumber arrive?", "What time the plumber will arrive?", "What time will arrive the plumber?"],
+                correct: 0,
+                explain: '"What time will the plumber arrive?" يعني "السباك هيوصل الساعة كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'What time will the plumber arrive?', pr: 'وات تايم ويل ذا بلامر أرايف', ar: 'السباك هيوصل الساعة كام؟' },
+            },
+            {
+                scene: 'صاحب الشقة بيقولك:',
+                them: 'The plumber arrives at nine in the morning.',
+                themAr: 'السباك بيوصل الساعة تسعة الصبح.',
+                choices: ["Do I need to be at home?", "Do I need be at home?", "Do need I to be at home?"],
+                correct: 0,
+                explain: '"Do I need to be at home?" يعني "لازم أكون في البيت؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do I need to be at home?', pr: 'دو آي نيد تو بي آت هوم', ar: 'لازم أكون في البيت؟' },
+            },
+            {
+                scene: 'صاحب الشقة بيقولك:',
+                them: 'Yes. The plumber needs someone at home.',
+                themAr: 'أيوه. السباك لازم حد يكون في البيت.',
+                choices: ["Fine. I will stay at home until noon.", "Fine. I will stay at home until the noon.", "Fine. I will home stay at until noon."],
+                correct: 0,
+                explain: '"Fine. I will stay at home until noon." يعني "تمام. هفضل في البيت لحد الضهر.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Fine. I will stay at home until noon.', pr: 'فاين. آي ويل ستاي آت هوم أنتيل نون', ar: 'تمام. هفضل في البيت لحد الضهر.' },
+            },
+        ],
+        phrases: [
+            { en: 'The tap in the kitchen is leaking.', pr: 'ذا تاب إن ذا كيتشن إز ليكينج', ar: 'الحنفية اللي في المطبخ بتنقط.' },
+            { en: 'What time will the plumber arrive?', pr: 'وات تايم ويل ذا بلامر أرايف', ar: 'السباك هيوصل الساعة كام؟' },
+            { en: 'Do I need to be at home?', pr: 'دو آي نيد تو بي آت هوم', ar: 'لازم أكون في البيت؟' },
+            { en: 'Fine. I will stay at home until noon.', pr: 'فاين. آي ويل ستاي آت هوم أنتيل نون', ar: 'تمام. هفضل في البيت لحد الضهر.' },
+        ],
+    },
 ];
 
 const quiz = [
