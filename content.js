@@ -20237,6 +20237,57 @@ const lessons = [
             { en: 'Here you are. Have a good day.', pr: 'هير يو آر. هاف ا جود داي', ar: 'اتفضل. يوم سعيد.' },
         ],
     },
+    {
+        id: 'buscard',
+        number: 397,
+        title: 'كارت الأتوبيس',
+        subtitle: 'اسأل عن عدد المشاوير',
+        intro: 'رحت الكشك تعمل كارت أتوبيس. هتطلب الكارت، وتسأل بيكفي كام مشوار، وتسأل إذا تقدر تزود مشاوير بعدين. السعر وعدد المشاوير في الحوار أمثلة خيالية للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت كشك المواصلات عشان تعمل كارت أتوبيس. الموظف بيسألك:',
+                them: 'Good morning. Are you buying a card?',
+                themAr: 'صباح الخير. جاي تشتري كارت؟',
+                choices: ["I want to buy a bus card, please.", "I want to buy a card bus, please.", "I want buy to a bus card, please."],
+                correct: 0,
+                explain: '"I want to buy a bus card, please." يعني "عايز أشتري كارت أتوبيس، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want to buy a bus card, please.', pr: 'آي وانت تو باي ا باص كارد، بليز', ar: 'عايز أشتري كارت أتوبيس، لو سمحت.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'A new card costs twenty pounds.',
+                themAr: 'الكارت الجديد بعشرين جنيه.',
+                choices: ["How many trips does the card cover?", "How many trips the card does cover?", "How many trips does cover the card?"],
+                correct: 0,
+                explain: '"How many trips does the card cover?" يعني "الكارت بيكفي كام مشوار؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How many trips does the card cover?', pr: 'هاو ميني تريبس داز ذا كارد كافر', ar: 'الكارت بيكفي كام مشوار؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'The card covers ten trips.',
+                themAr: 'الكارت بيكفي عشرة مشاوير.',
+                choices: ["Can I add more trips later?", "Can I add trips more later?", "Can I more add trips later?"],
+                correct: 0,
+                explain: '"Can I add more trips later?" يعني "أقدر أزود مشاوير بعدين؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I add more trips later?', pr: 'كان آي آد مور تريبس ليتر', ar: 'أقدر أزود مشاوير بعدين؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Yes. You can add trips at any machine.',
+                themAr: 'أيوه. تقدر تزود مشاوير من أي ماكينة.',
+                choices: ["Great. I will take one card.", "Great. I will take card one.", "Great. I take will one card."],
+                correct: 0,
+                explain: '"Great. I will take one card." يعني "تمام. هاخد كارت واحد.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Great. I will take one card.', pr: 'جريت. آي ويل تيك وان كارد', ar: 'تمام. هاخد كارت واحد.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to buy a bus card, please.', pr: 'آي وانت تو باي ا باص كارد، بليز', ar: 'عايز أشتري كارت أتوبيس، لو سمحت.' },
+            { en: 'How many trips does the card cover?', pr: 'هاو ميني تريبس داز ذا كارد كافر', ar: 'الكارت بيكفي كام مشوار؟' },
+            { en: 'Can I add more trips later?', pr: 'كان آي آد مور تريبس ليتر', ar: 'أقدر أزود مشاوير بعدين؟' },
+            { en: 'Great. I will take one card.', pr: 'جريت. آي ويل تيك وان كارد', ar: 'تمام. هاخد كارت واحد.' },
+        ],
+    },
 ];
 
 const quiz = [
