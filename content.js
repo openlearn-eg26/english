@@ -18503,6 +18503,57 @@ const lessons = [
             { en: 'I will take this cable.', pr: 'آي ويل تيك ذيس كيبل', ar: 'هاخد الكابل ده.' },
         ],
     },
+    {
+        id: 'printfiles',
+        number: 363,
+        title: 'طباعة ملف',
+        subtitle: 'اطلب عدد النسخ',
+        intro: 'إنت في محل طباعة وعايز تطبع ملف من الفلاشة. هتقول عايز كام نسخة، وتسأل هيبقى جاهز إمتى. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل طباعة وعايز تطبع ملف على فلاشة. بتقول للموظف:',
+                them: 'Hello. What do you need?',
+                themAr: 'أهلا. محتاج إيه؟',
+                choices: ["I want to print this file.", "I want to print file this.", "I print want to this file."],
+                correct: 0,
+                explain: '"I want to print this file." يعني "عايز أطبع الملف ده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want to print this file.', pr: 'آي وانت تو برينت ذيس فايل', ar: 'عايز أطبع الملف ده.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Do you have it on a flash drive?',
+                themAr: 'معاك الملف على فلاشة؟',
+                choices: ["Yes, on this flash drive.", "Yes, on this drive flash.", "Yes, this on flash drive."],
+                correct: 0,
+                explain: '"Yes, on this flash drive." يعني "أيوه، على الفلاشة دي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, on this flash drive.', pr: 'يس، أون ذيس فلاش درايف', ar: 'أيوه، على الفلاشة دي.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'How many copies do you need?',
+                themAr: 'عايز كام نسخة؟',
+                choices: ["Ten copies, please.", "Ten please copies.", "Copies ten, please."],
+                correct: 0,
+                explain: '"Ten copies, please." يعني "عشر نسخ لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Ten copies, please.', pr: 'تين كوبيز بليز', ar: 'عشر نسخ لو سمحت.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'It will be ready in an hour.',
+                themAr: 'هيبقى جاهز في ساعة.',
+                choices: ["Fine. I will come back later.", "Fine. I come will back later.", "Fine. Will I come back later."],
+                correct: 0,
+                explain: '"Fine. I will come back later." يعني "تمام. هرجع بعدين.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Fine. I will come back later.', pr: 'فاين. آي ويل كام باك ليتر', ar: 'تمام. هرجع بعدين.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to print this file.', pr: 'آي وانت تو برينت ذيس فايل', ar: 'عايز أطبع الملف ده.' },
+            { en: 'Yes, on this flash drive.', pr: 'يس، أون ذيس فلاش درايف', ar: 'أيوه، على الفلاشة دي.' },
+            { en: 'Ten copies, please.', pr: 'تين كوبيز بليز', ar: 'عشر نسخ لو سمحت.' },
+            { en: 'Fine. I will come back later.', pr: 'فاين. آي ويل كام باك ليتر', ar: 'تمام. هرجع بعدين.' },
+        ],
+    },
 ];
 
 const quiz = [
