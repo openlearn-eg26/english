@@ -18860,6 +18860,57 @@ const lessons = [
             { en: 'I will send it in a message.', pr: 'آي ويل سيند إت إن ا ميسيج', ar: 'هبعتهولك في رسالة.' },
         ],
     },
+    {
+        id: 'lightbulb',
+        number: 370,
+        title: 'اشتري لمبة',
+        subtitle: 'اسأل عن نوع اللمبة',
+        intro: 'لمبة المطبخ باظت، ودخلت محل أدوات كهربائية تشتري غيرها. هتقول عايز إيه، وتسأل عن نوع النور، وتاخد اتنين. السعر في الحوار مثال خيالي للتدريب بس، مش سعر حقيقي.',
+        steps: [
+            {
+                scene: 'لمبة المطبخ باظت، ودخلت محل أدوات كهربائية. البياع بيقولك:',
+                them: 'Hello. Tell me what you need.',
+                themAr: 'أهلا. قولي محتاج إيه.',
+                choices: ["I need a light bulb for the kitchen.", "I need a light bulb to the kitchen.", "I need a bulb light for the kitchen."],
+                correct: 0,
+                explain: '"I need a light bulb for the kitchen." يعني "محتاج لمبة للمطبخ.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a light bulb for the kitchen.', pr: 'آي نيد ا لايت بالب فور ذا كيتشن', ar: 'محتاج لمبة للمطبخ.' },
+            },
+            {
+                scene: 'البياع بيسألك:',
+                them: 'Warm or cool light?',
+                themAr: 'نور دافي ولا أبيض؟',
+                choices: ["Warm white, please.", "Warm white, thanks you.", "Warm please white."],
+                correct: 0,
+                explain: '"Warm white, please." يعني "أبيض دافي، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Warm white, please.', pr: 'وورم وايت، بليز', ar: 'أبيض دافي، لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one is twenty pounds.',
+                themAr: 'دي بعشرين جنيه.',
+                choices: ["Give me two of these.", "Give me two of this.", "Give two me of these."],
+                correct: 0,
+                explain: '"Give me two of these." يعني "اديني اتنين من دول.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Give me two of these.', pr: 'جيف مي تو أوف ذيز', ar: 'اديني اتنين من دول.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Will that be all?',
+                themAr: 'كده كفاية؟',
+                choices: ["No, that is all. Thanks.", "No, that is all. Thank.", "No, that all is. Thanks."],
+                correct: 0,
+                explain: '"No, that is all. Thanks." يعني "لأ، كده كفاية. شكرا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'No, that is all. Thanks.', pr: 'نو، ذات إز أول. ثانكس', ar: 'لأ، كده كفاية. شكرا.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a light bulb for the kitchen.', pr: 'آي نيد ا لايت بالب فور ذا كيتشن', ar: 'محتاج لمبة للمطبخ.' },
+            { en: 'Warm white, please.', pr: 'وورم وايت، بليز', ar: 'أبيض دافي، لو سمحت.' },
+            { en: 'Give me two of these.', pr: 'جيف مي تو أوف ذيز', ar: 'اديني اتنين من دول.' },
+            { en: 'No, that is all. Thanks.', pr: 'نو، ذات إز أول. ثانكس', ar: 'لأ، كده كفاية. شكرا.' },
+        ],
+    },
 ];
 
 const quiz = [
