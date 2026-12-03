@@ -18758,6 +18758,57 @@ const lessons = [
             { en: 'Great. I will go that way.', pr: 'جريت. آي ويل جو ذات وي', ar: 'تمام. هروح من هناك.' },
         ],
     },
+    {
+        id: 'stairlight',
+        number: 368,
+        title: 'لمبة السلم مش شغالة',
+        subtitle: 'كلم بواب العمارة',
+        intro: 'لمبة السلم في العمارة مش شغالة، وبتكلم بواب العمارة عشان تبلغه. هتقوله المشكلة، وتقول من إمتى، وتسأل هيتصلح إمتى. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'لمبة السلم مش شغالة، ونزلت تكلم بواب العمارة:',
+                them: 'Good evening. Is everything okay?',
+                themAr: 'مساء الخير. كل حاجة تمام؟',
+                choices: ["The light in the stairs is not working.", "The light in the stairs not is working.", "The light is in the stairs not working."],
+                correct: 0,
+                explain: '"The light in the stairs is not working." يعني "لمبة السلم مش شغالة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The light in the stairs is not working.', pr: 'ذا لايت إن ذا ستيرز إز نوت ووركينج', ar: 'لمبة السلم مش شغالة.' },
+            },
+            {
+                scene: 'البواب بيسألك:',
+                them: 'Since when?',
+                themAr: 'من إمتى؟',
+                choices: ["Since yesterday evening.", "Since evening yesterday.", "Since yesterday the evening."],
+                correct: 0,
+                explain: '"Since yesterday evening." يعني "من امبارح بالليل.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Since yesterday evening.', pr: 'سنس يسترداي إيفنينج', ar: 'من امبارح بالليل.' },
+            },
+            {
+                scene: 'البواب بيقولك:',
+                them: 'I will tell the landlord.',
+                themAr: 'هقول لصاحب العمارة.',
+                choices: ["When will someone fix it?", "When someone will fix it?", "When will fix someone it?"],
+                correct: 0,
+                explain: '"When will someone fix it?" يعني "هيجي حد يصلحها إمتى؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'When will someone fix it?', pr: 'وين ويل سامون فيكس إت', ar: 'هيجي حد يصلحها إمتى؟' },
+            },
+            {
+                scene: 'البواب بيرد:',
+                them: 'Maybe tomorrow morning.',
+                themAr: 'يمكن بكرة الصبح.',
+                choices: ["Please let me know when he comes.", "Please let me know when comes he.", "Please me let know when he comes."],
+                correct: 0,
+                explain: '"Please let me know when he comes." يعني "لو سمحت قولي لما يجي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Please let me know when he comes.', pr: 'بليز ليت مي نو وين هيف كامز', ar: 'لو سمحت قولي لما يجي.' },
+            },
+        ],
+        phrases: [
+            { en: 'The light in the stairs is not working.', pr: 'ذا لايت إن ذا ستيرز إز نوت ووركينج', ar: 'لمبة السلم مش شغالة.' },
+            { en: 'Since yesterday evening.', pr: 'سنس يسترداي إيفنينج', ar: 'من امبارح بالليل.' },
+            { en: 'When will someone fix it?', pr: 'وين ويل سامون فيكس إت', ar: 'هيجي حد يصلحها إمتى؟' },
+            { en: 'Please let me know when he comes.', pr: 'بليز ليت مي نو وين هيف كامز', ar: 'لو سمحت قولي لما يجي.' },
+        ],
+    },
 ];
 
 const quiz = [
