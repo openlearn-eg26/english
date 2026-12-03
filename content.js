@@ -17789,6 +17789,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'tabletstand',
+        number: 349,
+        title: 'شراء حامل تابلت',
+        subtitle: 'اسأل عن المقاس',
+        intro: 'إنت في محل إلكترونيات وعايز تشتري حامل تابلت. هتسأل لو بيشيل التابلت بتاعك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل إلكترونيات وعايز تشتري حامل تابلت. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a tablet stand, please.", "I want please a tablet stand.", "I a want tablet stand, please."],
+                correct: 0,
+                explain: '"I want a tablet stand, please." يعني "عايز حامل تابلت لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a tablet stand, please.', pr: 'آي وانت ا تابلت ستاند بليز', ar: 'عايز حامل تابلت لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one is small and light.',
+                themAr: 'ده صغير وخفيف.',
+                choices: ["Does it fit my tablet?", "Does it fit tablet my?", "Does fit it my tablet?"],
+                correct: 0,
+                explain: '"Does it fit my tablet?" يعني "بيشيل التابلت بتاعي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it fit my tablet?', pr: 'داز إت فيت ماي تابلت', ar: 'بيشيل التابلت بتاعي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it fits all tablets.',
+                themAr: 'أيوه، بيشيل كل التابلت.',
+                choices: ["How much is it?", "How is much it?", "How much it is?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is ninety pounds.',
+                themAr: 'بتسعين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a tablet stand, please.', pr: 'آي وانت ا تابلت ستاند بليز', ar: 'عايز حامل تابلت لو سمحت.' },
+            { en: 'Does it fit my tablet?', pr: 'داز إت فيت ماي تابلت', ar: 'بيشيل التابلت بتاعي؟' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
