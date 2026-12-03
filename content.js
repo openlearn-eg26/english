@@ -19829,6 +19829,57 @@ const lessons = [
             { en: 'That is good. I will start today.', pr: 'ذات إز جود. آي ويل ستارت توداي', ar: 'ده كويس. هبدأ النهاردة.' },
         ],
     },
+    {
+        id: 'gymsignup',
+        number: 389,
+        title: 'اشتراك جيم',
+        subtitle: 'اسأل عن سعر الشهر',
+        intro: 'رحت الجيم اللي جنب البيت تسأل عن الاشتراك الشهري. هتسأل عن السعر، وتطلب حصة تجريبية مجانية، وتعرف ميعاد الفتح. الأسعار في الحوار أمثلة خيالية للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت الجيم اللي جنب البيت تسأل عن الاشتراك. الموظف بيسألك:',
+                them: 'Good evening. Are you interested in joining?',
+                themAr: 'مساء الخير. تحب تشترك؟',
+                choices: ["Yes. How much is one month?", "Yes. How much one month is?", "Yes. How is much one month?"],
+                correct: 0,
+                explain: '"Yes. How much is one month?" يعني "أيوه. الشهر بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. How much is one month?', pr: 'يس. هاو ماتش إز وان مانث', ar: 'أيوه. الشهر بكام؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'One month costs eight hundred pounds.',
+                themAr: 'الشهر بتمنميت جنيه.',
+                choices: ["Can I try one free session first?", "Can I try one session free first?", "Can I first try one free session?"],
+                correct: 0,
+                explain: '"Can I try one free session first?" يعني "أقدر أجرب حصة مجانية الأول؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I try one free session first?', pr: 'كان آي تراي وان فري سيشن فيرست', ar: 'أقدر أجرب حصة مجانية الأول؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Yes. The first session is free.',
+                themAr: 'أيوه. أول حصة مجانية.',
+                choices: ["What time does the gym open?", "What time the gym does open?", "What does time the gym open?"],
+                correct: 0,
+                explain: '"What time does the gym open?" يعني "الجيم بيفتح الساعة كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'What time does the gym open?', pr: 'وِن داز ذا جيم أوبن', ar: 'الجيم بيفتح الساعة كام؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'We open at six.',
+                themAr: 'بنفتح الساعة ستة.',
+                choices: ["Good. I will come tomorrow morning.", "Good. I will come morning tomorrow.", "Good. I come will tomorrow morning."],
+                correct: 0,
+                explain: '"Good. I will come tomorrow morning." يعني "كويس. هجيلك بكرة الصبح.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'We open at six.', pr: 'وي أوبن آت سيكس', ar: 'بنفتح الساعة ستة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. How much is one month?', pr: 'يس. هاو ماتش إز وان مانث', ar: 'أيوه. الشهر بكام؟' },
+            { en: 'Can I try one free session first?', pr: 'كان آي تراي وان فري سيشن فيرست', ar: 'أقدر أجرب حصة مجانية الأول؟' },
+            { en: 'What time does the gym open?', pr: 'وِن داز ذا جيم أوبن', ar: 'الجيم بيفتح الساعة كام؟' },
+            { en: 'We open at six.', pr: 'وي أوبن آت سيكس', ar: 'بنفتح الساعة ستة.' },
+        ],
+    },
 ];
 
 const quiz = [
