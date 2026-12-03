@@ -21104,6 +21104,57 @@ const lessons = [
             { en: 'Please send me the bus route by message.', pr: 'بليز سيند مي ذي باص روت باي ميسيج', ar: 'ابعتلي خط سير الأتوبيس في رسالة لو سمحت.' },
         ],
     },
+    {
+        id: 'gymlocker',
+        number: 414,
+        title: 'خزانة الجيم',
+        subtitle: 'استأجر خزانة',
+        intro: 'قررت تشترك في الجيم، فرحت تستأجر خزانة لحاجتك. هتسأل عن السعر، وتختار المقاس، وتسأل عن عربون المفتاح، وتاخد رقم الخزانة. السعر في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت مكتب استقبال الجيم عشان تستأجر خزانة:',
+                them: 'Good morning. Are you here to rent a locker?',
+                themAr: 'صباح الخير. جاي تستأجر خزانة؟',
+                choices: ["Yes. I want to rent a locker for a month.", "Yes. I want to rent for a month a locker.", "Yes. I want rent to a locker for a month."],
+                correct: 0,
+                explain: '"Yes. I want to rent a locker for a month." يعني "أيوه. عايز أستأجر خزانة لمدة شهر.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. I want to rent a locker for a month.', pr: 'يس. آي وانت تو رينت أ لاكر فور أ مانث', ar: 'أيوه. عايز أستأجر خزانة لمدة شهر.' },
+            },
+            {
+                scene: 'الموظف قالك أسعار الخزائن:',
+                them: 'The small locker is twenty pounds a month.',
+                themAr: 'الخزانة الصغيرة بعشرين جنيه في الشهر.',
+                choices: ["I will take the small locker.", "I will take the locker small.", "I take will the small locker."],
+                correct: 0,
+                explain: '"I will take the small locker." يعني "هاخد الخزانة الصغيرة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I will take the small locker.', pr: 'آي ويل تيك ذي سمول لاكر', ar: 'هاخد الخزانة الصغيرة.' },
+            },
+            {
+                scene: 'سألت عن عربون المفتاح:',
+                them: 'Please bring a padlock for the locker.',
+                themAr: 'هات قفل للخزانة لو سمحت.',
+                choices: ["Is the key deposit returned at the end?", "Is the key deposit returned at end the?", "Is returned the key deposit at the end?"],
+                correct: 0,
+                explain: '"Is the key deposit returned at the end?" يعني "عربون المفتاح بيرجع في الآخر؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the key deposit returned at the end?', pr: 'إز ذي كي ديبوزيت ريتيرند آت ذي إند', ar: 'عربون المفتاح بيرجع في الآخر؟' },
+            },
+            {
+                scene: 'اتأكدت من رقم الخزانة:',
+                them: 'Yes. The deposit is returned when the key comes back.',
+                themAr: 'أيوه. العربون بيرجع لما المفتاح يرجّع.',
+                choices: ["Good. Please write the locker number for me.", "Good. Please write for me the locker number.", "Good. Please write the locker for me number."],
+                correct: 0,
+                explain: '"Good. Please write the locker number for me." يعني "تمام. اكتبلي رقم الخزانة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. Please write the locker number for me.', pr: 'جود. بليز رايت ذي لاكر نمبر فور مي', ar: 'تمام. اكتبلي رقم الخزانة لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. I want to rent a locker for a month.', pr: 'يس. آي وانت تو رينت أ لاكر فور أ مانث', ar: 'أيوه. عايز أستأجر خزانة لمدة شهر.' },
+            { en: 'I will take the small locker.', pr: 'آي ويل تيك ذي سمول لاكر', ar: 'هاخد الخزانة الصغيرة.' },
+            { en: 'Is the key deposit returned at the end?', pr: 'إز ذي كي ديبوزيت ريتيرند آت ذي إند', ar: 'عربون المفتاح بيرجع في الآخر؟' },
+            { en: 'Good. Please write the locker number for me.', pr: 'جود. بليز رايت ذي لاكر نمبر فور مي', ar: 'تمام. اكتبلي رقم الخزانة لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
