@@ -20135,6 +20135,57 @@ const lessons = [
             { en: 'Fine. I will stay at home until noon.', pr: 'فاين. آي ويل ستاي آت هوم أنتيل نون', ar: 'تمام. هفضل في البيت لحد الضهر.' },
         ],
     },
+    {
+        id: 'neighbournoise',
+        number: 395,
+        title: 'كلام مع الجار',
+        subtitle: 'اطلب بهدوء تقليل الصوت',
+        intro: 'جارك بيسألك لو في حاجة، وانت عايز تقوله إن التليفزيون صوته عالي بالليل من غير ما تزعله. هتشرح المشكلة بهدوء، وتطلب منه يوطي الصوت، وتشكره. الحوار تدريب على الكلام المهذب بس.',
+        steps: [
+            {
+                scene: 'جارك في الشقة اللي جنبك بيسألك من الباب:',
+                them: 'Hello. Is something wrong?',
+                themAr: 'أهلاً. في حاجة؟',
+                choices: ["The television is very loud at night.", "The television is very loud in the night.", "The television very is loud at night."],
+                correct: 0,
+                explain: '"The television is very loud at night." يعني "التليفزيون صوته عالي جدًا بالليل.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The television is very loud at night.', pr: 'ذا تيليفيجن إز فيري لاود آت نايت', ar: 'التليفزيون صوته عالي جدًا بالليل.' },
+            },
+            {
+                scene: 'جارك بيقولك:',
+                them: 'I did not know. Sorry about that.',
+                themAr: 'ماكنتش أعرف. آسف على كده.',
+                choices: ["Could you turn the sound down after eleven?", "Could you turn the sound down after the eleven?", "Could you turn down the sound after eleven?"],
+                correct: 0,
+                explain: '"Could you turn the sound down after eleven?" يعني "تقدر توطي الصوت بعد الحداشر؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Could you turn the sound down after eleven?', pr: 'كود يو تيرن ذا ساوند داون آفتر إليفن', ar: 'تقدر توطي الصوت بعد الحداشر؟' },
+            },
+            {
+                scene: 'جارك بيقولك:',
+                them: 'Yes. I will turn the sound down.',
+                themAr: 'أيوه. هوطي الصوت.',
+                choices: ["Thank you. The walls are thin in this building.", "Thank you. The walls are thin at this building.", "Thank you. The walls is thin in this building."],
+                correct: 0,
+                explain: '"Thank you. The walls are thin in this building." يعني "شكرًا. الحيطة في العمارة دي رقيقة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. The walls are thin in this building.', pr: 'ثانك يو. ذا وولز آر ثين إن ذيس بيلدينج', ar: 'شكرًا. الحيطة في العمارة دي رقيقة.' },
+            },
+            {
+                scene: 'جارك بيقولك:',
+                them: 'I will tell my family tonight.',
+                themAr: 'هقول لأهلي بالليل.',
+                choices: ["That is very kind. Good night.", "That is very kind. Good the night.", "That very is kind. Good night."],
+                correct: 0,
+                explain: '"That is very kind. Good night." يعني "ده لطف كبير. تصبح على خير.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is very kind. Good night.', pr: 'ذات إز فيري كايند. جود نايت', ar: 'ده لطف كبير. تصبح على خير.' },
+            },
+        ],
+        phrases: [
+            { en: 'The television is very loud at night.', pr: 'ذا تيليفيجن إز فيري لاود آت نايت', ar: 'التليفزيون صوته عالي جدًا بالليل.' },
+            { en: 'Could you turn the sound down after eleven?', pr: 'كود يو تيرن ذا ساوند داون آفتر إليفن', ar: 'تقدر توطي الصوت بعد الحداشر؟' },
+            { en: 'Thank you. The walls are thin in this building.', pr: 'ثانك يو. ذا وولز آر ثين إن ذيس بيلدينج', ar: 'شكرًا. الحيطة في العمارة دي رقيقة.' },
+            { en: 'That is very kind. Good night.', pr: 'ذات إز فيري كايند. جود نايت', ar: 'ده لطف كبير. تصبح على خير.' },
+        ],
+    },
 ];
 
 const quiz = [
