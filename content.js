@@ -16871,6 +16871,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'inkbottle',
+        number: 331,
+        title: 'شراء زجاجة حبر',
+        subtitle: 'اسأل عن اللون',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري زجاجة حبر. هتسأل لو الحبر بييجف بسرعة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري زجاجة حبر. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a bottle of ink, please.", "I want please a bottle of ink.", "I a want bottle of ink, please."],
+                correct: 0,
+                explain: '"I want a bottle of ink, please." يعني "عايز زجاجة حبر لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a bottle of ink, please.', pr: 'آي وانت ا بوتل اوف إنك بليز', ar: 'عايز زجاجة حبر لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'We have black ink and blue ink.',
+                themAr: 'عندنا حبر أسود وحبر أزرق.',
+                choices: ["I want black ink for my fountain pen.", "I want black ink for fountain pen my.", "I want black ink my fountain pen for."],
+                correct: 0,
+                explain: '"I want black ink for my fountain pen." يعني "عايز حبر أسود لقلم الحبر بتاعي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want black ink for my fountain pen.', pr: 'آي وانت بلاك إنك فور ماي فاونتن بن', ar: 'عايز حبر أسود لقلم الحبر بتاعي.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This bottle is fifty millilitres.',
+                themAr: 'الزجاجة دي خمسين مللي.',
+                choices: ["Does the ink dry fast?", "Does the ink fast dry?", "Does ink the dry fast?"],
+                correct: 0,
+                explain: '"Does the ink dry fast?" يعني "الحبر بييجف بسرعة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does the ink dry fast?', pr: 'داز ذا إنك دراي فاست', ar: 'الحبر بييجف بسرعة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it dries in seconds.',
+                themAr: 'أيوه، بييجف في ثواني.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a bottle of ink, please.', pr: 'آي وانت ا بوتل اوف إنك بليز', ar: 'عايز زجاجة حبر لو سمحت.' },
+            { en: 'I want black ink for my fountain pen.', pr: 'آي وانت بلاك إنك فور ماي فاونتن بن', ar: 'عايز حبر أسود لقلم الحبر بتاعي.' },
+            { en: 'Does the ink dry fast?', pr: 'داز ذا إنك دراي فاست', ar: 'الحبر بييجف بسرعة؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
