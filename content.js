@@ -18146,6 +18146,57 @@ const lessons = [
             { en: 'Sounds good. I will take it.', pr: 'ساوندز جود. آي ويل تيك إت', ar: 'صوته حلو. هاخده.' },
         ],
     },
+    {
+        id: 'packagedelivery',
+        number: 356,
+        title: 'استلام الطلب من الدليفري',
+        subtitle: 'اسأل مين على الباب',
+        intro: 'إنت في البيت والجرس رن. الدليفري جايبلك طرد. هتسأل مين على الباب، وتفتح له، وتسأل لو محتاج تدفع حاجة. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'الجرس رن وحد على الباب. بتسأل:',
+                them: 'Delivery!',
+                themAr: 'دليفري!',
+                choices: ["Who is it?", "Who it is?", "Is who it?"],
+                correct: 0,
+                explain: '"Who is it?" يعني "مين؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Who is it?', pr: 'هو إز إت', ar: 'مين؟' },
+            },
+            {
+                scene: 'الدليفري بيقولك:',
+                them: 'I have a package for you.',
+                themAr: 'معايا طرد ليك.',
+                choices: ["I will open the door.", "I will open door the.", "I open will the door."],
+                correct: 0,
+                explain: '"I will open the door." يعني "هفتح الباب.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I will open the door.', pr: 'آي ويل أوبن ذا دور', ar: 'هفتح الباب.' },
+            },
+            {
+                scene: 'الدليفري بيقولك:',
+                them: 'Please sign here.',
+                themAr: 'لو سمحت وقّع هنا.',
+                choices: ["Do I need to pay anything?", "Do need I to pay anything?", "Do I to need pay anything?"],
+                correct: 0,
+                explain: '"Do I need to pay anything?" يعني "محتاج أدفع حاجة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do I need to pay anything?', pr: 'دو آي نيد تو باي إنيثينج', ar: 'محتاج أدفع حاجة؟' },
+            },
+            {
+                scene: 'الدليفري بيقولك:',
+                them: 'No, it is already paid.',
+                themAr: 'لأ، مدفوع خلاص.',
+                choices: ["Thank you. Have a good day.", "Thank you. Have a day good.", "Thank you. Have good a day."],
+                correct: 0,
+                explain: '"Thank you. Have a good day." يعني "شكرا. يوم سعيد.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. Have a good day.', pr: 'ثانك يو. هاف ا جود داي', ar: 'شكرا. يوم سعيد.' },
+            },
+        ],
+        phrases: [
+            { en: 'Who is it?', pr: 'هو إز إت', ar: 'مين؟' },
+            { en: 'I will open the door.', pr: 'آي ويل أوبن ذا دور', ar: 'هفتح الباب.' },
+            { en: 'Do I need to pay anything?', pr: 'دو آي نيد تو باي إنيثينج', ar: 'محتاج أدفع حاجة؟' },
+            { en: 'Thank you. Have a good day.', pr: 'ثانك يو. هاف ا جود داي', ar: 'شكرا. يوم سعيد.' },
+        ],
+    },
 ];
 
 const quiz = [
