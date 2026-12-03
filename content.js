@@ -20849,6 +20849,57 @@ const lessons = [
             { en: 'Can I exchange the uniform if the size is wrong?', pr: 'كان آي إكستشينج ذي يونيفورم إف ذي سايز إز رونج', ar: 'أقدر أستبدل اليونيفورم لو المقاس غلط؟' },
         ],
     },
+    {
+        id: 'waterdelivery',
+        number: 409,
+        title: 'توصيل المياه',
+        subtitle: 'اطلب جالونين مياه',
+        intro: 'خلصت مياه البيت، فاتصلت بمحل توصيل المياه. هتقول عايز كام جالون، وتدي العنوان، وتسأل عن ميعاد التوصيل، وتوافق على السعر. السعر في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'اتصلت بمحل توصيل المياه:',
+                them: 'Good morning. How many water bottles do you need?',
+                themAr: 'صباح الخير. محتاج كام جالون مياه؟',
+                choices: ["I need two bottles of water, please.", "I need two bottles water of, please.", "I need bottles two of water, please."],
+                correct: 0,
+                explain: '"I need two bottles of water, please." يعني "محتاج جالونين مياه لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need two bottles of water, please.', pr: 'آي نيد تو بوتلز أوف ووتر، بليز', ar: 'محتاج جالونين مياه لو سمحت.' },
+            },
+            {
+                scene: 'الموظف بيسأل عن العنوان:',
+                them: 'Where should we deliver the bottles?',
+                themAr: 'نوصّل الجالونات فين؟',
+                choices: ["Please deliver the bottles to my flat.", "Please deliver the bottles to flat my.", "Please the bottles deliver to my flat."],
+                correct: 0,
+                explain: '"Please deliver the bottles to my flat." يعني "وصّل الجالونات لشقتي لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Please deliver the bottles to my flat.', pr: 'بليز ديليفر ذي بوتلز تو ماي فلات', ar: 'وصّل الجالونات لشقتي لو سمحت.' },
+            },
+            {
+                scene: 'قالك ميعاد التوصيل، وإنت بتتأكد:',
+                them: 'We can deliver this evening.',
+                themAr: 'نقدر نوصّل النهاردة بالليل.',
+                choices: ["What time will the delivery arrive?", "What time the delivery will arrive?", "What time will arrive the delivery?"],
+                correct: 0,
+                explain: '"What time will the delivery arrive?" يعني "التوصيل هيوصل الساعة كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'What time will the delivery arrive?', pr: 'وات تايم ويل ذي ديليفري أرايف', ar: 'التوصيل هيوصل الساعة كام؟' },
+            },
+            {
+                scene: 'سألت عن حساب التوصيل:',
+                them: 'The delivery costs sixty pounds.',
+                themAr: 'التوصيل بستين جنيه.',
+                choices: ["That is fine. Please bring the water this evening.", "That is fine. Please bring this evening the water.", "That fine is. Please bring the water this evening."],
+                correct: 0,
+                explain: '"That is fine. Please bring the water this evening." يعني "ده تمام. وصّلوا المياه النهاردة بالليل.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is fine. Please bring the water this evening.', pr: 'ذات إز فاين. بليز برينج ذي ووتر ذيس إيفنينج', ar: 'ده تمام. وصّلوا المياه النهاردة بالليل.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need two bottles of water, please.', pr: 'آي نيد تو بوتلز أوف ووتر، بليز', ar: 'محتاج جالونين مياه لو سمحت.' },
+            { en: 'Please deliver the bottles to my flat.', pr: 'بليز ديليفر ذي بوتلز تو ماي فلات', ar: 'وصّل الجالونات لشقتي لو سمحت.' },
+            { en: 'What time will the delivery arrive?', pr: 'وات تايم ويل ذي ديليفري أرايف', ar: 'التوصيل هيوصل الساعة كام؟' },
+            { en: 'That is fine. Please bring the water this evening.', pr: 'ذات إز فاين. بليز برينج ذي ووتر ذيس إيفنينج', ar: 'ده تمام. وصّلوا المياه النهاردة بالليل.' },
+        ],
+    },
 ];
 
 const quiz = [
