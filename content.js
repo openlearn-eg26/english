@@ -20390,6 +20390,57 @@ const lessons = [
             { en: 'Thank you. Can I pay the fee today?', pr: 'ثانك يو. كان آي باي ذا في توداي', ar: 'شكرًا. أقدر أدفع الرسوم النهاردة؟' },
         ],
     },
+    {
+        id: 'schoolenroll',
+        number: 400,
+        title: 'كورس إنجليزي',
+        subtitle: 'اسأل عن المستوى والسعر',
+        intro: 'رحت معهد لغات تسأل عن كورس إنجليزي. هتقول إنك عايز تحسن إنجليزيتك، وتسأل عن عدد الطلبة في الفصل، وعن السعر، وتطلب حصة بالليل. السعر وعدد الطلبة في الحوار أمثلة خيالية للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت معهد لغات تسأل عن كورس إنجليزي. الموظف بيسألك:',
+                them: 'Good afternoon. Are you interested in a course?',
+                themAr: 'مساء الخير. مهتم بكورس؟',
+                choices: ["Yes. I want to improve my English.", "Yes. I want to improve English my.", "Yes. I want improve to my English."],
+                correct: 0,
+                explain: '"Yes. I want to improve my English." يعني "أيوه. عايز أحسن إنجليزيتي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. I want to improve my English.', pr: 'يس. آي وانت تو إمبروف ماي إنجليش', ar: 'أيوه. عايز أحسن إنجليزيتي.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'We have classes in the morning and the evening.',
+                themAr: 'عندنا حصص الصبح وبالليل.',
+                choices: ["How many students are in a class?", "How many students is in a class?", "How many students are in class a?"],
+                correct: 0,
+                explain: '"How many students are in a class?" يعني "كام طالب في الفصل؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How many students are in a class?', pr: 'هاو ميني ستيودنتس آر إن ا كلاس', ar: 'كام طالب في الفصل؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'There are eight students in a class.',
+                themAr: 'في تمن طلبة في الفصل.',
+                choices: ["How much is the course?", "How much the course is?", "How is much the course?"],
+                correct: 0,
+                explain: '"How much is the course?" يعني "الكورس بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is the course?', pr: 'هاو ماتش إز ذا كورس', ar: 'الكورس بكام؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'The course costs one thousand pounds.',
+                themAr: 'الكورس بألف جنيه.',
+                choices: ["Can I join the evening class?", "Can I join the class evening?", "Can I the join evening class?"],
+                correct: 0,
+                explain: '"Can I join the evening class?" يعني "أقدر أدخل حصة بالليل؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I join the evening class?', pr: 'كان آي جوين ذي إيفنينج كلاس', ar: 'أقدر أدخل حصة بالليل؟' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. I want to improve my English.', pr: 'يس. آي وانت تو إمبروف ماي إنجليش', ar: 'أيوه. عايز أحسن إنجليزيتي.' },
+            { en: 'How many students are in a class?', pr: 'هاو ميني ستيودنتس آر إن ا كلاس', ar: 'كام طالب في الفصل؟' },
+            { en: 'How much is the course?', pr: 'هاو ماتش إز ذا كورس', ar: 'الكورس بكام؟' },
+            { en: 'Can I join the evening class?', pr: 'كان آي جوين ذي إيفنينج كلاس', ar: 'أقدر أدخل حصة بالليل؟' },
+        ],
+    },
 ];
 
 const quiz = [
