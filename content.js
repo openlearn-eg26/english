@@ -17636,6 +17636,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'ringlight',
+        number: 346,
+        title: 'شراء رينج لايت',
+        subtitle: 'اسأل عن الستاند',
+        intro: 'إنت في محل إلكترونيات وعايز تشتري رينج لايت. هتسأل لو بتيجي بستاند. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل إلكترونيات وعايز تشتري رينج لايت. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a ring light, please.", "I want please a ring light.", "I a want ring light, please."],
+                correct: 0,
+                explain: '"I want a ring light, please." يعني "عايز رينج لايت لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a ring light, please.', pr: 'آي وانت ا رينج لايت بليز', ar: 'عايز رينج لايت لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one has three light modes.',
+                themAr: 'دي فيها تلات أوضاع للنور.',
+                choices: ["Does it come with a stand?", "Does it come with stand a?", "Does come it with a stand?"],
+                correct: 0,
+                explain: '"Does it come with a stand?" يعني "بتيجي بستاند؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it come with a stand?', pr: 'داز إت كام ويذ ا ستاند', ar: 'بتيجي بستاند؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it comes with a stand.',
+                themAr: 'أيوه، بتيجي بستاند.',
+                choices: ["How much is it?", "How is much it?", "How much it is?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is two hundred and twenty pounds.',
+                themAr: 'بمتين وعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a ring light, please.', pr: 'آي وانت ا رينج لايت بليز', ar: 'عايز رينج لايت لو سمحت.' },
+            { en: 'Does it come with a stand?', pr: 'داز إت كام ويذ ا ستاند', ar: 'بتيجي بستاند؟' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
