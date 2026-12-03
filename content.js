@@ -16973,6 +16973,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'powerstrip',
+        number: 333,
+        title: 'شراء مشترك كهرباء',
+        subtitle: 'اسأل عن الفتحات',
+        intro: 'إنت في محل إلكترونيات وعايز تشتري مشترك كهرباء. هتسأل لو السلك طويل. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل إلكترونيات وعايز تشتري مشترك كهرباء. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a power strip, please.", "I want please a power strip.", "I a want power strip, please."],
+                correct: 0,
+                explain: '"I want a power strip, please." يعني "عايز مشترك كهرباء لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a power strip, please.', pr: 'آي وانت ا باور ستريب بليز', ar: 'عايز مشترك كهرباء لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one has six sockets.',
+                themAr: 'ده فيه ست فتحات.',
+                choices: ["Is the cable long?", "Is the long cable?", "Is cable the long?"],
+                correct: 0,
+                explain: '"Is the cable long?" يعني "السلك طويل؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the cable long?', pr: 'إز ذا كيبل لونج', ar: 'السلك طويل؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, the cable is two metres.',
+                themAr: 'أيوه، السلك مترين.',
+                choices: ["How much is it?", "How is much it?", "How much it is?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is one hundred and fifty pounds.',
+                themAr: 'بمية وخمسين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a power strip, please.', pr: 'آي وانت ا باور ستريب بليز', ar: 'عايز مشترك كهرباء لو سمحت.' },
+            { en: 'Is the cable long?', pr: 'إز ذا كيبل لونج', ar: 'السلك طويل؟' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
