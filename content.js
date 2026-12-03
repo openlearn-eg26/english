@@ -17993,6 +17993,57 @@ const lessons = [
             { en: 'Great. I will take it.', pr: 'جريت. آي ويل تيك إت', ar: 'عظيم. هاخده.' },
         ],
     },
+    {
+        id: 'officechair',
+        number: 353,
+        title: 'شراء كرسي مكتب',
+        subtitle: 'اسأل عن الارتفاع',
+        intro: 'إنت في محل أثاث وعايز تشتري كرسي مكتب. هتسأل لو تقدر تجربه، وهل الارتفاع بيتظبط. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أثاث وعايز تشتري كرسي مكتب. بتقول للبياع:',
+                them: 'Hello. Can I help you?',
+                themAr: 'أهلا. أقدر أساعدك؟',
+                choices: ["I want an office chair, please.", "I want please an office chair.", "I a want office chair, please."],
+                correct: 0,
+                explain: '"I want an office chair, please." يعني "عايز كرسي مكتب لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want an office chair, please.', pr: 'آي وانت ان أوفيس تشير بليز', ar: 'عايز كرسي مكتب لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one has good support.',
+                themAr: 'اللي ده بيسند الضهر كويس.',
+                choices: ["Can I try it?", "Can I it try?", "Can try I it?"],
+                correct: 0,
+                explain: '"Can I try it?" يعني "أقدر أجربه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I try it?', pr: 'كان آي تراي إت', ar: 'أقدر أجربه؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Sure, sit down.',
+                themAr: 'أكيد، اقعد.',
+                choices: ["Is the height adjustable?", "Is the height adjust?", "Is height the adjustable?"],
+                correct: 0,
+                explain: '"Is the height adjustable?" يعني "الارتفاع بيتظبط؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the height adjustable?', pr: 'إز ذا هايت أدفاستبل', ar: 'الارتفاع بيتظبط؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it goes up and down.',
+                themAr: 'أيوه، بيطلع وينزل.',
+                choices: ["Great. I will take this one.", "Great. I will this take one.", "Great. Will I take this one."],
+                correct: 0,
+                explain: '"Great. I will take this one." يعني "عظيم. هاخد ده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Great. I will take this one.', pr: 'جريت. آي ويل تيك ذيس وانت', ar: 'عظيم. هاخد ده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want an office chair, please.', pr: 'آي وانت ان أوفيس تشير بليز', ar: 'عايز كرسي مكتب لو سمحت.' },
+            { en: 'Can I try it?', pr: 'كان آي تراي إت', ar: 'أقدر أجربه؟' },
+            { en: 'Is the height adjustable?', pr: 'إز ذا هايت أدفاستبل', ar: 'الارتفاع بيتظبط؟' },
+            { en: 'Great. I will take this one.', pr: 'جريت. آي ويل تيك ذيس وانت', ar: 'عظيم. هاخد ده.' },
+        ],
+    },
 ];
 
 const quiz = [
