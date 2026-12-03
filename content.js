@@ -19523,6 +19523,57 @@ const lessons = [
             { en: 'Do I need to bring a photo?', pr: 'دو آي نيد تو برينج ا فوتو', ar: 'محتاج أجيب صورة؟' },
         ],
     },
+    {
+        id: 'hospitalvisit',
+        number: 383,
+        title: 'زيارة في المستشفى',
+        subtitle: 'اسأل عن ميعاد الزيارة',
+        intro: 'رحت المستشفى تزور عمك، وبتسأل موظف الاستقبال. هتقول بتزور مين، وتعرف ميعاد الزيارة، وتسأل عن الأسانسير. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'رحت المستشفى تزور عمك. موظف الاستقبال بيسألك:',
+                them: 'Good afternoon. Who are you visiting?',
+                themAr: 'مساء الخير. بتزور مين؟',
+                choices: ["I am visiting my uncle in room twelve.", "I am visiting my uncle in twelve room.", "I visiting am my uncle in room twelve."],
+                correct: 0,
+                explain: '"I am visiting my uncle in room twelve." يعني "أنا بزور عمي في أوضة اتناشر.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am visiting my uncle in room twelve.', pr: 'آي آم فيزيتينج ماي أنكل إن روم تويلڤ', ar: 'أنا بزور عمي في أوضة اتناشر.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Visiting hours begin at four.',
+                themAr: 'الزيارة بتبدأ الساعة أربعة.',
+                choices: ["Can I wait in the hall?", "Can I wait in hall the?", "Can wait I in the hall?"],
+                correct: 0,
+                explain: '"Visiting hours begin at four." يعني "الزيارة بتبدأ الساعة أربعة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Visiting hours begin at four.', pr: 'فيزيتينج آورز بيجين آت فور', ar: 'أقدر أستنى في الصالة؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'The chairs are near the lift.',
+                themAr: 'الكراسي جنب الأسانسير.',
+                choices: ["Where is the lift, please?", "Where the lift is, please?", "Where is lift the, please?"],
+                correct: 0,
+                explain: '"Where is the lift, please?" يعني "الأسانسير فين، لو سمحت؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Where is the lift, please?', pr: 'وير إز ذا ليفت، بليز', ar: 'الأسانسير فين، لو سمحت؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'At the end of the corridor.',
+                themAr: 'في آخر الممر.',
+                choices: ["Thanks for your help.", "Thanks for your helps.", "Thanks to your help."],
+                correct: 0,
+                explain: '"Thanks for your help." يعني "شكرا على مساعدتك.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thanks for your help.', pr: 'ثانكس فور يور هيلب', ar: 'شكرا على مساعدتك.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am visiting my uncle in room twelve.', pr: 'آي آم فيزيتينج ماي أنكل إن روم تويلڤ', ar: 'أنا بزور عمي في أوضة اتناشر.' },
+            { en: 'Visiting hours begin at four.', pr: 'فيزيتينج آورز بيجين آت فور', ar: 'أقدر أستنى في الصالة؟' },
+            { en: 'Where is the lift, please?', pr: 'وير إز ذا ليفت، بليز', ar: 'الأسانسير فين، لو سمحت؟' },
+            { en: 'Thanks for your help.', pr: 'ثانكس فور يور هيلب', ar: 'شكرا على مساعدتك.' },
+        ],
+    },
 ];
 
 const quiz = [
