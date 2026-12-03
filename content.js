@@ -18095,6 +18095,57 @@ const lessons = [
             { en: 'Perfect. Please send it.', pr: 'بيرفكت. بليز سيند إت', ar: 'تمام. ابعتوه لو سمحت.' },
         ],
     },
+    {
+        id: 'microphone',
+        number: 355,
+        title: 'شراء ميكروفون',
+        subtitle: 'اسأل عن الوصلة',
+        intro: 'إنت في محل إلكترونيات وعايز تشتري ميكروفون للكمبيوتر. هتسأل لو بيشتغل على اللابتوب، والصوت واضح ولا لأ. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل إلكترونيات وعايز تشتري ميكروفون للكمبيوتر. بتقول للبياع:',
+                them: 'Hello. What do you need?',
+                themAr: 'أهلا. محتاج إيه؟',
+                choices: ["I want a microphone, please.", "I want please a microphone.", "I a want microphone, please."],
+                correct: 0,
+                explain: '"I want a microphone, please." يعني "عايز ميكروفون لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a microphone, please.', pr: 'آي وانت ا مايكروفون بليز', ar: 'عايز ميكروفون لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one plugs into the computer.',
+                themAr: 'ده بيتوصل بالكمبيوتر.',
+                choices: ["Does it work with a laptop?", "Does it work with laptop a?", "Does work it with a laptop?"],
+                correct: 0,
+                explain: '"Does it work with a laptop?" يعني "بيشتغل على اللابتوب؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it work with a laptop?', pr: 'داز إت ويرك ويذ ا لابتوب', ar: 'بيشتغل على اللابتوب؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it works with any laptop.',
+                themAr: 'أيوه، بيشتغل على أي لابتوب.',
+                choices: ["Is the sound clear?", "Is the sound clear is?", "Is clear the sound?"],
+                correct: 0,
+                explain: '"Is the sound clear?" يعني "الصوت واضح؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the sound clear?', pr: 'إز ذا ساوند كليير', ar: 'الصوت واضح؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is very clear.',
+                themAr: 'أيوه، واضح جدا.',
+                choices: ["Sounds good. I will take it.", "Sounds good. I take will it.", "Sounds good. Will I take it."],
+                correct: 0,
+                explain: '"Sounds good. I will take it." يعني "صوته حلو. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Sounds good. I will take it.', pr: 'ساوندز جود. آي ويل تيك إت', ar: 'صوته حلو. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a microphone, please.', pr: 'آي وانت ا مايكروفون بليز', ar: 'عايز ميكروفون لو سمحت.' },
+            { en: 'Does it work with a laptop?', pr: 'داز إت ويرك ويذ ا لابتوب', ar: 'بيشتغل على اللابتوب؟' },
+            { en: 'Is the sound clear?', pr: 'إز ذا ساوند كليير', ar: 'الصوت واضح؟' },
+            { en: 'Sounds good. I will take it.', pr: 'ساوندز جود. آي ويل تيك إت', ar: 'صوته حلو. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
