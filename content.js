@@ -19472,6 +19472,57 @@ const lessons = [
             { en: 'Can I see it tomorrow?', pr: 'كان آي سي إت تومورو', ar: 'أقدر أشوفها بكرة؟' },
         ],
     },
+    {
+        id: 'studentcard',
+        number: 382,
+        title: 'جددت كارنيه الكلية',
+        subtitle: 'روح شؤون الطلبة',
+        intro: 'رحت الجامعة تجدد كارنيه الكلية، وبتسأل عن مكتب شؤون الطلبة. هتسأل عن المكتب، وتطلب التجديد، وتسأل عن الفورم والصورة. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'رحت الجامعة تجدد كارنيه الكلية. موظف الاستقبال بيقولك:',
+                them: 'Good morning. Can I help you find an office?',
+                themAr: 'صباح الخير. أقدر أساعدك تلاقي مكتب؟',
+                choices: ["I am looking for the student affairs office.", "I am looking for the office affairs student.", "I looking am for the student affairs office."],
+                correct: 0,
+                explain: '"I am looking for the student affairs office." يعني "أنا بدور على مكتب شؤون الطلبة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am looking for the student affairs office.', pr: 'آي آم لوكينج فور ذا ستيودنت أفيرز أوفيس', ar: 'أنا بدور على مكتب شؤون الطلبة.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'The student affairs office is on the second floor.',
+                themAr: 'مكتب شؤون الطلبة في الدور التاني.',
+                choices: ["I want to renew my student card.", "I want to renew my card student.", "I want renew to my student card."],
+                correct: 0,
+                explain: '"I want to renew my student card." يعني "عايز أجدد كارنيه الكلية.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want to renew my student card.', pr: 'آي وانت تو رينيو ماي ستيودنت كارد', ar: 'عايز أجدد كارنيه الكلية.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Please complete this form.',
+                themAr: 'املا الفورم ده، لو سمحت.',
+                choices: ["Where do I write my name?", "Where I do write my name?", "Where do write I my name?"],
+                correct: 0,
+                explain: '"Where do I write my name?" يعني "أكتب اسمي فين؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Where do I write my name?', pr: 'وير دو آي رايت ماي نيم', ar: 'أكتب اسمي فين؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'At the top of the page.',
+                themAr: 'في أول الصفحة.',
+                choices: ["Do I need to bring a photo?", "Do I need to bring a photo for?", "Do I bring need to a photo?"],
+                correct: 0,
+                explain: '"Do I need to bring a photo?" يعني "محتاج أجيب صورة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do I need to bring a photo?', pr: 'دو آي نيد تو برينج ا فوتو', ar: 'محتاج أجيب صورة؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for the student affairs office.', pr: 'آي آم لوكينج فور ذا ستيودنت أفيرز أوفيس', ar: 'أنا بدور على مكتب شؤون الطلبة.' },
+            { en: 'I want to renew my student card.', pr: 'آي وانت تو رينيو ماي ستيودنت كارد', ar: 'عايز أجدد كارنيه الكلية.' },
+            { en: 'Where do I write my name?', pr: 'وير دو آي رايت ماي نيم', ar: 'أكتب اسمي فين؟' },
+            { en: 'Do I need to bring a photo?', pr: 'دو آي نيد تو برينج ا فوتو', ar: 'محتاج أجيب صورة؟' },
+        ],
+    },
 ];
 
 const quiz = [
