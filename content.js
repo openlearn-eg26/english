@@ -17330,6 +17330,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'wristrest',
+        number: 340,
+        title: 'شراء مسند معصم',
+        subtitle: 'اسأل لو مريح',
+        intro: 'إنت في محل كمبيوتر وعايز تشتري مسند معصم للكيبورد. هتسأل لو مريح. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل كمبيوتر وعايز تشتري مسند معصم. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a wrist rest for my keyboard, please.", "I want please a wrist rest for my keyboard.", "I a want wrist rest for my keyboard, please."],
+                correct: 0,
+                explain: '"I want a wrist rest for my keyboard, please." يعني "عايز مسند معصم للكيبورد لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a wrist rest for my keyboard, please.', pr: 'آي وانت ا ريست ريست فور ماي كيبورد بليز', ar: 'عايز مسند معصم للكيبورد لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one is memory foam.',
+                themAr: 'اللي ده فوم طبي.',
+                choices: ["Is it comfortable?", "Is comfortable it?", "It is comfortable?"],
+                correct: 0,
+                explain: '"Is it comfortable?" يعني "هو مريح؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it comfortable?', pr: 'إز إت كومفورتابل', ar: 'هو مريح؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is very comfortable.',
+                themAr: 'أيوه، مريح جدا.',
+                choices: ["How much is it?", "How is much it?", "How much it is?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is eighty pounds.',
+                themAr: 'بتمانين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a wrist rest for my keyboard, please.', pr: 'آي وانت ا ريست ريست فور ماي كيبورد بليز', ar: 'عايز مسند معصم للكيبورد لو سمحت.' },
+            { en: 'Is it comfortable?', pr: 'إز إت كومفورتابل', ar: 'هو مريح؟' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
