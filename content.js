@@ -20339,6 +20339,57 @@ const lessons = [
             { en: 'Thank you. Is there anything to pay?', pr: 'ثانك يو. إز ذير إنيثينج تو باي', ar: 'شكرًا. في حاجة أدفعها؟' },
         ],
     },
+    {
+        id: 'visaoffice',
+        number: 399,
+        title: 'مكتب التأشيرات',
+        subtitle: 'اسأل عن الأوراق والمدة',
+        intro: 'رحت مكتب التأشيرات تسأل عن فيزا زيارة. هتقول بتقدم على إيه، وتوري الأوراق اللي معاك، وتسأل الفيزا بتاخد قد إيه، وتسأل عن دفع الرسوم. المدة والرسوم في الحوار أمثلة خيالية للتدريب بس، وكل مكتب له شروطه.',
+        steps: [
+            {
+                scene: 'رحت مكتب التأشيرات تسأل عن فيزا زيارة. الموظف بيسألك:',
+                them: 'Good morning. What are you applying for?',
+                themAr: 'صباح الخير. بتقدم على إيه؟',
+                choices: ["I want to apply for a visit visa.", "I want to apply for a visa visit.", "I want apply to for a visit visa."],
+                correct: 0,
+                explain: '"I want to apply for a visit visa." يعني "عايز أقدم على فيزا زيارة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want to apply for a visit visa.', pr: 'آي وانت تو أبلاي فور ا فيزيت فيزا', ar: 'عايز أقدم على فيزا زيارة.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'Do you have all the papers?',
+                themAr: 'معاك كل الأوراق؟',
+                choices: ["I have the form and my passport.", "I have the form and passport my.", "I has the form and my passport."],
+                correct: 0,
+                explain: '"I have the form and my passport." يعني "معايا الاستمارة والباسبور.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I have the form and my passport.', pr: 'آي هاف ذا فورم آند ماي باسبورت', ar: 'معايا الاستمارة والباسبور.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'You also need a photo and a bank statement.',
+                themAr: 'محتاج كمان صورة وكشف حساب من البنك.',
+                choices: ["How long does the visa take?", "How long the visa does take?", "How long does take the visa?"],
+                correct: 0,
+                explain: '"How long does the visa take?" يعني "الفيزا بتاخد وقت قد إيه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How long does the visa take?', pr: 'هاو لونج داز ذا فيزا تيك', ar: 'الفيزا بتاخد وقت قد إيه؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'The visa takes about ten days.',
+                themAr: 'الفيزا بتاخد حوالي عشرة أيام.',
+                choices: ["Thank you. Can I pay the fee today?", "Thank you. Can I pay the fee the today?", "Thank you. Can I the pay fee today?"],
+                correct: 0,
+                explain: '"Thank you. Can I pay the fee today?" يعني "شكرًا. أقدر أدفع الرسوم النهاردة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. Can I pay the fee today?', pr: 'ثانك يو. كان آي باي ذا في توداي', ar: 'شكرًا. أقدر أدفع الرسوم النهاردة؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to apply for a visit visa.', pr: 'آي وانت تو أبلاي فور ا فيزيت فيزا', ar: 'عايز أقدم على فيزا زيارة.' },
+            { en: 'I have the form and my passport.', pr: 'آي هاف ذا فورم آند ماي باسبورت', ar: 'معايا الاستمارة والباسبور.' },
+            { en: 'How long does the visa take?', pr: 'هاو لونج داز ذا فيزا تيك', ar: 'الفيزا بتاخد وقت قد إيه؟' },
+            { en: 'Thank you. Can I pay the fee today?', pr: 'ثانك يو. كان آي باي ذا في توداي', ar: 'شكرًا. أقدر أدفع الرسوم النهاردة؟' },
+        ],
+    },
 ];
 
 const quiz = [
