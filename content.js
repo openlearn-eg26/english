@@ -18605,6 +18605,57 @@ const lessons = [
             { en: 'Thanks. See you soon.', pr: 'ثانكس. سي يو سون', ar: 'شكرا. أشوفك قريب.' },
         ],
     },
+    {
+        id: 'atmcard',
+        number: 365,
+        title: 'الكارت اتحشر في الماكينة',
+        subtitle: 'كلم موظف البنك',
+        intro: 'الكارت بتاعك اتحشر في ماكينة الصراف. هتدخل البنك وتشرح للموظف إيه اللي حصل، وتجاوب على أسئلته. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'الكارت بتاعك اتحشر في الماكينة. دخلت البنك وبتكلم الموظف:',
+                them: 'Hello. What is the problem?',
+                themAr: 'أهلا. المشكلة إيه؟',
+                choices: ["The machine kept my card.", "The machine my kept card.", "The kept machine my card."],
+                correct: 0,
+                explain: '"The machine kept my card." يعني "الماكينة خدت الكارت بتاعي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The machine kept my card.', pr: 'ذا ماشين كيبت ماي كارد', ar: 'الماكينة خدت الكارت بتاعي.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'Which machine did you use?',
+                themAr: 'إنت استخدمت أنهي ماكينة؟',
+                choices: ["The one outside, on the left.", "The one outside, left on the.", "The outside one, on left the."],
+                correct: 0,
+                explain: '"The one outside, on the left." يعني "اللي بره، على الشمال.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The one outside, on the left.', pr: 'ذا ون أوتسايد، أون ذا ليفت', ar: 'اللي بره، على الشمال.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Can I see your ID, please?',
+                themAr: 'ممكن أشوف البطاقة بتاعتك؟',
+                choices: ["Here is my ID card.", "Here my is ID card.", "Here is ID my card."],
+                correct: 0,
+                explain: '"Here is my ID card." يعني "اهي بطاقة الهوية بتاعتي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Here is my ID card.', pr: 'هير إز ماي آي دي كارد', ar: 'اهي بطاقة الهوية بتاعتي.' },
+            },
+            {
+                scene: 'الموظف رجع بالكارت:',
+                them: 'Your card was stuck. Here it is.',
+                themAr: 'الكارت بتاعك كان محشور. اهو.',
+                choices: ["Thank you. That is a big help.", "Thank you. That is a help big.", "Thank you. A big is help that."],
+                correct: 0,
+                explain: '"Thank you. That is a big help." يعني "شكرا. ده ساعدني كتير.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. That is a big help.', pr: 'ثانك يو. ذات إز ا بيج هيلب', ar: 'شكرا. ده ساعدني كتير.' },
+            },
+        ],
+        phrases: [
+            { en: 'The machine kept my card.', pr: 'ذا ماشين كيبت ماي كارد', ar: 'الماكينة خدت الكارت بتاعي.' },
+            { en: 'The one outside, on the left.', pr: 'ذا ون أوتسايد، أون ذا ليفت', ar: 'اللي بره، على الشمال.' },
+            { en: 'Here is my ID card.', pr: 'هير إز ماي آي دي كارد', ar: 'اهي بطاقة الهوية بتاعتي.' },
+            { en: 'Thank you. That is a big help.', pr: 'ثانك يو. ذات إز ا بيج هيلب', ar: 'شكرا. ده ساعدني كتير.' },
+        ],
+    },
 ];
 
 const quiz = [
