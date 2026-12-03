@@ -17228,6 +17228,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'monitorstand',
+        number: 338,
+        title: 'شراء حامل شاشة',
+        subtitle: 'اسأل عن المقاس',
+        intro: 'إنت في محل إلكترونيات وعايز تشتري حامل شاشة. هتسأل لو بيشيل شاشة كبيرة. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل إلكترونيات وعايز تشتري حامل شاشة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a monitor stand, please.", "I want please a monitor stand.", "I a want monitor stand, please."],
+                correct: 0,
+                explain: '"I want a monitor stand, please." يعني "عايز حامل شاشة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a monitor stand, please.', pr: 'آي وانت ا مونيتور ستاند بليز', ar: 'عايز حامل شاشة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one is metal.',
+                themAr: 'اللي ده معدن.',
+                choices: ["Does it fit a big screen?", "Does it fit a screen big?", "Does fit it a big screen?"],
+                correct: 0,
+                explain: '"Does it fit a big screen?" يعني "بيشيل شاشة كبيرة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it fit a big screen?', pr: 'داز إت فيت ا بيج سكرين', ar: 'بيشيل شاشة كبيرة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it fits screens up to twenty-seven inches.',
+                themAr: 'أيوه، بيشيل شاشات لحد سبعة وعشرين بوصة.',
+                choices: ["How much is it?", "How is much it?", "How much it is?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is two hundred and fifty pounds.',
+                themAr: 'بمتين وخمسين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a monitor stand, please.', pr: 'آي وانت ا مونيتور ستاند بليز', ar: 'عايز حامل شاشة لو سمحت.' },
+            { en: 'Does it fit a big screen?', pr: 'داز إت فيت ا بيج سكرين', ar: 'بيشيل شاشة كبيرة؟' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
