@@ -18452,6 +18452,57 @@ const lessons = [
             { en: 'Okay. I will send it today.', pr: 'أوكي. آي ويل سيند إت توداي', ar: 'تمام. هبعته النهارده.' },
         ],
     },
+    {
+        id: 'hdmicable',
+        number: 362,
+        title: 'شراء كابل HDMI',
+        subtitle: 'اسأل عن الطول المناسب',
+        intro: 'إنت في محل إلكترونيات وعايز كابل HDMI للتليفزيون. هتسأل عن الطول، ولو بيشتغل على تليفزيونك. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل إلكترونيات وعايز كابل HDMI. بتقول للبياع:',
+                them: 'Hello. Can I help you?',
+                themAr: 'أهلا. أقدر أساعدك؟',
+                choices: ["I need an HDMI cable.", "I need an cable HDMI.", "I an need HDMI cable."],
+                correct: 0,
+                explain: '"I need an HDMI cable." يعني "محتاج كابل HDMI.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need an HDMI cable.', pr: 'آي نيد إن إتش دي إم آي كيبل', ar: 'محتاج كابل HDMI.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'How long do you need it?',
+                themAr: 'عايزه طول كام؟',
+                choices: ["Two meters, please.", "Two please meters.", "Meters two, please."],
+                correct: 0,
+                explain: '"Two meters, please." يعني "مترين لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Two meters, please.', pr: 'تو ميترز بليز', ar: 'مترين لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one is two meters.',
+                themAr: 'ده مترين.',
+                choices: ["Does it work with a TV?", "Does it work a with TV?", "Does work it with a TV?"],
+                correct: 0,
+                explain: '"Does it work with a TV?" يعني "بيشتغل على التليفزيون؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it work with a TV?', pr: 'داز إت ويرك ويذ ا تي في', ar: 'بيشتغل على التليفزيون؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, with any TV.',
+                themAr: 'أيوه، مع أي تليفزيون.',
+                choices: ["I will take this cable.", "I will take cable this.", "I take will this cable."],
+                correct: 0,
+                explain: '"I will take this cable." يعني "هاخد الكابل ده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I will take this cable.', pr: 'آي ويل تيك ذيس كيبل', ar: 'هاخد الكابل ده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need an HDMI cable.', pr: 'آي نيد إن إتش دي إم آي كيبل', ar: 'محتاج كابل HDMI.' },
+            { en: 'Two meters, please.', pr: 'تو ميترز بليز', ar: 'مترين لو سمحت.' },
+            { en: 'Does it work with a TV?', pr: 'داز إت ويرك ويذ ا تي في', ar: 'بيشتغل على التليفزيون؟' },
+            { en: 'I will take this cable.', pr: 'آي ويل تيك ذيس كيبل', ar: 'هاخد الكابل ده.' },
+        ],
+    },
 ];
 
 const quiz = [
