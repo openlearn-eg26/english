@@ -20492,6 +20492,57 @@ const lessons = [
             { en: 'Yes. That is my bag. Thank you.', pr: 'يس. ذات إز ماي باج. ثانك يو', ar: 'أيوه. دي شنطتي. شكرًا.' },
         ],
     },
+    {
+        id: 'ticketrefund',
+        number: 402,
+        title: 'ترجيع تذكرة',
+        subtitle: 'اسأل عن الرسوم',
+        intro: 'رحت شباك التذاكر ترجع تذكرة قطار. هتقول عايز ترجع التذكرة، وتقول إنك اشتريتها من الموقع، وتسأل عن الرسوم، وتوافق على الاسترداد. الرسوم في الحوار أمثلة خيالية للتدريب بس، وكل شركة لها شروطها.',
+        steps: [
+            {
+                scene: 'رحت شباك التذاكر في المحطة وعايز ترجع تذكرة قطار. الموظف بيسألك:',
+                them: 'Good morning. Are you returning a ticket?',
+                themAr: 'صباح الخير. جاي ترجع تذكرة؟',
+                choices: ["I want to return this train ticket.", "I want to return this ticket train.", "I want return to this train ticket."],
+                correct: 0,
+                explain: '"I want to return this train ticket." يعني "عايز أرجع تذكرة القطر دي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want to return this train ticket.', pr: 'آي وانت تو ريترن ذيس ترين تيكيت', ar: 'عايز أرجع تذكرة القطر دي.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'Was the ticket bought online?',
+                themAr: 'التذكرة اتشترت أونلاين؟',
+                choices: ["Yes. I bought it on the website.", "Yes. I bought it in the website.", "Yes. I bought on it the website."],
+                correct: 0,
+                explain: '"Yes. I bought it on the website." يعني "أيوه. اشتريتها من الموقع.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. I bought it on the website.', pr: 'يس. آي بوت إت أون ذا ويبسايت', ar: 'أيوه. اشتريتها من الموقع.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'You can get a refund minus a small fee.',
+                themAr: 'تقدر تسترد الفلوس بعد خصم رسوم صغيرة.',
+                choices: ["How much is the fee?", "How much the fee is?", "How is much the fee?"],
+                correct: 0,
+                explain: '"How much is the fee?" يعني "الرسوم كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is the fee?', pr: 'هاو ماتش إز ذا في', ar: 'الرسوم كام؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'The fee is fifty pounds.',
+                themAr: 'الرسوم خمسين جنيه.',
+                choices: ["Fine. Please go ahead with the refund.", "Fine. Please go ahead with refund the.", "Fine. Please go with ahead the refund."],
+                correct: 0,
+                explain: '"Fine. Please go ahead with the refund." يعني "تمام. كمّل الاسترداد، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Fine. Please go ahead with the refund.', pr: 'فاين. بليز جو أهيد وِذ ذا ريفاند', ar: 'تمام. كمّل الاسترداد، لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to return this train ticket.', pr: 'آي وانت تو ريترن ذيس ترين تيكيت', ar: 'عايز أرجع تذكرة القطر دي.' },
+            { en: 'Yes. I bought it on the website.', pr: 'يس. آي بوت إت أون ذا ويبسايت', ar: 'أيوه. اشتريتها من الموقع.' },
+            { en: 'How much is the fee?', pr: 'هاو ماتش إز ذا في', ar: 'الرسوم كام؟' },
+            { en: 'Fine. Please go ahead with the refund.', pr: 'فاين. بليز جو أهيد وِذ ذا ريفاند', ar: 'تمام. كمّل الاسترداد، لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
