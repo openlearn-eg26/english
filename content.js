@@ -17024,6 +17024,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'deskfan',
+        number: 334,
+        title: 'شراء مروحة مكتب',
+        subtitle: 'اسأل عن الصوت',
+        intro: 'إنت في محل إلكترونيات وعايز تشتري مروحة للمكتب. هتسأل لو صوتها هادي. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل إلكترونيات وعايز تشتري مروحة للمكتب. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a small fan for my desk, please.", "I want please a small fan for my desk.", "I a want small fan for my desk, please."],
+                correct: 0,
+                explain: '"I want a small fan for my desk, please." يعني "عايز مروحة صغيرة للمكتب بتاعي لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a small fan for my desk, please.', pr: 'آي وانت ا سمول فان فور ماي ديسك بليز', ar: 'عايز مروحة صغيرة للمكتب بتاعي لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This fan has three speeds.',
+                themAr: 'المروحة دي فيها تلات سرعات.',
+                choices: ["Is it quiet?", "Is quiet it?", "It is quiet?"],
+                correct: 0,
+                explain: '"Is it quiet?" يعني "صوتها هادي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is it quiet?', pr: 'إز إت كوايت', ar: 'صوتها هادي؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it is very quiet.',
+                themAr: 'أيوه، صوتها هادي جدا.',
+                choices: ["How much is it?", "How is much it?", "How much it is?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is three hundred pounds.',
+                themAr: 'بتلاتمية جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a small fan for my desk, please.', pr: 'آي وانت ا سمول فان فور ماي ديسك بليز', ar: 'عايز مروحة صغيرة للمكتب بتاعي لو سمحت.' },
+            { en: 'Is it quiet?', pr: 'إز إت كوايت', ar: 'صوتها هادي؟' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
