@@ -19625,6 +19625,57 @@ const lessons = [
             { en: 'I will wait in the shop.', pr: 'آي ويل ويت إن ذا شوب', ar: 'هستنى في المحل.' },
         ],
     },
+    {
+        id: 'matchticket',
+        number: 385,
+        title: 'تذاكر ماتش',
+        subtitle: 'اشتري من شباك الاستاد',
+        intro: 'رحت الاستاد تشتري تذاكر ماتش الجمعة. هتطلب التذاكر، وتختار مكان القعدة، وتعرف السعر، وتطلب إيصال. الأسعار في الحوار أمثلة خيالية للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت الاستاد تشتري تذاكر ماتش الجمعة. الموظف بيقولك:',
+                them: 'Good evening. What would you like?',
+                themAr: 'مساء الخير. تحب تاخد إيه؟',
+                choices: ["Two tickets for Friday's match, please.", "Two tickets to Friday's match, please.", "Two ticket for Friday's match, please."],
+                correct: 0,
+                explain: '"Two tickets for Friday\'s match, please." يعني "تذكرتين لماتش الجمعة، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Two tickets for Friday\'s match, please.', pr: 'تو تيكيتس فور فرايدايز ماتش، بليز', ar: 'تذكرتين لماتش الجمعة، لو سمحت.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'Where would you like to sit?',
+                themAr: 'تحب تقعد فين؟',
+                choices: ["Behind the goal is fine for us.", "Behind the goal is fine to us.", "Behind goal the is fine for us."],
+                correct: 0,
+                explain: '"Behind the goal is fine for us." يعني "ورا الجول مناسب لينا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Behind the goal is fine for us.', pr: 'بهايند ذا جول إز فاين فور أس', ar: 'ورا الجول مناسب لينا.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Those seats cost three hundred pounds.',
+                themAr: 'التذاكر دي بتلتمية جنيه.',
+                choices: ["That is fine. Two tickets, please.", "That is fine. Two ticket, please.", "That fine is. Two tickets, please."],
+                correct: 0,
+                explain: '"That is fine. Two tickets, please." يعني "ده مناسب. تذكرتين، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is fine. Two tickets, please.', pr: 'ذات إز فاين. تو تيكيتس، بليز', ar: 'ده مناسب. تذكرتين، لو سمحت.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'Do you want a receipt?',
+                themAr: 'تحب إيصال؟',
+                choices: ["Yes, please. A receipt helps.", "Yes, please. A receipt help.", "Yes, please. Receipt a helps."],
+                correct: 0,
+                explain: '"Yes, please. A receipt helps." يعني "أيوه، لو سمحت. الإيصال بيفيد.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, please. A receipt helps.', pr: 'يس، بليز. ا ريسيت هيلبس', ar: 'أيوه، لو سمحت. الإيصال بيفيد.' },
+            },
+        ],
+        phrases: [
+            { en: 'Two tickets for Friday\'s match, please.', pr: 'تو تيكيتس فور فرايدايز ماتش، بليز', ar: 'تذكرتين لماتش الجمعة، لو سمحت.' },
+            { en: 'Behind the goal is fine for us.', pr: 'بهايند ذا جول إز فاين فور أس', ar: 'ورا الجول مناسب لينا.' },
+            { en: 'That is fine. Two tickets, please.', pr: 'ذات إز فاين. تو تيكيتس، بليز', ar: 'ده مناسب. تذكرتين، لو سمحت.' },
+            { en: 'Yes, please. A receipt helps.', pr: 'يس، بليز. ا ريسيت هيلبس', ar: 'أيوه، لو سمحت. الإيصال بيفيد.' },
+        ],
+    },
 ];
 
 const quiz = [
