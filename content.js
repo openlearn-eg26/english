@@ -19778,6 +19778,57 @@ const lessons = [
             { en: 'That is fine. Please make two.', pr: 'ذات إز فاين. بليز ميك تو', ar: 'ده مناسب. اعمل اتنين، لو سمحت.' },
         ],
     },
+    {
+        id: 'librarycard',
+        number: 388,
+        title: 'كارت مكتبة',
+        subtitle: 'اشترك واستعير كتاب',
+        intro: 'رحت المكتبة العامة تعمل كارت وتستعير كتب. هتقول عايز إيه، وتسأل عن عدد الكتب ومدة الاستعارة، وتسأل عن كتب الإنجليزي. مفيش فلوس في الحوار ده، الاشتراك والاستعارة مجانيين في المكتبات العامة.',
+        steps: [
+            {
+                scene: 'رحت المكتبة العامة تشترك وتستعير كتب. الموظف بيسألك:',
+                them: 'Good afternoon. Are you joining the library?',
+                themAr: 'مساء الخير. جاي تشترك في المكتبة؟',
+                choices: ["Yes, please. I would like a library card.", "Yes, please. I would like a card library.", "Yes, please. I would a like library card."],
+                correct: 0,
+                explain: '"Yes, please. I would like a library card." يعني "أيوه، لو سمحت. عايز كارت مكتبة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, please. I would like a library card.', pr: 'يس، بليز. آي وود لايك ا لايبراري كارد', ar: 'أيوه، لو سمحت. عايز كارت مكتبة.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'You need your identity card and one photo.',
+                themAr: 'محتاج بطاقتك وصورة شخصية.',
+                choices: ["How many books can I borrow?", "How many books I can borrow?", "How much books can I borrow?"],
+                correct: 0,
+                explain: '"How many books can I borrow?" يعني "أقدر أستعير كام كتاب؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How many books can I borrow?', pr: 'هاو ميني بوكس كان آي بورو', ar: 'أقدر أستعير كام كتاب؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'You can borrow three books for two weeks.',
+                themAr: 'تقدر تستعير تلات كتب لمدة أسبوعين.',
+                choices: ["Can I borrow books in English?", "Can I borrow English in books?", "Can I books borrow in English?"],
+                correct: 0,
+                explain: '"Can I borrow books in English?" يعني "أقدر أستعير كتب إنجليزي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I borrow books in English?', pr: 'كان آي بورو بوكس إن إنجليش', ar: 'أقدر أستعير كتب إنجليزي؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Yes. The English books are on the first floor.',
+                themAr: 'أيوه. كتب الإنجليزي في الدور الأول.',
+                choices: ["That is good. I will start today.", "That good is. I will start today.", "That is good. I start will today."],
+                correct: 0,
+                explain: '"That is good. I will start today." يعني "ده كويس. هبدأ النهاردة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. I will start today.', pr: 'ذات إز جود. آي ويل ستارت توداي', ar: 'ده كويس. هبدأ النهاردة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, please. I would like a library card.', pr: 'يس، بليز. آي وود لايك ا لايبراري كارد', ar: 'أيوه، لو سمحت. عايز كارت مكتبة.' },
+            { en: 'How many books can I borrow?', pr: 'هاو ميني بوكس كان آي بورو', ar: 'أقدر أستعير كام كتاب؟' },
+            { en: 'Can I borrow books in English?', pr: 'كان آي بورو بوكس إن إنجليش', ar: 'أقدر أستعير كتب إنجليزي؟' },
+            { en: 'That is good. I will start today.', pr: 'ذات إز جود. آي ويل ستارت توداي', ar: 'ده كويس. هبدأ النهاردة.' },
+        ],
+    },
 ];
 
 const quiz = [
