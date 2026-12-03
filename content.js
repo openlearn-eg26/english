@@ -18044,6 +18044,57 @@ const lessons = [
             { en: 'Great. I will take this one.', pr: 'جريت. آي ويل تيك ذيس وانت', ar: 'عظيم. هاخد ده.' },
         ],
     },
+    {
+        id: 'homedelivery',
+        number: 354,
+        title: 'توصيل الطلب للبيت',
+        subtitle: 'اسأل عن التوصيل',
+        intro: 'إنت خلصت شراء حاجة من المحل وبتسأل عن التوصيل للبيت. هتسأل لو بيوصلوا، والتوصيل بكام، وهيوصل إمتى. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'خلصت الشراء وبتسأل البياع عن التوصيل. بتقوله:',
+                them: 'Is that everything?',
+                themAr: 'كده خلصت؟',
+                choices: ["Do you deliver?", "Do you delivery?", "Deliver you do?"],
+                correct: 0,
+                explain: '"Do you deliver?" يعني "بتوصلوا للبيت؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do you deliver?', pr: 'دو يو ديليفر', ar: 'بتوصلوا للبيت؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, we deliver anywhere in Cairo.',
+                themAr: 'أيوه، بنوصل لأي مكان في القاهرة.',
+                choices: ["How much is delivery?", "How much delivery is?", "How is much delivery?"],
+                correct: 0,
+                explain: '"How much is delivery?" يعني "التوصيل بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is delivery?', pr: 'هاو ماتش إز ديليفري', ar: 'التوصيل بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is fifty pounds.',
+                themAr: 'خمسين جنيه.',
+                choices: ["Will it come tomorrow?", "Will it tomorrow come?", "Will come it tomorrow?"],
+                correct: 0,
+                explain: '"Will it come tomorrow?" يعني "هيوصل بكرة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Will it come tomorrow?', pr: 'ويل إت كام تومورو', ar: 'هيوصل بكرة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, tomorrow morning.',
+                themAr: 'أيوه، بكرة الصبح.',
+                choices: ["Perfect. Please send it.", "Perfect. Please it send.", "Perfect. Send please it."],
+                correct: 0,
+                explain: '"Perfect. Please send it." يعني "تمام. ابعتوه لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Perfect. Please send it.', pr: 'بيرفكت. بليز سيند إت', ar: 'تمام. ابعتوه لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'Do you deliver?', pr: 'دو يو ديليفر', ar: 'بتوصلوا للبيت؟' },
+            { en: 'How much is delivery?', pr: 'هاو ماتش إز ديليفري', ar: 'التوصيل بكام؟' },
+            { en: 'Will it come tomorrow?', pr: 'ويل إت كام تومورو', ar: 'هيوصل بكرة؟' },
+            { en: 'Perfect. Please send it.', pr: 'بيرفكت. بليز سيند إت', ar: 'تمام. ابعتوه لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
