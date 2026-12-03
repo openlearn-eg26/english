@@ -17126,6 +17126,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'stapleremover',
+        number: 336,
+        title: 'شراء مزيل دبابيس',
+        subtitle: 'اسأل عن الحجم',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري مزيل دبابيس. هتختار المقاس الصغير. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري مزيل دبابيس. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a staple remover, please.", "I want please a staple remover.", "I a want staple remover, please."],
+                correct: 0,
+                explain: '"I want a staple remover, please." يعني "عايز مزيل دبابيس لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a staple remover, please.', pr: 'آي وانت ا ستيبل ريموفر بليز', ar: 'عايز مزيل دبابيس لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'We have two sizes.',
+                themAr: 'عندنا مقاسين.',
+                choices: ["I want the small one, please.", "I want the one small, please.", "I want the please small one."],
+                correct: 0,
+                explain: '"I want the small one, please." يعني "عايز الصغير لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want the small one, please.', pr: 'آي وانت ذا سمول وان بليز', ar: 'عايز الصغير لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Here you are.',
+                themAr: 'اتفضل.',
+                choices: ["How much is it?", "How is much it?", "How much it is?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is twenty-five pounds.',
+                themAr: 'بخمسة وعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a staple remover, please.', pr: 'آي وانت ا ستيبل ريموفر بليز', ar: 'عايز مزيل دبابيس لو سمحت.' },
+            { en: 'I want the small one, please.', pr: 'آي وانت ذا سمول وان بليز', ar: 'عايز الصغير لو سمحت.' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
