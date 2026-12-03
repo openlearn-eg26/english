@@ -18401,6 +18401,57 @@ const lessons = [
             { en: 'Good. I will take one.', pr: 'جود. آي ويل تيك وانت', ar: 'تمام. هاخد واحد.' },
         ],
     },
+    {
+        id: 'jobvacancy',
+        number: 361,
+        title: 'السؤال عن وظيفة',
+        subtitle: 'اسأل عن الشغل',
+        intro: 'إنت شفت إعلان إن محل محتاج موظف، ورحت تسأل. هتسأل لو الوظيفة لسه فاضية، وتبعت الـCV، وتسأل عن المرتب. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل وشفت إعلان إنهم محتاجين موظف. بتسأل:',
+                them: 'Hello. Can I help you?',
+                themAr: 'أهلا. أقدر أساعدك؟',
+                choices: ["Is the job still available?", "Is the job available still?", "Is available the job still?"],
+                correct: 0,
+                explain: '"Is the job still available?" يعني "الوظيفة لسه فاضية؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the job still available?', pr: 'إز ذا جوب ستيل أفايلبل', ar: 'الوظيفة لسه فاضية؟' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'Yes, we need one person.',
+                themAr: 'أيوه، محتاجين واحد.',
+                choices: ["Can I send my CV?", "Can I my send CV?", "Can send I my CV?"],
+                correct: 0,
+                explain: '"Can I send my CV?" يعني "أبعت الـCV بتاعي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I send my CV?', pr: 'كان آي سيند ماي سي في', ar: 'أبعت الـCV بتاعي؟' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'Yes, send it by email.',
+                themAr: 'أيوه، ابعته بالإيميل.',
+                choices: ["What is the salary?", "What the salary is?", "What is salary the?"],
+                correct: 0,
+                explain: '"What is the salary?" يعني "المرتب كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'What is the salary?', pr: 'وات إز ذا سالاري', ar: 'المرتب كام؟' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'We can discuss that later.',
+                themAr: 'نقدر نتكلم في ده بعدين.',
+                choices: ["Okay. I will send it today.", "Okay. I will send today it.", "Okay. I send will it today."],
+                correct: 0,
+                explain: '"Okay. I will send it today." يعني "تمام. هبعته النهارده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will send it today.', pr: 'أوكي. آي ويل سيند إت توداي', ar: 'تمام. هبعته النهارده.' },
+            },
+        ],
+        phrases: [
+            { en: 'Is the job still available?', pr: 'إز ذا جوب ستيل أفايلبل', ar: 'الوظيفة لسه فاضية؟' },
+            { en: 'Can I send my CV?', pr: 'كان آي سيند ماي سي في', ar: 'أبعت الـCV بتاعي؟' },
+            { en: 'What is the salary?', pr: 'وات إز ذا سالاري', ar: 'المرتب كام؟' },
+            { en: 'Okay. I will send it today.', pr: 'أوكي. آي ويل سيند إت توداي', ar: 'تمام. هبعته النهارده.' },
+        ],
+    },
 ];
 
 const quiz = [
