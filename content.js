@@ -18197,6 +18197,57 @@ const lessons = [
             { en: 'Thank you. Have a good day.', pr: 'ثانك يو. هاف ا جود داي', ar: 'شكرا. يوم سعيد.' },
         ],
     },
+    {
+        id: 'instalments',
+        number: 357,
+        title: 'الدفع بالتقسيط',
+        subtitle: 'اسأل عن الأقساط',
+        intro: 'إنت في محل وبتشتري حاجة غالية، وبتسأل لو ينفع تقسط. هتسأل عن عدد الشهور، والدفعة الأولى، وهل محتاج مقدم. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل وبتشتري حاجة غالية. بتسأل عن التقسيط:',
+                them: 'This one is three thousand pounds.',
+                themAr: 'اللي ده بتلات آلاف جنيه.',
+                choices: ["Can I pay in instalments?", "Can I in pay instalments?", "Can pay I in instalments?"],
+                correct: 0,
+                explain: '"Can I pay in instalments?" يعني "أقدر أقسط؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I pay in instalments?', pr: 'كان آي باي إن إنستولمنتس', ar: 'أقدر أقسط؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, over six months.',
+                themAr: 'أيوه، على ست شهور.',
+                choices: ["How much is the first payment?", "How much the first payment is?", "How is much the first payment?"],
+                correct: 0,
+                explain: '"How much is the first payment?" يعني "الدفعة الأولى كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is the first payment?', pr: 'هاو ماتش إز ذا فيرست بيمنت', ar: 'الدفعة الأولى كام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Five hundred pounds.',
+                themAr: 'خمسميت جنيه.',
+                choices: ["Do I need a deposit?", "Do need I a deposit?", "Do I a need deposit?"],
+                correct: 0,
+                explain: '"Do I need a deposit?" يعني "محتاج مقدم؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do I need a deposit?', pr: 'دو آي نيد ا ديبوزيت', ar: 'محتاج مقدم؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'No, just your ID.',
+                themAr: 'لأ، بس البطاقة.',
+                choices: ["Okay. Let me think about it.", "Okay. Let me about think it.", "Okay. Let me think it about."],
+                correct: 0,
+                explain: '"Okay. Let me think about it." يعني "تمام. خليني أفكر.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. Let me think about it.', pr: 'أوكي. ليت مي ثينك أباونت إت', ar: 'تمام. خليني أفكر.' },
+            },
+        ],
+        phrases: [
+            { en: 'Can I pay in instalments?', pr: 'كان آي باي إن إنستولمنتس', ar: 'أقدر أقسط؟' },
+            { en: 'How much is the first payment?', pr: 'هاو ماتش إز ذا فيرست بيمنت', ar: 'الدفعة الأولى كام؟' },
+            { en: 'Do I need a deposit?', pr: 'دو آي نيد ا ديبوزيت', ar: 'محتاج مقدم؟' },
+            { en: 'Okay. Let me think about it.', pr: 'أوكي. ليت مي ثينك أباونت إت', ar: 'تمام. خليني أفكر.' },
+        ],
+    },
 ];
 
 const quiz = [
