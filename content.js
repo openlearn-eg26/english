@@ -16769,6 +16769,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
         ],
     },
+    {
+        id: 'deskcalendar',
+        number: 329,
+        title: 'شراء نتيجة مكتب',
+        subtitle: 'اسأل عن الملاحظات',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري نتيجة مكتب. هتسأل لو تقدر تكتب عليها ملاحظات. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وعايز تشتري نتيجة مكتب. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a desk calendar, please.", "I want please a desk calendar.", "I a want desk calendar, please."],
+                correct: 0,
+                explain: '"I want a desk calendar, please." يعني "عايز نتيجة مكتب لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a desk calendar, please.', pr: 'آي وانت ا ديسك كاليندر بليز', ar: 'عايز نتيجة مكتب لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This calendar is small and white.',
+                themAr: 'النتيجة دي صغيرة وبيضا.',
+                choices: ["Can I write notes on it?", "Can I write notes it on?", "Can write I notes on it?"],
+                correct: 0,
+                explain: '"Can I write notes on it?" يعني "أقدر أكتب عليها ملاحظات؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I write notes on it?', pr: 'كان آي رايت نوتس أون إت', ar: 'أقدر أكتب عليها ملاحظات؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, each day has a space.',
+                themAr: 'أيوه، كل يوم له مكان.',
+                choices: ["That is good. How much is it?", "That is good. How is much it?", "That good is. How much is it?"],
+                correct: 0,
+                explain: '"That is good. How much is it?" يعني "ده كويس. بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is nineteen pounds.',
+                themAr: 'بتسعتاشر جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخدها.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a desk calendar, please.', pr: 'آي وانت ا ديسك كاليندر بليز', ar: 'عايز نتيجة مكتب لو سمحت.' },
+            { en: 'Can I write notes on it?', pr: 'كان آي رايت نوتس أون إت', ar: 'أقدر أكتب عليها ملاحظات؟' },
+            { en: 'That is good. How much is it?', pr: 'هاو ماتش إز إت', ar: 'ده كويس. بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
