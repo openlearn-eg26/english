@@ -21359,6 +21359,57 @@ const lessons = [
             { en: 'Please send the cancellation in writing.', pr: 'بليز سيند ذي كانسلاشن إن رايتينج', ar: 'ابعتوا الإلغاء مكتوب لو سمحت.' },
         ],
     },
+    {
+        id: 'libraryrenew',
+        number: 419,
+        title: 'تجديد كتاب',
+        subtitle: 'جدد الكتاب من المكتبة',
+        intro: 'معاك كتاب مستلف من المكتبة وميعاد إرجاعه قرب، فرحت تجدده. هتقول عايز تجدد، وتقول الميعاد، وتسأل عن التجديد بالتليفون، وتشكر الموظف. الموقف للتدريب.',
+        steps: [
+            {
+                scene: 'رحت المكتبة تجدد الكتاب اللي مستلفه:',
+                them: 'Good morning. City library. How can I help you?',
+                themAr: 'صباح الخير. مكتبة المدينة. أساعدك إزاي؟',
+                choices: ["I want to renew the book I borrowed.", "I want to renew the book I borrow.", "I want to renew I the book borrowed."],
+                correct: 0,
+                explain: '"I want to renew the book I borrowed." يعني "عايز أجدد الكتاب اللي استلفته.". الترتيب الصح هو الجملة الأولى، والتانيتين فيهم غلط في ترتيب الكلمات أو في شكل الفعل.',
+                phrase: { en: 'I want to renew the book I borrowed.', pr: 'آي وانت تو رينيو ذي بوك آي بورود', ar: 'عايز أجدد الكتاب اللي استلفته.' },
+            },
+            {
+                scene: 'الموظف بيسأل الكتاب هيرجع إمتى:',
+                them: 'When is the book due back?',
+                themAr: 'الكتاب المفروض يرجع إمتى؟',
+                choices: ["The book is due back on Sunday.", "The book is due back in Sunday.", "The book due is back on Sunday."],
+                correct: 0,
+                explain: '"The book is due back on Sunday." يعني "الكتاب المفروض يرجع يوم الحد.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The book is due back on Sunday.', pr: 'ذي بوك إز دو باك أون صنداي', ar: 'الكتاب المفروض يرجع يوم الحد.' },
+            },
+            {
+                scene: 'جددلك الكتاب، وإنت بتسأل عن التجديد بالتليفون:',
+                them: 'The book is renewed for two more weeks.',
+                themAr: 'الكتاب اتجدد أسبوعين كمان.',
+                choices: ["Can I renew the book by phone next time?", "Can I renew the book by phone time next?", "Can renew I the book by phone next time?"],
+                correct: 0,
+                explain: '"Can I renew the book by phone next time?" يعني "أقدر أجدد الكتاب بالتليفون المرة الجاية؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I renew the book by phone next time?', pr: 'كان آي رينيو ذي بوك باي فون نيكست تايم', ar: 'أقدر أجدد الكتاب بالتليفون المرة الجاية؟' },
+            },
+            {
+                scene: 'قالك تكلم قبل الميعاد، وإنت شكرته:',
+                them: 'Yes. Call us before the due date.',
+                themAr: 'أيوه. كلمنا قبل ميعاد الإرجاع.',
+                choices: ["Thank you. I will call before the due date.", "Thank you. I will call before the date due.", "Thank you. I will before the due date call."],
+                correct: 0,
+                explain: '"Thank you. I will call before the due date." يعني "شكرًا. هكلم قبل ميعاد الإرجاع.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will call before the due date.', pr: 'ثانك يو. آي ويل كول بيفور ذي دو ديت', ar: 'شكرًا. هكلم قبل ميعاد الإرجاع.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to renew the book I borrowed.', pr: 'آي وانت تو رينيو ذي بوك آي بورود', ar: 'عايز أجدد الكتاب اللي استلفته.' },
+            { en: 'The book is due back on Sunday.', pr: 'ذي بوك إز دو باك أون صنداي', ar: 'الكتاب المفروض يرجع يوم الحد.' },
+            { en: 'Can I renew the book by phone next time?', pr: 'كان آي رينيو ذي بوك باي فون نيكست تايم', ar: 'أقدر أجدد الكتاب بالتليفون المرة الجاية؟' },
+            { en: 'Thank you. I will call before the due date.', pr: 'ثانك يو. آي ويل كول بيفور ذي دو ديت', ar: 'شكرًا. هكلم قبل ميعاد الإرجاع.' },
+        ],
+    },
 ];
 
 const quiz = [
