@@ -19115,6 +19115,57 @@ const lessons = [
             { en: 'Yes, that would help.', pr: 'يس، ذات وود هيلب', ar: 'أيوه، ده هيساعد.' },
         ],
     },
+    {
+        id: 'simcard',
+        number: 375,
+        title: 'خط موبايل جديد',
+        subtitle: 'اسأل عن خط للسياحة',
+        intro: 'وصلت البلد وموبايلك مش شغال، فدخلت محل موبايلات تشتري خط. هتطلب الخط، وتوري الباسبور، وتسأل عن السعر. الأسعار والكميات في الحوار أمثلة خيالية للتدريب بس.',
+        steps: [
+            {
+                scene: 'وصلت البلد وموبايلك مش شغال. دخلت محل موبايلات في المطار. البياع بيقولك:',
+                them: 'Hello. What can I get you?',
+                themAr: 'أهلا. أخدمك في إيه؟',
+                choices: ["I need a SIM card for one week.", "I need a SIM card to one week.", "I need a card SIM for one week."],
+                correct: 0,
+                explain: '"I need a SIM card for one week." يعني "محتاج خط موبايل لمدة أسبوع.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a SIM card for one week.', pr: 'آي نيد ا سيم كارد فور ون ويك', ar: 'محتاج خط موبايل لمدة أسبوع.' },
+            },
+            {
+                scene: 'البياع بيسألك:',
+                them: 'May I see your passport?',
+                themAr: 'ممكن أشوف الباسبور؟',
+                choices: ["Yes, I have it with me.", "Yes, I have it with I.", "Yes, I have with me it."],
+                correct: 0,
+                explain: '"Yes, I have it with me." يعني "أيوه، معايا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, I have it with me.', pr: 'يس، آي هاف إت ويذ مي', ar: 'أيوه، معايا.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one has ten gigabytes.',
+                themAr: 'ده فيه عشرة جيجا.',
+                choices: ["How much is this one?", "How much this one is?", "How much is one this?"],
+                correct: 0,
+                explain: '"How much is this one?" يعني "ده بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is this one?', pr: 'هاو ماتش إز ذيس ون', ar: 'ده بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Three hundred pounds.',
+                themAr: 'تلتمية جنيه.',
+                choices: ["Okay. I will take this one.", "Okay. I will take this a one.", "Okay. I take will this one."],
+                correct: 0,
+                explain: '"Okay. I will take this one." يعني "تمام. هاخد ده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take this one.', pr: 'أوكي. آي ويل تيك ذيس ون', ar: 'تمام. هاخد ده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a SIM card for one week.', pr: 'آي نيد ا سيم كارد فور ون ويك', ar: 'محتاج خط موبايل لمدة أسبوع.' },
+            { en: 'Yes, I have it with me.', pr: 'يس، آي هاف إت ويذ مي', ar: 'أيوه، معايا.' },
+            { en: 'How much is this one?', pr: 'هاو ماتش إز ذيس ون', ar: 'ده بكام؟' },
+            { en: 'Okay. I will take this one.', pr: 'أوكي. آي ويل تيك ذيس ون', ar: 'تمام. هاخد ده.' },
+        ],
+    },
 ];
 
 const quiz = [
