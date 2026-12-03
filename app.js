@@ -481,6 +481,7 @@
     Object.assign(AUDIO_MAP, {"Good morning. What can I copy for you?": "f4e4550f6d", "I need a spare key for my flat.": "a3efb5093c", "Which key do you want to copy?": "8b60b08209", "The front door key, please.": "68e17beffe", "This key takes ten minutes.": "55cff78964", "Can you make two copies?": "e37a01a477", "Two copies cost sixty pounds.": "f6145dd6e6", "That is fine. Please make two.": "9556e04bde"});
     Object.assign(AUDIO_MAP, {"Good afternoon. Are you joining the library?": "6049202b02", "Yes, please. I would like a library card.": "b03b919f78", "You need your identity card and one photo.": "d1a683bc5e", "How many books can I borrow?": "c9fbd18e36", "You can borrow three books for two weeks.": "8040ff61d8", "Can I borrow books in English?": "198ab085c4", "Yes. The English books are on the first floor.": "3afd63d74c", "That is good. I will start today.": "6b76388654"});
     Object.assign(AUDIO_MAP, {"Good evening. Are you interested in joining?": "a38280ced7", "Yes. How much is one month?": "f52f886233", "One month costs eight hundred pounds.": "eeda2ed1e4", "Can I try one free session first?": "2348cb8c56", "Yes. The first session is free.": "cc1fc904f0", "What time does the gym open?": "379de8ff3d", "We open at six.": "cfbbe88ce5", "Good. I will come tomorrow morning.": "36d1c26460"});
+    Object.assign(AUDIO_MAP, {"Good morning. What is the problem with the car?": "348d9dea44", "There is a strange noise from the engine.": "cc9932d948", "We can check the car this afternoon.": "029a7eebc7", "How long will the check take?": "5449418941", "The check takes about one hour.": "9ab2d6b19f", "Can you call me when the car is ready?": "5450a418fd", "Yes. We have your phone number.": "ca74513d32", "Thank you. I will be outside.": "bd27cb11fa"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1333,7 +1334,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٣٨٩ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٣٩٠ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
