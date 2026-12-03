@@ -20798,6 +20798,57 @@ const lessons = [
             { en: 'Is the payment at the desk?', pr: 'إز ذي بيمنت آت ذي ديسك', ar: 'الدفع عند الاستقبال؟' },
         ],
     },
+    {
+        id: 'schooluniform',
+        number: 408,
+        title: 'الزي المدرسي',
+        subtitle: 'اشتري يونيفورم لابنك',
+        intro: 'ابنك داخل مدرسة جديدة ومحتاج زي مدرسي. هتقول محتاج يونيفورم، وتختار المقاس، وتختار اللون، وتسأل عن الاستبدال. السعر في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت محل الزي المدرسي تجيب يونيفورم لابنك:',
+                them: 'Good morning. Are you looking for a school uniform?',
+                themAr: 'صباح الخير. بتدور على زي مدرسي؟',
+                choices: ["Yes. I need a uniform for my son.", "Yes. I need a uniform for son my.", "Yes. I need uniform a for my son."],
+                correct: 0,
+                explain: '"Yes. I need a uniform for my son." يعني "أيوه. محتاج يونيفورم لابني.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. I need a uniform for my son.', pr: 'يس. آي نيد أ يونيفورم فور ماي صن', ar: 'أيوه. محتاج يونيفورم لابني.' },
+            },
+            {
+                scene: 'البائع بيسأل عن المقاس:',
+                them: 'What size does your son wear?',
+                themAr: 'ابنك بيلبس مقاس كام؟',
+                choices: ["The medium size, please.", "The size medium, please.", "The medium please size."],
+                correct: 0,
+                explain: '"The medium size, please." يعني "مقاس الميديوم لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The medium size, please.', pr: 'ذي ميديوم سايز، بليز', ar: 'مقاس الميديوم لو سمحت.' },
+            },
+            {
+                scene: 'البائع قالك الألوان المتاحة، وإنت اخترت:',
+                them: 'We have the uniform in blue and grey.',
+                themAr: 'الزي موجود عندنا أزرق ورمادي.',
+                choices: ["Blue is good. I will take the blue uniform.", "Blue good is. I will take the blue uniform.", "Blue is good. I will the blue uniform take."],
+                correct: 0,
+                explain: '"Blue is good. I will take the blue uniform." يعني "الأزرق كويس. هاخد اليونيفورم الأزرق.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Blue is good. I will take the blue uniform.', pr: 'بلو إز جود. آي ويل تيك ذي بلو يونيفورم', ar: 'الأزرق كويس. هاخد اليونيفورم الأزرق.' },
+            },
+            {
+                scene: 'سألت عن السعر وعن الاستبدال:',
+                them: 'The uniform costs three hundred pounds.',
+                themAr: 'الزي بتلاتميت جنيه.',
+                choices: ["Can I exchange the uniform if the size is wrong?", "Can I exchange the uniform if the size wrong is?", "Can exchange I the uniform if the size is wrong?"],
+                correct: 0,
+                explain: '"Can I exchange the uniform if the size is wrong?" يعني "أقدر أستبدل اليونيفورم لو المقاس غلط؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I exchange the uniform if the size is wrong?', pr: 'كان آي إكستشينج ذي يونيفورم إف ذي سايز إز رونج', ar: 'أقدر أستبدل اليونيفورم لو المقاس غلط؟' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. I need a uniform for my son.', pr: 'يس. آي نيد أ يونيفورم فور ماي صن', ar: 'أيوه. محتاج يونيفورم لابني.' },
+            { en: 'The medium size, please.', pr: 'ذي ميديوم سايز، بليز', ar: 'مقاس الميديوم لو سمحت.' },
+            { en: 'Blue is good. I will take the blue uniform.', pr: 'بلو إز جود. آي ويل تيك ذي بلو يونيفورم', ar: 'الأزرق كويس. هاخد اليونيفورم الأزرق.' },
+            { en: 'Can I exchange the uniform if the size is wrong?', pr: 'كان آي إكستشينج ذي يونيفورم إف ذي سايز إز رونج', ar: 'أقدر أستبدل اليونيفورم لو المقاس غلط؟' },
+        ],
+    },
 ];
 
 const quiz = [
