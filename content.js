@@ -18299,6 +18299,57 @@ const lessons = [
             { en: 'Here it is.', pr: 'هير إت إز', ar: 'اتفضل.' },
         ],
     },
+    {
+        id: 'sparekey',
+        number: 359,
+        title: 'نسخة مفتاح',
+        subtitle: 'اسأل عن الوقت',
+        intro: 'إنت في محل مفاتيح وعايز نسخة زيادة من مفتاح البيت. هتسأل لو محتاج المفتاح الأصلي، وهياخد وقت قد إيه، وبكام. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل مفاتيح وعايز نسخة زيادة من مفتاح البيت. بتقول للراجل:',
+                them: 'Hello. What do you need?',
+                themAr: 'أهلا. محتاج إيه؟',
+                choices: ["I need a spare key, please.", "I need please a spare key.", "I a need spare key, please."],
+                correct: 0,
+                explain: '"I need a spare key, please." يعني "محتاج نسخة مفتاح لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a spare key, please.', pr: 'آي نيد ا سبير كي بليز', ar: 'محتاج نسخة مفتاح لو سمحت.' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'Do you have the original?',
+                themAr: 'معاك المفتاح الأصلي؟',
+                choices: ["Yes, here it is.", "Yes, here is it.", "Yes, it here is."],
+                correct: 0,
+                explain: '"Yes, here it is." يعني "أيوه، اتفضل.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, here it is.', pr: 'يس، هير إت إز', ar: 'أيوه، اتفضل.' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'It will take ten minutes.',
+                themAr: 'هياخد عشر دقايق.',
+                choices: ["How much does it cost?", "How much it does cost?", "How does much it cost?"],
+                correct: 0,
+                explain: '"How much does it cost?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much does it cost?', pr: 'هاو ماتش داز إت كوست', ar: 'بكام؟' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'Twenty pounds.',
+                themAr: 'عشرين جنيه.',
+                choices: ["Fine. I will wait.", "Fine. I wait will.", "Fine. Will I wait."],
+                correct: 0,
+                explain: '"Fine. I will wait." يعني "تمام. هستنى.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Fine. I will wait.', pr: 'فاين. آي ويل وايت', ar: 'تمام. هستنى.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a spare key, please.', pr: 'آي نيد ا سبير كي بليز', ar: 'محتاج نسخة مفتاح لو سمحت.' },
+            { en: 'Yes, here it is.', pr: 'يس، هير إت إز', ar: 'أيوه، اتفضل.' },
+            { en: 'How much does it cost?', pr: 'هاو ماتش داز إت كوست', ar: 'بكام؟' },
+            { en: 'Fine. I will wait.', pr: 'فاين. آي ويل وايت', ar: 'تمام. هستنى.' },
+        ],
+    },
 ];
 
 const quiz = [
