@@ -20543,6 +20543,57 @@ const lessons = [
             { en: 'Fine. Please go ahead with the refund.', pr: 'فاين. بليز جو أهيد وِذ ذا ريفاند', ar: 'تمام. كمّل الاسترداد، لو سمحت.' },
         ],
     },
+    {
+        id: 'courieroffice',
+        number: 403,
+        title: 'إرسال طرد',
+        subtitle: 'من مكتب الشحن',
+        intro: 'رحت مكتب شركة شحن تبعت كرتونة لإسكندرية. هتقول عايز تبعت إيه، وتسأل عن الوزن، وتعرف التوصيل بياخد قد إيه، وتوافق. الوزن والمدة في الحوار أمثلة خيالية للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت مكتب شركة شحن تبعت كرتونة. الموظف بيسألك:',
+                them: 'Good morning. Are you sending a parcel?',
+                themAr: 'صباح الخير. جاي تبعت طرد؟',
+                choices: ["Yes. I want to send this box to Alexandria.", "Yes. I want to send this box for Alexandria.", "Yes. I want send to this box to Alexandria."],
+                correct: 0,
+                explain: '"Yes. I want to send this box to Alexandria." يعني "أيوه. عايز أبعت الكرتونة دي لإسكندرية.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. I want to send this box to Alexandria.', pr: 'يس. آي وانت تو سيند ذيس بوكس تو أليكساندريا', ar: 'أيوه. عايز أبعت الكرتونة دي لإسكندرية.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Please put the box on the scale.',
+                themAr: 'حط الكرتونة على الميزان، لو سمحت.',
+                choices: ["Is the box too heavy?", "Is the box heavy too?", "Is box the too heavy?"],
+                correct: 0,
+                explain: '"Is the box too heavy?" يعني "الكرتونة تقيلة أكتر من اللازم؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the box too heavy?', pr: 'إز ذا بوكس تو هيفي', ar: 'الكرتونة تقيلة أكتر من اللازم؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'The box is three kilos.',
+                themAr: 'الكرتونة وزنها تلاتة كيلو.',
+                choices: ["How long does delivery take?", "How long delivery does take?", "How long does take delivery?"],
+                correct: 0,
+                explain: '"How long does delivery take?" يعني "التوصيل بياخد وقت قد إيه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How long does delivery take?', pr: 'هاو لونج داز ديليفري تيك', ar: 'التوصيل بياخد وقت قد إيه؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Delivery takes two days.',
+                themAr: 'التوصيل بياخد يومين.',
+                choices: ["Fine. I will send the box today.", "Fine. I will send the box the today.", "Fine. I will send box the today."],
+                correct: 0,
+                explain: '"Fine. I will send the box today." يعني "تمام. هبعت الكرتونة النهاردة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Fine. I will send the box today.', pr: 'فاين. آي ويل سيند ذا بوكس توداي', ar: 'تمام. هبعت الكرتونة النهاردة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. I want to send this box to Alexandria.', pr: 'يس. آي وانت تو سيند ذيس بوكس تو أليكساندريا', ar: 'أيوه. عايز أبعت الكرتونة دي لإسكندرية.' },
+            { en: 'Is the box too heavy?', pr: 'إز ذا بوكس تو هيفي', ar: 'الكرتونة تقيلة أكتر من اللازم؟' },
+            { en: 'How long does delivery take?', pr: 'هاو لونج داز ديليفري تيك', ar: 'التوصيل بياخد وقت قد إيه؟' },
+            { en: 'Fine. I will send the box today.', pr: 'فاين. آي ويل سيند ذا بوكس توداي', ar: 'تمام. هبعت الكرتونة النهاردة.' },
+        ],
+    },
 ];
 
 const quiz = [
