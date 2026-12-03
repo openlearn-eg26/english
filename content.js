@@ -18350,6 +18350,57 @@ const lessons = [
             { en: 'Fine. I will wait.', pr: 'فاين. آي ويل وايت', ar: 'تمام. هستنى.' },
         ],
     },
+    {
+        id: 'printerink',
+        number: 360,
+        title: 'شراء حبر طابعة',
+        subtitle: 'اسأل عن الموديل',
+        intro: 'إنت في محل أدوات مكتبية وعايز تشتري حبر لطابعتك. هتسأل عن الموديل، وبتطبع كام ورقة، وبكام. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أدوات مكتبية وبتشتري حبر للطابعة. بتقول للبياع:',
+                them: 'Hello. Can I help you?',
+                themAr: 'أهلا. أقدر أساعدك؟',
+                choices: ["I need ink for my printer.", "I need ink my for printer.", "I ink need for my printer."],
+                correct: 0,
+                explain: '"I need ink for my printer." يعني "محتاج حبر لطابعتي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need ink for my printer.', pr: 'آي نيد إنك فور ماي برينتر', ar: 'محتاج حبر لطابعتي.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Which printer do you have?',
+                themAr: 'عندك طابعة موديل إيه؟',
+                choices: ["It is written here.", "It is here written.", "It written is here."],
+                correct: 0,
+                explain: '"It is written here." يعني "مكتوب هنا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'It is written here.', pr: 'إت إز ريتن هير', ar: 'مكتوب هنا.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This is the right one.',
+                themAr: 'ده الحبر الصح.',
+                choices: ["How many pages does it print?", "How many pages it does print?", "How does many pages it print?"],
+                correct: 0,
+                explain: '"How many pages does it print?" يعني "بيطبع كام ورقة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How many pages does it print?', pr: 'هاو ميني بيجيز داز إت برينت', ar: 'بيطبع كام ورقة؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'About two hundred pages.',
+                themAr: 'حوالي ميتين ورقة.',
+                choices: ["Good. I will take one.", "Good. I take will one.", "Good. Will I take one."],
+                correct: 0,
+                explain: '"Good. I will take one." يعني "تمام. هاخد واحد.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good. I will take one.', pr: 'جود. آي ويل تيك وانت', ar: 'تمام. هاخد واحد.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need ink for my printer.', pr: 'آي نيد إنك فور ماي برينتر', ar: 'محتاج حبر لطابعتي.' },
+            { en: 'It is written here.', pr: 'إت إز ريتن هير', ar: 'مكتوب هنا.' },
+            { en: 'How many pages does it print?', pr: 'هاو ميني بيجيز داز إت برينت', ar: 'بيطبع كام ورقة؟' },
+            { en: 'Good. I will take one.', pr: 'جود. آي ويل تيك وانت', ar: 'تمام. هاخد واحد.' },
+        ],
+    },
 ];
 
 const quiz = [
