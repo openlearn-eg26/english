@@ -19319,6 +19319,57 @@ const lessons = [
             { en: 'How many days will it take?', pr: 'هاو ماني دايز ويل إت تيك', ar: 'هتاخد كام يوم؟' },
         ],
     },
+    {
+        id: 'clinic',
+        number: 379,
+        title: 'احجز معاد في العيادة',
+        subtitle: 'كلم سكرتير العيادة',
+        intro: 'اتصلت بعيادة تحجز معاد للدكتور. هتقول عايز معاد، وتقول مستعجل ولا لأ، وتوافق على الوقت، وتدي اسمك ورقمك. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'اتصلت بعيادة تحجز معاد للدكتور. السكرتير رد:',
+                them: 'Clinic. Good morning.',
+                themAr: 'العيادة. صباح الخير.',
+                choices: ["I would like an appointment with the doctor.", "I would like an appointment to the doctor.", "I would an like appointment with doctor."],
+                correct: 0,
+                explain: '"I would like an appointment with the doctor." يعني "عايز معاد مع الدكتور.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like an appointment with the doctor.', pr: 'آي وود لايك ان أبويتمنت ويذ ذا دكتور', ar: 'عايز معاد مع الدكتور.' },
+            },
+            {
+                scene: 'السكرتير بيسألك:',
+                them: 'Is it urgent, or can it wait?',
+                themAr: 'الحالة مستعجلة ولا تستنى؟',
+                choices: ["No, but I would like one this week.", "No, but I would like one this a week.", "No, but I like would one this week."],
+                correct: 0,
+                explain: '"No, but I would like one this week." يعني "لأ، بس عايز معاد الأسبوع ده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'No, but I would like one this week.', pr: 'نو، بات آي وود لايك ون ذيس ويك', ar: 'لأ، بس عايز معاد الأسبوع ده.' },
+            },
+            {
+                scene: 'السكرتير بيقولك:',
+                them: 'We have a slot on Tuesday at five.',
+                themAr: 'فيه معاد الثلاثاء الساعة خمسة.',
+                choices: ["That is fine for me.", "That is fine to me.", "That fine is for me."],
+                correct: 0,
+                explain: '"That is fine for me." يعني "ده مناسب ليا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is fine for me.', pr: 'ذات إز فاين فور مي', ar: 'ده مناسب ليا.' },
+            },
+            {
+                scene: 'السكرتير بيسألك:',
+                them: 'May I have your name and number?',
+                themAr: 'ممكن اسمك ورقمك؟',
+                choices: ["Sure. I will write them down.", "Sure. I will write down them.", "Sure. I write will them down."],
+                correct: 0,
+                explain: '"Sure. I will write them down." يعني "أكيد. هكتبهم لك.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Sure. I will write them down.', pr: 'شور. آي ويل رايت ذيم داون', ar: 'أكيد. هكتبهم لك.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like an appointment with the doctor.', pr: 'آي وود لايك ان أبويتمنت ويذ ذا دكتور', ar: 'عايز معاد مع الدكتور.' },
+            { en: 'No, but I would like one this week.', pr: 'نو، بات آي وود لايك ون ذيس ويك', ar: 'لأ، بس عايز معاد الأسبوع ده.' },
+            { en: 'That is fine for me.', pr: 'ذات إز فاين فور مي', ar: 'ده مناسب ليا.' },
+            { en: 'Sure. I will write them down.', pr: 'شور. آي ويل رايت ذيم داون', ar: 'أكيد. هكتبهم لك.' },
+        ],
+    },
 ];
 
 const quiz = [
