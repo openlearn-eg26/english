@@ -20900,6 +20900,57 @@ const lessons = [
             { en: 'That is fine. Please bring the water this evening.', pr: 'ذات إز فاين. بليز برينج ذي ووتر ذيس إيفنينج', ar: 'ده تمام. وصّلوا المياه النهاردة بالليل.' },
         ],
     },
+    {
+        id: 'carinspection',
+        number: 410,
+        title: 'فحص السيارة',
+        subtitle: 'روح محطة الفحص',
+        intro: 'رحت محطة الفحص السنوي للعربية ومعاك أوراقها. هتقول جاي ليه، وتسلّم الأوراق، وتسأل عن وقت الفحص، وتسأل عن الدفع. السعر في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'وصلت محطة الفحص السنوي للعربية:',
+                them: 'Good morning. Are you here for the car inspection?',
+                themAr: 'صباح الخير. حضرتك جاي لفحص العربية؟',
+                choices: ["Yes. I am here for the yearly car inspection.", "Yes. I am here for the car yearly inspection.", "Yes. I here am for the yearly car inspection."],
+                correct: 0,
+                explain: '"Yes. I am here for the yearly car inspection." يعني "أيوه. جاي للفحص السنوي للعربية.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. I am here for the yearly car inspection.', pr: 'يس. آي آم هير فور ذي ييرلي كار إنسبكشن', ar: 'أيوه. جاي للفحص السنوي للعربية.' },
+            },
+            {
+                scene: 'الموظف طلب أوراق العربية:',
+                them: 'Please give me the car papers.',
+                themAr: 'اديني أوراق العربية لو سمحت.',
+                choices: ["Here are the papers for the car.", "Here are the papers to the car.", "Here the papers are for the car."],
+                correct: 0,
+                explain: '"Here are the papers for the car." يعني "اتفضل أوراق العربية.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Here are the papers for the car.', pr: 'هير آر ذي بيبرز فور ذي كار', ar: 'اتفضل أوراق العربية.' },
+            },
+            {
+                scene: 'قالك الفحص هياخد وقت، وإنت بتسأل تستنى فين:',
+                them: 'The inspection takes about twenty minutes.',
+                themAr: 'الفحص بياخد حوالي عشرين دقيقة.',
+                choices: ["Where should I wait for the car?", "Where I should wait for the car?", "Where should wait I for the car?"],
+                correct: 0,
+                explain: '"Where should I wait for the car?" يعني "أستنى فين العربية؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Where should I wait for the car?', pr: 'وير شود آي ويت فور ذي كار', ar: 'أستنى فين العربية؟' },
+            },
+            {
+                scene: 'سألت عن حساب الفحص:',
+                them: 'The inspection costs one hundred pounds.',
+                themAr: 'الفحص بمية جنيه.',
+                choices: ["Can I pay by card at the window?", "Can I pay by card at window the?", "Can pay I by card at the window?"],
+                correct: 0,
+                explain: '"Can I pay by card at the window?" يعني "أقدر أدفع بالكارت عند الشباك؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I pay by card at the window?', pr: 'كان آي باي باي كارد آت ذي ويندو', ar: 'أقدر أدفع بالكارت عند الشباك؟' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. I am here for the yearly car inspection.', pr: 'يس. آي آم هير فور ذي ييرلي كار إنسبكشن', ar: 'أيوه. جاي للفحص السنوي للعربية.' },
+            { en: 'Here are the papers for the car.', pr: 'هير آر ذي بيبرز فور ذي كار', ar: 'اتفضل أوراق العربية.' },
+            { en: 'Where should I wait for the car?', pr: 'وير شود آي ويت فور ذي كار', ar: 'أستنى فين العربية؟' },
+            { en: 'Can I pay by card at the window?', pr: 'كان آي باي باي كارد آت ذي ويندو', ar: 'أقدر أدفع بالكارت عند الشباك؟' },
+        ],
+    },
 ];
 
 const quiz = [
