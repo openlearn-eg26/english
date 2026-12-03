@@ -18911,6 +18911,57 @@ const lessons = [
             { en: 'No, that is all. Thanks.', pr: 'نو، ذات إز أول. ثانكس', ar: 'لأ، كده كفاية. شكرا.' },
         ],
     },
+    {
+        id: 'cake',
+        number: 371,
+        title: 'احجز تورتة',
+        subtitle: 'اطلب من محل الحلويات',
+        intro: 'عيد ميلاد ابنك قرب، ودخلت محل حلويات تحجز تورتة. هتقول عايز إيه، ولكام واحد، وتحدد الميعاد، وتطلب كتابة على التورتة. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'عيد ميلاد ابنك قرب، ودخلت محل حلويات تحجز تورتة. البياع بيقولك:',
+                them: 'Good morning. What can I do for you?',
+                themAr: 'صباح الخير. أقدر أساعدك في إيه؟',
+                choices: ["I would like to order a cake.", "I would like to order a cake for.", "I would to like order a cake."],
+                correct: 0,
+                explain: '"I would like to order a cake." يعني "عايز أحجز تورتة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like to order a cake.', pr: 'آي وود لايك تو أوردر ا كيك', ar: 'عايز أحجز تورتة.' },
+            },
+            {
+                scene: 'البياع بيسألك:',
+                them: 'For how many people?',
+                themAr: 'لكام واحد؟',
+                choices: ["For twelve people, please.", "For twelve people, thanks.", "For people twelve, please."],
+                correct: 0,
+                explain: '"For twelve people, please." يعني "لاتناشر واحد، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'For twelve people, please.', pr: 'فور تويلڤ بيبل، بليز', ar: 'لاتناشر واحد، لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيسألك:',
+                them: 'When do you need it?',
+                themAr: 'محتاجها إمتى؟',
+                choices: ["Saturday morning, if possible.", "Saturday morning, if is possible.", "Saturday, if morning possible."],
+                correct: 0,
+                explain: '"Saturday morning, if possible." يعني "السبت الصبح، لو ينفع.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Saturday morning, if possible.', pr: 'ساترداي مورنينج، إف بوسيبل', ar: 'السبت الصبح، لو ينفع.' },
+            },
+            {
+                scene: 'البياع بيسألك:',
+                them: 'Do you want a message on it?',
+                themAr: 'تحب نكتب حاجة عليها؟',
+                choices: ["Yes. Happy birthday, Omar.", "Yes. Happy birthday to Omar you.", "Yes. Birthday happy, Omar."],
+                correct: 0,
+                explain: '"Yes. Happy birthday, Omar." يعني "أيوه. كل سنة وأنت طيب يا عمر.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. Happy birthday, Omar.', pr: 'يس. هابي بيرثداي، عمر', ar: 'أيوه. كل سنة وأنت طيب يا عمر.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like to order a cake.', pr: 'آي وود لايك تو أوردر ا كيك', ar: 'عايز أحجز تورتة.' },
+            { en: 'For twelve people, please.', pr: 'فور تويلڤ بيبل، بليز', ar: 'لاتناشر واحد، لو سمحت.' },
+            { en: 'Saturday morning, if possible.', pr: 'ساترداي مورنينج، إف بوسيبل', ar: 'السبت الصبح، لو ينفع.' },
+            { en: 'Yes. Happy birthday, Omar.', pr: 'يس. هابي بيرثداي، عمر', ar: 'أيوه. كل سنة وأنت طيب يا عمر.' },
+        ],
+    },
 ];
 
 const quiz = [
