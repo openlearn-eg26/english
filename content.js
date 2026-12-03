@@ -21155,6 +21155,57 @@ const lessons = [
             { en: 'Good. Please write the locker number for me.', pr: 'جود. بليز رايت ذي لاكر نمبر فور مي', ar: 'تمام. اكتبلي رقم الخزانة لو سمحت.' },
         ],
     },
+    {
+        id: 'bankstatement',
+        number: 415,
+        title: 'كشف حساب',
+        subtitle: 'اطلب كشف من البنك',
+        intro: 'محتاج كشف حساب من البنك عشان الفيزا، فرحت الفرع. هتقول عايز كشف عن آخر تلات شهور، وتوضح إنه للسفارة، وتتأكد إن عليه ختم، وتطلب نسختين. الموقف للتدريب.',
+        steps: [
+            {
+                scene: 'رحت البنك تطلب كشف حساب:',
+                them: 'Good morning. How can I help you at the bank today?',
+                themAr: 'صباح الخير. أساعدك إزاي في البنك النهاردة؟',
+                choices: ["I need a statement for the last three months.", "I need a statement for the three last months.", "I need a statement the last for three months."],
+                correct: 0,
+                explain: '"I need a statement for the last three months." يعني "محتاج كشف حساب لآخر تلات شهور.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a statement for the last three months.', pr: 'آي نيد أ ستيت منت فور ذي لاست ثري مانثس', ar: 'محتاج كشف حساب لآخر تلات شهور.' },
+            },
+            {
+                scene: 'الموظف بيسأل الكشف عشان إيه:',
+                them: 'Do you need the statement for a visa?',
+                themAr: 'محتاج الكشف عشان فيزا؟',
+                choices: ["Yes. The embassy asked for a bank statement.", "Yes. The embassy asked a bank statement for.", "Yes. The embassy for asked a bank statement."],
+                correct: 0,
+                explain: '"Yes. The embassy asked for a bank statement." يعني "أيوه. السفارة طلبت كشف حساب من البنك.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. The embassy asked for a bank statement.', pr: 'يس. ذي إمباسي آسكت فور أ بانك ستيت منت', ar: 'أيوه. السفارة طلبت كشف حساب من البنك.' },
+            },
+            {
+                scene: 'قالك الكشف بيطلع بسرعة، وإنت بتتأكد من الختم:',
+                them: 'The statement is printed in five minutes.',
+                themAr: 'الكشف بيتطبع في خمس دقايق.',
+                choices: ["Is there a stamp on the statement?", "Is there a stamp on statement the?", "Is a stamp there on the statement?"],
+                correct: 0,
+                explain: '"Is there a stamp on the statement?" يعني "في ختم على الكشف؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is there a stamp on the statement?', pr: 'إز ذير أ ستامب أون ذي ستيت منت', ar: 'في ختم على الكشف؟' },
+            },
+            {
+                scene: 'طلبت عدد النسخ:',
+                them: 'Yes. The manager signs and stamps the statement.',
+                themAr: 'أيوه. المدير بيمضي ويختم الكشف.',
+                choices: ["Thank you. Please print two copies.", "Thank you. Please print copies two.", "Thank you. Please two copies print."],
+                correct: 0,
+                explain: '"Thank you. Please print two copies." يعني "شكرًا. اطبع نسختين لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. Please print two copies.', pr: 'ثانك يو. بليز برينت تو كوبيز', ar: 'شكرًا. اطبع نسختين لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a statement for the last three months.', pr: 'آي نيد أ ستيت منت فور ذي لاست ثري مانثس', ar: 'محتاج كشف حساب لآخر تلات شهور.' },
+            { en: 'Yes. The embassy asked for a bank statement.', pr: 'يس. ذي إمباسي آسكت فور أ بانك ستيت منت', ar: 'أيوه. السفارة طلبت كشف حساب من البنك.' },
+            { en: 'Is there a stamp on the statement?', pr: 'إز ذير أ ستامب أون ذي ستيت منت', ar: 'في ختم على الكشف؟' },
+            { en: 'Thank you. Please print two copies.', pr: 'ثانك يو. بليز برينت تو كوبيز', ar: 'شكرًا. اطبع نسختين لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
