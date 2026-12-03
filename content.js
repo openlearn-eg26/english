@@ -19013,6 +19013,57 @@ const lessons = [
             { en: 'No, that is enough. Thanks.', pr: 'نو، ذات إز إناف. ثانكس', ar: 'لأ، كده كفاية. شكرا.' },
         ],
     },
+    {
+        id: 'bicycle',
+        number: 373,
+        title: 'عجلة مستعملة',
+        subtitle: 'اتفق مع البايع',
+        intro: 'شفت إعلان عجلة مستعملة واتصلت بالبايع. هتسأل إذا كانت لسه موجودة، وتتفق على معاد تشوفها، وتسأل عن مكانه، وتفاصل في السعر. الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'شفت إعلان عجلة مستعملة للبيع، واتصلت بصاحبها. هو رد:',
+                them: 'Hello. You are asking about the bike?',
+                themAr: 'أهلا. إنت بتسأل عن العجلة؟',
+                choices: ["Yes. Is it still available?", "Yes. Is still it available?", "Yes. Is it available still?"],
+                correct: 0,
+                explain: '"Yes. Is it still available?" يعني "أيوه. لسه موجودة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. Is it still available?', pr: 'يس. إز إت ستيل أفيلابل', ar: 'أيوه. لسه موجودة؟' },
+            },
+            {
+                scene: 'صاحب العجلة بيقولك:',
+                them: 'Yes, it is still here.',
+                themAr: 'أيوه، لسه عندي.',
+                choices: ["Can I come and see it today?", "Can I come and see it the day?", "Can I come see and it today?"],
+                correct: 0,
+                explain: '"Can I come and see it today?" يعني "أقدر أجي أشوفها النهاردة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I come and see it today?', pr: 'كان آي كام آند سي إت توداي', ar: 'أقدر أجي أشوفها النهاردة؟' },
+            },
+            {
+                scene: 'صاحب العجلة بيقولك:',
+                them: 'Sure. Come after seven.',
+                themAr: 'تمام. تعالى بعد السبعة.',
+                choices: ["Where exactly should I come?", "Where exactly I should come?", "Where should exactly I come?"],
+                correct: 0,
+                explain: '"Where exactly should I come?" يعني "أجيب بالظبط فين؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Where exactly should I come?', pr: 'وير إكزاكلي شود آي كام', ar: 'أجيب بالظبط فين؟' },
+            },
+            {
+                scene: 'صاحب العجلة بيقولك:',
+                them: 'The bike needs a new tyre.',
+                themAr: 'العجلة محتاجة كاوتش جديد.',
+                choices: ["Can you lower the price a little?", "Can you lower the price a few?", "Can you lower a little the price?"],
+                correct: 0,
+                explain: '"Can you lower the price a little?" يعني "تقدر تنزل السعر شوية؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can you lower the price a little?', pr: 'كان يو لوير ذا برايس ا ليتل', ar: 'تقدر تنزل السعر شوية؟' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. Is it still available?', pr: 'يس. إز إت ستيل أفيلابل', ar: 'أيوه. لسه موجودة؟' },
+            { en: 'Can I come and see it today?', pr: 'كان آي كام آند سي إت توداي', ar: 'أقدر أجي أشوفها النهاردة؟' },
+            { en: 'Where exactly should I come?', pr: 'وير إكزاكلي شود آي كام', ar: 'أجيب بالظبط فين؟' },
+            { en: 'Can you lower the price a little?', pr: 'كان يو لوير ذا برايس ا ليتل', ar: 'تقدر تنزل السعر شوية؟' },
+        ],
+    },
 ];
 
 const quiz = [
