@@ -19166,6 +19166,57 @@ const lessons = [
             { en: 'Okay. I will take this one.', pr: 'أوكي. آي ويل تيك ذيس ون', ar: 'تمام. هاخد ده.' },
         ],
     },
+    {
+        id: 'kiosk',
+        number: 376,
+        title: 'مية ساقعة من الكشك',
+        subtitle: 'اشتري مشروب',
+        intro: 'الجو حر وإنت واقف عند كشك، فبتشتري مية ساقعة. هتقول عايز إيه، وتختار الحجم، وتدفع. السعر في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'الجو حر وإنت واقف عند كشك. البياع بيقولك:',
+                them: 'Yes? What would you like?',
+                themAr: 'أيوه؟ تحب تاخد إيه؟',
+                choices: ["One cold water, please.", "One water cold, please.", "One cold please water."],
+                correct: 0,
+                explain: '"One cold water, please." يعني "مية ساقعة، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'One cold water, please.', pr: 'ون كولد ووتر، بليز', ar: 'مية ساقعة، لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيسألك:',
+                them: 'Big bottle or small?',
+                themAr: 'إزازة كبيرة ولا صغيرة؟',
+                choices: ["Big, please. It is hot today.", "Big, please. It hot is today.", "Big, please. It is today hot."],
+                correct: 0,
+                explain: '"Big, please. It is hot today." يعني "كبيرة، لو سمحت. الجو حر النهاردة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Big, please. It is hot today.', pr: 'بيج، بليز. إت إز هوت توداي', ar: 'كبيرة، لو سمحت. الجو حر النهاردة.' },
+            },
+            {
+                scene: 'البياع بيسألك:',
+                them: 'Do you want a bag?',
+                themAr: 'تحب كيس؟',
+                choices: ["No, I will drink it here.", "No, I will drink here it.", "No, I drink will it here."],
+                correct: 0,
+                explain: '"No, I will drink it here." يعني "لأ، هشربها هنا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'No, I will drink it here.', pr: 'نو، آي ويل درينك إت هير', ar: 'لأ، هشربها هنا.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'That will be ten pounds.',
+                themAr: 'يبقى عشرة جنيه.',
+                choices: ["Okay. Here is the money.", "Okay. Here the is money.", "Okay. Here is money the."],
+                correct: 0,
+                explain: '"Okay. Here is the money." يعني "تمام. اهو الفلوس.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. Here is the money.', pr: 'أوكي. هير إز ذا موني', ar: 'تمام. اهو الفلوس.' },
+            },
+        ],
+        phrases: [
+            { en: 'One cold water, please.', pr: 'ون كولد ووتر، بليز', ar: 'مية ساقعة، لو سمحت.' },
+            { en: 'Big, please. It is hot today.', pr: 'بيج، بليز. إت إز هوت توداي', ar: 'كبيرة، لو سمحت. الجو حر النهاردة.' },
+            { en: 'No, I will drink it here.', pr: 'نو، آي ويل درينك إت هير', ar: 'لأ، هشربها هنا.' },
+            { en: 'Okay. Here is the money.', pr: 'أوكي. هير إز ذا موني', ar: 'تمام. اهو الفلوس.' },
+        ],
+    },
 ];
 
 const quiz = [
