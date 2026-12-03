@@ -17840,6 +17840,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'monitorarm',
+        number: 350,
+        title: 'شراء ذراع شاشة',
+        subtitle: 'اسأل عن الحركة',
+        intro: 'إنت في محل كمبيوتر وعايز تشتري ذراع شاشة. هتسأل لو تقدر تحركه فوق وتحت. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل كمبيوتر وعايز تشتري ذراع شاشة. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a monitor arm, please.", "I want please a monitor arm.", "I a want monitor arm, please."],
+                correct: 0,
+                explain: '"I want a monitor arm, please." يعني "عايز ذراع شاشة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a monitor arm, please.', pr: 'آي وانت ا مونيتور آرم بليز', ar: 'عايز ذراع شاشة لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one holds one screen.',
+                themAr: 'اللي ده بيشيل شاشة واحدة.',
+                choices: ["Can I move it up and down?", "Can I move it down and up?", "Can move I it up and down?"],
+                correct: 0,
+                explain: '"Can I move it up and down?" يعني "أقدر أحركه فوق وتحت؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I move it up and down?', pr: 'كان آي مووف إت أب آند داون', ar: 'أقدر أحركه فوق وتحت؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, up and down.',
+                themAr: 'أيوه، فوق وتحت.',
+                choices: ["How much is it?", "How is much it?", "How much it is?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is three hundred and fifty pounds.',
+                themAr: 'بتلاتمية وخمسين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a monitor arm, please.', pr: 'آي وانت ا مونيتور آرم بليز', ar: 'عايز ذراع شاشة لو سمحت.' },
+            { en: 'Can I move it up and down?', pr: 'كان آي مووف إت أب آند داون', ar: 'أقدر أحركه فوق وتحت؟' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
