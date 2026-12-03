@@ -19931,6 +19931,57 @@ const lessons = [
             { en: 'Thank you. I will be outside.', pr: 'ثانك يو. آي ويل بي أوتسايد', ar: 'شكرًا. هستنى برة.' },
         ],
     },
+    {
+        id: 'hotelcheckin',
+        number: 391,
+        title: 'تسجيل دخول الفندق',
+        subtitle: 'اسأل عن الفطار والواي فاي',
+        intro: 'وصلت الفندق وعايز تسجل دخول. هتقول إن عندك حجز، وتسأل إذا الفطار داخل في السعر، وتعرف ميعاد الفطار، وتطلب باسورد الواي فاي. مواعيد الفطار في الحوار أمثلة خيالية للتدريب بس.',
+        steps: [
+            {
+                scene: 'وصلت الفندق متأخر بالليل وعايز تسجل دخول. موظف الاستقبال بيسألك:',
+                them: 'Good evening. Do you have a reservation?',
+                themAr: 'مساء الخير. عندك حجز؟',
+                choices: ["Yes. The reservation has my name.", "Yes. The reservation has name my.", "Yes. The has reservation my name."],
+                correct: 0,
+                explain: '"Yes. The reservation has my name." يعني "أيوه. الحجز باسمي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. The reservation has my name.', pr: 'يس. ذا ريزرفيشن هاز ماي نيم', ar: 'أيوه. الحجز باسمي.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Your room is on the third floor.',
+                themAr: 'أوضتك في الدور التالت.',
+                choices: ["Is breakfast included in the price?", "Is breakfast included in price the?", "Is included breakfast in the price?"],
+                correct: 0,
+                explain: '"Is breakfast included in the price?" يعني "الفطار داخل في السعر؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is breakfast included in the price?', pr: 'إز بريكفاست إنكلودد إن ذا برايس', ar: 'الفطار داخل في السعر؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Yes. Breakfast is from seven to ten.',
+                themAr: 'أيوه. الفطار من سبعة لعشرة.',
+                choices: ["What is the password for the wifi?", "What is the password the for wifi?", "What the is password for the wifi?"],
+                correct: 0,
+                explain: '"What is the password for the wifi?" يعني "باسورد الواي فاي إيه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'What is the password for the wifi?', pr: 'وات إز ذا باسوورد فور ذا واي فاي', ar: 'باسورد الواي فاي إيه؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'The password is on your key card.',
+                themAr: 'الباسورد على كارت الأوضة.',
+                choices: ["Thank you. That is very helpful.", "Thank you. That is helpful very.", "Thank you. That very is helpful."],
+                correct: 0,
+                explain: '"Thank you. That is very helpful." يعني "شكرًا. ده مفيد جدًا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. That is very helpful.', pr: 'ثانك يو. ذات إز فيري هيلبفول', ar: 'شكرًا. ده مفيد جدًا.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. The reservation has my name.', pr: 'يس. ذا ريزرفيشن هاز ماي نيم', ar: 'أيوه. الحجز باسمي.' },
+            { en: 'Is breakfast included in the price?', pr: 'إز بريكفاست إنكلودد إن ذا برايس', ar: 'الفطار داخل في السعر؟' },
+            { en: 'What is the password for the wifi?', pr: 'وات إز ذا باسوورد فور ذا واي فاي', ar: 'باسورد الواي فاي إيه؟' },
+            { en: 'Thank you. That is very helpful.', pr: 'ثانك يو. ذات إز فيري هيلبفول', ar: 'شكرًا. ده مفيد جدًا.' },
+        ],
+    },
 ];
 
 const quiz = [
