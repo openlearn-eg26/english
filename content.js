@@ -20288,6 +20288,57 @@ const lessons = [
             { en: 'Great. I will take one card.', pr: 'جريت. آي ويل تيك وان كارد', ar: 'تمام. هاخد كارت واحد.' },
         ],
     },
+    {
+        id: 'parcelpickup',
+        number: 398,
+        title: 'استلام طرد',
+        subtitle: 'من مكتب الشحن',
+        intro: 'رحت مكتب شركة الشحن تستلم طرد. هتقول إنك جاي تستلم، وتوري رقم الشحنة من الموبايل، وتسأل إذا لازم تكتب التاريخ، وتسأل إذا في حاجة تدفعها. الحوار تدريب على الكلام بس.',
+        steps: [
+            {
+                scene: 'رحت مكتب شركة الشحن تستلم طرود. الموظف بيقولك:',
+                them: 'Good afternoon. Are you collecting a parcel?',
+                themAr: 'مساء الخير. جاي تستلم طرد؟',
+                choices: ["I am here to collect a parcel.", "I am here to collect parcel a.", "I here am to collect a parcel."],
+                correct: 0,
+                explain: '"I am here to collect a parcel." يعني "أنا هنا أستلم طرد.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am here to collect a parcel.', pr: 'آي آم هير تو كولكت ا بارسل', ar: 'أنا هنا أستلم طرد.' },
+            },
+            {
+                scene: 'الموظف بيسألك:',
+                them: 'Do you have the message with the number?',
+                themAr: 'معاك الرسالة اللي فيها الرقم؟',
+                choices: ["Yes. The number is on my phone.", "Yes. The number is in my phone.", "Yes. The number on is my phone."],
+                correct: 0,
+                explain: '"Yes. The number is on my phone." يعني "أيوه. الرقم على الموبايل.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. The number is on my phone.', pr: 'يس. ذا نامبر إز أون ماي فون', ar: 'أيوه. الرقم على الموبايل.' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Please write your name and the date here.',
+                themAr: 'اكتب اسمك والتاريخ هنا، لو سمحت.',
+                choices: ["Should I write the date too?", "Should I write the date also too?", "Should I the write date too?"],
+                correct: 0,
+                explain: '"Should I write the date too?" يعني "أكتب التاريخ كمان؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Should I write the date too?', pr: 'شود آي رايت ذا ديت تو', ar: 'أكتب التاريخ كمان؟' },
+            },
+            {
+                scene: 'الموظف بيقولك:',
+                them: 'Yes. The date goes under your name.',
+                themAr: 'أيوه. التاريخ تحت اسمك.',
+                choices: ["Thank you. Is there anything to pay?", "Thank you. Is there to pay anything?", "Thank you. Is anything there to pay?"],
+                correct: 0,
+                explain: '"Thank you. Is there anything to pay?" يعني "شكرًا. في حاجة أدفعها؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. Is there anything to pay?', pr: 'ثانك يو. إز ذير إنيثينج تو باي', ar: 'شكرًا. في حاجة أدفعها؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I am here to collect a parcel.', pr: 'آي آم هير تو كولكت ا بارسل', ar: 'أنا هنا أستلم طرد.' },
+            { en: 'Yes. The number is on my phone.', pr: 'يس. ذا نامبر إز أون ماي فون', ar: 'أيوه. الرقم على الموبايل.' },
+            { en: 'Should I write the date too?', pr: 'شود آي رايت ذا ديت تو', ar: 'أكتب التاريخ كمان؟' },
+            { en: 'Thank you. Is there anything to pay?', pr: 'ثانك يو. إز ذير إنيثينج تو باي', ar: 'شكرًا. في حاجة أدفعها؟' },
+        ],
+    },
 ];
 
 const quiz = [
