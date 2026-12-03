@@ -19676,6 +19676,57 @@ const lessons = [
             { en: 'Yes, please. A receipt helps.', pr: 'يس، بليز. ا ريسيت هيلبس', ar: 'أيوه، لو سمحت. الإيصال بيفيد.' },
         ],
     },
+    {
+        id: 'optician',
+        number: 386,
+        title: 'النضارة اتكسرت',
+        subtitle: 'غيّر الإطار عند الأوبتيكان',
+        intro: 'النضارة بتاعتك اتكسرت من الجناب، ورحت محل النضارات تغيّر الإطار. هتشرح اللي حصل، وتسأل عن السعر، وتوافق على نفس الشكل. الأسعار في الحوار أمثلة خيالية للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت محل النضارات والنضارة بتاعتك اتكسرت من الجناب. الراجل بيقولك:',
+                them: 'Good afternoon. What happened to the glasses?',
+                themAr: 'مساء الخير. إيه اللي حصل للنضارة؟',
+                choices: ["The frame is broken at the corner.", "The frame is broken at corner the.", "Frame the is broken at the corner."],
+                correct: 0,
+                explain: '"The frame is broken at the corner." يعني "الإطار مكسور من الجناب.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The frame is broken at the corner.', pr: 'ذا فريم إز بروكن آت ذا كورنر', ar: 'الإطار مكسور من الجناب.' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'We can fit a new frame today.',
+                themAr: 'نقدر نركب إطار جديد النهاردة.',
+                choices: ["How much does a new frame cost?", "How much a new frame does cost?", "How much new does a frame cost?"],
+                correct: 0,
+                explain: '"How much does a new frame cost?" يعني "الإطار الجديد بيكلف كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much does a new frame cost?', pr: 'هاو ماتش داز ا نيو فريم كوست', ar: 'الإطار الجديد بيكلف كام؟' },
+            },
+            {
+                scene: 'الراجل بيقولك:',
+                them: 'A new frame costs four hundred pounds.',
+                themAr: 'الإطار الجديد بأربعمية جنيه.',
+                choices: ["That is more than I expected.", "That more is than I expected.", "That is than more I expected."],
+                correct: 0,
+                explain: '"That is more than I expected." يعني "ده أكتر من اللي توقعته.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is more than I expected.', pr: 'ذات إز مور ذان آي إكسبكتد', ar: 'ده أكتر من اللي توقعته.' },
+            },
+            {
+                scene: 'الراجل بيسألك:',
+                them: 'Do you want the same shape as before?',
+                themAr: 'تحب نفس الشكل اللي كان؟',
+                choices: ["Yes, please. The same shape is fine.", "Yes, please. The same shape are fine.", "Yes, please. Same the shape is fine."],
+                correct: 0,
+                explain: '"Yes, please. The same shape is fine." يعني "أيوه، لو سمحت. نفس الشكل مناسب.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes, please. The same shape is fine.', pr: 'يس، بليز. ذا سيم شيب إز فاين', ar: 'أيوه، لو سمحت. نفس الشكل مناسب.' },
+            },
+        ],
+        phrases: [
+            { en: 'The frame is broken at the corner.', pr: 'ذا فريم إز بروكن آت ذا كورنر', ar: 'الإطار مكسور من الجناب.' },
+            { en: 'How much does a new frame cost?', pr: 'هاو ماتش داز ا نيو فريم كوست', ar: 'الإطار الجديد بيكلف كام؟' },
+            { en: 'That is more than I expected.', pr: 'ذات إز مور ذان آي إكسبكتد', ar: 'ده أكتر من اللي توقعته.' },
+            { en: 'Yes, please. The same shape is fine.', pr: 'يس، بليز. ذا سيم شيب إز فاين', ar: 'أيوه، لو سمحت. نفس الشكل مناسب.' },
+        ],
+    },
 ];
 
 const quiz = [
