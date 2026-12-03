@@ -21002,6 +21002,57 @@ const lessons = [
             { en: 'Please bring the cleaning machine with you.', pr: 'بليز برينج ذي كلينينج ماشين ويذ يو', ar: 'من فضلك هات ماكينة التنظيف معاك.' },
         ],
     },
+    {
+        id: 'internetoutage',
+        number: 412,
+        title: 'الإنترنت واقف',
+        subtitle: 'اتصل بالدعم الفني',
+        intro: 'الشبكة واقفة من امبارح، فاتصلت بالدعم الفني. هتقول المشكلة، وتجاوب عن الراوتر، وتسأل عن ميعاد الفني، وتتأكد إن الزيارة مجانية. الموقف للتدريب، ومفيش فيه أي نصيحة فنية.',
+        steps: [
+            {
+                scene: 'اتصلت بشركة الإنترنت لأن الشبكة واقفة:',
+                them: 'Good morning. Technical support. How can I help?',
+                themAr: 'صباح الخير. الدعم الفني. أساعدك إزاي؟',
+                choices: ["The internet is not working since yesterday.", "The internet not is working since yesterday.", "The internet is not working yesterday since."],
+                correct: 0,
+                explain: '"The internet is not working since yesterday." يعني "الإنترنت مش شغال من امبارح.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The internet is not working since yesterday.', pr: 'ذي إنترنت إز نوت ويركينج سينس يسترداي', ar: 'الإنترنت مش شغال من امبارح.' },
+            },
+            {
+                scene: 'الموظف بيسأل عن الراوتر:',
+                them: 'Is the router switched on?',
+                themAr: 'الراوتر شغال؟',
+                choices: ["Yes. The lights on the router are on.", "Yes. The lights on the router on are.", "Yes. The on the router lights are on."],
+                correct: 0,
+                explain: '"Yes. The lights on the router are on." يعني "أيوه. اللمبات اللي على الراوتر نورها شغال.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. The lights on the router are on.', pr: 'يس. ذي لايتس أون ذي راوتر آر أون', ar: 'أيوه. اللمبات اللي على الراوتر نورها شغال.' },
+            },
+            {
+                scene: 'قالك هيبعتوا فني، وإنت بتسأل عن الميعاد:',
+                them: 'We can send a technician tomorrow.',
+                themAr: 'نقدر نبعت فني بكرة.',
+                choices: ["What time will the technician arrive?", "What time the technician will arrive?", "What time will arrive the technician?"],
+                correct: 0,
+                explain: '"What time will the technician arrive?" يعني "الفني هيوصل الساعة كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'What time will the technician arrive?', pr: 'وات تايم ويل ذي تكنيشن أرايف', ar: 'الفني هيوصل الساعة كام؟' },
+            },
+            {
+                scene: 'سألت لو الزيارة بفلوس:',
+                them: 'The visit is free of charge.',
+                themAr: 'الزيارة مجانية.',
+                choices: ["Thank you. I will wait at home in the morning.", "Thank you. I will wait at home in morning the.", "Thank you. I will at home wait in the morning."],
+                correct: 0,
+                explain: '"Thank you. I will wait at home in the morning." يعني "شكرًا. هستنى في البيت الصبح.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will wait at home in the morning.', pr: 'ثانك يو. آي ويل ويت آت هوم إن ذي مورنينج', ar: 'شكرًا. هستنى في البيت الصبح.' },
+            },
+        ],
+        phrases: [
+            { en: 'The internet is not working since yesterday.', pr: 'ذي إنترنت إز نوت ويركينج سينس يسترداي', ar: 'الإنترنت مش شغال من امبارح.' },
+            { en: 'Yes. The lights on the router are on.', pr: 'يس. ذي لايتس أون ذي راوتر آر أون', ar: 'أيوه. اللمبات اللي على الراوتر نورها شغال.' },
+            { en: 'What time will the technician arrive?', pr: 'وات تايم ويل ذي تكنيشن أرايف', ar: 'الفني هيوصل الساعة كام؟' },
+            { en: 'Thank you. I will wait at home in the morning.', pr: 'ثانك يو. آي ويل ويت آت هوم إن ذي مورنينج', ar: 'شكرًا. هستنى في البيت الصبح.' },
+        ],
+    },
 ];
 
 const quiz = [
