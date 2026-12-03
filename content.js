@@ -17942,6 +17942,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'deskcharger',
+        number: 352,
+        title: 'شراء شاحن مكتبي',
+        subtitle: 'اسأل عن الكابل',
+        intro: 'إنت في محل إلكترونيات وعايز تشتري شاحن مكتبي. هتسأل لو بييجي معاه كابل، وبيشحن بسرعة قد إيه. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل إلكترونيات وعايز تشتري شاحن مكتبي. بتقول للبياع:',
+                them: 'Hello. What are you looking for?',
+                themAr: 'أهلا. بتدور على إيه؟',
+                choices: ["I want a desk charger, please.", "I want please a desk charger.", "I a want desk charger, please."],
+                correct: 0,
+                explain: '"I want a desk charger, please." يعني "عايز شاحن مكتبي لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a desk charger, please.', pr: 'آي وانت ا ديسك تشارجر بليز', ar: 'عايز شاحن مكتبي لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one charges four devices at once.',
+                themAr: 'اللي ده بيشحن أربع أجهزة مع بعض.',
+                choices: ["Does it come with a cable?", "Does it come with cable a?", "Does come it with a cable?"],
+                correct: 0,
+                explain: '"Does it come with a cable?" يعني "هل بييجي معاه كابل؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it come with a cable?', pr: 'داز إت كام ويذ ا كيبل', ar: 'هل بييجي معاه كابل؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, one cable is included.',
+                themAr: 'أيوه، كابل واحد معاه.',
+                choices: ["How fast does it charge?", "How fast it does charge?", "How does fast it charge?"],
+                correct: 0,
+                explain: '"How fast does it charge?" يعني "بيشحن بسرعة قد إيه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How fast does it charge?', pr: 'هاو فاست داز إت تشارج', ar: 'بيشحن بسرعة قد إيه؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It charges your phone in one hour.',
+                themAr: 'بيشحن تليفونك في ساعة.',
+                choices: ["Great. I will take it.", "Great. I take will it.", "Great. Will I take it."],
+                correct: 0,
+                explain: '"Great. I will take it." يعني "عظيم. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Great. I will take it.', pr: 'جريت. آي ويل تيك إت', ar: 'عظيم. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a desk charger, please.', pr: 'آي وانت ا ديسك تشارجر بليز', ar: 'عايز شاحن مكتبي لو سمحت.' },
+            { en: 'Does it come with a cable?', pr: 'داز إت كام ويذ ا كيبل', ar: 'هل بييجي معاه كابل؟' },
+            { en: 'How fast does it charge?', pr: 'هاو فاست داز إت تشارج', ar: 'بيشحن بسرعة قد إيه؟' },
+            { en: 'Great. I will take it.', pr: 'جريت. آي ويل تيك إت', ar: 'عظيم. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
