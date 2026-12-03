@@ -18656,6 +18656,57 @@ const lessons = [
             { en: 'Thank you. That is a big help.', pr: 'ثانك يو. ذات إز ا بيج هيلب', ar: 'شكرا. ده ساعدني كتير.' },
         ],
     },
+    {
+        id: 'mobileplan',
+        number: 366,
+        title: 'باقة النت خلصت',
+        subtitle: 'اشتري باقة من المحل',
+        intro: 'باقة النت بتاعتك خلصت، ودخلت محل الموبايل تشتري باقة جديدة. هتقول للبياع عايز إيه وتدفع. السعر في الحوار مثال خيالي للتدريب على اللغة بس، مش سعر حقيقي.',
+        steps: [
+            {
+                scene: 'باقة النت خلصت. دخلت محل الموبايل وبتكلم البياع:',
+                them: 'Hello. What can I do for you?',
+                themAr: 'أهلا. أقدر أساعدك في إيه؟',
+                choices: ["My internet data is finished.", "My internet is data finished.", "My data internet is finished."],
+                correct: 0,
+                explain: '"My internet data is finished." يعني "باقة النت بتاعتي خلصت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'My internet data is finished.', pr: 'ماي إنترنت داتا إز فينشست', ar: 'باقة النت بتاعتي خلصت.' },
+            },
+            {
+                scene: 'البياع بيسألك:',
+                them: 'Which bundle do you want?',
+                themAr: 'عايز أنهي باقة؟',
+                choices: ["The ten gigabyte one, please.", "The ten gigabyte please one.", "The gigabyte ten one, please."],
+                correct: 0,
+                explain: '"The ten gigabyte one, please." يعني "باقة العشرة جيجا، لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The ten gigabyte one, please.', pr: 'ذا تن جيجابايت ون، بليز', ar: 'باقة العشرة جيجا، لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It costs one hundred pounds.',
+                themAr: 'بتمن مية جنيه.',
+                choices: ["Can I pay with my card?", "Can I pay my with card?", "Can I with pay my card?"],
+                correct: 0,
+                explain: '"Can I pay with my card?" يعني "أقدر أدفع بالكارت؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I pay with my card?', pr: 'كان آي باي ويذ ماي كارد', ar: 'أقدر أدفع بالكارت؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes. Tap it here.',
+                themAr: 'أيوه. حطها هنا.',
+                choices: ["It works. Thank you.", "It work. Thank you.", "It works. Thank to you."],
+                correct: 0,
+                explain: '"It works. Thank you." يعني "شغالة. شكرا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'It works. Thank you.', pr: 'إت ووركس. ثانك يو', ar: 'شغالة. شكرا.' },
+            },
+        ],
+        phrases: [
+            { en: 'My internet data is finished.', pr: 'ماي إنترنت داتا إز فينشست', ar: 'باقة النت بتاعتي خلصت.' },
+            { en: 'The ten gigabyte one, please.', pr: 'ذا تن جيجابايت ون، بليز', ar: 'باقة العشرة جيجا، لو سمحت.' },
+            { en: 'Can I pay with my card?', pr: 'كان آي باي ويذ ماي كارد', ar: 'أقدر أدفع بالكارت؟' },
+            { en: 'It works. Thank you.', pr: 'إت ووركس. ثانك يو', ar: 'شغالة. شكرا.' },
+        ],
+    },
 ];
 
 const quiz = [
