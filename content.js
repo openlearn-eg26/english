@@ -19880,6 +19880,57 @@ const lessons = [
             { en: 'We open at six.', pr: 'وي أوبن آت سيكس', ar: 'بنفتح الساعة ستة.' },
         ],
     },
+    {
+        id: 'carrepair',
+        number: 390,
+        title: 'العربية في الورشة',
+        subtitle: 'احجز فحص للعربية',
+        intro: 'عربيتك بتعمل صوت غريب، ورحت الورشة تحجز فحص. هتشرح المشكلة، وتسأل الفحص هياخد وقت قد إيه، وتطلب مكالمة لما العربية تخلص. الحوار مش نصيحة ميكانيكية، هو تدريب على الكلام بس.',
+        steps: [
+            {
+                scene: 'عربيتك بتعمل صوت غريب، ورحت الورشة. الميكانيكي بيسألك:',
+                them: 'Good morning. What is the problem with the car?',
+                themAr: 'صباح الخير. العربية فيها إيه؟',
+                choices: ["There is a strange noise from the engine.", "There is a noise strange from the engine.", "There a is strange noise from the engine."],
+                correct: 0,
+                explain: '"There is a strange noise from the engine." يعني "في صوت غريب جاي من الموتور.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'There is a strange noise from the engine.', pr: 'ذير إز ا سترينج نويز فروم ذي إنجين', ar: 'في صوت غريب جاي من الموتور.' },
+            },
+            {
+                scene: 'الميكانيكي بيقولك:',
+                them: 'We can check the car this afternoon.',
+                themAr: 'نقدر نفحص العربية النهاردة بعد الضهر.',
+                choices: ["How long will the check take?", "How long the check will take?", "How long will take the check?"],
+                correct: 0,
+                explain: '"How long will the check take?" يعني "الفحص هياخد وقت قد إيه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How long will the check take?', pr: 'هاو لونج ويل ذا تشيك تيك', ar: 'الفحص هياخد وقت قد إيه؟' },
+            },
+            {
+                scene: 'الميكانيكي بيقولك:',
+                them: 'The check takes about one hour.',
+                themAr: 'الفحص بياخد حوالي ساعة.',
+                choices: ["Can you call me when the car is ready?", "Can you call me when the car ready is?", "Can you call me the when car is ready?"],
+                correct: 0,
+                explain: '"Can you call me when the car is ready?" يعني "تقدر تكلمني لما العربية تخلص؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can you call me when the car is ready?', pr: 'كان يو كول مي وِن ذا كار إز ريدي', ar: 'تقدر تكلمني لما العربية تخلص؟' },
+            },
+            {
+                scene: 'الميكانيكي بيقولك:',
+                them: 'Yes. We have your phone number.',
+                themAr: 'أيوه. عندنا رقم تليفونك.',
+                choices: ["Thank you. I will be outside.", "Thank you. I will be the outside.", "Thank you. Will I be outside."],
+                correct: 0,
+                explain: '"Thank you. I will be outside." يعني "شكرًا. هستنى برة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will be outside.', pr: 'ثانك يو. آي ويل بي أوتسايد', ar: 'شكرًا. هستنى برة.' },
+            },
+        ],
+        phrases: [
+            { en: 'There is a strange noise from the engine.', pr: 'ذير إز ا سترينج نويز فروم ذي إنجين', ar: 'في صوت غريب جاي من الموتور.' },
+            { en: 'How long will the check take?', pr: 'هاو لونج ويل ذا تشيك تيك', ar: 'الفحص هياخد وقت قد إيه؟' },
+            { en: 'Can you call me when the car is ready?', pr: 'كان يو كول مي وِن ذا كار إز ريدي', ar: 'تقدر تكلمني لما العربية تخلص؟' },
+            { en: 'Thank you. I will be outside.', pr: 'ثانك يو. آي ويل بي أوتسايد', ar: 'شكرًا. هستنى برة.' },
+        ],
+    },
 ];
 
 const quiz = [
