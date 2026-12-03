@@ -16922,6 +16922,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'mouse',
+        number: 332,
+        title: 'شراء ماوس كمبيوتر',
+        subtitle: 'اسأل لو لاسلكي',
+        intro: 'إنت في محل إلكترونيات وعايز تشتري ماوس للكمبيوتر. هتسأل لو بيشتغل مع أي لابتوب. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل إلكترونيات وعايز تشتري ماوس للكمبيوتر. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a mouse for my computer, please.", "I want please a mouse for my computer.", "I a want mouse for my computer, please."],
+                correct: 0,
+                explain: '"I want a mouse for my computer, please." يعني "عايز ماوس للكمبيوتر بتاعي لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a mouse for my computer, please.', pr: 'آي وانت ا ماوس فور ماي كومبيوتر بليز', ar: 'عايز ماوس للكمبيوتر بتاعي لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This one is wireless.',
+                themAr: 'الماوس ده لاسلكي.',
+                choices: ["Does it work with any laptop?", "Does it work with laptop any?", "Does work it with any laptop?"],
+                correct: 0,
+                explain: '"Does it work with any laptop?" يعني "بيشتغل مع أي لابتوب؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does it work with any laptop?', pr: 'داز إت وورك ويذ إني لابتوب', ar: 'بيشتغل مع أي لابتوب؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, it works with any laptop.',
+                themAr: 'أيوه، بيشتغل مع أي لابتوب.',
+                choices: ["How much is it?", "How is much it?", "How much it is?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is two hundred pounds.',
+                themAr: 'بميتين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a mouse for my computer, please.', pr: 'آي وانت ا ماوس فور ماي كومبيوتر بليز', ar: 'عايز ماوس للكمبيوتر بتاعي لو سمحت.' },
+            { en: 'Does it work with any laptop?', pr: 'داز إت وورك ويذ إني لابتوب', ar: 'بيشتغل مع أي لابتوب؟' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
