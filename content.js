@@ -21308,6 +21308,57 @@ const lessons = [
             { en: 'Please call me when the phone is ready.', pr: 'بليز كول مي وين ذي فون إز ريدي', ar: 'كلمني لما الموبايل يبقى جاهز لو سمحت.' },
         ],
     },
+    {
+        id: 'cancelgym',
+        number: 418,
+        title: 'إلغاء الاشتراك',
+        subtitle: 'الغي اشتراك الجيم',
+        intro: 'قررت تلغي اشتراك الجيم لأنك هتنتقل، فرحت الاستقبال. هتقول عايز تلغي، وتوضح السبب، وتسأل عن آخر شهر، وتطلب تأكيد الإلغاء مكتوب. الموقف للتدريب.',
+        steps: [
+            {
+                scene: 'رحت استقبال الجيم تلغي الاشتراك:',
+                them: 'Good morning. How can I help you at the gym?',
+                themAr: 'صباح الخير. أساعدك إزاي في الجيم؟',
+                choices: ["I want to cancel my membership.", "I want to cancel membership my.", "I want cancel to my membership."],
+                correct: 0,
+                explain: '"I want to cancel my membership." يعني "عايز ألغي اشتراكي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want to cancel my membership.', pr: 'آي وانت تو كانسل ماي ممبرشيب', ar: 'عايز ألغي اشتراكي.' },
+            },
+            {
+                scene: 'الموظف بيسأل عن سبب الإلغاء:',
+                them: 'May I ask why you want to cancel?',
+                themAr: 'ممكن أسأل ليه عايز تلغي؟',
+                choices: ["I am moving to another city.", "I am moving to city another.", "I moving am to another city."],
+                correct: 0,
+                explain: '"I am moving to another city." يعني "هانتقل لمدينة تانية.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am moving to another city.', pr: 'آي آم موفينج تو أناذر سيتي', ar: 'هانتقل لمدينة تانية.' },
+            },
+            {
+                scene: 'قالك الاشتراك بيخلص إمتى، وإنت بتسأل عن الدفع:',
+                them: 'The membership ends next month.',
+                themAr: 'الاشتراك بيخلص الشهر الجاي.',
+                choices: ["Will I pay for next month?", "Will I pay next for month?", "Will pay I for next month?"],
+                correct: 0,
+                explain: '"Will I pay for next month?" يعني "هدفع عن الشهر الجاي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Will I pay for next month?', pr: 'ويل آي باي فور نيكست مانث', ar: 'هدفع عن الشهر الجاي؟' },
+            },
+            {
+                scene: 'طلبت تأكيد الإلغاء مكتوب:',
+                them: 'No. The payment stops this month.',
+                themAr: 'لأ. الدفع بيقف الشهر ده.',
+                choices: ["Please send the cancellation in writing.", "Please send the in writing cancellation.", "Please the cancellation send in writing."],
+                correct: 0,
+                explain: '"Please send the cancellation in writing." يعني "ابعتوا الإلغاء مكتوب لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Please send the cancellation in writing.', pr: 'بليز سيند ذي كانسلاشن إن رايتينج', ar: 'ابعتوا الإلغاء مكتوب لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to cancel my membership.', pr: 'آي وانت تو كانسل ماي ممبرشيب', ar: 'عايز ألغي اشتراكي.' },
+            { en: 'I am moving to another city.', pr: 'آي آم موفينج تو أناذر سيتي', ar: 'هانتقل لمدينة تانية.' },
+            { en: 'Will I pay for next month?', pr: 'ويل آي باي فور نيكست مانث', ar: 'هدفع عن الشهر الجاي؟' },
+            { en: 'Please send the cancellation in writing.', pr: 'بليز سيند ذي كانسلاشن إن رايتينج', ar: 'ابعتوا الإلغاء مكتوب لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
