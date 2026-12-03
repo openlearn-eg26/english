@@ -17279,6 +17279,57 @@ const lessons = [
             { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
         ],
     },
+    {
+        id: 'footrest',
+        number: 339,
+        title: 'شراء مسند قدم',
+        subtitle: 'اسأل عن الغسل',
+        intro: 'إنت في محل أثاث وعايز تشتري مسند قدم للمكتب. هتسأل لو الغطا بيتغسل. الأرقام والأسعار في الموقف ده أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'إنت في محل أثاث وعايز تشتري مسند قدم للمكتب. بتقول للبياع:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I want a footrest for my desk, please.", "I want please a footrest for my desk.", "I a want footrest for my desk, please."],
+                correct: 0,
+                explain: '"I want a footrest for my desk, please." يعني "عايز مسند قدم للمكتب بتاعي لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want a footrest for my desk, please.', pr: 'آي وانت ا فوتريست فور ماي ديسك بليز', ar: 'عايز مسند قدم للمكتب بتاعي لو سمحت.' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'This footrest is soft.',
+                themAr: 'المسند ده طري.',
+                choices: ["Is the cover washable?", "Is the washable cover?", "Is cover the washable?"],
+                correct: 0,
+                explain: '"Is the cover washable?" يعني "الغطا بيتغسل؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the cover washable?', pr: 'إز ذا كوفر ووشابل', ar: 'الغطا بيتغسل؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'Yes, you can wash it.',
+                themAr: 'أيوه، تقدر تغسله.',
+                choices: ["How much is it?", "How is much it?", "How much it is?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'البياع بيقولك:',
+                them: 'It is one hundred and twenty pounds.',
+                themAr: 'بمية وعشرين جنيه.',
+                choices: ["Okay. I will take it.", "Okay. I take will it.", "Okay. Will I take it."],
+                correct: 0,
+                explain: '"Okay. I will take it." يعني "تمام. هاخده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want a footrest for my desk, please.', pr: 'آي وانت ا فوتريست فور ماي ديسك بليز', ar: 'عايز مسند قدم للمكتب بتاعي لو سمحت.' },
+            { en: 'Is the cover washable?', pr: 'إز ذا كوفر ووشابل', ar: 'الغطا بيتغسل؟' },
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Okay. I will take it.', pr: 'آي ويل تيك إت', ar: 'تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
