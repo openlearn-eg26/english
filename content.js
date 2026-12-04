@@ -22583,6 +22583,57 @@ const lessons = [
             { en: 'You are welcome. See you on Sunday.', pr: 'يو آر ويلكم. سي يو أون صنداي', ar: 'العفو. أشوفك يوم الحد.' },
         ],
     },
+    {
+        id: 'coldclassroom',
+        number: 443,
+        title: 'الفصل برد النهاردة',
+        subtitle: 'قول للمدرس إن الشباك مفتوح',
+        intro: 'الفصل برد وفي شباك مفتوح. هتقول للمدرس إن الفصل برد، وتقوله أي شباك مفتوح، وتقفله بعد ما يطلب منك، وتأكد إن الأوضة دفيت.',
+        steps: [
+            {
+                scene: 'المدرس دخل الفصل الصبح:',
+                them: 'Good morning. Do you have a question?',
+                themAr: 'صباح الخير. عندك سؤال؟',
+                choices: ["Yes. The classroom is very cold today.", "Yes. The classroom is cold very today.", "Yes. The classroom very is cold today."],
+                correct: 0,
+                explain: '"Yes. The classroom is very cold today." يعني "أيوه. الفصل برد جدًا النهاردة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. The classroom is very cold today.', pr: 'يس. ذي كلاسروم إز فيري كولد تودي', ar: 'أيوه. الفصل برد جدًا النهاردة.' },
+            },
+            {
+                scene: 'المدرس سأل عن الشباك:',
+                them: 'Which window is open?',
+                themAr: 'أنهي شباك مفتوح؟',
+                choices: ["The window near my desk is open.", "The window near desk my is open.", "The near window my desk is open."],
+                correct: 0,
+                explain: '"The window near my desk is open." يعني "الشباك اللي جنب مكتبي مفتوح.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The window near my desk is open.', pr: 'ذي ويندو نير ماي ديسك إز أوبن', ar: 'الشباك اللي جنب مكتبي مفتوح.' },
+            },
+            {
+                scene: 'المدرس طلب منك تقفل الشباك:',
+                them: 'Please close the window and sit down.',
+                themAr: 'اقفل الشباك واقعد لو سمحت.',
+                choices: ["I closed the window. Thank you, teacher.", "I closed the window. You thank, teacher.", "I the closed window. Thank you, teacher."],
+                correct: 0,
+                explain: '"I closed the window. Thank you, teacher." يعني "قفلت الشباك. شكرًا يا أستاذ.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I closed the window. Thank you, teacher.', pr: 'آي كلوزد ذي ويندو. ثانك يو، تيتشر', ar: 'قفلت الشباك. شكرًا يا أستاذ.' },
+            },
+            {
+                scene: 'المدرس بيطمن عليك:',
+                them: 'Is the room warm now?',
+                themAr: 'الأوضة دفيت دلوقتي؟',
+                choices: ["Yes. The room is warm now.", "Yes. The room warm is now.", "Yes. Room the is warm now."],
+                correct: 0,
+                explain: '"Yes. The room is warm now." يعني "أيوه. الأوضة دفيت دلوقتي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. The room is warm now.', pr: 'يس. ذي روم إز وورم ناو', ar: 'أيوه. الأوضة دفيت دلوقتي.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. The classroom is very cold today.', pr: 'يس. ذي كلاسروم إز فيري كولد تودي', ar: 'أيوه. الفصل برد جدًا النهاردة.' },
+            { en: 'The window near my desk is open.', pr: 'ذي ويندو نير ماي ديسك إز أوبن', ar: 'الشباك اللي جنب مكتبي مفتوح.' },
+            { en: 'I closed the window. Thank you, teacher.', pr: 'آي كلوزد ذي ويندو. ثانك يو، تيتشر', ar: 'قفلت الشباك. شكرًا يا أستاذ.' },
+            { en: 'Yes. The room is warm now.', pr: 'يس. ذي روم إز وورم ناو', ar: 'أيوه. الأوضة دفيت دلوقتي.' },
+        ],
+    },
 ];
 
 const quiz = [
