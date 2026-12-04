@@ -22226,6 +22226,57 @@ const lessons = [
             { en: 'I got the link. Thank you for your help.', pr: 'آي جوت ذي لينك. ثانك يو فور يور هيلب', ar: 'وصلني اللينك. شكرًا على مساعدتك.' },
         ],
     },
+    {
+        id: 'schoollostphone',
+        number: 436,
+        title: 'موبايل ضايع في المدرسة',
+        subtitle: 'اسأل مكتب المدرسة عن موبايلك',
+        intro: 'موبايلك ضاع في المدرسة. هتروح مكتب المدرسة، وتقول إنك ضيعته، وتوصف لونه، وتقول شفته فين آخر مرة، وتوري كارنيه الطالب وتشكر الموظف.',
+        steps: [
+            {
+                scene: 'اتصلت بمكتب المدرسة:',
+                them: 'Good afternoon. This is the school office.',
+                themAr: 'مساء الخير. ده مكتب المدرسة.',
+                choices: ["I lost my phone at school today.", "I lost my phone school at today.", "I my lost phone at school today."],
+                correct: 0,
+                explain: '"I lost my phone at school today." يعني "ضيعت موبايلي في المدرسة النهاردة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I lost my phone at school today.', pr: 'آي لوست ماي فون آت سكول تودي', ar: 'ضيعت موبايلي في المدرسة النهاردة.' },
+            },
+            {
+                scene: 'الموظف بيسأل عن لون الموبايل:',
+                them: 'What color is your phone?',
+                themAr: 'لون موبايلك إيه؟',
+                choices: ["My phone is black with a blue case.", "My phone black is with a blue case.", "My phone is black with a case blue."],
+                correct: 0,
+                explain: '"My phone is black with a blue case." يعني "موبايلي أسود وعليه جراب أزرق.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'My phone is black with a blue case.', pr: 'ماي فون إز بلاك ويذ ا بلو كيس', ar: 'موبايلي أسود وعليه جراب أزرق.' },
+            },
+            {
+                scene: 'الموظف بيسأل شفته فين:',
+                them: 'Where did you see the phone last?',
+                themAr: 'شفت الموبايل فين آخر مرة؟',
+                choices: ["I saw the phone in the science room.", "I saw the phone the in science room.", "I the saw phone in the science room."],
+                correct: 0,
+                explain: '"I saw the phone in the science room." يعني "شفت الموبايل في أوضة العلوم.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I saw the phone in the science room.', pr: 'آي سو ذي فون إن ذي ساينس روم', ar: 'شفت الموبايل في أوضة العلوم.' },
+            },
+            {
+                scene: 'الموظف لقى موبايل:',
+                them: 'We found a black phone. Please show your student card.',
+                themAr: 'لقينا موبايل أسود. وريني كارنيه الطالب لو سمحت.',
+                choices: ["Here is my student card. Thank you very much.", "Here is my card student. Thank you very much.", "Here my is student card. Thank you very much."],
+                correct: 0,
+                explain: '"Here is my student card. Thank you very much." يعني "اتفضل كارنيه الطالب بتاعي. شكرًا جدًا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Here is my student card. Thank you very much.', pr: 'هير إز ماي ستيودنت كارد. ثانك يو فيري ماتش', ar: 'اتفضل كارنيه الطالب بتاعي. شكرًا جدًا.' },
+            },
+        ],
+        phrases: [
+            { en: 'I lost my phone at school today.', pr: 'آي لوست ماي فون آت سكول تودي', ar: 'ضيعت موبايلي في المدرسة النهاردة.' },
+            { en: 'My phone is black with a blue case.', pr: 'ماي فون إز بلاك ويذ ا بلو كيس', ar: 'موبايلي أسود وعليه جراب أزرق.' },
+            { en: 'I saw the phone in the science room.', pr: 'آي سو ذي فون إن ذي ساينس روم', ar: 'شفت الموبايل في أوضة العلوم.' },
+            { en: 'Here is my student card. Thank you very much.', pr: 'هير إز ماي ستيودنت كارد. ثانك يو فيري ماتش', ar: 'اتفضل كارنيه الطالب بتاعي. شكرًا جدًا.' },
+        ],
+    },
 ];
 
 const quiz = [
