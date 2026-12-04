@@ -23297,6 +23297,57 @@ const lessons = [
             { en: 'Yes, let us go together.', pr: 'يس، ليت أس جو توجيذر', ar: 'أيوه، يلا نروح سوا.' },
         ],
     },
+    {
+        id: 'groupproject',
+        number: 457,
+        title: 'مشروع جماعي',
+        subtitle: 'اتفق مع مجموعتك على الشغل',
+        intro: 'المدرس قسّم الفصل مجموعات. هتتفق مع زمايلك على الموضوع، وتقول رأيك، وتاخد جزء تكتبه. الأسماء والموضوع هنا أمثلة مخترعة للتدريب.',
+        steps: [
+            {
+                scene: 'المدرس قسّم الفصل مجموعات:',
+                them: 'You are in a group with Omar and Adam. Please start.',
+                themAr: 'إنت في مجموعة مع عمر وآدم. ابدأوا لو سمحت.',
+                choices: ["Let us choose a topic first.", "Let us a choose topic first.", "Let choose us a topic first."],
+                correct: 0,
+                explain: '"Let us choose a topic first." يعني "خلينا نختار موضوع الأول.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Let us choose a topic first.', pr: 'ليت أس تشوز ا توبيك فيرست', ar: 'خلينا نختار موضوع الأول.' },
+            },
+            {
+                scene: 'زميلك اقترح:',
+                them: 'I think we should write about our city.',
+                themAr: 'أنا شايف نكتب عن مدينتنا.',
+                choices: ["That is a good idea.", "That a is good idea.", "Is that a idea good."],
+                correct: 0,
+                explain: '"That is a good idea." يعني "دي فكرة حلوة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That is a good idea.', pr: 'ذات إز ا جود آيديا', ar: 'دي فكرة حلوة.' },
+            },
+            {
+                scene: 'زميلك سأل:',
+                them: 'Who will write the first part?',
+                themAr: 'مين هيكتب الجزء الأول؟',
+                choices: ["I can write the first part.", "I write can the first part.", "I can the write first part."],
+                correct: 0,
+                explain: '"I can write the first part." يعني "أقدر أكتب الجزء الأول.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I can write the first part.', pr: 'آي كان رايت ذا فيرست بارت', ar: 'أقدر أكتب الجزء الأول.' },
+            },
+            {
+                scene: 'زميلك قال:',
+                them: 'Good. Adam will draw a picture.',
+                themAr: 'حلو. آدم هيرسم صورة.',
+                choices: ["Great. We will finish on time.", "Great. We finish will on time.", "Great. Will we finish on time."],
+                correct: 0,
+                explain: '"Great. We will finish on time." يعني "ممتاز. هنخلص في الميعاد.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Great. We will finish on time.', pr: 'جريت. وي ويل فينيش أون تايم', ar: 'ممتاز. هنخلص في الميعاد.' },
+            },
+        ],
+        phrases: [
+            { en: 'Let us choose a topic first.', pr: 'ليت أس تشوز ا توبيك فيرست', ar: 'خلينا نختار موضوع الأول.' },
+            { en: 'That is a good idea.', pr: 'ذات إز ا جود آيديا', ar: 'دي فكرة حلوة.' },
+            { en: 'I can write the first part.', pr: 'آي كان رايت ذا فيرست بارت', ar: 'أقدر أكتب الجزء الأول.' },
+            { en: 'Great. We will finish on time.', pr: 'جريت. وي ويل فينيش أون تايم', ar: 'ممتاز. هنخلص في الميعاد.' },
+        ],
+    },
 ];
 
 const quiz = [
