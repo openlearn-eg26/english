@@ -21716,6 +21716,57 @@ const lessons = [
             { en: 'Thank you very much. See you tomorrow.', pr: 'ثانك يو فيري ماتش. سي يو تومورو', ar: 'شكرًا جدًا. أشوفك بكرة.' },
         ],
     },
+    {
+        id: 'lostbottle',
+        number: 426,
+        title: 'حاجة ضايعة في المدرسة',
+        subtitle: 'اسأل عن إزازة ابنك',
+        intro: 'ابنك ضيّع إزازة المياه في المدرسة. هتروح الاستقبال، وتقول إيه اللي ضاع ولونه، وتستنى الموظف يدور، وتتأكد إنها بتاعة ابنك.',
+        steps: [
+            {
+                scene: 'رحت استقبال المدرسة تسأل عن حاجة ضايعة:',
+                them: 'School reception. How can I help you?',
+                themAr: 'استقبال المدرسة. أساعدك إزاي؟',
+                choices: ["My son lost his water bottle at school yesterday.", "My son lost his bottle water at school yesterday.", "My son lost his water bottle at yesterday school."],
+                correct: 0,
+                explain: '"My son lost his water bottle at school yesterday." يعني "ابني ضيّع إزازة المياه بتاعته في المدرسة امبارح.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'My son lost his water bottle at school yesterday.', pr: 'ماي صن لوست هيز واتر بوتل آت سكول يستردي', ar: 'ابني ضيّع إزازة المياه بتاعته في المدرسة امبارح.' },
+            },
+            {
+                scene: 'الموظف بيسأل عن لون الإزازة:',
+                them: 'What color is the water bottle?',
+                themAr: 'لون إزازة المياه إيه؟',
+                choices: ["The water bottle is blue with a white cap.", "The water bottle is blue with a cap white.", "The bottle water is blue with a white cap."],
+                correct: 0,
+                explain: '"The water bottle is blue with a white cap." يعني "إزازة المياه زرقا وغطاها أبيض.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The water bottle is blue with a white cap.', pr: 'ذي واتر بوتل إز بلو ويذ أ وايت كاب', ar: 'إزازة المياه زرقا وغطاها أبيض.' },
+            },
+            {
+                scene: 'الموظف طلب منك تستنى:',
+                them: 'Please wait here. I will check the lost items box.',
+                themAr: 'استنى هنا لو سمحت. هشوف صندوق الحاجات الضايعة.',
+                choices: ["Thank you. I will wait near the front door.", "Thank you. I will near wait the front door.", "Thank you. I will wait the near front door."],
+                correct: 0,
+                explain: '"Thank you. I will wait near the front door." يعني "شكرًا. هستنى جنب الباب الأمامي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will wait near the front door.', pr: 'ثانك يو. آي ويل ويت نير ذي فرونت دور', ar: 'شكرًا. هستنى جنب الباب الأمامي.' },
+            },
+            {
+                scene: 'الموظف رجع ومعاه إزازة:',
+                them: 'We found a blue water bottle. Is this the one?',
+                themAr: 'لقينا إزازة مياه زرقا. دي هي؟',
+                choices: ["Yes. That is my son's water bottle. Thank you very much.", "Yes. That is my son's bottle water. Thank you very much.", "Yes. That my son's is water bottle. Thank you very much."],
+                correct: 0,
+                explain: '"Yes. That is my son\'s water bottle. Thank you very much." يعني "أيوه. دي إزازة مياه ابني. شكرًا جدًا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. That is my son\'s water bottle. Thank you very much.', pr: 'يس. ذات إز ماي صنز واتر بوتل. ثانك يو فيري ماتش', ar: 'أيوه. دي إزازة مياه ابني. شكرًا جدًا.' },
+            },
+        ],
+        phrases: [
+            { en: 'My son lost his water bottle at school yesterday.', pr: 'ماي صن لوست هيز واتر بوتل آت سكول يستردي', ar: 'ابني ضيّع إزازة المياه بتاعته في المدرسة امبارح.' },
+            { en: 'The water bottle is blue with a white cap.', pr: 'ذي واتر بوتل إز بلو ويذ أ وايت كاب', ar: 'إزازة المياه زرقا وغطاها أبيض.' },
+            { en: 'Thank you. I will wait near the front door.', pr: 'ثانك يو. آي ويل ويت نير ذي فرونت دور', ar: 'شكرًا. هستنى جنب الباب الأمامي.' },
+            { en: 'Yes. That is my son\'s water bottle. Thank you very much.', pr: 'يس. ذات إز ماي صنز واتر بوتل. ثانك يو فيري ماتش', ar: 'أيوه. دي إزازة مياه ابني. شكرًا جدًا.' },
+        ],
+    },
 ];
 
 const quiz = [
