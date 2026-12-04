@@ -21665,6 +21665,57 @@ const lessons = [
             { en: 'Thank you. My son will start the training this Sunday.', pr: 'ثانك يو. ماي صن ويل ستارت ذي ترينينج ذيس صنداي', ar: 'شكرًا. ابني هيبدأ التمرين يوم الأحد ده.' },
         ],
     },
+    {
+        id: 'schoolcanteen',
+        number: 425,
+        title: 'مقصف المدرسة',
+        subtitle: 'اشتري سندوتش وعصير',
+        intro: 'رحت مقصف المدرسة تشتري فطار. هتطلب سندوتش جبنة وعصير، وتقول عايز طماطم من غير بصل، وتدفع وتاخد الباقي. الأسعار في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت مقصف المدرسة تشتري سندوتش:',
+                them: 'Hello. What would you like from the school canteen?',
+                themAr: 'أهلًا. تحب تاخد إيه من مقصف المدرسة؟',
+                choices: ["I would like a cheese sandwich and an orange juice.", "I would like a sandwich cheese and an orange juice.", "I would like a cheese sandwich and an juice orange."],
+                correct: 0,
+                explain: '"I would like a cheese sandwich and an orange juice." يعني "عايز سندوتش جبنة وعصير برتقان.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like a cheese sandwich and an orange juice.', pr: 'آي وود لايك أ تشيز ساندويتش آند آن أورانج جوس', ar: 'عايز سندوتش جبنة وعصير برتقان.' },
+            },
+            {
+                scene: 'البائع بيسأل عن الطماطم:',
+                them: 'Would you like tomato in the sandwich?',
+                themAr: 'تحب طماطم في السندوتش؟',
+                choices: ["Yes. Please add tomato but no onion.", "Yes. Please tomato add but no onion.", "Yes. Please add tomato no but onion."],
+                correct: 0,
+                explain: '"Yes. Please add tomato but no onion." يعني "أيوه. ضيف طماطم بس من غير بصل.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. Please add tomato but no onion.', pr: 'يس. بليز أد توميتو بات نو أنيون', ar: 'أيوه. ضيف طماطم بس من غير بصل.' },
+            },
+            {
+                scene: 'البائع بيقولك الحساب:',
+                them: 'The total is eight pounds.',
+                themAr: 'الحساب تمانية جنيه.',
+                choices: ["Here are ten pounds. Please give me the change.", "Here are pounds ten. Please give me the change.", "Here are ten pounds. Please give the change me."],
+                correct: 0,
+                explain: '"Here are ten pounds. Please give me the change." يعني "اتفضل عشرة جنيه. اديني الباقي لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Here are ten pounds. Please give me the change.', pr: 'هير آر تن باوندز. بليز جيف مي ذي تشينج', ar: 'اتفضل عشرة جنيه. اديني الباقي لو سمحت.' },
+            },
+            {
+                scene: 'البائع رجع لك الباقي:',
+                them: 'Here is your change, two pounds. Enjoy your break.',
+                themAr: 'اتفضل الباقي، جنيهين. استمتع بالفسحة.',
+                choices: ["Thank you very much. See you tomorrow.", "Thank you much very. See you tomorrow.", "Thank you very much. You see tomorrow."],
+                correct: 0,
+                explain: '"Thank you very much. See you tomorrow." يعني "شكرًا جدًا. أشوفك بكرة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you very much. See you tomorrow.', pr: 'ثانك يو فيري ماتش. سي يو تومورو', ar: 'شكرًا جدًا. أشوفك بكرة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like a cheese sandwich and an orange juice.', pr: 'آي وود لايك أ تشيز ساندويتش آند آن أورانج جوس', ar: 'عايز سندوتش جبنة وعصير برتقان.' },
+            { en: 'Yes. Please add tomato but no onion.', pr: 'يس. بليز أد توميتو بات نو أنيون', ar: 'أيوه. ضيف طماطم بس من غير بصل.' },
+            { en: 'Here are ten pounds. Please give me the change.', pr: 'هير آر تن باوندز. بليز جيف مي ذي تشينج', ar: 'اتفضل عشرة جنيه. اديني الباقي لو سمحت.' },
+            { en: 'Thank you very much. See you tomorrow.', pr: 'ثانك يو فيري ماتش. سي يو تومورو', ar: 'شكرًا جدًا. أشوفك بكرة.' },
+        ],
+    },
 ];
 
 const quiz = [
