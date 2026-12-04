@@ -22889,6 +22889,57 @@ const lessons = [
             { en: 'That was fun. Thank you for the game.', pr: 'ذات واز فان. ثانك يو فور ذي جيم', ar: 'كانت ممتعة. شكرًا على اللعبة.' },
         ],
     },
+    {
+        id: 'askleaveclass',
+        number: 449,
+        title: 'اطلب تخرج من الفصل',
+        subtitle: 'استأذن المدرس تروح الحمام',
+        intro: 'وسط الحصة محتاج تخرج. هتستأذن المدرس، وتقوله إنك عايز تروح الحمام، وتوعده ترجع بسرعة، وتشكره لما ترجع.',
+        steps: [
+            {
+                scene: 'وسط الحصة رفعت إيدك:',
+                them: 'Yes? What do you need?',
+                themAr: 'أيوه؟ محتاج إيه؟',
+                choices: ["May I leave the class for a moment?", "May I the leave class for a moment?", "May leave I the class for a moment?"],
+                correct: 0,
+                explain: '"May I leave the class for a moment?" يعني "ممكن أخرج من الفصل لحظة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'May I leave the class for a moment?', pr: 'ماي آي ليف ذي كلاس فور ا موومنت', ar: 'ممكن أخرج من الفصل لحظة؟' },
+            },
+            {
+                scene: 'المدرس سأل ليه:',
+                them: 'Why do you need to leave?',
+                themAr: 'ليه محتاج تخرج؟',
+                choices: ["I need to go to the bathroom.", "I need to the bathroom go.", "I to need go to the bathroom."],
+                correct: 0,
+                explain: '"I need to go to the bathroom." يعني "محتاج أروح الحمام.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need to go to the bathroom.', pr: 'آي نيد تو جو تو ذي باثروم', ar: 'محتاج أروح الحمام.' },
+            },
+            {
+                scene: 'المدرس وافق:',
+                them: 'Yes, you may go. Come back quickly.',
+                themAr: 'أيوه، تقدر تروح. ارجع بسرعة.',
+                choices: ["Thank you. I will come back quickly.", "Thank you. I will back come quickly.", "Thank you. I come will back quickly."],
+                correct: 0,
+                explain: '"Thank you. I will come back quickly." يعني "شكرًا. هرجع بسرعة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will come back quickly.', pr: 'ثانك يو. آي ويل كام باك كويكلي', ar: 'شكرًا. هرجع بسرعة.' },
+            },
+            {
+                scene: 'رجعت للفصل:',
+                them: 'Welcome back. Please sit down.',
+                themAr: 'أهلًا بيك تاني. اقعد لو سمحت.',
+                choices: ["Thank you, teacher. I am sorry for the delay.", "Thank you, teacher. I am sorry the for delay.", "Thank you, teacher. I sorry am for the delay."],
+                correct: 0,
+                explain: '"Thank you, teacher. I am sorry for the delay." يعني "شكرًا يا أستاذ. آسف على التأخير.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you, teacher. I am sorry for the delay.', pr: 'ثانك يو، تيتشر. آي آم سوري فور ذي ديلاي', ar: 'شكرًا يا أستاذ. آسف على التأخير.' },
+            },
+        ],
+        phrases: [
+            { en: 'May I leave the class for a moment?', pr: 'ماي آي ليف ذي كلاس فور ا موومنت', ar: 'ممكن أخرج من الفصل لحظة؟' },
+            { en: 'I need to go to the bathroom.', pr: 'آي نيد تو جو تو ذي باثروم', ar: 'محتاج أروح الحمام.' },
+            { en: 'Thank you. I will come back quickly.', pr: 'ثانك يو. آي ويل كام باك كويكلي', ar: 'شكرًا. هرجع بسرعة.' },
+            { en: 'Thank you, teacher. I am sorry for the delay.', pr: 'ثانك يو، تيتشر. آي آم سوري فور ذي ديلاي', ar: 'شكرًا يا أستاذ. آسف على التأخير.' },
+        ],
+    },
 ];
 
 const quiz = [
