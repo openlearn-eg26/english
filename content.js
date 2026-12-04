@@ -24062,6 +24062,57 @@ const lessons = [
             { en: 'Perfect. Let us go before it gets worse.', pr: 'بيرفكت. ليت أس جو بي فور إت جيتس ويرس', ar: 'تمام. يلا نمشي قبل ما الدنيا تسوء أكتر.' },
         ],
     },
+    {
+        id: 'buybread',
+        number: 472,
+        title: 'في الفرن',
+        subtitle: 'تشتري عيش من الفرن',
+        intro: 'دخلت الفرن تشتري عيش. هتقول للبائع عايز إيه، وتطلب حاجة حلوة معاه، وتدفع، وتاخد الباقي وتشكره.',
+        steps: [
+            {
+                scene: 'دخلت الفرن، والبائع سألك:',
+                them: 'Good morning. What would you like?',
+                themAr: 'صباح الخير. تحب تاخد إيه؟',
+                choices: ["Good morning. I would like two loaves of bread, please.", "Good morning. I would like two of loaves bread, please.", "Good morning. I like would two loaves of bread, please."],
+                correct: 0,
+                explain: '"Good morning. I would like two loaves of bread, please." يعني "صباح الخير. عايز رغيفين عيش لو سمحت.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Good morning. I would like two loaves of bread, please.', pr: 'جود مورنينج. آي وود لايك تو لوفز أوف بريد، بليز', ar: 'صباح الخير. عايز رغيفين عيش، لو سمحت.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Anything else?',
+                themAr: 'حاجة تانية؟',
+                choices: ["Yes, a bag of small cakes, please.", "Yes, a bag small of cakes, please.", "Yes, a of bag small cakes, please."],
+                correct: 0,
+                explain: '"Yes, a bag of small cakes, please." يعني "أيوه، كيس كيك صغير لو سمحت.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, a bag of small cakes, please.', pr: 'يس، ا باج أوف سمول كيكس، بليز', ar: 'أيوه، كيس كيك صغير، لو سمحت.' },
+            },
+            {
+                scene: 'قال لك السعر:',
+                them: 'That will be twenty pounds.',
+                themAr: 'يبقى عشرين جنيه.',
+                choices: ["Here you are. Thank you.", "Here are you. Thank you.", "Here you are. Thank you are."],
+                correct: 0,
+                explain: '"Here you are. Thank you." يعني "اتفضل. شكرًا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Here you are. Thank you.', pr: 'هير يو آر. ثانك يو', ar: 'اتفضل. شكرًا.' },
+            },
+            {
+                scene: 'أعطاك الباقي:',
+                them: 'Here is your change, and your bread.',
+                themAr: 'ده الباقي، وده العيش بتاعك.',
+                choices: ["Thank you very much. Have a good day.", "Thank you very much. Have a day good.", "Thank you very much. A have good day."],
+                correct: 0,
+                explain: '"Thank you very much. Have a good day." يعني "شكرًا جزيلًا. يوم سعيد.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you very much. Have a good day.', pr: 'ثانك يو فيري ماتش. هاف ا جود داي', ar: 'شكرًا جزيلًا. يوم سعيد.' },
+            },
+        ],
+        phrases: [
+            { en: 'Good morning. I would like two loaves of bread, please.', pr: 'جود مورنينج. آي وود لايك تو لوفز أوف بريد، بليز', ar: 'صباح الخير. عايز رغيفين عيش، لو سمحت.' },
+            { en: 'Yes, a bag of small cakes, please.', pr: 'يس، ا باج أوف سمول كيكس، بليز', ar: 'أيوه، كيس كيك صغير، لو سمحت.' },
+            { en: 'Here you are. Thank you.', pr: 'هير يو آر. ثانك يو', ar: 'اتفضل. شكرًا.' },
+            { en: 'Thank you very much. Have a good day.', pr: 'ثانك يو فيري ماتش. هاف ا جود داي', ar: 'شكرًا جزيلًا. يوم سعيد.' },
+        ],
+    },
 ];
 
 const quiz = [
