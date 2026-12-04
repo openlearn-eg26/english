@@ -25337,6 +25337,57 @@ const lessons = [
             { en: 'It is the least I can do.', pr: 'إت إز ذا ليست آي كان دو', ar: 'ده أقل حاجة أقدر أعملها.' },
         ],
     },
+    {
+        id: 'askwarranty',
+        number: 497,
+        title: 'سؤال عن الضمان',
+        subtitle: 'تسأل عن الضمان والفاتورة',
+        intro: 'رحت تشتري جهاز، والبائع قال إن عليه ضمان. هتسأل الضمان بيغطي إيه، وتسأل تروح فين لو خرب، وتسأل تحتاج الفاتورة والعلبة ولا لأ. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'في محل إلكترونيات، البائع قال:',
+                them: 'This one is very good. It has a two-year warranty.',
+                themAr: 'ده حلو جدًا. عليه ضمان سنتين.',
+                choices: ["What does the warranty cover?", "What the warranty does cover?", "What does cover the warranty?"],
+                correct: 0,
+                explain: '"What does the warranty cover?" يعني "الضمان بيغطي إيه؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'What does the warranty cover?', pr: 'وات داز ذا وارانتي كافر', ar: 'الضمان بيغطي إيه؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Any problem with the machine itself.',
+                themAr: 'أي مشكلة في الجهاز نفسه.',
+                choices: ["And if it breaks, where do I go?", "And if it breaks, where I do go?", "And if breaks it, where do I go?"],
+                correct: 0,
+                explain: '"And if it breaks, where do I go?" يعني "ولو خرب، أروح فين؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'And if it breaks, where do I go?', pr: 'أند إف إت بريكس، وير دو آي جو', ar: 'ولو خرب، أروح فين؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Bring it here with the receipt.',
+                themAr: 'جيبه هنا مع الفاتورة.',
+                choices: ["Do I need the box as well?", "Do I need the box well as?", "I do need the box as well?"],
+                correct: 0,
+                explain: '"Do I need the box as well?" يعني "محتاج العلبة كمان؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Do I need the box as well?', pr: 'دو آي نيد ذا بوكس آز ويل', ar: 'محتاج العلبة كمان؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'The box is better, but the receipt is enough.',
+                themAr: 'العلبة أحسن، بس الفاتورة كفاية.',
+                choices: ["Good. I will keep both.", "Good. I will both keep.", "Good. I keep will both."],
+                correct: 0,
+                explain: '"Good. I will keep both." يعني "كويس. هحتفظ بالاتنين.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Good. I will keep both.', pr: 'جود. آي ويل كيب بوث', ar: 'كويس. هحتفظ بالاتنين.' },
+            },
+        ],
+        phrases: [
+            { en: 'What does the warranty cover?', pr: 'وات داز ذا وارانتي كافر', ar: 'الضمان بيغطي إيه؟' },
+            { en: 'And if it breaks, where do I go?', pr: 'أند إف إت بريكس، وير دو آي جو', ar: 'ولو خرب، أروح فين؟' },
+            { en: 'Do I need the box as well?', pr: 'دو آي نيد ذا بوكس آز ويل', ar: 'محتاج العلبة كمان؟' },
+            { en: 'Good. I will keep both.', pr: 'جود. آي ويل كيب بوث', ar: 'كويس. هحتفظ بالاتنين.' },
+        ],
+    },
 ];
 
 const quiz = [
