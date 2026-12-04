@@ -22991,6 +22991,57 @@ const lessons = [
             { en: 'Thank you. Does anyone have a question?', pr: 'ثانك يو. داز إنيوان هاف ا كويستشن', ar: 'شكرًا. حد عنده سؤال؟' },
         ],
     },
+    {
+        id: 'askwordmeaning',
+        number: 451,
+        title: 'اسأل عن معنى كلمة',
+        subtitle: 'اسأل المدرس عن كلمة مش فاهمها',
+        intro: 'المدرس بيشرح، وفيه كلمة مش فاهمها. هتقول إنك مش عارفها، وتشاور عليها، وتطلب من المدرس يعيدها، وتكتبها في كراستك.',
+        steps: [
+            {
+                scene: 'المدرس بيشرح الدرس:',
+                them: 'Do you have any questions about the lesson?',
+                themAr: 'عندك أي أسئلة عن الدرس؟',
+                choices: ["Yes, I do not know this word.", "Yes, I not do know this word.", "Yes, I know do not this word."],
+                correct: 0,
+                explain: '"Yes, I do not know this word." يعني "أيوه، مش عارف الكلمة دي.". الجملة الأولى هي الصح، والتانيتين غلط في الترتيب أو في الأفعال المساعدة.',
+                phrase: { en: 'Yes, I do not know this word.', pr: 'يس، آي دو نوت نو ذيس ورد', ar: 'أيوه، مش عارف الكلمة دي.' },
+            },
+            {
+                scene: 'المدرس سألك عن الكلمة:',
+                them: 'Which word do you mean?',
+                themAr: 'تقصد أنهي كلمة؟',
+                choices: ["I mean the word on the board.", "I the mean word on the board.", "I mean word the on the board."],
+                correct: 0,
+                explain: '"I mean the word on the board." يعني "أقصد الكلمة اللي على السبورة.". الجملة الأولى هي الصح، والتانيتين غلط في الترتيب أو في الأفعال المساعدة.',
+                phrase: { en: 'I mean the word on the board.', pr: 'آي مين ذا ورد أون ذا بورد', ar: 'أقصد الكلمة اللي على السبورة.' },
+            },
+            {
+                scene: 'المدرس قرأ الكلمة:',
+                them: 'This word means a small house. Is it clear?',
+                themAr: 'الكلمة دي معناها بيت صغير. واضحة؟',
+                choices: ["Yes, thank you. Can you say it again?", "Yes, thank you. Can say you it again?", "Yes, thank you. You can it say again?"],
+                correct: 0,
+                explain: '"Yes, thank you. Can you say it again?" يعني "أيوه، شكرًا. ممكن تقولها تاني؟". الجملة الأولى هي الصح، والتانيتين غلط في الترتيب أو في الأفعال المساعدة.',
+                phrase: { en: 'Yes, thank you. Can you say it again?', pr: 'يس، ثانك يو. كان يو سي إت أجين', ar: 'أيوه، شكرًا. ممكن تقولها تاني؟' },
+            },
+            {
+                scene: 'المدرس كررها:',
+                them: 'Of course. Please write it in your notebook.',
+                themAr: 'طبعًا. اكتبها في كراستك لو سمحت.',
+                choices: ["Okay. I will write it now.", "Okay. I write will it now.", "Okay. Will I write it now."],
+                correct: 0,
+                explain: '"Okay. I will write it now." يعني "تمام. هكتبها دلوقتي.". الجملة الأولى هي الصح، والتانيتين غلط في الترتيب أو في الأفعال المساعدة.',
+                phrase: { en: 'Okay. I will write it now.', pr: 'أوكي. آي ويل رايت إت ناو', ar: 'تمام. هكتبها دلوقتي.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I do not know this word.', pr: 'يس، آي دو نوت نو ذيس ورد', ar: 'أيوه، مش عارف الكلمة دي.' },
+            { en: 'I mean the word on the board.', pr: 'آي مين ذا ورد أون ذا بورد', ar: 'أقصد الكلمة اللي على السبورة.' },
+            { en: 'Yes, thank you. Can you say it again?', pr: 'يس، ثانك يو. كان يو سي إت أجين', ar: 'أيوه، شكرًا. ممكن تقولها تاني؟' },
+            { en: 'Okay. I will write it now.', pr: 'أوكي. آي ويل رايت إت ناو', ar: 'تمام. هكتبها دلوقتي.' },
+        ],
+    },
 ];
 
 const quiz = [
