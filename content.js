@@ -24317,6 +24317,57 @@ const lessons = [
             { en: 'I will water it every morning.', pr: 'آي ويل واتر إت إيفري مورنينج', ar: 'هسقيها كل صباح.' },
         ],
     },
+    {
+        id: 'fixbike',
+        number: 477,
+        title: 'العجلة بايظة',
+        subtitle: 'تصلّح عجلتك عند الميكانيكي',
+        intro: 'عجلتك مش شغالة كويس. هتروح محل التصليح، وتشرح المشكلة، وتسأل هياخد وقت قد إيه، وتتفق على موعد ترجع تاخدها فيه.',
+        steps: [
+            {
+                scene: 'وصلت محل التصليح:',
+                them: 'Welcome to the repair shop. What is the problem?',
+                themAr: 'أهلا بيك في محل التصليح. إيه المشكلة؟',
+                choices: ["My bicycle tire is flat.", "My tire bicycle is flat.", "My bicycle is tire flat."],
+                correct: 0,
+                explain: '"My bicycle tire is flat." يعني "إطار عجلتي مفرّغ.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'My bicycle tire is flat.', pr: 'ماي بايسيكل تاير إز فلات', ar: 'إطار عجلتي مفرّغ.' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'Let me check it. It will take one hour.',
+                themAr: 'خليني أشوفها. هتاخد ساعة.',
+                choices: ["That is fine. Can I come back later?", "That is fine. I can come back later?", "That fine is. Can I come back later?"],
+                correct: 0,
+                explain: '"That is fine. Can I come back later?" يعني "ماشي. أقدر أرجع بعدين؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That is fine. Can I come back later?', pr: 'ذات إز فاين. كان آي كام باك ليتر', ar: 'ماشي. أقدر أرجع بعدين؟' },
+            },
+            {
+                scene: 'رد عليك:',
+                them: 'Yes, come back at five o\'clock.',
+                themAr: 'أيوه، ارجع الساعة خمسة.',
+                choices: ["Great. I will be here at five.", "Great. I will here be at five.", "Great. I be will here at five."],
+                correct: 0,
+                explain: '"Great. I will be here at five." يعني "تمام. هبقى هنا الساعة خمسة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Great. I will be here at five.', pr: 'جريت. آي ويل بي هير أت فايف', ar: 'تمام. هبقى هنا الساعة خمسة.' },
+            },
+            {
+                scene: 'طمّنك:',
+                them: 'It will be ready for you.',
+                themAr: 'هتكون جاهزة ليك.',
+                choices: ["Thank you for your help.", "Thank you your for help.", "Thank for you your help."],
+                correct: 0,
+                explain: '"Thank you for your help." يعني "شكرًا على مساعدتك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you for your help.', pr: 'ثانك يو فور يور هيلب', ar: 'شكرًا على مساعدتك.' },
+            },
+        ],
+        phrases: [
+            { en: 'My bicycle tire is flat.', pr: 'ماي بايسيكل تاير إز فلات', ar: 'إطار عجلتي مفرّغ.' },
+            { en: 'That is fine. Can I come back later?', pr: 'ذات إز فاين. كان آي كام باك ليتر', ar: 'ماشي. أقدر أرجع بعدين؟' },
+            { en: 'Great. I will be here at five.', pr: 'جريت. آي ويل بي هير أت فايف', ar: 'تمام. هبقى هنا الساعة خمسة.' },
+            { en: 'Thank you for your help.', pr: 'ثانك يو فور يور هيلب', ar: 'شكرًا على مساعدتك.' },
+        ],
+    },
 ];
 
 const quiz = [
