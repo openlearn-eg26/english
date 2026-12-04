@@ -23195,6 +23195,57 @@ const lessons = [
             { en: 'I will need it for one hour.', pr: 'آي ويل نيد إت فور وان آور', ar: 'هحتاجها لمدة ساعة.' },
         ],
     },
+    {
+        id: 'forgotbook',
+        number: 455,
+        title: 'نسيت الكتاب',
+        subtitle: 'شارك زميلك كتابه في الحصة',
+        intro: 'المدرس بيطلب صفحة معينة وإنت نسيت كتابك. هتسأل عن الصفحة، وتقول إنك نسيته، وتطلب تشارك زميلك، وتشكره. الأرقام هنا أمثلة مخترعة للتدريب.',
+        steps: [
+            {
+                scene: 'المدرس بدأ القراءة:',
+                them: 'Open your books to page twenty.',
+                themAr: 'افتحوا كتبكم على صفحة عشرين.',
+                choices: ["Sorry, which page did you say?", "Sorry, which did page you say?", "Sorry, page which you did say?"],
+                correct: 0,
+                explain: '"Sorry, which page did you say?" يعني "آسف، قلت أنهي صفحة؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Sorry, which page did you say?', pr: 'سوري، ويتش بيج ديد يو سي', ar: 'آسف، قلت أنهي صفحة؟' },
+            },
+            {
+                scene: 'المدرس كرر الرقم:',
+                them: 'Page twenty. Do you have your book?',
+                themAr: 'صفحة عشرين. معاك كتابك؟',
+                choices: ["No, I left my book at home.", "No, I left book my at home.", "No, I my left book at home."],
+                correct: 0,
+                explain: '"No, I left my book at home." يعني "لأ، سبت كتابي في البيت.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'No, I left my book at home.', pr: 'نو، آي ليفت ماي بوك آت هوم', ar: 'لأ، سبت كتابي في البيت.' },
+            },
+            {
+                scene: 'المدرس اقترح حل:',
+                them: 'You can share with your neighbor.',
+                themAr: 'ممكن تشارك جارك.',
+                choices: ["May I share your book, please?", "May I your share book, please?", "May share I your book, please?"],
+                correct: 0,
+                explain: '"May I share your book, please?" يعني "ممكن أشارك في كتابك لو سمحت؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'May I share your book, please?', pr: 'ماي آي شير يور بوك، بليز', ar: 'ممكن أشارك في كتابك لو سمحت؟' },
+            },
+            {
+                scene: 'زميلك رد:',
+                them: 'Of course. Sit closer to me.',
+                themAr: 'طبعًا. اقعد جنبي أكتر.',
+                choices: ["Thank you. This is very kind.", "Thank you. This very is kind.", "Thank you. Is this very kind."],
+                correct: 0,
+                explain: '"Thank you. This is very kind." يعني "شكرًا. ده لطف منك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. This is very kind.', pr: 'ثانك يو. ذيس إز فيري كايند', ar: 'شكرًا. ده لطف منك.' },
+            },
+        ],
+        phrases: [
+            { en: 'Sorry, which page did you say?', pr: 'سوري، ويتش بيج ديد يو سي', ar: 'آسف، قلت أنهي صفحة؟' },
+            { en: 'No, I left my book at home.', pr: 'نو، آي ليفت ماي بوك آت هوم', ar: 'لأ، سبت كتابي في البيت.' },
+            { en: 'May I share your book, please?', pr: 'ماي آي شير يور بوك، بليز', ar: 'ممكن أشارك في كتابك لو سمحت؟' },
+            { en: 'Thank you. This is very kind.', pr: 'ثانك يو. ذيس إز فيري كايند', ar: 'شكرًا. ده لطف منك.' },
+        ],
+    },
 ];
 
 const quiz = [
