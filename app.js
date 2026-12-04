@@ -556,6 +556,7 @@
     Object.assign(AUDIO_MAP, {"Take out a pen and a sheet of paper.": "48679714cf", "I am ready. Please begin.": "0c0c241133", "The sun is bright today.": "5c44157eba", "Sorry, can you repeat that?": "c59be9b6a1", "The sun is bright today. Did you write it?": "72513dac65", "Yes, I wrote it. Thank you.": "c5ae91ec47", "Now check your spelling.": "1708b79bf0", "I checked it. I think it is correct.": "9785f108e9"});
     Object.assign(AUDIO_MAP, {"Today we will draw a tree.": "7deeb8771b", "May I use a pencil first?": "0ec82352a4", "Yes, start with a pencil. Then add colors.": "e47e57b172", "Which color should I use for the leaves?": "d25a85d9ed", "Use green for the leaves.": "f78d6ee293", "Good idea. I will use green.": "a12a7cf858", "That is a beautiful tree.": "75e5dd8143", "Thank you. I worked hard on it.": "67e6938561"});
     Object.assign(AUDIO_MAP, {"Look at the map. Can you find Egypt?": "d1f7d3e7ce", "Yes, it is in Africa.": "9e5a05c3ea", "Good. Which sea is next to Egypt?": "92fa3e229b", "The Mediterranean Sea is to the north.": "2f75de4236", "Is there another sea?": "3688484986", "Yes, the Red Sea is to the east.": "7e34da2f12", "Excellent. You know the map well.": "80b5fea490", "Thank you. I like geography.": "e217c07028"});
+    Object.assign(AUDIO_MAP, {"Tomorrow we are going to the museum.": "a9dbd8d5f6", "What time should I come?": "438d8b0b5b", "Please come at eight in the morning.": "fd7ec8020c", "Where will we meet?": "53766d6b0b", "We will meet at the school gate.": "8a9dc7ca37", "Do I need to bring money?": "252b4bdceb", "No, the ticket is free for students.": "1eb426833a", "Great. I am excited about the trip.": "f4b7a19ddf"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1408,7 +1409,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٤٦٤ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٤٦٥ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
