@@ -21614,6 +21614,57 @@ const lessons = [
             { en: 'Thank you. I will take the textbook and one notebook.', pr: 'ثانك يو. آي ويل تيك ذي تكست بوك آند وان نوت بوك', ar: 'شكرًا. هاخد الكتاب وكراسة واحدة.' },
         ],
     },
+    {
+        id: 'sportsclub',
+        number: 424,
+        title: 'النادي الرياضي',
+        subtitle: 'سجل ابنك في فريق',
+        intro: 'رحت النادي الرياضي تسجل ابنك في فريق كورة. هتقول إنك عايز تسجله، وتقول سنه، وتسأل لو محتاج جزمة مخصوصة، وتقول إنه هيبدأ الأحد. السن والمواعيد في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت النادي تسجل ابنك في نشاط:',
+                them: 'Welcome to the sports club. Which activity do you want?',
+                themAr: 'أهلًا بيك في النادي الرياضي. عايز أنهي نشاط؟',
+                choices: ["I want to register my son for the football team.", "I want to register my son for the team football.", "I want to my son register for the football team."],
+                correct: 0,
+                explain: '"I want to register my son for the football team." يعني "عايز أسجل ابني في فريق كورة القدم.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I want to register my son for the football team.', pr: 'آي وانت تو ريجيستر ماي صن فور ذي فوتبول تيم', ar: 'عايز أسجل ابني في فريق كورة القدم.' },
+            },
+            {
+                scene: 'الموظف بيسأل عن سن ابنك:',
+                them: 'How old is your son?',
+                themAr: 'ابنك عنده كام سنة؟',
+                choices: ["My son is ten years old.", "My son is years ten old.", "My son ten is years old."],
+                correct: 0,
+                explain: '"My son is ten years old." يعني "ابني عنده عشر سنين.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'My son is ten years old.', pr: 'ماي صن إز تن ييرز أولد', ar: 'ابني عنده عشر سنين.' },
+            },
+            {
+                scene: 'الموظف بيقولك ميعاد التمرين:',
+                them: 'The training is on Sunday and Tuesday at five o\'clock.',
+                themAr: 'التمرين يوم الأحد والتلات الساعة خمسة.',
+                choices: ["Does my son need special shoes for the training?", "Does my son need shoes special for the training?", "Does my son special need shoes for the training?"],
+                correct: 0,
+                explain: '"Does my son need special shoes for the training?" يعني "ابني محتاج جزمة مخصوصة للتمرين؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Does my son need special shoes for the training?', pr: 'داز ماي صن نيد سبيشال شوز فور ذي ترينينج', ar: 'ابني محتاج جزمة مخصوصة للتمرين؟' },
+            },
+            {
+                scene: 'الموظف بيقولك إيه اللي محتاجه ابنك:',
+                them: 'Yes. Your son needs sports shoes and a water bottle.',
+                themAr: 'أيوه. ابنك محتاج جزمة رياضة وإزازة مياه.',
+                choices: ["Thank you. My son will start the training this Sunday.", "Thank you. My son will start the this training Sunday.", "Thank you. My son will the training start this Sunday."],
+                correct: 0,
+                explain: '"Thank you. My son will start the training this Sunday." يعني "شكرًا. ابني هيبدأ التمرين يوم الأحد ده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. My son will start the training this Sunday.', pr: 'ثانك يو. ماي صن ويل ستارت ذي ترينينج ذيس صنداي', ar: 'شكرًا. ابني هيبدأ التمرين يوم الأحد ده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to register my son for the football team.', pr: 'آي وانت تو ريجيستر ماي صن فور ذي فوتبول تيم', ar: 'عايز أسجل ابني في فريق كورة القدم.' },
+            { en: 'My son is ten years old.', pr: 'ماي صن إز تن ييرز أولد', ar: 'ابني عنده عشر سنين.' },
+            { en: 'Does my son need special shoes for the training?', pr: 'داز ماي صن نيد سبيشال شوز فور ذي ترينينج', ar: 'ابني محتاج جزمة مخصوصة للتمرين؟' },
+            { en: 'Thank you. My son will start the training this Sunday.', pr: 'ثانك يو. ماي صن ويل ستارت ذي ترينينج ذيس صنداي', ar: 'شكرًا. ابني هيبدأ التمرين يوم الأحد ده.' },
+        ],
+    },
 ];
 
 const quiz = [
