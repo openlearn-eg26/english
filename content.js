@@ -22481,6 +22481,57 @@ const lessons = [
             { en: 'Thank you. I will do my best.', pr: 'ثانك يو. آي ويل دو ماي بست', ar: 'شكرًا. هعمل اللي أقدر عليه.' },
         ],
     },
+    {
+        id: 'schoolfountain',
+        number: 441,
+        title: 'فين مصدر المية في المدرسة',
+        subtitle: 'اسأل عن مكان مياه الشرب',
+        intro: 'عطشان في المدرسة ومش عارف مصدر المية فين. هتسأل موظف، وتعرف إنه جنب الجيم، وتسأل لو الجيم في نفس الدور، وتنزل على السلم وتشكره.',
+        steps: [
+            {
+                scene: 'وقفت في طرقة المدرسة:',
+                them: 'Hello. Do you need help?',
+                themAr: 'أهلًا. محتاج مساعدة؟',
+                choices: ["Where is the water fountain, please?", "Where the water is fountain, please?", "Where is the fountain water, please?"],
+                correct: 0,
+                explain: '"Where is the water fountain, please?" يعني "مصدر المية فين لو سمحت؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Where is the water fountain, please?', pr: 'وير إز ذي ووتر فاونتن، بليز', ar: 'مصدر المية فين لو سمحت؟' },
+            },
+            {
+                scene: 'الموظف جاوبك:',
+                them: 'The water fountain is next to the gym.',
+                themAr: 'مصدر المية جنب الجيم.',
+                choices: ["Is the gym on this floor?", "Is the gym this on floor?", "The is gym on this floor?"],
+                correct: 0,
+                explain: '"Is the gym on this floor?" يعني "الجيم في الدور ده؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the gym on this floor?', pr: 'إز ذي جيم أون ذيس فلور', ar: 'الجيم في الدور ده؟' },
+            },
+            {
+                scene: 'الموظف شرح الدور:',
+                them: 'No. The gym is on the ground floor.',
+                themAr: 'لأ. الجيم في الدور الأرضي.',
+                choices: ["I will take the stairs down.", "I will take the down stairs.", "I take will the stairs down."],
+                correct: 0,
+                explain: '"I will take the stairs down." يعني "هنزل على السلم.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I will take the stairs down.', pr: 'آي ويل تيك ذي ستيرز داون', ar: 'هنزل على السلم.' },
+            },
+            {
+                scene: 'الموظف دلّك على السلم:',
+                them: 'Good. The stairs are on the left.',
+                themAr: 'كويس. السلم على الشمال.',
+                choices: ["Thank you. I see the stairs now.", "Thank you. I see now the stairs.", "Thank you. See I the stairs now."],
+                correct: 0,
+                explain: '"Thank you. I see the stairs now." يعني "شكرًا. شفت السلم دلوقتي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I see the stairs now.', pr: 'ثانك يو. آي سي ذي ستيرز ناو', ar: 'شكرًا. شفت السلم دلوقتي.' },
+            },
+        ],
+        phrases: [
+            { en: 'Where is the water fountain, please?', pr: 'وير إز ذي ووتر فاونتن، بليز', ar: 'مصدر المية فين لو سمحت؟' },
+            { en: 'Is the gym on this floor?', pr: 'إز ذي جيم أون ذيس فلور', ar: 'الجيم في الدور ده؟' },
+            { en: 'I will take the stairs down.', pr: 'آي ويل تيك ذي ستيرز داون', ar: 'هنزل على السلم.' },
+            { en: 'Thank you. I see the stairs now.', pr: 'ثانك يو. آي سي ذي ستيرز ناو', ar: 'شكرًا. شفت السلم دلوقتي.' },
+        ],
+    },
 ];
 
 const quiz = [
