@@ -25235,6 +25235,57 @@ const lessons = [
             { en: 'That is kind of you. Thanks a lot.', pr: 'ذات إز كايند أوف يو. ثانكس ا لوت', ar: 'ده لطف منك. شكرًا جدًا.' },
         ],
     },
+    {
+        id: 'handreport',
+        number: 495,
+        title: 'تسليم شغل للمدير',
+        subtitle: 'تسلّم تقرير لمديرك',
+        intro: 'مديرك طلب منك تقرير، وانت خلصته. هتسلمه له، وتقوله فيه إيه، وتقوله لو ناقص حاجة يكلمك. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'مديرك سألك:',
+                them: 'Do you have the report for me?',
+                themAr: 'معاك التقرير بتاعي؟',
+                choices: ["Yes, I finished it this morning.", "Yes, I finished this it morning.", "Yes, I finished it morning this."],
+                correct: 0,
+                explain: '"Yes, I finished it this morning." يعني "أيوه، خلصته الصبح.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I finished it this morning.', pr: 'يس، آي فينيشد إت ذيس مورنينج', ar: 'أيوه، خلصته الصبح.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Good. Did you add the sales numbers?',
+                themAr: 'كويس. ضفت أرقام المبيعات؟',
+                choices: ["Yes, they are on the last page.", "Yes, they are on the page last.", "Yes, they on are the last page."],
+                correct: 0,
+                explain: '"Yes, they are on the last page." يعني "أيوه، موجودة في آخر صفحة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, they are on the last page.', pr: 'يس، ذي آر أون ذا لاست بيج', ar: 'أيوه، موجودة في آخر صفحة.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'I will read it after lunch.',
+                themAr: 'هقراه بعد الغدا.',
+                choices: ["Take your time. Tell me if anything is missing.", "Take your time. Tell me if anything missing is.", "Take your time. Tell if me anything is missing."],
+                correct: 0,
+                explain: '"Take your time. Tell me if anything is missing." يعني "خد وقتك. قولي لو فيه حاجة ناقصة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Take your time. Tell me if anything is missing.', pr: 'تيك يور تايم. تيل مي إف إنيثينج إز ميسينج', ar: 'خد وقتك. قولي لو فيه حاجة ناقصة.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'I will. Nice work.',
+                themAr: 'هعمل كده. شغل حلو.',
+                choices: ["Thank you. I am glad you like it.", "Thank you. I am glad you it like.", "Thank you. I glad am you like it."],
+                correct: 0,
+                explain: '"Thank you. I am glad you like it." يعني "شكرًا. مبسوط إنه عجبك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. I am glad you like it.', pr: 'ثانك يو. آي أم جلاد يو لايك إت', ar: 'شكرًا. مبسوط إنه عجبك.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I finished it this morning.', pr: 'يس، آي فينيشد إت ذيس مورنينج', ar: 'أيوه، خلصته الصبح.' },
+            { en: 'Yes, they are on the last page.', pr: 'يس، ذي آر أون ذا لاست بيج', ar: 'أيوه، موجودة في آخر صفحة.' },
+            { en: 'Take your time. Tell me if anything is missing.', pr: 'تيك يور تايم. تيل مي إف إنيثينج إز ميسينج', ar: 'خد وقتك. قولي لو فيه حاجة ناقصة.' },
+            { en: 'Thank you. I am glad you like it.', pr: 'ثانك يو. آي أم جلاد يو لايك إت', ar: 'شكرًا. مبسوط إنه عجبك.' },
+        ],
+    },
 ];
 
 const quiz = [
