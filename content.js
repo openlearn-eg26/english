@@ -21920,6 +21920,57 @@ const lessons = [
             { en: 'Thank you. My son will bring the book and a notebook.', pr: 'ثانك يو. ماي صن ويل برينج ذي بوك آند أ نوت بوك', ar: 'شكرًا. ابني هيجيب الكتاب وكراسة.' },
         ],
     },
+    {
+        id: 'classphoto',
+        number: 430,
+        title: 'صورة الفصل',
+        subtitle: 'اطلب صورة الفصل لابنك',
+        intro: 'رحت المدرسة تطلب صورة الفصل لابنك. هتقول إنك عايز تطلبها، وتختار الصورة الكبيرة بإطار، وتسأل لو ينفع تدفع الأسبوع الجاي، وتحدد يوم الدفع. السعر في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت المدرسة تطلب صورة الفصل:',
+                them: 'Hello. Are you here for the class photo?',
+                themAr: 'أهلًا. جاي علشان صورة الفصل؟',
+                choices: ["Yes. I want to order the class photo for my son.", "Yes. I want to order the photo class for my son.", "Yes. I want to order the class photo my son for."],
+                correct: 0,
+                explain: '"Yes. I want to order the class photo for my son." يعني "أيوه. عايز أطلب صورة الفصل لابني.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. I want to order the class photo for my son.', pr: 'يس. آي وانت تو أوردر ذي كلاس فوتو فور ماي صن', ar: 'أيوه. عايز أطلب صورة الفصل لابني.' },
+            },
+            {
+                scene: 'الموظف بيسأل عن المقاس:',
+                them: 'Do you want the small photo or the large photo?',
+                themAr: 'عايز الصورة الصغيرة ولا الكبيرة؟',
+                choices: ["I would like the large photo with a frame.", "I would like the photo large with a frame.", "I would like the large photo a with frame."],
+                correct: 0,
+                explain: '"I would like the large photo with a frame." يعني "عايز الصورة الكبيرة بإطار.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like the large photo with a frame.', pr: 'آي وود لايك ذي لارج فوتو ويذ أ فريم', ar: 'عايز الصورة الكبيرة بإطار.' },
+            },
+            {
+                scene: 'الموظف قالك السعر:',
+                them: 'The large photo with a frame is forty pounds.',
+                themAr: 'الصورة الكبيرة بإطار بأربعين جنيه.',
+                choices: ["That is fine. Can I pay next week?", "That is fine. Can I next week pay?", "That is fine. Can pay I next week?"],
+                correct: 0,
+                explain: '"That is fine. Can I pay next week?" يعني "ماشي. ينفع أدفع الأسبوع الجاي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That is fine. Can I pay next week?', pr: 'ذات إز فاين. كان آي باي نكست ويك', ar: 'ماشي. ينفع أدفع الأسبوع الجاي؟' },
+            },
+            {
+                scene: 'الموظف وافق على الدفع بعدين:',
+                them: 'Yes. Please pay before the end of the month.',
+                themAr: 'أيوه. ادفع قبل آخر الشهر لو سمحت.',
+                choices: ["Thank you. I will pay on Sunday morning.", "Thank you. I will pay on morning Sunday.", "Thank you. I pay will on Sunday morning."],
+                correct: 0,
+                explain: '"Thank you. I will pay on Sunday morning." يعني "شكرًا. هدفع يوم الأحد الصبح.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will pay on Sunday morning.', pr: 'ثانك يو. آي ويل باي أون صنداي مورنينج', ar: 'شكرًا. هدفع يوم الأحد الصبح.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. I want to order the class photo for my son.', pr: 'يس. آي وانت تو أوردر ذي كلاس فوتو فور ماي صن', ar: 'أيوه. عايز أطلب صورة الفصل لابني.' },
+            { en: 'I would like the large photo with a frame.', pr: 'آي وود لايك ذي لارج فوتو ويذ أ فريم', ar: 'عايز الصورة الكبيرة بإطار.' },
+            { en: 'That is fine. Can I pay next week?', pr: 'ذات إز فاين. كان آي باي نكست ويك', ar: 'ماشي. ينفع أدفع الأسبوع الجاي؟' },
+            { en: 'Thank you. I will pay on Sunday morning.', pr: 'ثانك يو. آي ويل باي أون صنداي مورنينج', ar: 'شكرًا. هدفع يوم الأحد الصبح.' },
+        ],
+    },
 ];
 
 const quiz = [
