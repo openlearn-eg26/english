@@ -24368,6 +24368,57 @@ const lessons = [
             { en: 'Thank you for your help.', pr: 'ثانك يو فور يور هيلب', ar: 'شكرًا على مساعدتك.' },
         ],
     },
+    {
+        id: 'wateringplants',
+        number: 478,
+        title: 'سقي الزرع',
+        subtitle: 'تساعد جدك في سقي الزرع',
+        intro: 'جدك بيسقي الزرع في البلكونة. هتوافق تساعده، وتسأله كل نبتة بتاخد مية قد إيه، وتسأله هل محتاجة مية كل يوم، وتوعده تفتكر.',
+        steps: [
+            {
+                scene: 'جدك في البلكونة بيسقي الزرع:',
+                them: 'Good morning. Would you like to help me water the plants?',
+                themAr: 'صباح الخير. تحب تساعدني أسقي الزرع؟',
+                choices: ["Of course. How much water does each plant need?", "Of course. How much water each plant does need?", "Of course. How water much does each plant need?"],
+                correct: 0,
+                explain: '"Of course. How much water does each plant need?" يعني "طبعًا. كل نبتة محتاجة مية قد إيه؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Of course. How much water does each plant need?', pr: 'أوف كورس. هاو ماتش واتر داز إيتش بلانت نيد', ar: 'طبعًا. كل نبتة محتاجة مية قد إيه؟' },
+            },
+            {
+                scene: 'جدك شرح:',
+                them: 'One small cup is enough for each plant.',
+                themAr: 'كوباية صغيرة كفاية لكل نبتة.',
+                choices: ["Do they need water every day?", "Do they water need every day?", "They do need water every day?"],
+                correct: 0,
+                explain: '"Do they need water every day?" يعني "هما محتاجين مية كل يوم؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Do they need water every day?', pr: 'دو ذي نيد واتر إيفري داي', ar: 'هما محتاجين مية كل يوم؟' },
+            },
+            {
+                scene: 'رد عليك:',
+                them: 'No, only twice a week. Please remember when I travel.',
+                themAr: 'لأ، مرتين في الأسبوع بس. افتكر لما أسافر.',
+                choices: ["I will remember. Do not worry.", "I remember will. Do not worry.", "I will remember. Not do worry."],
+                correct: 0,
+                explain: '"I will remember. Do not worry." يعني "هفتكر. متقلقش.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I will remember. Do not worry.', pr: 'آي ويل ريمامبر. دو نوت وري', ar: 'هفتكر. متقلقش.' },
+            },
+            {
+                scene: 'جدك ابتسم:',
+                them: 'You are a good helper.',
+                themAr: 'أنت مساعد كويس.',
+                choices: ["Thank you. I like helping you.", "Thank you. I like you helping.", "Thank you. Like I helping you."],
+                correct: 0,
+                explain: '"Thank you. I like helping you." يعني "شكرًا. بحب أساعدك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. I like helping you.', pr: 'ثانك يو. آي لايك هيلبينج يو', ar: 'شكرًا. بحب أساعدك.' },
+            },
+        ],
+        phrases: [
+            { en: 'Of course. How much water does each plant need?', pr: 'أوف كورس. هاو ماتش واتر داز إيتش بلانت نيد', ar: 'طبعًا. كل نبتة محتاجة مية قد إيه؟' },
+            { en: 'Do they need water every day?', pr: 'دو ذي نيد واتر إيفري داي', ar: 'هما محتاجين مية كل يوم؟' },
+            { en: 'I will remember. Do not worry.', pr: 'آي ويل ريمامبر. دو نوت وري', ar: 'هفتكر. متقلقش.' },
+            { en: 'Thank you. I like helping you.', pr: 'ثانك يو. آي لايك هيلبينج يو', ar: 'شكرًا. بحب أساعدك.' },
+        ],
+    },
 ];
 
 const quiz = [
