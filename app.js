@@ -523,6 +523,7 @@
     Object.assign(AUDIO_MAP, {"Hello. Which subject does your son need help with?": "208244751e", "My son needs help with math this term.": "632cc3502f", "How many lessons does your son want each week?": "049fd306a8", "Two lessons each week are enough.": "dc81708f9d", "Each lesson is one hour. The first lesson is on Saturday.": "90b92fec93", "Saturday at four o'clock is a good time.": "77e3bc608d", "Please bring the math book to the first lesson.": "8b374a3ed9", "Thank you. My son will bring the book and a notebook.": "02f9334a6b"});
     Object.assign(AUDIO_MAP, {"Hello. Are you here for the class photo?": "73585286f1", "Yes. I want to order the class photo for my son.": "78a49314bc", "Do you want the small photo or the large photo?": "b396a572a3", "I would like the large photo with a frame.": "991ec00049", "The large photo with a frame is forty pounds.": "17ba0a66ee", "That is fine. Can I pay next week?": "e0f7151075", "Yes. Please pay before the end of the month.": "88e60823f2", "Thank you. I will pay on Sunday morning.": "f21c1e7d1d"});
     Object.assign(AUDIO_MAP, {"Welcome to the chess club. Are you a new member?": "491a997b5a", "Yes. My son wants to join the chess club.": "5fac4d99ee", "Has your son played chess before?": "703f920c94", "My son played with his grandfather last year.": "e89f647e32", "Good. The club meets every Wednesday after school.": "8ec77939a3", "How long does each meeting last?": "ae8b40b8b7", "Each meeting lasts one hour.": "de24f8dd6a", "Thank you. My son will come this Wednesday.": "d8c3c3fd33"});
+    Object.assign(AUDIO_MAP, {"Hello. Are you here about the science fair?": "439acdd6fb", "Yes. My son has a project for the science fair.": "181eee84c7", "What is the project about?": "c0ff02bbd5", "The project is about plants and water.": "d07a2f582a", "Please bring the project to the school hall on Thursday morning.": "e9c1ffb862", "What time should we arrive at the school hall?": "a903c2f220", "Please arrive at eight o'clock. The fair starts at nine.": "01d5cd5bd4", "Thank you. We will arrive on time.": "06538e2d16"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1375,7 +1376,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٤٣١ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٤٣٢ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
