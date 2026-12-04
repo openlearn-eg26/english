@@ -24419,6 +24419,57 @@ const lessons = [
             { en: 'Thank you. I like helping you.', pr: 'ثانك يو. آي لايك هيلبينج يو', ar: 'شكرًا. بحب أساعدك.' },
         ],
     },
+    {
+        id: 'sendletter',
+        number: 479,
+        title: 'في مكتب البريد',
+        subtitle: 'تبعت طرد من مكتب البريد',
+        intro: 'رحت مكتب البريد تبعت طرد. هتقول للموظف عايز تبعته فين، وتسأله عن السعر، وتدفع، وتاخد الإيصال.',
+        steps: [
+            {
+                scene: 'وصلت مكتب البريد:',
+                them: 'Hello. How can I help you today?',
+                themAr: 'أهلا. أقدر أساعدك إزاي النهارده؟',
+                choices: ["I would like to send this package to Alexandria.", "I would like to send this package Alexandria to.", "I like would to send this package to Alexandria."],
+                correct: 0,
+                explain: '"I would like to send this package to Alexandria." يعني "عايز أبعت الطرد ده إسكندرية.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I would like to send this package to Alexandria.', pr: 'آي وود لايك تو سيند ذيس باكيدج تو أليكساندريا', ar: 'عايز أبعت الطرد ده إسكندرية.' },
+            },
+            {
+                scene: 'الموظف رد:',
+                them: 'Please put it on the scale.',
+                themAr: 'حطه على الميزان لو سمحت.',
+                choices: ["Here you go. How much is it?", "Here you go. How is much it?", "Here go you. How much is it?"],
+                correct: 0,
+                explain: '"Here you go. How much is it?" يعني "اتفضل. بكام؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Here you go. How much is it?', pr: 'هير يو جو. هاو ماتش إز إت', ar: 'اتفضل. بكام؟' },
+            },
+            {
+                scene: 'الموظف قال:',
+                them: 'It is thirty pounds. It will arrive in three days.',
+                themAr: 'ثلاثين جنيه. هيوصل في تلات أيام.',
+                choices: ["That is fine. Here is the money.", "That is fine. Here the money is.", "That fine is. Here is the money."],
+                correct: 0,
+                explain: '"That is fine. Here is the money." يعني "ماشي. اتفضل الفلوس.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That is fine. Here is the money.', pr: 'ذات إز فاين. هير إز ذا ماني', ar: 'ماشي. اتفضل الفلوس.' },
+            },
+            {
+                scene: 'أداك الإيصال:',
+                them: 'Here is your receipt. Keep it safe.',
+                themAr: 'ده الإيصال بتاعك. خليه معاك.',
+                choices: ["Thank you. Goodbye.", "Thank you. Bye good.", "You thank. Goodbye."],
+                correct: 0,
+                explain: '"Thank you. Goodbye." يعني "شكرًا. مع السلامة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. Goodbye.', pr: 'ثانك يو. جود باي', ar: 'شكرًا. مع السلامة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like to send this package to Alexandria.', pr: 'آي وود لايك تو سيند ذيس باكيدج تو أليكساندريا', ar: 'عايز أبعت الطرد ده إسكندرية.' },
+            { en: 'Here you go. How much is it?', pr: 'هير يو جو. هاو ماتش إز إت', ar: 'اتفضل. بكام؟' },
+            { en: 'That is fine. Here is the money.', pr: 'ذات إز فاين. هير إز ذا ماني', ar: 'ماشي. اتفضل الفلوس.' },
+            { en: 'Thank you. Goodbye.', pr: 'ثانك يو. جود باي', ar: 'شكرًا. مع السلامة.' },
+        ],
+    },
 ];
 
 const quiz = [
