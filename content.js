@@ -24674,6 +24674,57 @@ const lessons = [
             { en: 'Here is the money. Thank you.', pr: 'هير إز ذا ماني. ثانك يو', ar: 'اتفضل الفلوس. شكرًا.' },
         ],
     },
+    {
+        id: 'libraryvisit',
+        number: 484,
+        title: 'في المكتبة',
+        subtitle: 'تدور على كتاب عن الفضاء',
+        intro: 'دخلت المكتبة تدور على كتاب. هتقول إنك عايز كتاب عن الفضاء، وتسأل تقراه هناك، وتوعد تكون هادي، وتستعير كتاب.',
+        steps: [
+            {
+                scene: 'دخلت المكتبة وأمين المكتبة رحب بيك:',
+                them: 'Welcome to the library. Are you looking for something?',
+                themAr: 'أهلا بيك في المكتبة. بتدور على حاجة؟',
+                choices: ["Yes, I am looking for a book about space.", "Yes, I am looking for a space about book.", "Yes, I looking am for a book about space."],
+                correct: 0,
+                explain: '"Yes, I am looking for a book about space." يعني "أيوه، بدور على كتاب عن الفضاء.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I am looking for a book about space.', pr: 'يس، آي أم لوكينج فور ا بوك أباوت سبيس', ar: 'أيوه، بدور على كتاب عن الفضاء.' },
+            },
+            {
+                scene: 'رد عليك:',
+                them: 'We have a few. They are on the second shelf.',
+                themAr: 'عندنا كام واحد. هما على الرف التاني.',
+                choices: ["Thank you. Can I read them here?", "Thank you. Can I them read here?", "Thank you. I can read them here?"],
+                correct: 0,
+                explain: '"Thank you. Can I read them here?" يعني "شكرًا. أقدر أقراهم هنا؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. Can I read them here?', pr: 'ثانك يو. كان آي ريد ذيم هير', ar: 'شكرًا. أقدر أقراهم هنا؟' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'Yes, but please keep your voice low.',
+                themAr: 'أيوه، بس لو سمحت خلي صوتك واطي.',
+                choices: ["Of course. I will be very quiet.", "Of course. I will very be quiet.", "Of course. I be will very quiet."],
+                correct: 0,
+                explain: '"Of course. I will be very quiet." يعني "طبعًا. هبقى هادي جدًا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Of course. I will be very quiet.', pr: 'أوف كورس. آي ويل بي فيري كوايت', ar: 'طبعًا. هبقى هادي جدًا.' },
+            },
+            {
+                scene: 'أضاف:',
+                them: 'You can also borrow two books for one week.',
+                themAr: 'وتقدر كمان تستعير كتابين لمدة أسبوع.',
+                choices: ["That is great. I will borrow this one.", "That is great. I will this one borrow.", "That great is. I will borrow this one."],
+                correct: 0,
+                explain: '"That is great. I will borrow this one." يعني "ده حلو. هستعير ده.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That is great. I will borrow this one.', pr: 'ذات إز جريت. آي ويل بورو ذيس وان', ar: 'ده حلو. هستعير ده.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I am looking for a book about space.', pr: 'يس، آي أم لوكينج فور ا بوك أباوت سبيس', ar: 'أيوه، بدور على كتاب عن الفضاء.' },
+            { en: 'Thank you. Can I read them here?', pr: 'ثانك يو. كان آي ريد ذيم هير', ar: 'شكرًا. أقدر أقراهم هنا؟' },
+            { en: 'Of course. I will be very quiet.', pr: 'أوف كورس. آي ويل بي فيري كوايت', ar: 'طبعًا. هبقى هادي جدًا.' },
+            { en: 'That is great. I will borrow this one.', pr: 'ذات إز جريت. آي ويل بورو ذيس وان', ar: 'ده حلو. هستعير ده.' },
+        ],
+    },
 ];
 
 const quiz = [
