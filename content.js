@@ -23450,6 +23450,57 @@ const lessons = [
             { en: 'Congratulations, Youssef.', pr: 'كونجراتشوليشنز، يوسف', ar: 'مبروك يا يوسف.' },
         ],
     },
+    {
+        id: 'sharesnack',
+        number: 460,
+        title: 'شارك الأكل',
+        subtitle: 'شارك زميلك أكل الفسحة',
+        intro: 'في الفسحة، زميلك بيعزمك على أكل. هتقبل، وتقوله إيه اللي معاك، وتتشاركوا، وتشكره. الأكل هنا أمثلة مخترعة للتدريب.',
+        steps: [
+            {
+                scene: 'في الفسحة، زميلك فتح الأكل:',
+                them: 'I brought some dates. Do you want one?',
+                themAr: 'جبت شوية بلح. عايز واحدة؟',
+                choices: ["Yes, please. They look delicious.", "Yes, please. They delicious look.", "Yes, please. Look they delicious."],
+                correct: 0,
+                explain: '"Yes, please. They look delicious." يعني "أيوه لو سمحت. شكلها لذيذ.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, please. They look delicious.', pr: 'يس، بليز. ذي لوك ديليشس', ar: 'أيوه لو سمحت. شكلها لذيذ.' },
+            },
+            {
+                scene: 'زميلك سأل:',
+                them: 'Did you bring a snack today?',
+                themAr: 'جبت أكل النهاردة؟',
+                choices: ["Yes, I have a sandwich.", "Yes, I a have sandwich.", "Yes, have I a sandwich."],
+                correct: 0,
+                explain: '"Yes, I have a sandwich." يعني "أيوه، معايا ساندوتش.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I have a sandwich.', pr: 'يس، آي هاف ا ساندويتش', ar: 'أيوه، معايا ساندوتش.' },
+            },
+            {
+                scene: 'زميلك اقترح:',
+                them: 'Would you like to share?',
+                themAr: 'تحب نتشارك؟',
+                choices: ["Sure. We can eat together.", "Sure. We eat can together.", "Sure. Can eat we together."],
+                correct: 0,
+                explain: '"Sure. We can eat together." يعني "أكيد. ناكل سوا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Sure. We can eat together.', pr: 'شور. وي كان إيت توجيذر', ar: 'أكيد. ناكل سوا.' },
+            },
+            {
+                scene: 'زميلك قال:',
+                them: 'This is a nice break.',
+                themAr: 'الفسحة حلوة.',
+                choices: ["I agree. Thank you for sharing.", "I agree. Thank you sharing for.", "I agree. You thank for sharing."],
+                correct: 0,
+                explain: '"I agree. Thank you for sharing." يعني "موافق. شكرًا إنك شاركتني.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I agree. Thank you for sharing.', pr: 'آي أجري. ثانك يو فور شيرينج', ar: 'موافق. شكرًا إنك شاركتني.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, please. They look delicious.', pr: 'يس، بليز. ذي لوك ديليشس', ar: 'أيوه لو سمحت. شكلها لذيذ.' },
+            { en: 'Yes, I have a sandwich.', pr: 'يس، آي هاف ا ساندويتش', ar: 'أيوه، معايا ساندوتش.' },
+            { en: 'Sure. We can eat together.', pr: 'شور. وي كان إيت توجيذر', ar: 'أكيد. ناكل سوا.' },
+            { en: 'I agree. Thank you for sharing.', pr: 'آي أجري. ثانك يو فور شيرينج', ar: 'موافق. شكرًا إنك شاركتني.' },
+        ],
+    },
 ];
 
 const quiz = [
