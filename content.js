@@ -24572,6 +24572,57 @@ const lessons = [
             { en: 'Good idea. I am very hungry.', pr: 'جود آيديا. آي أم فيري هنجري', ar: 'فكرة حلوة. أنا جعان أوي.' },
         ],
     },
+    {
+        id: 'washcar',
+        number: 482,
+        title: 'غسيل العربية',
+        subtitle: 'تساعد بابا في غسيل العربية',
+        intro: 'العربية وسخة وبابا طلب منك تساعده تغسلها. هتسأله فين الجردل، وتبدأ بالإزاز، وتقول إن المية سقعة شوية.',
+        steps: [
+            {
+                scene: 'بابا قدام العربية:',
+                them: 'The car is very dirty. Can you help me wash it?',
+                themAr: 'العربية وسخة أوي. تقدر تساعدني نغسلها؟',
+                choices: ["Of course. Where is the bucket?", "Of course. Where the bucket is?", "Of course. Is where the bucket?"],
+                correct: 0,
+                explain: '"Of course. Where is the bucket?" يعني "طبعًا. فين الجردل؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Of course. Where is the bucket?', pr: 'أوف كورس. وير إز ذا باكيت', ar: 'طبعًا. فين الجردل؟' },
+            },
+            {
+                scene: 'رد عليك:',
+                them: 'It is next to the garden hose.',
+                themAr: 'جنب خرطوم الجنينة.',
+                choices: ["Got it. Should I start with the windows?", "Got it. Should I with the windows start?", "Got it. I should start with the windows?"],
+                correct: 0,
+                explain: '"Got it. Should I start with the windows?" يعني "فهمت. أبدأ بالإزاز؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Got it. Should I start with the windows?', pr: 'جوت إت. شود آي ستارت ويذ ذا ويندوز', ar: 'فهمت. أبدأ بالإزاز؟' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'Yes, and then we will do the doors.',
+                themAr: 'أيوه، وبعدين نعمل الأبواب.',
+                choices: ["Alright. The water is a little cold.", "Alright. The water is cold a little.", "Alright. The is water a little cold."],
+                correct: 0,
+                explain: '"Alright. The water is a little cold." يعني "تمام. المية سقعة شوية.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Alright. The water is a little cold.', pr: 'أول رايت. ذا واتر إز ا ليتل كولد', ar: 'تمام. المية سقعة شوية.' },
+            },
+            {
+                scene: 'ضحك وقال:',
+                them: 'Do not worry. Soon it will be clean and shiny.',
+                themAr: 'متقلقش. قريب هتبقى نضيفة ولامعة.',
+                choices: ["Great. I like helping you.", "Great. I helping like you.", "Great. Like I helping you."],
+                correct: 0,
+                explain: '"Great. I like helping you." يعني "حلو. بحب أساعدك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Great. I like helping you.', pr: 'جريت. آي لايك هيلبينج يو', ar: 'حلو. بحب أساعدك.' },
+            },
+        ],
+        phrases: [
+            { en: 'Of course. Where is the bucket?', pr: 'أوف كورس. وير إز ذا باكيت', ar: 'طبعًا. فين الجردل؟' },
+            { en: 'Got it. Should I start with the windows?', pr: 'جوت إت. شود آي ستارت ويذ ذا ويندوز', ar: 'فهمت. أبدأ بالإزاز؟' },
+            { en: 'Alright. The water is a little cold.', pr: 'أول رايت. ذا واتر إز ا ليتل كولد', ar: 'تمام. المية سقعة شوية.' },
+            { en: 'Great. I like helping you.', pr: 'جريت. آي لايك هيلبينج يو', ar: 'حلو. بحب أساعدك.' },
+        ],
+    },
 ];
 
 const quiz = [
