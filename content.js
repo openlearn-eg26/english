@@ -25184,6 +25184,57 @@ const lessons = [
             { en: 'I will. See you soon.', pr: 'آي ويل. سي يو سون', ar: 'هعمل كده. أشوفك قريب.' },
         ],
     },
+    {
+        id: 'firstday',
+        number: 494,
+        title: 'أول يوم في الشغل',
+        subtitle: 'تتعرف على زمايلك الجدد',
+        intro: 'ده أول يوم ليك في الشغل الجديد. هتعرّف نفسك، وتتعرف على زميلك، وتسأل مين تسأله عن كلمات السر، وتشكره. الأسماء في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'ده أول يوم ليك في الشغل، وزميلك قال:',
+                them: 'You must be the new one in the office.',
+                themAr: 'انت أكيد الجديد في المكتب.',
+                choices: ["Yes, I started today. I am Karim.", "Yes, I started today. I Karim am.", "Yes, I today started. I am Karim."],
+                correct: 0,
+                explain: '"Yes, I started today. I am Karim." يعني "أيوه، بدأت النهاردة. أنا كريم.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I started today. I am Karim.', pr: 'يس، آي ستارتيد توداي. آي أم كريم', ar: 'أيوه، بدأت النهاردة. أنا كريم.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Welcome. I am Sami. I sit next to the printer.',
+                themAr: 'أهلا بيك. أنا سامي. بقعد جنب الطابعة.',
+                choices: ["Nice to meet you. Who do I ask about the passwords?", "Nice to meet you. Who I do ask about the passwords?", "Nice to meet you. Who do I about ask the passwords?"],
+                correct: 0,
+                explain: '"Nice to meet you. Who do I ask about the passwords?" يعني "فرصة سعيدة. أسأل مين عن كلمات السر؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Nice to meet you. Who do I ask about the passwords?', pr: 'نايس تو ميت يو. هو دو آي أسك أباوت ذا باسووردز', ar: 'فرصة سعيدة. أسأل مين عن كلمات السر؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Ask Ashraf in the next room.',
+                themAr: 'اسأل أشرف في الأوضة اللي جنبنا.',
+                choices: ["Thank you. I will go and see him.", "Thank you. I will go see and him.", "Thank you. I will and go see him."],
+                correct: 0,
+                explain: '"Thank you. I will go and see him." يعني "شكرًا. هروح أشوفه.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. I will go and see him.', pr: 'ثانك يو. آي ويل جو أند سي هيم', ar: 'شكرًا. هروح أشوفه.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'If you need anything, just ask.',
+                themAr: 'لو محتاج أي حاجة، اسأل وخلاص.',
+                choices: ["That is kind of you. Thanks a lot.", "That is kind of you. Thanks a lot of.", "That kind is of you. Thanks a lot."],
+                correct: 0,
+                explain: '"That is kind of you. Thanks a lot." يعني "ده لطف منك. شكرًا جدًا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That is kind of you. Thanks a lot.', pr: 'ذات إز كايند أوف يو. ثانكس ا لوت', ar: 'ده لطف منك. شكرًا جدًا.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I started today. I am Karim.', pr: 'يس، آي ستارتيد توداي. آي أم كريم', ar: 'أيوه، بدأت النهاردة. أنا كريم.' },
+            { en: 'Nice to meet you. Who do I ask about the passwords?', pr: 'نايس تو ميت يو. هو دو آي أسك أباوت ذا باسووردز', ar: 'فرصة سعيدة. أسأل مين عن كلمات السر؟' },
+            { en: 'Thank you. I will go and see him.', pr: 'ثانك يو. آي ويل جو أند سي هيم', ar: 'شكرًا. هروح أشوفه.' },
+            { en: 'That is kind of you. Thanks a lot.', pr: 'ذات إز كايند أوف يو. ثانكس ا لوت', ar: 'ده لطف منك. شكرًا جدًا.' },
+        ],
+    },
 ];
 
 const quiz = [
