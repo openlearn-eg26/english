@@ -23756,6 +23756,57 @@ const lessons = [
             { en: 'Great. I am excited about the trip.', pr: 'جريت. آي آم إكسايتد أباوت ذا تريب', ar: 'ممتاز. أنا متحمس للرحلة.' },
         ],
     },
+    {
+        id: 'endofday',
+        number: 466,
+        title: 'آخر اليوم الدراسي',
+        subtitle: 'ودّع المدرس وروّح',
+        intro: 'الجرس رن وخلص اليوم. هتقول إن الواجب معاك، وإن والدك هيجي ياخدك، وتودّع المدرس وتشكره.',
+        steps: [
+            {
+                scene: 'الجرس رن في آخر اليوم، والمدرس قال:',
+                them: 'The school day is over. Do not forget your homework.',
+                themAr: 'اليوم الدراسي خلص. متنساش واجبك.',
+                choices: ["I have it in my bag.", "I it have in my bag.", "I have in it my bag."],
+                correct: 0,
+                explain: '"I have it in my bag." يعني "هو في شنطتي.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I have it in my bag.', pr: 'آي هاف إت إن ماي باج', ar: 'هو في شنطتي.' },
+            },
+            {
+                scene: 'المدرس سأل:',
+                them: 'Good. Do you have a way home?',
+                themAr: 'حلو. عندك وسيلة توصّل بيها البيت؟',
+                choices: ["Yes, my father will pick me up.", "Yes, my father me will pick up.", "Yes, my will father pick me up."],
+                correct: 0,
+                explain: '"Yes, my father will pick me up." يعني "أيوه، بابا هيجي ياخدني.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, my father will pick me up.', pr: 'يس، ماي فاذر ويل بيك مي آب', ar: 'أيوه، بابا هيجي ياخدني.' },
+            },
+            {
+                scene: 'المدرس قال:',
+                them: 'Please walk carefully outside.',
+                themAr: 'امشي بحذر برة لو سمحت.',
+                choices: ["I will. See you tomorrow.", "I will. You see tomorrow.", "I will. See tomorrow you."],
+                correct: 0,
+                explain: '"I will. See you tomorrow." يعني "حاضر. أشوفك بكرة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I will. See you tomorrow.', pr: 'آي ويل. سي يو تومورو', ar: 'حاضر. أشوفك بكرة.' },
+            },
+            {
+                scene: 'المدرس ودّعك:',
+                them: 'Goodbye. Have a nice afternoon.',
+                themAr: 'مع السلامة. عدّي بعد الضهر حلو.',
+                choices: ["Thank you. You too, teacher.", "Thank you. Too you, teacher.", "Thank you. You teacher, too."],
+                correct: 0,
+                explain: '"Thank you. You too, teacher." يعني "شكرًا. وإنت كمان يا أستاذ.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. You too, teacher.', pr: 'ثانك يو. يو تو، تيتشر', ar: 'شكرًا. وإنت كمان يا أستاذ.' },
+            },
+        ],
+        phrases: [
+            { en: 'I have it in my bag.', pr: 'آي هاف إت إن ماي باج', ar: 'هو في شنطتي.' },
+            { en: 'Yes, my father will pick me up.', pr: 'يس، ماي فاذر ويل بيك مي آب', ar: 'أيوه، بابا هيجي ياخدني.' },
+            { en: 'I will. See you tomorrow.', pr: 'آي ويل. سي يو تومورو', ar: 'حاضر. أشوفك بكرة.' },
+            { en: 'Thank you. You too, teacher.', pr: 'ثانك يو. يو تو، تيتشر', ar: 'شكرًا. وإنت كمان يا أستاذ.' },
+        ],
+    },
 ];
 
 const quiz = [
