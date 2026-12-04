@@ -25286,6 +25286,57 @@ const lessons = [
             { en: 'Thank you. I am glad you like it.', pr: 'ثانك يو. آي أم جلاد يو لايك إت', ar: 'شكرًا. مبسوط إنه عجبك.' },
         ],
     },
+    {
+        id: 'thankhelp',
+        number: 496,
+        title: 'شكر الجار على مساعدة',
+        subtitle: 'تشكر جارك وتجيب له حاجة',
+        intro: 'رجعت من السفر ولقيت جارك استلم الطرد بتاعك. هتشكره، وتقوله إنه وفّر عليك مشوار، وتجيبله حاجة بسيطة. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'رجعت من السفر وجارك قال:',
+                them: 'Welcome back. How was your trip?',
+                themAr: 'حمد لله على السلامة. السفرة كانت إزاي؟',
+                choices: ["It was good, thank you. And thank you for the parcel.", "It was good, thank you. And thank you the parcel for.", "It good was, thank you. And thank you for the parcel."],
+                correct: 0,
+                explain: '"It was good, thank you. And thank you for the parcel." يعني "كانت حلوة، شكرًا. وشكرًا على الطرد.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'It was good, thank you. And thank you for the parcel.', pr: 'إت واز جود، ثانك يو. أند ثانك يو فور ذا بارسل', ar: 'كانت حلوة، شكرًا. وشكرًا على الطرد.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'It was nothing. The man came on Tuesday.',
+                themAr: 'ولا يهمك. الراجل جه يوم التلات.',
+                choices: ["I am grateful. You saved me a trip.", "I am grateful. You saved a trip me.", "I am grateful. You me saved a trip."],
+                correct: 0,
+                explain: '"I am grateful. You saved me a trip." يعني "أنا شاكر لك. وفّرت عليّا مشوار.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I am grateful. You saved me a trip.', pr: 'آي أم جريتفل. يو سيفد مي ا تريب', ar: 'أنا شاكر لك. وفّرت عليّا مشوار.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Do not mention it. It was easy.',
+                themAr: 'متقولش كده. كانت حاجة سهلة.',
+                choices: ["Please take some dates. I brought them for you.", "Please take some dates. I brought for them you.", "Please take some dates. I for you brought them."],
+                correct: 0,
+                explain: '"Please take some dates. I brought them for you." يعني "خد البلح ده لو سمحت. جبته لك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Please take some dates. I brought them for you.', pr: 'بليز تيك سام ديتس. آي بروت ذيم فور يو', ar: 'خد البلح ده لو سمحت. جبته لك.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'That is kind. You did not have to.',
+                themAr: 'ده لطف. مكنش لازم.',
+                choices: ["It is the least I can do.", "It is the least I do can.", "It is least the I can do."],
+                correct: 0,
+                explain: '"It is the least I can do." يعني "ده أقل حاجة أقدر أعملها.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'It is the least I can do.', pr: 'إت إز ذا ليست آي كان دو', ar: 'ده أقل حاجة أقدر أعملها.' },
+            },
+        ],
+        phrases: [
+            { en: 'It was good, thank you. And thank you for the parcel.', pr: 'إت واز جود، ثانك يو. أند ثانك يو فور ذا بارسل', ar: 'كانت حلوة، شكرًا. وشكرًا على الطرد.' },
+            { en: 'I am grateful. You saved me a trip.', pr: 'آي أم جريتفل. يو سيفد مي ا تريب', ar: 'أنا شاكر لك. وفّرت عليّا مشوار.' },
+            { en: 'Please take some dates. I brought them for you.', pr: 'بليز تيك سام ديتس. آي بروت ذيم فور يو', ar: 'خد البلح ده لو سمحت. جبته لك.' },
+            { en: 'It is the least I can do.', pr: 'إت إز ذا ليست آي كان دو', ar: 'ده أقل حاجة أقدر أعملها.' },
+        ],
+    },
 ];
 
 const quiz = [
