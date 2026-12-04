@@ -25388,6 +25388,57 @@ const lessons = [
             { en: 'Good. I will keep both.', pr: 'جود. آي ويل كيب بوث', ar: 'كويس. هحتفظ بالاتنين.' },
         ],
     },
+    {
+        id: 'insurance',
+        number: 498,
+        title: 'تجديد التأمين',
+        subtitle: 'تسأل عن التأمين والسعر',
+        intro: 'رحت تجدد تأمين العربية. هتقول إنك عايز تجدد، وتسأل عن السعر، وتسأل لو فيه اختيار أرخص، وتقرر. المناسبة والسعر في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'رحت تجدد تأمين العربية، والموظف قال:',
+                them: 'Good morning. How can I help you?',
+                themAr: 'صباح الخير. أساعدك في إيه؟',
+                choices: ["I want to renew my car insurance.", "I want to renew my insurance car.", "I want renew to my car insurance."],
+                correct: 0,
+                explain: '"I want to renew my car insurance." يعني "عايز أجدد تأمين العربية.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I want to renew my car insurance.', pr: 'آي وانت تو رينيو ماي كار إنشورنس', ar: 'عايز أجدد تأمين العربية.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Do you want the same cover as last year?',
+                themAr: 'عايز نفس التغطية بتاعة السنة اللي فاتت؟',
+                choices: ["Yes, but tell me the price first.", "Yes, but tell the price me first.", "Yes, but tell me the first price."],
+                correct: 0,
+                explain: '"Yes, but tell me the price first." يعني "أيوه، بس قولي السعر الأول.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, but tell me the price first.', pr: 'يس، بات تيل مي ذا برايس فيرست', ar: 'أيوه، بس قولي السعر الأول.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'It is one thousand two hundred pounds.',
+                themAr: 'ألف وميتين جنيه.',
+                choices: ["Is there a cheaper option?", "Is there a option cheaper?", "There is a cheaper option?"],
+                correct: 0,
+                explain: '"Is there a cheaper option?" يعني "فيه اختيار أرخص؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Is there a cheaper option?', pr: 'إز ذير ا تشيبر أوبشن', ar: 'فيه اختيار أرخص؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Yes, but the cover is smaller.',
+                themAr: 'أيوه، بس التغطية أقل.',
+                choices: ["I will take the first one then.", "I will take the one first then.", "I will the first one take then."],
+                correct: 0,
+                explain: '"I will take the first one then." يعني "هاخد الأول بقى.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I will take the first one then.', pr: 'آي ويل تيك ذا فيرست وان ذين', ar: 'هاخد الأول بقى.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to renew my car insurance.', pr: 'آي وانت تو رينيو ماي كار إنشورنس', ar: 'عايز أجدد تأمين العربية.' },
+            { en: 'Yes, but tell me the price first.', pr: 'يس، بات تيل مي ذا برايس فيرست', ar: 'أيوه، بس قولي السعر الأول.' },
+            { en: 'Is there a cheaper option?', pr: 'إز ذير ا تشيبر أوبشن', ar: 'فيه اختيار أرخص؟' },
+            { en: 'I will take the first one then.', pr: 'آي ويل تيك ذا فيرست وان ذين', ar: 'هاخد الأول بقى.' },
+        ],
+    },
 ];
 
 const quiz = [
