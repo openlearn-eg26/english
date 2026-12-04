@@ -24521,6 +24521,57 @@ const lessons = [
             { en: 'They are not afraid of us.', pr: 'ذي آر نوت أفريد أوف أس', ar: 'مش خايفين مننا.' },
         ],
     },
+    {
+        id: 'settable',
+        number: 481,
+        title: 'تجهيز السفرة',
+        subtitle: 'تساعد بابا في تجهيز الغدا',
+        intro: 'بابا بيجهز الغدا وطلب منك تساعده. هتسأله محتاجين كام طبق، وتسأله فين المعالق والشوك، وتعرض تجيب المية.',
+        steps: [
+            {
+                scene: 'بابا بيجهز للغدا:',
+                them: 'Can you help me set the table?',
+                themAr: 'تقدر تساعدني أجهز السفرة؟',
+                choices: ["Sure. How many plates do we need?", "Sure. How many do plates we need?", "Sure. How plates many we need?"],
+                correct: 0,
+                explain: '"Sure. How many plates do we need?" يعني "أكيد. محتاجين كام طبق؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Sure. How many plates do we need?', pr: 'شور. هاو ميني بليتس دو وي نيد', ar: 'أكيد. محتاجين كام طبق؟' },
+            },
+            {
+                scene: 'رد عليك:',
+                them: 'We need five plates. Your uncle is coming too.',
+                themAr: 'محتاجين خمس أطباق. عمك جاي كمان.',
+                choices: ["Okay. Where are the spoons and forks?", "Okay. Where the spoons and forks are?", "Okay. Where are spoons the and forks?"],
+                correct: 0,
+                explain: '"Okay. Where are the spoons and forks?" يعني "ماشي. فين المعالق والشوك؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Okay. Where are the spoons and forks?', pr: 'أوكي. وير آر ذا سبونز أند فوركس', ar: 'ماشي. فين المعالق والشوك؟' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'They are in the drawer next to the sink.',
+                themAr: 'في الدرج جنب الحوض.',
+                choices: ["Found them. Should I bring the water too?", "Found them. I should bring the water too?", "Found them. Should bring I the water too?"],
+                correct: 0,
+                explain: '"Found them. Should I bring the water too?" يعني "لقيتهم. أجيب المية كمان؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Found them. Should I bring the water too?', pr: 'فاوند ذيم. شود آي برينج ذا واتر تو', ar: 'لقيتهم. أجيب المية كمان؟' },
+            },
+            {
+                scene: 'ابتسم وقال:',
+                them: 'Yes, please. Then we can eat together.',
+                themAr: 'أيوه لو سمحت. وبعدين ناكل مع بعض.',
+                choices: ["Good idea. I am very hungry.", "Good idea. I very am hungry.", "Good idea. I am hungry very."],
+                correct: 0,
+                explain: '"Good idea. I am very hungry." يعني "فكرة حلوة. أنا جعان أوي.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Good idea. I am very hungry.', pr: 'جود آيديا. آي أم فيري هنجري', ar: 'فكرة حلوة. أنا جعان أوي.' },
+            },
+        ],
+        phrases: [
+            { en: 'Sure. How many plates do we need?', pr: 'شور. هاو ميني بليتس دو وي نيد', ar: 'أكيد. محتاجين كام طبق؟' },
+            { en: 'Okay. Where are the spoons and forks?', pr: 'أوكي. وير آر ذا سبونز أند فوركس', ar: 'ماشي. فين المعالق والشوك؟' },
+            { en: 'Found them. Should I bring the water too?', pr: 'فاوند ذيم. شود آي برينج ذا واتر تو', ar: 'لقيتهم. أجيب المية كمان؟' },
+            { en: 'Good idea. I am very hungry.', pr: 'جود آيديا. آي أم فيري هنجري', ar: 'فكرة حلوة. أنا جعان أوي.' },
+        ],
+    },
 ];
 
 const quiz = [
