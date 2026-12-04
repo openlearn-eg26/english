@@ -23144,6 +23144,57 @@ const lessons = [
             { en: 'I will study hard next time.', pr: 'آي ويل ستادي هارد نيكست تايم', ar: 'هذاكر كويس المرة الجاية.' },
         ],
     },
+    {
+        id: 'askborrownotes',
+        number: 454,
+        title: 'استعير ملاحظات',
+        subtitle: 'اطلب ملاحظات حصة غبت عنها',
+        intro: 'كنت غايب إمبارح وفاتك شرح. هتطلب من زميلك ينسخ ملاحظاته، وتشكره، وتقوله إن خطه واضح، وتقوله هتحتاجها قد إيه.',
+        steps: [
+            {
+                scene: 'كنت غايب إمبارح وعايز الملاحظات:',
+                them: 'Hi. Did you miss something yesterday?',
+                themAr: 'أهلًا. فاتك حاجة إمبارح؟',
+                choices: ["Yes, I was absent. Can I copy your notes?", "Yes, I was absent. Can I your copy notes?", "Yes, I absent was. Can I copy your notes?"],
+                correct: 0,
+                explain: '"Yes, I was absent. Can I copy your notes?" يعني "أيوه، كنت غايب. ممكن أنسخ ملاحظاتك؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I was absent. Can I copy your notes?', pr: 'يس، آي وإز آبسنت. كان آي كوبي يور نوتس', ar: 'أيوه، كنت غايب. ممكن أنسخ ملاحظاتك؟' },
+            },
+            {
+                scene: 'زميلك وافق:',
+                them: 'Sure. Here is my notebook.',
+                themAr: 'طبعًا. اتفضل كراستي.',
+                choices: ["Thank you very much. I will give it back today.", "Thank you very much. I will it give back today.", "Thank you very much. I give will back it today."],
+                correct: 0,
+                explain: '"Thank you very much. I will give it back today." يعني "شكرًا جدًا. هرجّعها النهاردة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you very much. I will give it back today.', pr: 'ثانك يو فيري ماتش. آي ويل جيف إت باك تودي', ar: 'شكرًا جدًا. هرجّعها النهاردة.' },
+            },
+            {
+                scene: 'زميلك سألك:',
+                them: 'Can you read my handwriting?',
+                themAr: 'تعرف تقرا خطي؟',
+                choices: ["Yes, it is very clear.", "Yes, it very is clear.", "Yes, is it very clear."],
+                correct: 0,
+                explain: '"Yes, it is very clear." يعني "أيوه، واضح جدًا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, it is very clear.', pr: 'يس، إت إز فيري كلير', ar: 'أيوه، واضح جدًا.' },
+            },
+            {
+                scene: 'زميلك سأل عن الوقت:',
+                them: 'How long will you need it?',
+                themAr: 'هتحتاجها كام من الوقت؟',
+                choices: ["I will need it for one hour.", "I will need for it one hour.", "I need will it for one hour."],
+                correct: 0,
+                explain: '"I will need it for one hour." يعني "هحتاجها لمدة ساعة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I will need it for one hour.', pr: 'آي ويل نيد إت فور وان آور', ar: 'هحتاجها لمدة ساعة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I was absent. Can I copy your notes?', pr: 'يس، آي وإز آبسنت. كان آي كوبي يور نوتس', ar: 'أيوه، كنت غايب. ممكن أنسخ ملاحظاتك؟' },
+            { en: 'Thank you very much. I will give it back today.', pr: 'ثانك يو فيري ماتش. آي ويل جيف إت باك تودي', ar: 'شكرًا جدًا. هرجّعها النهاردة.' },
+            { en: 'Yes, it is very clear.', pr: 'يس، إت إز فيري كلير', ar: 'أيوه، واضح جدًا.' },
+            { en: 'I will need it for one hour.', pr: 'آي ويل نيد إت فور وان آور', ar: 'هحتاجها لمدة ساعة.' },
+        ],
+    },
 ];
 
 const quiz = [
