@@ -22175,6 +22175,57 @@ const lessons = [
             { en: 'Thank you. My son did well in English this term.', pr: 'ثانك يو. ماي صن ديد ويل إن إنجليش ذيس تيرم', ar: 'شكرًا. ابني كان كويس في الإنجليزي الترم ده.' },
         ],
     },
+    {
+        id: 'schoolappproblem',
+        number: 435,
+        title: 'مشكلة في تطبيق المدرسة',
+        subtitle: 'اطلب مساعدة في كلمة السر',
+        intro: 'تطبيق المدرسة مش بيفتح معاك. هتكلم الدعم الفني، وتقول إن الشاشة بتقول كلمة السر غلط، وتسأل تعمل إيه بعد ما تضغط على الزرار، وتشكر الموظف لما اللينك يوصل.',
+        steps: [
+            {
+                scene: 'اتصلت بالدعم الفني للمدرسة:',
+                them: 'Good morning. This is technical help for parents.',
+                themAr: 'صباح الخير. ده الدعم الفني لأولياء الأمور.',
+                choices: ["I cannot open the school application on my phone.", "I cannot open the application school on my phone.", "I cannot the school open application on my phone."],
+                correct: 0,
+                explain: '"I cannot open the school application on my phone." يعني "مش قادر أفتح تطبيق المدرسة على تليفوني.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I cannot open the school application on my phone.', pr: 'آي كانات أوبن ذي سكول أبليكيشن أون ماي فون', ar: 'مش قادر أفتح تطبيق المدرسة على تليفوني.' },
+            },
+            {
+                scene: 'الموظف بيسأل عن رسالة الخطأ:',
+                them: 'Do you see an error message on the screen?',
+                themAr: 'شايف رسالة خطأ على الشاشة؟',
+                choices: ["Yes. The screen says the password is wrong.", "Yes. The screen says the password wrong is.", "Yes. The screen the says password is wrong."],
+                correct: 0,
+                explain: '"Yes. The screen says the password is wrong." يعني "أيوه. الشاشة بتقول كلمة السر غلط.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. The screen says the password is wrong.', pr: 'يس. ذي سكرين سيز ذي باسوورد إز رونج', ar: 'أيوه. الشاشة بتقول كلمة السر غلط.' },
+            },
+            {
+                scene: 'الموظف شرح إزاي تغير كلمة السر:',
+                them: 'Please press the button to reset the password.',
+                themAr: 'اضغط على الزرار علشان تغير كلمة السر لو سمحت.',
+                choices: ["I pressed the button. What should I do now?", "I pressed the button. What I should do now?", "I pressed the button. What should do I now?"],
+                correct: 0,
+                explain: '"I pressed the button. What should I do now?" يعني "ضغطت على الزرار. أعمل إيه دلوقتي؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I pressed the button. What should I do now?', pr: 'آي بريسد ذي باتن. وات شود آي دو ناو', ar: 'ضغطت على الزرار. أعمل إيه دلوقتي؟' },
+            },
+            {
+                scene: 'الموظف قالك تشوف الإيميل:',
+                them: 'Check your email. We sent a new link.',
+                themAr: 'شوف الإيميل بتاعك. بعتنا لينك جديد.',
+                choices: ["I got the link. Thank you for your help.", "I got the link. Thank you for help your.", "I the link got. Thank you for your help."],
+                correct: 0,
+                explain: '"I got the link. Thank you for your help." يعني "وصلني اللينك. شكرًا على مساعدتك.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I got the link. Thank you for your help.', pr: 'آي جوت ذي لينك. ثانك يو فور يور هيلب', ar: 'وصلني اللينك. شكرًا على مساعدتك.' },
+            },
+        ],
+        phrases: [
+            { en: 'I cannot open the school application on my phone.', pr: 'آي كانات أوبن ذي سكول أبليكيشن أون ماي فون', ar: 'مش قادر أفتح تطبيق المدرسة على تليفوني.' },
+            { en: 'Yes. The screen says the password is wrong.', pr: 'يس. ذي سكرين سيز ذي باسوورد إز رونج', ar: 'أيوه. الشاشة بتقول كلمة السر غلط.' },
+            { en: 'I pressed the button. What should I do now?', pr: 'آي بريسد ذي باتن. وات شود آي دو ناو', ar: 'ضغطت على الزرار. أعمل إيه دلوقتي؟' },
+            { en: 'I got the link. Thank you for your help.', pr: 'آي جوت ذي لينك. ثانك يو فور يور هيلب', ar: 'وصلني اللينك. شكرًا على مساعدتك.' },
+        ],
+    },
 ];
 
 const quiz = [
