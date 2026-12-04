@@ -21512,6 +21512,57 @@ const lessons = [
             { en: 'Thank you for your time. I will visit the school again next month.', pr: 'ثانك يو فور يور تايم. آي ويل فيزيت ذي سكول أجين نكست مانث', ar: 'شكرًا على وقتك. هزور المدرسة تاني الشهر الجاي.' },
         ],
     },
+    {
+        id: 'schooltrip',
+        number: 422,
+        title: 'إذن رحلة المدرسة',
+        subtitle: 'وقّع إذن الرحلة',
+        intro: 'رحت إدارة المدرسة علشان تمضي إذن رحلة. هتقول إنك عايز تمضي الاستمارة، وتسأل الطلبة هيروحوا فين، وتسأل الأتوبيس هيرجع الساعة كام، وتوعد بإحضار الاستمارة. اليوم والساعة في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت إدارة المدرسة علشان إذن الرحلة:',
+                them: 'Good morning. Can I help you with something?',
+                themAr: 'صباح الخير. أقدر أساعدك في حاجة؟',
+                choices: ["Yes. I want to sign the permission form for the school trip.", "Yes. I want to sign the permission form for the trip school.", "Yes. I want to sign the form permission for the school trip."],
+                correct: 0,
+                explain: '"Yes. I want to sign the permission form for the school trip." يعني "أيوه. عايز أمضي استمارة الإذن لرحلة المدرسة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. I want to sign the permission form for the school trip.', pr: 'يس. آي وانت تو ساين ذي بيرميشن فورم فور ذي سكول تريب', ar: 'أيوه. عايز أمضي استمارة الإذن لرحلة المدرسة.' },
+            },
+            {
+                scene: 'الموظف بيشرح ميعاد الرحلة:',
+                them: 'The trip is next Thursday. Please read the form first.',
+                themAr: 'الرحلة يوم الخميس الجاي. اقرأ الاستمارة الأول لو سمحت.',
+                choices: ["Where will the students go on the trip?", "Where will go the students on the trip?", "Where the students will go on the trip?"],
+                correct: 0,
+                explain: '"Where will the students go on the trip?" يعني "الطلبة هيروحوا فين في الرحلة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Where will the students go on the trip?', pr: 'وير ويل ذي ستيودنتس جو أون ذي تريب', ar: 'الطلبة هيروحوا فين في الرحلة؟' },
+            },
+            {
+                scene: 'الموظف بيقولك المكان:',
+                them: 'The students will visit the science museum.',
+                themAr: 'الطلبة هيزوروا متحف العلوم.',
+                choices: ["What time will the bus return to the school?", "What time the bus will return to the school?", "What time will the bus to the school return?"],
+                correct: 0,
+                explain: '"What time will the bus return to the school?" يعني "الأتوبيس هيرجع المدرسة الساعة كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'What time will the bus return to the school?', pr: 'وات تايم ويل ذي باص ريتيرن تو ذي سكول', ar: 'الأتوبيس هيرجع المدرسة الساعة كام؟' },
+            },
+            {
+                scene: 'الموظف بيقولك ميعاد الرجوع:',
+                them: 'The bus will return at two o\'clock in the afternoon.',
+                themAr: 'الأتوبيس هيرجع الساعة اتنين بعد الضهر.',
+                choices: ["Thank you. I will bring the signed form tomorrow.", "Thank you. I will bring the form signed tomorrow.", "Thank you. I will bring tomorrow the signed form."],
+                correct: 0,
+                explain: '"Thank you. I will bring the signed form tomorrow." يعني "شكرًا. هجيب الاستمارة الممضية بكرة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will bring the signed form tomorrow.', pr: 'ثانك يو. آي ويل برينج ذي ساينت فورم تومورو', ar: 'شكرًا. هجيب الاستمارة الممضية بكرة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. I want to sign the permission form for the school trip.', pr: 'يس. آي وانت تو ساين ذي بيرميشن فورم فور ذي سكول تريب', ar: 'أيوه. عايز أمضي استمارة الإذن لرحلة المدرسة.' },
+            { en: 'Where will the students go on the trip?', pr: 'وير ويل ذي ستيودنتس جو أون ذي تريب', ar: 'الطلبة هيروحوا فين في الرحلة؟' },
+            { en: 'What time will the bus return to the school?', pr: 'وات تايم ويل ذي باص ريتيرن تو ذي سكول', ar: 'الأتوبيس هيرجع المدرسة الساعة كام؟' },
+            { en: 'Thank you. I will bring the signed form tomorrow.', pr: 'ثانك يو. آي ويل برينج ذي ساينت فورم تومورو', ar: 'شكرًا. هجيب الاستمارة الممضية بكرة.' },
+        ],
+    },
 ];
 
 const quiz = [
