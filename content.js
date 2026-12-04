@@ -23807,6 +23807,57 @@ const lessons = [
             { en: 'Thank you. You too, teacher.', pr: 'ثانك يو. يو تو، تيتشر', ar: 'شكرًا. وإنت كمان يا أستاذ.' },
         ],
     },
+    {
+        id: 'newclassmate',
+        number: 467,
+        title: 'زميل جديد',
+        subtitle: 'رحّب بزميل جديد في الفصل',
+        intro: 'زميل جديد وصل الفصل. هتعرّفه بنفسك، وتقوله فصلك، وتقعدوا جنب بعض، وتطمّنه إنك هتساعده. الأسماء والفصل هنا أمثلة مخترعة للتدريب.',
+        steps: [
+            {
+                scene: 'في أول يوم، قابلت زميل جديد:',
+                them: 'Hi. I am new here. My name is Karim.',
+                themAr: 'أهلًا. أنا جديد هنا. اسمي كريم.',
+                choices: ["Nice to meet you. I am Ali.", "Nice to you meet. I am Ali.", "Nice meet to you. I am Ali."],
+                correct: 0,
+                explain: '"Nice to meet you. I am Ali." يعني "تشرفت. أنا علي.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Nice to meet you. I am Ali.', pr: 'نايس تو ميت يو. آي آم علي', ar: 'تشرفت. أنا علي.' },
+            },
+            {
+                scene: 'كريم سأل:',
+                them: 'Which class are you in?',
+                themAr: 'إنت في أنهي فصل؟',
+                choices: ["I am in class four.", "I in am class four.", "I am class in four."],
+                correct: 0,
+                explain: '"I am in class four." يعني "أنا في فصل أربعة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I am in class four.', pr: 'آي آم إن كلاس فور', ar: 'أنا في فصل أربعة.' },
+            },
+            {
+                scene: 'كريم قال:',
+                them: 'Me too. Can we sit together?',
+                themAr: 'وأنا كمان. نقعد سوا؟',
+                choices: ["Yes, you can sit next to me.", "Yes, you sit can next to me.", "Yes, can you sit next me to."],
+                correct: 0,
+                explain: '"Yes, you can sit next to me." يعني "أيوه، تقدر تقعد جنبي.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, you can sit next to me.', pr: 'يس، يو كان سيت نيكست تو مي', ar: 'أيوه، تقدر تقعد جنبي.' },
+            },
+            {
+                scene: 'كريم شكرك:',
+                them: 'Thank you. I do not know anyone yet.',
+                themAr: 'شكرًا. أنا لسه معرفش حد.',
+                choices: ["Do not worry. I will help you.", "Do not worry. I help will you.", "Do not worry. Will I help you."],
+                correct: 0,
+                explain: '"Do not worry. I will help you." يعني "متقلقش. هساعدك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Do not worry. I will help you.', pr: 'دو نوت وري. آي ويل هيلب يو', ar: 'متقلقش. هساعدك.' },
+            },
+        ],
+        phrases: [
+            { en: 'Nice to meet you. I am Ali.', pr: 'نايس تو ميت يو. آي آم علي', ar: 'تشرفت. أنا علي.' },
+            { en: 'I am in class four.', pr: 'آي آم إن كلاس فور', ar: 'أنا في فصل أربعة.' },
+            { en: 'Yes, you can sit next to me.', pr: 'يس، يو كان سيت نيكست تو مي', ar: 'أيوه، تقدر تقعد جنبي.' },
+            { en: 'Do not worry. I will help you.', pr: 'دو نوت وري. آي ويل هيلب يو', ar: 'متقلقش. هساعدك.' },
+        ],
+    },
 ];
 
 const quiz = [
