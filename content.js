@@ -24470,6 +24470,57 @@ const lessons = [
             { en: 'Thank you. Goodbye.', pr: 'ثانك يو. جود باي', ar: 'شكرًا. مع السلامة.' },
         ],
     },
+    {
+        id: 'feedbirds',
+        number: 480,
+        title: 'عصافير في الحديقة',
+        subtitle: 'تطعم العصافير مع صاحبك',
+        intro: 'إنت وصاحبك في الحديقة وشايفين عصافير. هتسأله العصافير بتاكل إيه، وتطلب تدّيهم عيش، وتفهم إنه لازم يكون شوية بس.',
+        steps: [
+            {
+                scene: 'في الحديقة، صاحبك شاف عصافير:',
+                them: 'Look at those birds near the fountain.',
+                themAr: 'بص على العصافير دي جنب النافورة.',
+                choices: ["They are beautiful. What are they eating?", "They are beautiful. What they are eating?", "They beautiful are. What are they eating?"],
+                correct: 0,
+                explain: '"They are beautiful. What are they eating?" يعني "حلوين. بياكلوا إيه؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'They are beautiful. What are they eating?', pr: 'ذي آر بيوتيفل. وات آر ذي إيتينج', ar: 'حلوين. بياكلوا إيه؟' },
+            },
+            {
+                scene: 'صاحبك رد:',
+                them: 'They are eating small pieces of bread.',
+                themAr: 'بياكلوا حتت عيش صغيرة.',
+                choices: ["Can I give them some bread too?", "Can I them give some bread too?", "I can give them some bread too?"],
+                correct: 0,
+                explain: '"Can I give them some bread too?" يعني "أقدر أديهم شوية عيش كمان؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Can I give them some bread too?', pr: 'كان آي جيف ذيم سام بريد تو', ar: 'أقدر أديهم شوية عيش كمان؟' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'Yes, but only a little. Too much is not good for them.',
+                themAr: 'أيوه، بس شوية بس. الكتير مش كويس ليهم.',
+                choices: ["I understand. I will give them a little.", "I understand. I will them give a little.", "I understand. I give will them a little."],
+                correct: 0,
+                explain: '"I understand. I will give them a little." يعني "فاهم. هديهم شوية.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I understand. I will give them a little.', pr: 'آي أندرستاند. آي ويل جيف ذيم ا ليتل', ar: 'فاهم. هديهم شوية.' },
+            },
+            {
+                scene: 'ضحك وقال:',
+                them: 'Look, they are coming closer.',
+                themAr: 'بص، بيقربوا.',
+                choices: ["They are not afraid of us.", "They are afraid not of us.", "They not are afraid of us."],
+                correct: 0,
+                explain: '"They are not afraid of us." يعني "مش خايفين مننا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'They are not afraid of us.', pr: 'ذي آر نوت أفريد أوف أس', ar: 'مش خايفين مننا.' },
+            },
+        ],
+        phrases: [
+            { en: 'They are beautiful. What are they eating?', pr: 'ذي آر بيوتيفل. وات آر ذي إيتينج', ar: 'حلوين. بياكلوا إيه؟' },
+            { en: 'Can I give them some bread too?', pr: 'كان آي جيف ذيم سام بريد تو', ar: 'أقدر أديهم شوية عيش كمان؟' },
+            { en: 'I understand. I will give them a little.', pr: 'آي أندرستاند. آي ويل جيف ذيم ا ليتل', ar: 'فاهم. هديهم شوية.' },
+            { en: 'They are not afraid of us.', pr: 'ذي آر نوت أفريد أوف أس', ar: 'مش خايفين مننا.' },
+        ],
+    },
 ];
 
 const quiz = [
