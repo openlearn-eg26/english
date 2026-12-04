@@ -24011,6 +24011,57 @@ const lessons = [
             { en: 'You are welcome. I will bring them to your door.', pr: 'يو آر ويلكم. آي ويل برينج ذيم تو يور دور', ar: 'العفو. هجيبهم لباب شقتك.' },
         ],
     },
+    {
+        id: 'shareumbrella',
+        number: 471,
+        title: 'شمسية في المطر',
+        subtitle: 'تشارك الشمسية مع جارك',
+        intro: 'الدنيا بتمطر وجارك شافك من غير شمسية. هتقوله نسيتها، وتشكره لما يشاركك شمسيته، وتقوله بيتك بعيد قد إيه، وتقترح تمشوا بسرعة قبل ما المطر يزيد.',
+        steps: [
+            {
+                scene: 'الدنيا بتمطر وجارك شايفك واقف:',
+                them: 'It is raining hard. Do you have an umbrella?',
+                themAr: 'الدنيا بتمطر جامد. معاك شمسية؟',
+                choices: ["No, I forgot mine at home.", "No, I forgot at mine home.", "No, I mine forgot at home."],
+                correct: 0,
+                explain: '"No, I forgot mine at home." يعني "لأ، نسيت شمسيتي في البيت.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'No, I forgot mine at home.', pr: 'نو، آي فورجوت ماين آت هوم', ar: 'لأ، نسيت شمسيتي في البيت.' },
+            },
+            {
+                scene: 'عرض عليك:',
+                them: 'You can share mine. I am going the same way.',
+                themAr: 'تقدر تشيل معايا. أنا رايح نفس الطريق.',
+                choices: ["Thank you. That is very kind of you.", "Thank you. That very is kind of you.", "Thank you. Is that very kind you of."],
+                correct: 0,
+                explain: '"Thank you. That is very kind of you." يعني "شكرًا. ده لطف كبير منك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. That is very kind of you.', pr: 'ثانك يو. ذات إز فيري كايند أوف يو', ar: 'شكرًا. ده لطف كبير منك.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Is your house far from here?',
+                themAr: 'بيتك بعيد من هنا؟',
+                choices: ["No, it is only ten minutes on foot.", "No, it is only ten on minutes foot.", "No, it only is ten minutes on foot."],
+                correct: 0,
+                explain: '"No, it is only ten minutes on foot." يعني "لأ، هو عشر دقايق على الرجلين بس.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'No, it is only ten minutes on foot.', pr: 'نو، إت إز أونلي تين مينيتس أون فوت', ar: 'لأ، هو عشر دقايق على الرجلين بس.' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'Then we can walk together.',
+                themAr: 'يبقى نقدر نمشي مع بعض.',
+                choices: ["Perfect. Let us go before it gets worse.", "Perfect. Let us go before it worse gets.", "Perfect. Let us before go it gets worse."],
+                correct: 0,
+                explain: '"Perfect. Let us go before it gets worse." يعني "تمام. يلا نمشي قبل ما الدنيا تسوء أكتر.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Perfect. Let us go before it gets worse.', pr: 'بيرفكت. ليت أس جو بي فور إت جيتس ويرس', ar: 'تمام. يلا نمشي قبل ما الدنيا تسوء أكتر.' },
+            },
+        ],
+        phrases: [
+            { en: 'No, I forgot mine at home.', pr: 'نو، آي فورجوت ماين آت هوم', ar: 'لأ، نسيت شمسيتي في البيت.' },
+            { en: 'Thank you. That is very kind of you.', pr: 'ثانك يو. ذات إز فيري كايند أوف يو', ar: 'شكرًا. ده لطف كبير منك.' },
+            { en: 'No, it is only ten minutes on foot.', pr: 'نو، إت إز أونلي تين مينيتس أون فوت', ar: 'لأ، هو عشر دقايق على الرجلين بس.' },
+            { en: 'Perfect. Let us go before it gets worse.', pr: 'بيرفكت. ليت أس جو بي فور إت جيتس ويرس', ar: 'تمام. يلا نمشي قبل ما الدنيا تسوء أكتر.' },
+        ],
+    },
 ];
 
 const quiz = [
