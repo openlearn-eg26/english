@@ -24980,6 +24980,57 @@ const lessons = [
             { en: 'Thank you. See you on Friday.', pr: 'ثانك يو. سي يو أون فرايدي', ar: 'شكرًا. أشوفك يوم الجمعة.' },
         ],
     },
+    {
+        id: 'lostborrowed',
+        number: 490,
+        title: 'ضيّعت حاجة مستعارة',
+        subtitle: 'تعتذر وتعرض تجيب بدالها',
+        intro: 'استعرت شاحن من صاحبك وضيّعته. هتعتذر، وتشرح اللي حصل، وتعرض تجيب واحد جديد، وتوعد تجيبه بكرة. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'صاحبك سألك:',
+                them: 'Do you still have my charger?',
+                themAr: 'لسه معاك الشاحن بتاعي؟',
+                choices: ["I am sorry. I lost it on the bus.", "I am sorry. I lost on it the bus.", "I am sorry. I on the bus lost it."],
+                correct: 0,
+                explain: '"I am sorry. I lost it on the bus." يعني "أنا آسف. ضيّعته في الأتوبيس.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I am sorry. I lost it on the bus.', pr: 'آي أم سوري. آي لوست إت أون ذا باص', ar: 'أنا آسف. ضيّعته في الأتوبيس.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Oh no. Was it in your bag?',
+                themAr: 'يا خبر. كان في شنطتك؟',
+                choices: ["Yes, but the zip was open.", "Yes, but the zip open was.", "Yes, but was the zip open."],
+                correct: 0,
+                explain: '"Yes, but the zip was open." يعني "أيوه، بس السوستة كانت مفتوحة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, but the zip was open.', pr: 'يس، بات ذا زيب واز أوبن', ar: 'أيوه، بس السوستة كانت مفتوحة.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'It is not a big problem.',
+                themAr: 'دي مش مشكلة كبيرة.',
+                choices: ["I will buy you a new one today.", "I will buy a new one you today.", "I will you buy a new one today."],
+                correct: 0,
+                explain: '"I will buy you a new one today." يعني "هجيبلك واحد جديد النهاردة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I will buy you a new one today.', pr: 'آي ويل باي يو ا نيو وان توداي', ar: 'هجيبلك واحد جديد النهاردة.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'You do not have to do that.',
+                themAr: 'مش لازم تعمل كده.',
+                choices: ["No, it is my fault. I will bring it tomorrow.", "No, it is my fault. I will bring tomorrow it.", "No, it my fault is. I will bring it tomorrow."],
+                correct: 0,
+                explain: '"No, it is my fault. I will bring it tomorrow." يعني "لأ، ده غلطي أنا. هجيبه بكرة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'No, it is my fault. I will bring it tomorrow.', pr: 'نو، إت إز ماي فولت. آي ويل برينج إت تومورو', ar: 'لأ، ده غلطي أنا. هجيبه بكرة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am sorry. I lost it on the bus.', pr: 'آي أم سوري. آي لوست إت أون ذا باص', ar: 'أنا آسف. ضيّعته في الأتوبيس.' },
+            { en: 'Yes, but the zip was open.', pr: 'يس، بات ذا زيب واز أوبن', ar: 'أيوه، بس السوستة كانت مفتوحة.' },
+            { en: 'I will buy you a new one today.', pr: 'آي ويل باي يو ا نيو وان توداي', ar: 'هجيبلك واحد جديد النهاردة.' },
+            { en: 'No, it is my fault. I will bring it tomorrow.', pr: 'نو، إت إز ماي فولت. آي ويل برينج إت تومورو', ar: 'لأ، ده غلطي أنا. هجيبه بكرة.' },
+        ],
+    },
 ];
 
 const quiz = [
