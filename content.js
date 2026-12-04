@@ -22328,6 +22328,57 @@ const lessons = [
             { en: 'I will return the key on the last day.', pr: 'آي ويل ريترن ذي كي أون ذي لاست داي', ar: 'هرجّع المفتاح في آخر يوم.' },
         ],
     },
+    {
+        id: 'newbooks',
+        number: 438,
+        title: 'استلام الكتب الجديدة',
+        subtitle: 'خد كتب السنة من المدرسة',
+        intro: 'السنة الجديدة بدأت وهتستلم كتبك من المدرسة. هتقول إنك جاي تاخد الكتب، وتكتب اسمك في القائمة، وتقول إن غلاف كتاب متقطع، وتشكر الموظف لما يبدّله.',
+        steps: [
+            {
+                scene: 'وصلت مكتبة المدرسة:',
+                them: 'Welcome. Are you here for your new books?',
+                themAr: 'أهلًا. جاي علشان كتبك الجديدة؟',
+                choices: ["Yes. I need the books for the second grade.", "Yes. I need the books the second grade for.", "Yes. I the need books for the second grade."],
+                correct: 0,
+                explain: '"Yes. I need the books for the second grade." يعني "أيوه. محتاج كتب السنة التانية.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. I need the books for the second grade.', pr: 'يس. آي نيد ذي بوكس فور ذي سيكند جريد', ar: 'أيوه. محتاج كتب السنة التانية.' },
+            },
+            {
+                scene: 'الموظف طلب اسمك:',
+                them: 'Please write your name on this list.',
+                themAr: 'اكتب اسمك على القائمة دي لو سمحت.',
+                choices: ["I wrote my name on the list.", "I wrote my name the list on.", "I my wrote name on the list."],
+                correct: 0,
+                explain: '"I wrote my name on the list." يعني "كتبت اسمي على القائمة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I wrote my name on the list.', pr: 'آي روت ماي نيم أون ذي ليست', ar: 'كتبت اسمي على القائمة.' },
+            },
+            {
+                scene: 'الموظف إدّاك الكتب:',
+                them: 'Here are five books. Please check the covers.',
+                themAr: 'اتفضل خمس كتب. شوف الأغلفة لو سمحت.',
+                choices: ["One book has a torn cover. Can I get another?", "One book has a cover torn. Can I get another?", "One book a has torn cover. Can I get another?"],
+                correct: 0,
+                explain: '"One book has a torn cover. Can I get another?" يعني "كتاب غلافه متقطع. ينفع آخد كتاب تاني؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'One book has a torn cover. Can I get another?', pr: 'وان بوك هاز ا تورن كفر. كان آي جيت أنذر', ar: 'كتاب غلافه متقطع. ينفع آخد كتاب تاني؟' },
+            },
+            {
+                scene: 'الموظف بيبدّل الكتاب:',
+                them: 'Yes. Take this book instead.',
+                themAr: 'أيوه. خد الكتاب ده بداله.',
+                choices: ["Thank you. Now all the books are fine.", "Thank you. Now all the books fine are.", "Thank you. Now the all books are fine."],
+                correct: 0,
+                explain: '"Thank you. Now all the books are fine." يعني "شكرًا. دلوقتي كل الكتب سليمة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. Now all the books are fine.', pr: 'ثانك يو. ناو أول ذي بوكس آر فاين', ar: 'شكرًا. دلوقتي كل الكتب سليمة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. I need the books for the second grade.', pr: 'يس. آي نيد ذي بوكس فور ذي سيكند جريد', ar: 'أيوه. محتاج كتب السنة التانية.' },
+            { en: 'I wrote my name on the list.', pr: 'آي روت ماي نيم أون ذي ليست', ar: 'كتبت اسمي على القائمة.' },
+            { en: 'One book has a torn cover. Can I get another?', pr: 'وان بوك هاز ا تورن كفر. كان آي جيت أنذر', ar: 'كتاب غلافه متقطع. ينفع آخد كتاب تاني؟' },
+            { en: 'Thank you. Now all the books are fine.', pr: 'ثانك يو. ناو أول ذي بوكس آر فاين', ar: 'شكرًا. دلوقتي كل الكتب سليمة.' },
+        ],
+    },
 ];
 
 const quiz = [
