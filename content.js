@@ -23348,6 +23348,57 @@ const lessons = [
             { en: 'Great. We will finish on time.', pr: 'جريت. وي ويل فينيش أون تايم', ar: 'ممتاز. هنخلص في الميعاد.' },
         ],
     },
+    {
+        id: 'cleanclass',
+        number: 458,
+        title: 'تنضيف الفصل',
+        subtitle: 'ساعد المدرس قبل نهاية اليوم',
+        intro: 'اليوم الدراسي قرّب يخلص. هتعرض مساعدتك في تنضيف الفصل، وتسأل عن سلة الزبالة، وترمي الورق، وترد على شكر المدرس.',
+        steps: [
+            {
+                scene: 'آخر اليوم، المدرس قال:',
+                them: 'Let us clean the classroom before we go.',
+                themAr: 'خلينا ننضف الفصل قبل ما نمشي.',
+                choices: ["What can I do to help?", "What I can do to help?", "What can do I to help?"],
+                correct: 0,
+                explain: '"What can I do to help?" يعني "أقدر أساعد بإيه؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'What can I do to help?', pr: 'وات كان آي دو تو هيلب', ar: 'أقدر أساعد بإيه؟' },
+            },
+            {
+                scene: 'المدرس رد عليك:',
+                them: 'Please pick up the paper from the floor.',
+                themAr: 'لمّ الورق من على الأرض لو سمحت.',
+                choices: ["Okay. Where is the trash can?", "Okay. Where the trash can is?", "Okay. Is where the trash can?"],
+                correct: 0,
+                explain: '"Okay. Where is the trash can?" يعني "تمام. سلة الزبالة فين؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Okay. Where is the trash can?', pr: 'أوكي. وير إز ذا تراش كان', ar: 'تمام. سلة الزبالة فين؟' },
+            },
+            {
+                scene: 'المدرس أشار:',
+                them: 'It is next to the door.',
+                themAr: 'جنب الباب.',
+                choices: ["I found it. I will throw it away.", "I found it. I throw will it away.", "I found it. I will it throw away."],
+                correct: 0,
+                explain: '"I found it. I will throw it away." يعني "لقيتها. هرميه.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I found it. I will throw it away.', pr: 'آي فاوند إت. آي ويل ثرو إت أواي', ar: 'لقيتها. هرميه.' },
+            },
+            {
+                scene: 'المدرس شكرك:',
+                them: 'Thank you for your help.',
+                themAr: 'شكرًا على مساعدتك.',
+                choices: ["You are welcome. The room looks clean.", "You are welcome. The room clean looks.", "You welcome are. The room looks clean."],
+                correct: 0,
+                explain: '"You are welcome. The room looks clean." يعني "العفو. الفصل شكله نضيف.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'You are welcome. The room looks clean.', pr: 'يو آر ويلكم. ذا روم لوكس كلين', ar: 'العفو. الفصل شكله نضيف.' },
+            },
+        ],
+        phrases: [
+            { en: 'What can I do to help?', pr: 'وات كان آي دو تو هيلب', ar: 'أقدر أساعد بإيه؟' },
+            { en: 'Okay. Where is the trash can?', pr: 'أوكي. وير إز ذا تراش كان', ar: 'تمام. سلة الزبالة فين؟' },
+            { en: 'I found it. I will throw it away.', pr: 'آي فاوند إت. آي ويل ثرو إت أواي', ar: 'لقيتها. هرميه.' },
+            { en: 'You are welcome. The room looks clean.', pr: 'يو آر ويلكم. ذا روم لوكس كلين', ar: 'العفو. الفصل شكله نضيف.' },
+        ],
+    },
 ];
 
 const quiz = [
