@@ -23858,6 +23858,57 @@ const lessons = [
             { en: 'Do not worry. I will help you.', pr: 'دو نوت وري. آي ويل هيلب يو', ar: 'متقلقش. هساعدك.' },
         ],
     },
+    {
+        id: 'sportsday',
+        number: 468,
+        title: 'يوم الرياضة',
+        subtitle: 'سجّل في سباق الجري',
+        intro: 'المدرس أعلن عن يوم الرياضة. هتقول إنك عايز تجري، وتقول إنك بتتمرن، وتوعد المدرس بالمية، وتشكره على أمنيته.',
+        steps: [
+            {
+                scene: 'المدرس أعلن عن يوم الرياضة:',
+                them: 'Next week is sports day. Who wants to run?',
+                themAr: 'الأسبوع الجاي يوم الرياضة. مين عايز يجري؟',
+                choices: ["I want to run in the race.", "I want run to in the race.", "I to want run in the race."],
+                correct: 0,
+                explain: '"I want to run in the race." يعني "أنا عايز أجري في السباق.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I want to run in the race.', pr: 'آي وانت تو رن إن ذا ريس', ar: 'أنا عايز أجري في السباق.' },
+            },
+            {
+                scene: 'المدرس سأل:',
+                them: 'Great. Do you run fast?',
+                themAr: 'حلو. بتجري بسرعة؟',
+                choices: ["Yes, I practice every day.", "Yes, I every practice day.", "Yes, practice I every day."],
+                correct: 0,
+                explain: '"Yes, I practice every day." يعني "أيوه، بتمرن كل يوم.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I practice every day.', pr: 'يس، آي براكتس إيفري داي', ar: 'أيوه، بتمرن كل يوم.' },
+            },
+            {
+                scene: 'المدرس قال:',
+                them: 'Remember to drink water before the race.',
+                themAr: 'افتكر تشرب مية قبل السباق.',
+                choices: ["Thank you. I will bring a bottle.", "Thank you. I will a bring bottle.", "Thank you. Will I bring a bottle."],
+                correct: 0,
+                explain: '"Thank you. I will bring a bottle." يعني "شكرًا. هجيب زجاجة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. I will bring a bottle.', pr: 'ثانك يو. آي ويل برينج ا بوتل', ar: 'شكرًا. هجيب زجاجة.' },
+            },
+            {
+                scene: 'المدرس تمنى لك:',
+                them: 'Good luck on sports day.',
+                themAr: 'بالتوفيق في يوم الرياضة.',
+                choices: ["Thank you. I will do my best.", "Thank you. I will my do best.", "Thank you. I do will my best."],
+                correct: 0,
+                explain: '"Thank you. I will do my best." يعني "شكرًا. هعمل اللي عليّ.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. I will do my best.', pr: 'ثانك يو. آي ويل دو ماي بيست', ar: 'شكرًا. هعمل اللي عليّ.' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to run in the race.', pr: 'آي وانت تو رن إن ذا ريس', ar: 'أنا عايز أجري في السباق.' },
+            { en: 'Yes, I practice every day.', pr: 'يس، آي براكتس إيفري داي', ar: 'أيوه، بتمرن كل يوم.' },
+            { en: 'Thank you. I will bring a bottle.', pr: 'ثانك يو. آي ويل برينج ا بوتل', ar: 'شكرًا. هجيب زجاجة.' },
+            { en: 'Thank you. I will do my best.', pr: 'ثانك يو. آي ويل دو ماي بيست', ar: 'شكرًا. هعمل اللي عليّ.' },
+        ],
+    },
 ];
 
 const quiz = [
