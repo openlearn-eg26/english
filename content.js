@@ -24113,6 +24113,57 @@ const lessons = [
             { en: 'Thank you very much. Have a good day.', pr: 'ثانك يو فيري ماتش. هاف ا جود داي', ar: 'شكرًا جزيلًا. يوم سعيد.' },
         ],
     },
+    {
+        id: 'lostphone',
+        number: 473,
+        title: 'تليفون ضايع',
+        subtitle: 'حد لقى تليفونك',
+        intro: 'تليفونك وقع منك، وواحد لقاه ورجعهولك. هتشكره، وتقوله كنت بدور عليه في كل مكان، وتوعده تكون أحرص، وتتمنى له يوم سعيد.',
+        steps: [
+            {
+                scene: 'واحد قابلك وفي إيده تليفون:',
+                them: 'Excuse me. Is this your phone?',
+                themAr: 'لو سمحت. ده تليفونك؟',
+                choices: ["Oh, yes. Thank you so much.", "Oh, yes. Thank you much so.", "Oh, yes. You thank so much."],
+                correct: 0,
+                explain: '"Oh, yes. Thank you so much." يعني "أيوه، شكرًا جزيلًا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Oh, yes. Thank you so much.', pr: 'أوه، يس. ثانك يو سو ماتش', ar: 'أيوه، شكرًا جزيلًا.' },
+            },
+            {
+                scene: 'رد عليك:',
+                them: 'You are welcome. I found it on the bench.',
+                themAr: 'العفو. لقيته على الكرسي.',
+                choices: ["I was looking for it everywhere.", "I was for looking it everywhere.", "I looking was for it everywhere."],
+                correct: 0,
+                explain: '"I was looking for it everywhere." يعني "كنت بدور عليه في كل مكان.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I was looking for it everywhere.', pr: 'آي واز لوكينج فور إت إيفري وير', ar: 'كنت بدور عليه في كل مكان.' },
+            },
+            {
+                scene: 'نصحك:',
+                them: 'You should keep it in your bag.',
+                themAr: 'المفروض تحطه في شنطتك.',
+                choices: ["You are right. I will be more careful.", "You are right. I will more be careful.", "You right are. I will be more careful."],
+                correct: 0,
+                explain: '"You are right. I will be more careful." يعني "عندك حق. هبقى أحرص.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'You are right. I will be more careful.', pr: 'يو آر رايت. آي ويل بي مور كيرفل', ar: 'عندك حق. هبقى أحرص.' },
+            },
+            {
+                scene: 'ودّعك:',
+                them: 'Take care. Have a nice day.',
+                themAr: 'خلي بالك. يوم سعيد.',
+                choices: ["Thank you. You too.", "Thank you. Too you.", "You thank. You too."],
+                correct: 0,
+                explain: '"Thank you. You too." يعني "شكرًا. وانت كمان.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. You too.', pr: 'ثانك يو. يو تو', ar: 'شكرًا. وانت كمان.' },
+            },
+        ],
+        phrases: [
+            { en: 'Oh, yes. Thank you so much.', pr: 'أوه، يس. ثانك يو سو ماتش', ar: 'أيوه، شكرًا جزيلًا.' },
+            { en: 'I was looking for it everywhere.', pr: 'آي واز لوكينج فور إت إيفري وير', ar: 'كنت بدور عليه في كل مكان.' },
+            { en: 'You are right. I will be more careful.', pr: 'يو آر رايت. آي ويل بي مور كيرفل', ar: 'عندك حق. هبقى أحرص.' },
+            { en: 'Thank you. You too.', pr: 'ثانك يو. يو تو', ar: 'شكرًا. وانت كمان.' },
+        ],
+    },
 ];
 
 const quiz = [
