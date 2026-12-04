@@ -25133,6 +25133,57 @@ const lessons = [
             { en: 'Just this bag. It is light.', pr: 'جاست ذيس باج. إت إز لايت', ar: 'بس الشنطة دي. خفيفة.' },
         ],
     },
+    {
+        id: 'sendoff',
+        number: 493,
+        title: 'توديع في المطار',
+        subtitle: 'تودّع صاحبك المسافر',
+        intro: 'صاحبك مسافر وانت رحت تودّعه في المطار. هتطمنه إنك جيت، وتتمنى له رحلة آمنة، وتوصيه يطمنك لما يوصل، وتوصيه على أهله. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'صاحبك مسافر، ولقيته في المطار وقال:',
+                them: 'You did not have to come to the airport.',
+                themAr: 'مش لازم كنت تيجي المطار.',
+                choices: ["Of course I came. Have a safe flight.", "Of course I came. Have a flight safe.", "Of course I came. Have safe a flight."],
+                correct: 0,
+                explain: '"Of course I came. Have a safe flight." يعني "طبعًا جيت. رحلة سعيدة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Of course I came. Have a safe flight.', pr: 'أوف كورس آي كيم. هاف ا سيف فلايت', ar: 'طبعًا جيت. رحلة سعيدة.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Thank you. It is a long trip.',
+                themAr: 'شكرًا. السفرية طويلة.',
+                choices: ["Send me a message when you land.", "Send me a message when land you.", "Send a message me when you land."],
+                correct: 0,
+                explain: '"Send me a message when you land." يعني "ابعتلي رسالة لما توصل.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Send me a message when you land.', pr: 'سيند مي ا ميسيج وين يو لاند', ar: 'ابعتلي رسالة لما توصل.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'I will. The flight is about four hours.',
+                themAr: 'هبعت. الطيارة حوالي أربع ساعات.',
+                choices: ["Take care of yourself.", "Take care yourself of.", "Take of care yourself."],
+                correct: 0,
+                explain: '"Take care of yourself." يعني "خلي بالك من نفسك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Take care of yourself.', pr: 'تيك كير أوف يورسيلف', ar: 'خلي بالك من نفسك.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'You too. Say hello to your family.',
+                themAr: 'وانت كمان. سلّم على أهلك.',
+                choices: ["I will. See you soon.", "I will. See soon you.", "I will. You see soon."],
+                correct: 0,
+                explain: '"I will. See you soon." يعني "هعمل كده. أشوفك قريب.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I will. See you soon.', pr: 'آي ويل. سي يو سون', ar: 'هعمل كده. أشوفك قريب.' },
+            },
+        ],
+        phrases: [
+            { en: 'Of course I came. Have a safe flight.', pr: 'أوف كورس آي كيم. هاف ا سيف فلايت', ar: 'طبعًا جيت. رحلة سعيدة.' },
+            { en: 'Send me a message when you land.', pr: 'سيند مي ا ميسيج وين يو لاند', ar: 'ابعتلي رسالة لما توصل.' },
+            { en: 'Take care of yourself.', pr: 'تيك كير أوف يورسيلف', ar: 'خلي بالك من نفسك.' },
+            { en: 'I will. See you soon.', pr: 'آي ويل. سي يو سون', ar: 'هعمل كده. أشوفك قريب.' },
+        ],
+    },
 ];
 
 const quiz = [
