@@ -24929,6 +24929,57 @@ const lessons = [
             { en: 'That is fine. I will be here.', pr: 'ذات إز فاين. آي ويل بي هير', ar: 'ده تمام. هكون هنا.' },
         ],
     },
+    {
+        id: 'openhours',
+        number: 489,
+        title: 'مواعيد العمل',
+        subtitle: 'تسأل عن ميعاد الفتح والقفل',
+        intro: 'وصلت المحل قبل القفل بشوية. هتسأل بيقفلوا الساعة كام، وتسأل لو فاتحين يوم الجمعة، وتقرر تيجي امتى، وتشكره وتتفق معاه. المواعيد في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'وصلت المحل قبل القفل بشوية، والبائع قال:',
+                them: 'Welcome. We close in twenty minutes.',
+                themAr: 'أهلا. بنقفل بعد عشرين دقيقة.',
+                choices: ["Oh, I did not know. What time do you close?", "Oh, I did not know. What time do close you?", "Oh, I did not know. What do time you close?"],
+                correct: 0,
+                explain: '"Oh, I did not know. What time do you close?" يعني "أوه، مكنتش أعرف. بتقفلوا الساعة كام؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Oh, I did not know. What time do you close?', pr: 'أو، آي ديد نوت نو. وات تايم دو يو كلوز', ar: 'أوه، مكنتش أعرف. بتقفلوا الساعة كام؟' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'At eight. We open again tomorrow at nine.',
+                themAr: 'الساعة تمانية. بنفتح تاني بكرة الساعة تسعة.',
+                choices: ["Are you open on Friday?", "Are you open Friday on?", "You are open on Friday?"],
+                correct: 0,
+                explain: '"Are you open on Friday?" يعني "انتوا فاتحين يوم الجمعة؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Are you open on Friday?', pr: 'آر يو أوبن أون فرايدي', ar: 'انتوا فاتحين يوم الجمعة؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'On Friday we open at two in the afternoon.',
+                themAr: 'يوم الجمعة بنفتح الساعة اتنين بعد الضهر.',
+                choices: ["Good to know. I will come on Friday then.", "Good to know. I will on Friday come then.", "Good to know. I will come Friday on then."],
+                correct: 0,
+                explain: '"Good to know. I will come on Friday then." يعني "كويس أعرف. هاجي يوم الجمعة بقى.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Good to know. I will come on Friday then.', pr: 'جود تو نو. آي ويل كام أون فرايدي ذين', ar: 'كويس أعرف. هاجي يوم الجمعة بقى.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'See you then. Have a good evening.',
+                themAr: 'أشوفك ساعتها. مساء الخير.',
+                choices: ["Thank you. See you on Friday.", "Thank you. See you Friday on.", "Thank you. See on you Friday."],
+                correct: 0,
+                explain: '"Thank you. See you on Friday." يعني "شكرًا. أشوفك يوم الجمعة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. See you on Friday.', pr: 'ثانك يو. سي يو أون فرايدي', ar: 'شكرًا. أشوفك يوم الجمعة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Oh, I did not know. What time do you close?', pr: 'أو، آي ديد نوت نو. وات تايم دو يو كلوز', ar: 'أوه، مكنتش أعرف. بتقفلوا الساعة كام؟' },
+            { en: 'Are you open on Friday?', pr: 'آر يو أوبن أون فرايدي', ar: 'انتوا فاتحين يوم الجمعة؟' },
+            { en: 'Good to know. I will come on Friday then.', pr: 'جود تو نو. آي ويل كام أون فرايدي ذين', ar: 'كويس أعرف. هاجي يوم الجمعة بقى.' },
+            { en: 'Thank you. See you on Friday.', pr: 'ثانك يو. سي يو أون فرايدي', ar: 'شكرًا. أشوفك يوم الجمعة.' },
+        ],
+    },
 ];
 
 const quiz = [
