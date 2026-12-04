@@ -22940,6 +22940,57 @@ const lessons = [
             { en: 'Thank you, teacher. I am sorry for the delay.', pr: 'ثانك يو، تيتشر. آي آم سوري فور ذي ديلاي', ar: 'شكرًا يا أستاذ. آسف على التأخير.' },
         ],
     },
+    {
+        id: 'classpresentation',
+        number: 450,
+        title: 'عرض تقديمي في الفصل',
+        subtitle: 'ابدأ عرضك قدام زمايلك',
+        intro: 'النهاردة في الفصل عروض تقديمية. هتتطوع تبدأ، وتقول موضوعك، وتقول هتتكلم عن إيه، وتسأل زمايلك لو عندهم أسئلة.',
+        steps: [
+            {
+                scene: 'المدرس بدأ حصة العروض:',
+                them: 'Today we have presentations. Who wants to start?',
+                themAr: 'النهاردة عندنا عروض تقديمية. مين عايز يبدأ؟',
+                choices: ["I would like to start, please.", "I would like start to, please.", "I like would to start, please."],
+                correct: 0,
+                explain: '"I would like to start, please." يعني "أحب أبدأ لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like to start, please.', pr: 'آي وود لايك تو ستارت، بليز', ar: 'أحب أبدأ لو سمحت.' },
+            },
+            {
+                scene: 'المدرس طلب منك تيجي قدام:',
+                them: 'Please come to the front. What is your topic?',
+                themAr: 'تعالى قدام لو سمحت. موضوعك إيه؟',
+                choices: ["My topic is my favorite animal.", "My topic is animal my favorite.", "My is topic my favorite animal."],
+                correct: 0,
+                explain: '"My topic is my favorite animal." يعني "موضوعي الحيوان المفضل عندي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'My topic is my favorite animal.', pr: 'ماي توبيك إز ماي فيفوريت أنيمال', ar: 'موضوعي الحيوان المفضل عندي.' },
+            },
+            {
+                scene: 'المدرس سمحلك تبدأ:',
+                them: 'Please begin when you are ready.',
+                themAr: 'ابدأ لما تكون جاهز لو سمحت.',
+                choices: ["Good morning, everyone. I will talk about the camel.", "Good morning, everyone. I will talk the about camel.", "Good morning, everyone. I talk will about the camel."],
+                correct: 0,
+                explain: '"Good morning, everyone. I will talk about the camel." يعني "صباح الخير يا جماعة. هتكلم عن الجمل.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Good morning, everyone. I will talk about the camel.', pr: 'جود مورنينج، إيفريوان. آي ويل توك أباوت ذي كامل', ar: 'صباح الخير يا جماعة. هتكلم عن الجمل.' },
+            },
+            {
+                scene: 'المدرس شكرك على العرض:',
+                them: 'Very good. Thank you for the presentation.',
+                themAr: 'ممتاز. شكرًا على العرض.',
+                choices: ["Thank you. Does anyone have a question?", "Thank you. Anyone does have a question?", "Thank you. Does have anyone a question?"],
+                correct: 0,
+                explain: '"Thank you. Does anyone have a question?" يعني "شكرًا. حد عنده سؤال؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. Does anyone have a question?', pr: 'ثانك يو. داز إنيوان هاف ا كويستشن', ar: 'شكرًا. حد عنده سؤال؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like to start, please.', pr: 'آي وود لايك تو ستارت، بليز', ar: 'أحب أبدأ لو سمحت.' },
+            { en: 'My topic is my favorite animal.', pr: 'ماي توبيك إز ماي فيفوريت أنيمال', ar: 'موضوعي الحيوان المفضل عندي.' },
+            { en: 'Good morning, everyone. I will talk about the camel.', pr: 'جود مورنينج، إيفريوان. آي ويل توك أباوت ذي كامل', ar: 'صباح الخير يا جماعة. هتكلم عن الجمل.' },
+            { en: 'Thank you. Does anyone have a question?', pr: 'ثانك يو. داز إنيوان هاف ا كويستشن', ar: 'شكرًا. حد عنده سؤال؟' },
+        ],
+    },
 ];
 
 const quiz = [
