@@ -23603,6 +23603,57 @@ const lessons = [
             { en: 'I checked it. I think it is correct.', pr: 'آي تشيكد إت. آي ثينك إت إز كوريكت', ar: 'راجعتها. أظن إنها صح.' },
         ],
     },
+    {
+        id: 'drawtree',
+        number: 463,
+        title: 'حصة الرسم',
+        subtitle: 'ارسم شجرة واسأل عن الألوان',
+        intro: 'في حصة الرسم هترسم شجرة. هتستأذن تبدأ بقلم رصاص، وتسأل عن لون الورق، وترد على كلام المدرس عن رسمتك.',
+        steps: [
+            {
+                scene: 'في حصة الرسم، المدرس قال:',
+                them: 'Today we will draw a tree.',
+                themAr: 'النهاردة هنرسم شجرة.',
+                choices: ["May I use a pencil first?", "May I use first a pencil?", "May use I a pencil first?"],
+                correct: 0,
+                explain: '"May I use a pencil first?" يعني "ممكن أستخدم قلم رصاص الأول؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'May I use a pencil first?', pr: 'ماي آي يوز ا بنسل فيرست', ar: 'ممكن أستخدم قلم رصاص الأول؟' },
+            },
+            {
+                scene: 'المدرس وافق:',
+                them: 'Yes, start with a pencil. Then add colors.',
+                themAr: 'أيوه، ابدأ بقلم رصاص. بعدين زوّد ألوان.',
+                choices: ["Which color should I use for the leaves?", "Which color I should use for the leaves?", "Which should color I use for the leaves?"],
+                correct: 0,
+                explain: '"Which color should I use for the leaves?" يعني "أستخدم أنهي لون للورق؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Which color should I use for the leaves?', pr: 'ويتش كالر شود آي يوز فور ذا ليفز', ar: 'أستخدم أنهي لون للورق؟' },
+            },
+            {
+                scene: 'المدرس اقترح:',
+                them: 'Use green for the leaves.',
+                themAr: 'استخدم الأخضر للورق.',
+                choices: ["Good idea. I will use green.", "Good idea. I use will green.", "Good idea. Will I use green."],
+                correct: 0,
+                explain: '"Good idea. I will use green." يعني "فكرة حلوة. هستخدم الأخضر.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Good idea. I will use green.', pr: 'جود آيديا. آي ويل يوز جرين', ar: 'فكرة حلوة. هستخدم الأخضر.' },
+            },
+            {
+                scene: 'المدرس شاف رسمتك:',
+                them: 'That is a beautiful tree.',
+                themAr: 'دي شجرة جميلة.',
+                choices: ["Thank you. I worked hard on it.", "Thank you. I hard worked on it.", "Thank you. Worked I hard on it."],
+                correct: 0,
+                explain: '"Thank you. I worked hard on it." يعني "شكرًا. تعبت فيها.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. I worked hard on it.', pr: 'ثانك يو. آي وركد هارد أون إت', ar: 'شكرًا. تعبت فيها.' },
+            },
+        ],
+        phrases: [
+            { en: 'May I use a pencil first?', pr: 'ماي آي يوز ا بنسل فيرست', ar: 'ممكن أستخدم قلم رصاص الأول؟' },
+            { en: 'Which color should I use for the leaves?', pr: 'ويتش كالر شود آي يوز فور ذا ليفز', ar: 'أستخدم أنهي لون للورق؟' },
+            { en: 'Good idea. I will use green.', pr: 'جود آيديا. آي ويل يوز جرين', ar: 'فكرة حلوة. هستخدم الأخضر.' },
+            { en: 'Thank you. I worked hard on it.', pr: 'ثانك يو. آي وركد هارد أون إت', ar: 'شكرًا. تعبت فيها.' },
+        ],
+    },
 ];
 
 const quiz = [
