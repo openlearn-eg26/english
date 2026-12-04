@@ -22736,6 +22736,57 @@ const lessons = [
             { en: 'Yes. I can see the board clearly.', pr: 'يس. آي كان سي ذي بورد كليرلي', ar: 'أيوه. شايف السبورة بوضوح.' },
         ],
     },
+    {
+        id: 'walkhomefriend',
+        number: 446,
+        title: 'نرجع البيت مع بعض',
+        subtitle: 'اتمشى مع زميلك بعد المدرسة',
+        intro: 'المدرسة خلصت. هتقول لزميلك إنك ساكن جنب الحديقة، وتقترح تمشوا مع بعض، وتوافق تعدوا الشارع عند الإشارة، وتستنى الإشارة الخضرا.',
+        steps: [
+            {
+                scene: 'المدرسة خلصت:',
+                them: 'School is over. Are you going home?',
+                themAr: 'المدرسة خلصت. رايح البيت؟',
+                choices: ["Yes. I live near the park.", "Yes. I live the near park.", "Yes. I near live the park."],
+                correct: 0,
+                explain: '"Yes. I live near the park." يعني "أيوه. أنا ساكن جنب الحديقة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. I live near the park.', pr: 'يس. آي ليف نير ذي بارك', ar: 'أيوه. أنا ساكن جنب الحديقة.' },
+            },
+            {
+                scene: 'زميلك بيقولك إنه ساكن جنب الحديقة:',
+                them: 'I live near the park too.',
+                themAr: 'أنا كمان ساكن جنب الحديقة.',
+                choices: ["Let us walk home together.", "Let us home walk together.", "Let walk us home together."],
+                correct: 0,
+                explain: '"Let us walk home together." يعني "تعالى نمشي البيت مع بعض.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Let us walk home together.', pr: 'ليت أس ووك هوم توجيذر', ar: 'تعالى نمشي البيت مع بعض.' },
+            },
+            {
+                scene: 'زميلك وافق وسأل عن الشارع:',
+                them: 'Good idea. Do you want to cross at the light?',
+                themAr: 'فكرة حلوة. عايز نعدي عند الإشارة؟',
+                choices: ["Yes. We should cross at the light.", "Yes. We should at cross the light.", "Yes. We cross should at the light."],
+                correct: 0,
+                explain: '"Yes. We should cross at the light." يعني "أيوه. المفروض نعدي عند الإشارة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. We should cross at the light.', pr: 'يس. وي شود كروس آت ذي لايت', ar: 'أيوه. المفروض نعدي عند الإشارة.' },
+            },
+            {
+                scene: 'زميلك طلب منك تستنى:',
+                them: 'Wait for the green light.',
+                themAr: 'استنى الإشارة الخضرا.',
+                choices: ["Okay. Now the light is green.", "Okay. Now the light green is.", "Okay. Now light the is green."],
+                correct: 0,
+                explain: '"Okay. Now the light is green." يعني "تمام. الإشارة بقت خضرا دلوقتي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. Now the light is green.', pr: 'أوكي. ناو ذي لايت إز جرين', ar: 'تمام. الإشارة بقت خضرا دلوقتي.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. I live near the park.', pr: 'يس. آي ليف نير ذي بارك', ar: 'أيوه. أنا ساكن جنب الحديقة.' },
+            { en: 'Let us walk home together.', pr: 'ليت أس ووك هوم توجيذر', ar: 'تعالى نمشي البيت مع بعض.' },
+            { en: 'Yes. We should cross at the light.', pr: 'يس. وي شود كروس آت ذي لايت', ar: 'أيوه. المفروض نعدي عند الإشارة.' },
+            { en: 'Okay. Now the light is green.', pr: 'أوكي. ناو ذي لايت إز جرين', ar: 'تمام. الإشارة بقت خضرا دلوقتي.' },
+        ],
+    },
 ];
 
 const quiz = [
