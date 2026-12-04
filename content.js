@@ -24776,6 +24776,57 @@ const lessons = [
             { en: 'That is fine. I will take it.', pr: 'ذات إز فاين. آي ويل تيك إت', ar: 'ده تمام. هاخده.' },
         ],
     },
+    {
+        id: 'declineinvite',
+        number: 486,
+        title: 'اعتذار عن عزومة',
+        subtitle: 'تعتذر بلطف وتقترح يوم تاني',
+        intro: 'صاحبك عزمك على غدا يوم الجمعة، وانت مش هتقدر تروح. هتعتذر بلطف، وتقول السبب، وتوافق على يوم تاني، وتشكره على العزومة. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'صاحبك كلّمك وقال:',
+                them: 'Are you free on Friday? We are having lunch at my place.',
+                themAr: 'فاضي يوم الجمعة؟ هنغدا عندي.',
+                choices: ["I am sorry, I cannot come on Friday.", "I am sorry, I cannot on come Friday.", "I sorry am, I cannot come on Friday."],
+                correct: 0,
+                explain: '"I am sorry, I cannot come on Friday." يعني "أنا آسف، مش هقدر أجي يوم الجمعة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I am sorry, I cannot come on Friday.', pr: 'آي أم سوري، آي كانوت كام أون فرايدي', ar: 'أنا آسف، مش هقدر أجي يوم الجمعة.' },
+            },
+            {
+                scene: 'اعتذرت، فرد عليك:',
+                them: 'Oh, that is a pity. Is everything all right?',
+                themAr: 'يا خسارة. كل حاجة تمام؟',
+                choices: ["Yes, I have to work that day.", "Yes, I have work to that day.", "Yes, I to have work that day."],
+                correct: 0,
+                explain: '"Yes, I have to work that day." يعني "أيوه، لازم أشتغل اليوم ده.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I have to work that day.', pr: 'يس، آي هاف تو ويرك ذات داي', ar: 'أيوه، لازم أشتغل اليوم ده.' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'No problem. Maybe next week?',
+                themAr: 'مفيش مشكلة. ممكن الأسبوع الجاي؟',
+                choices: ["That would be great. Thank you for asking.", "That would great be. Thank you for asking.", "That would be great. Thank for you asking."],
+                correct: 0,
+                explain: '"That would be great. Thank you for asking." يعني "ده هيبقى حلو. شكرًا إنك عزمتني.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That would be great. Thank you for asking.', pr: 'ذات وود بي جريت. ثانك يو فور أسكينج', ar: 'ده هيبقى حلو. شكرًا إنك عزمتني.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'I will send you a message when we decide the day.',
+                themAr: 'هبعتلك رسالة لما نحدد اليوم.',
+                choices: ["Perfect. Have a good lunch on Friday.", "Perfect. Have a lunch good on Friday.", "Perfect. Have good a lunch on Friday."],
+                correct: 0,
+                explain: '"Perfect. Have a good lunch on Friday." يعني "تمام. استمتع بغداك يوم الجمعة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Perfect. Have a good lunch on Friday.', pr: 'بيرفكت. هاف ا جود لانش أون فرايدي', ar: 'تمام. استمتع بغداك يوم الجمعة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am sorry, I cannot come on Friday.', pr: 'آي أم سوري، آي كانوت كام أون فرايدي', ar: 'أنا آسف، مش هقدر أجي يوم الجمعة.' },
+            { en: 'Yes, I have to work that day.', pr: 'يس، آي هاف تو ويرك ذات داي', ar: 'أيوه، لازم أشتغل اليوم ده.' },
+            { en: 'That would be great. Thank you for asking.', pr: 'ذات وود بي جريت. ثانك يو فور أسكينج', ar: 'ده هيبقى حلو. شكرًا إنك عزمتني.' },
+            { en: 'Perfect. Have a good lunch on Friday.', pr: 'بيرفكت. هاف ا جود لانش أون فرايدي', ar: 'تمام. استمتع بغداك يوم الجمعة.' },
+        ],
+    },
 ];
 
 const quiz = [
