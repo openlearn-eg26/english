@@ -24623,6 +24623,57 @@ const lessons = [
             { en: 'Great. I like helping you.', pr: 'جريت. آي لايك هيلبينج يو', ar: 'حلو. بحب أساعدك.' },
         ],
     },
+    {
+        id: 'buyfruit',
+        number: 483,
+        title: 'في سوق الفاكهة',
+        subtitle: 'تشتري برتقال وتفاح من البائع',
+        intro: 'إنت في سوق الفاكهة. هتطلب كيلو برتقال، وتسأل عن التفاح لو حلو، وتاخد نص كيلو منه، وتدفع.',
+        steps: [
+            {
+                scene: 'في سوق الفاكهة، البائع نادى عليك:',
+                them: 'Fresh fruit! What would you like today?',
+                themAr: 'فاكهة طازة! تحب تاخد إيه النهارده؟',
+                choices: ["I would like one kilo of oranges, please.", "I would like one oranges of kilo, please.", "I like would one kilo of oranges, please."],
+                correct: 0,
+                explain: '"I would like one kilo of oranges, please." يعني "عايز كيلو برتقال لو سمحت.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I would like one kilo of oranges, please.', pr: 'آي وود لايك وان كيلو أوف أورنجز، بليز', ar: 'عايز كيلو برتقال لو سمحت.' },
+            },
+            {
+                scene: 'رد عليك:',
+                them: 'Of course. Do you want some apples too?',
+                themAr: 'طبعًا. تحب شوية تفاح كمان؟',
+                choices: ["Yes, are they sweet?", "Yes, they are sweet?", "Yes, sweet are they?"],
+                correct: 0,
+                explain: '"Yes, are they sweet?" يعني "أيوه، هما حلوين؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, are they sweet?', pr: 'يس، آر ذي سويت', ar: 'أيوه، هما حلوين؟' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'Yes, they are very sweet and fresh.',
+                themAr: 'أيوه، حلوين أوي وطازة.',
+                choices: ["Then I will take half a kilo.", "Then I will half take a kilo.", "Then I take will half a kilo."],
+                correct: 0,
+                explain: '"Then I will take half a kilo." يعني "يبقى هاخد نص كيلو.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Then I will take half a kilo.', pr: 'ذين آي ويل تيك هاف ا كيلو', ar: 'يبقى هاخد نص كيلو.' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'Here you are. That is twenty-five pounds.',
+                themAr: 'اتفضل. ده خمسة وعشرين جنيه.',
+                choices: ["Here is the money. Thank you.", "Here the money is. Thank you.", "Here is money the. Thank you."],
+                correct: 0,
+                explain: '"Here is the money. Thank you." يعني "اتفضل الفلوس. شكرًا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Here is the money. Thank you.', pr: 'هير إز ذا ماني. ثانك يو', ar: 'اتفضل الفلوس. شكرًا.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like one kilo of oranges, please.', pr: 'آي وود لايك وان كيلو أوف أورنجز، بليز', ar: 'عايز كيلو برتقال لو سمحت.' },
+            { en: 'Yes, are they sweet?', pr: 'يس، آر ذي سويت', ar: 'أيوه، هما حلوين؟' },
+            { en: 'Then I will take half a kilo.', pr: 'ذين آي ويل تيك هاف ا كيلو', ar: 'يبقى هاخد نص كيلو.' },
+            { en: 'Here is the money. Thank you.', pr: 'هير إز ذا ماني. ثانك يو', ar: 'اتفضل الفلوس. شكرًا.' },
+        ],
+    },
 ];
 
 const quiz = [
