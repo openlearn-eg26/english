@@ -22685,6 +22685,57 @@ const lessons = [
             { en: 'Thank you. I see the door now.', pr: 'ثانك يو. آي سي ذي دور ناو', ar: 'شكرًا. شفت الباب دلوقتي.' },
         ],
     },
+    {
+        id: 'cantseeboard',
+        number: 445,
+        title: 'مش شايف السبورة',
+        subtitle: 'اطلب مكان قدام في الفصل',
+        intro: 'قاعد في آخر الفصل ومش شايف السبورة. هتقول للمدرس المشكلة، وتقوله إنك قاعد في الصف الأخير، وتنقل للصف الأول، وتأكد إنك شايف السبورة كويس.',
+        steps: [
+            {
+                scene: 'المدرس لاحظ إنك مش مركز:',
+                them: 'Good morning. What is the problem?',
+                themAr: 'صباح الخير. إيه المشكلة؟',
+                choices: ["I cannot see the board from my seat.", "I cannot see the board my seat from.", "I cannot the see board from my seat."],
+                correct: 0,
+                explain: '"I cannot see the board from my seat." يعني "مش شايف السبورة من مكاني.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I cannot see the board from my seat.', pr: 'آي كانات سي ذي بورد فروم ماي سيت', ar: 'مش شايف السبورة من مكاني.' },
+            },
+            {
+                scene: 'المدرس سأل عن مكانك:',
+                them: 'Where do you sit now?',
+                themAr: 'بتقعد فين دلوقتي؟',
+                choices: ["I sit in the last row.", "I sit the in last row.", "I in sit the last row."],
+                correct: 0,
+                explain: '"I sit in the last row." يعني "بقعد في الصف الأخير.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I sit in the last row.', pr: 'آي سيت إن ذي لاست رو', ar: 'بقعد في الصف الأخير.' },
+            },
+            {
+                scene: 'المدرس اقترح تنقل:',
+                them: 'Please move to the front row today.',
+                themAr: 'انقل للصف الأول النهاردة لو سمحت.',
+                choices: ["Okay. I will move to the front row.", "Okay. I will move the to front row.", "Okay. I move will to the front row."],
+                correct: 0,
+                explain: '"Okay. I will move to the front row." يعني "تمام. هنقل للصف الأول.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will move to the front row.', pr: 'أوكي. آي ويل موف تو ذي فرنت رو', ar: 'تمام. هنقل للصف الأول.' },
+            },
+            {
+                scene: 'المدرس اتأكد:',
+                them: 'Can you see the board now?',
+                themAr: 'شايف السبورة دلوقتي؟',
+                choices: ["Yes. I can see the board clearly.", "Yes. I can see the clearly board.", "Yes. I see can the board clearly."],
+                correct: 0,
+                explain: '"Yes. I can see the board clearly." يعني "أيوه. شايف السبورة بوضوح.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. I can see the board clearly.', pr: 'يس. آي كان سي ذي بورد كليرلي', ar: 'أيوه. شايف السبورة بوضوح.' },
+            },
+        ],
+        phrases: [
+            { en: 'I cannot see the board from my seat.', pr: 'آي كانات سي ذي بورد فروم ماي سيت', ar: 'مش شايف السبورة من مكاني.' },
+            { en: 'I sit in the last row.', pr: 'آي سيت إن ذي لاست رو', ar: 'بقعد في الصف الأخير.' },
+            { en: 'Okay. I will move to the front row.', pr: 'أوكي. آي ويل موف تو ذي فرنت رو', ar: 'تمام. هنقل للصف الأول.' },
+            { en: 'Yes. I can see the board clearly.', pr: 'يس. آي كان سي ذي بورد كليرلي', ar: 'أيوه. شايف السبورة بوضوح.' },
+        ],
+    },
 ];
 
 const quiz = [
