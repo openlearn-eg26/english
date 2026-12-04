@@ -23960,6 +23960,57 @@ const lessons = [
             { en: 'Thank you. I will bring you lunch tomorrow.', pr: 'ثانك يو. آي ويل برينج يو لانش تومورو', ar: 'شكرًا. هجيب لك أكل بكرة.' },
         ],
     },
+    {
+        id: 'carrybags',
+        number: 470,
+        title: 'شنط تقيلة',
+        subtitle: 'تساعد جارك في الشنط',
+        intro: 'جارك شايل شنط تقيلة على السلم. هتوافق تساعده، وتسأله ساكن فين، وتقوله إنك ساكن في الدور التاني، وتوعده توصّل الشنط لباب شقته.',
+        steps: [
+            {
+                scene: 'جارك على السلم شايل شنط:',
+                them: 'These bags are very heavy. Can you help me?',
+                themAr: 'الشنط دي تقيلة أوي. تقدر تساعدني؟',
+                choices: ["Of course. Let me carry one of them.", "Of course. Let me one carry of them.", "Of course. Carry let me one of them."],
+                correct: 0,
+                explain: '"Of course. Let me carry one of them." يعني "طبعًا. خليني أشيل واحدة منهم.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Of course. Let me carry one of them.', pr: 'أوف كورس. ليت مي كاري وان أوف ذيم', ar: 'طبعًا. خليني أشيل واحدة منهم.' },
+            },
+            {
+                scene: 'شكرك:',
+                them: 'Thank you so much. They are full of books.',
+                themAr: 'شكرًا جزيلًا. هما مليانين كتب.',
+                choices: ["No problem. Do you live in this building?", "No problem. Do you in live this building?", "No problem. Live do you in this building?"],
+                correct: 0,
+                explain: '"No problem. Do you live in this building?" يعني "ولا يهمك. ساكن في العمارة دي؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'No problem. Do you live in this building?', pr: 'نو بروبلم. دو يو ليف إن ذيس بيلدينج', ar: 'ولا يهمك. ساكن في العمارة دي؟' },
+            },
+            {
+                scene: 'رد عليك:',
+                them: 'Yes, I live on the fourth floor.',
+                themAr: 'أيوه، ساكن في الدور الرابع.',
+                choices: ["I live on the second floor. I can help you up the stairs.", "I live on the second floor. I can help up you the stairs.", "I live on the second floor. I help can you up the stairs."],
+                correct: 0,
+                explain: '"I live on the second floor. I can help you up the stairs." يعني "أنا ساكن في الدور التاني. أقدر أساعدك تطلع السلم.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I live on the second floor. I can help you up the stairs.', pr: 'آي ليف أون ذا سيكند فلور. آي كان هيلب يو أب ذا ستيرز', ar: 'أنا ساكن في الدور التاني. أقدر أساعدك تطلع السلم.' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'That is very kind of you.',
+                themAr: 'ده لطف كبير منك.',
+                choices: ["You are welcome. I will bring them to your door.", "You are welcome. I will them bring to your door.", "You are welcome. I bring will them to your door."],
+                correct: 0,
+                explain: '"You are welcome. I will bring them to your door." يعني "العفو. هجيبهم لباب شقتك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'You are welcome. I will bring them to your door.', pr: 'يو آر ويلكم. آي ويل برينج ذيم تو يور دور', ar: 'العفو. هجيبهم لباب شقتك.' },
+            },
+        ],
+        phrases: [
+            { en: 'Of course. Let me carry one of them.', pr: 'أوف كورس. ليت مي كاري وان أوف ذيم', ar: 'طبعًا. خليني أشيل واحدة منهم.' },
+            { en: 'No problem. Do you live in this building?', pr: 'نو بروبلم. دو يو ليف إن ذيس بيلدينج', ar: 'ولا يهمك. ساكن في العمارة دي؟' },
+            { en: 'I live on the second floor. I can help you up the stairs.', pr: 'آي ليف أون ذا سيكند فلور. آي كان هيلب يو أب ذا ستيرز', ar: 'أنا ساكن في الدور التاني. أقدر أساعدك تطلع السلم.' },
+            { en: 'You are welcome. I will bring them to your door.', pr: 'يو آر ويلكم. آي ويل برينج ذيم تو يور دور', ar: 'العفو. هجيبهم لباب شقتك.' },
+        ],
+    },
 ];
 
 const quiz = [
