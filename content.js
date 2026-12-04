@@ -22787,6 +22787,57 @@ const lessons = [
             { en: 'Okay. Now the light is green.', pr: 'أوكي. ناو ذي لايت إز جرين', ar: 'تمام. الإشارة بقت خضرا دلوقتي.' },
         ],
     },
+    {
+        id: 'askrepeatslow',
+        number: 447,
+        title: 'اطلب من المدرس يتكلم ببطء',
+        subtitle: 'اسأل عن رقم الصفحة',
+        intro: 'المدرس بيتكلم بسرعة. هتطلب منه يتكلم ببطء، وتطلب منه يعيد رقم الصفحة، وتقوله إنك لقيتها، وتقرا أول فقرة.',
+        steps: [
+            {
+                scene: 'المدرس بدأ الحصة بسرعة:',
+                them: 'Open your books to page ten.',
+                themAr: 'افتحوا كتبكم على صفحة عشرة.',
+                choices: ["Excuse me. Please speak slowly.", "Excuse me. Speak please you slowly.", "Excuse me. Slowly please you speak."],
+                correct: 0,
+                explain: '"Excuse me. Please speak slowly." يعني "لو سمحت. اتكلم ببطء من فضلك.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Excuse me. Please speak slowly.', pr: 'إكسكيوز مي. بليز سبيك سلولي', ar: 'لو سمحت. اتكلم ببطء من فضلك.' },
+            },
+            {
+                scene: 'المدرس رد عليك:',
+                them: 'Sorry. Is this speed better?',
+                themAr: 'آسف. السرعة دي أحسن؟',
+                choices: ["Yes. Please repeat the page number.", "Yes. Please the repeat page number.", "Yes. Repeat please the page number."],
+                correct: 0,
+                explain: '"Yes. Please repeat the page number." يعني "أيوه. أعد رقم الصفحة لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. Please repeat the page number.', pr: 'يس. بليز ريبيت ذي بيج نمبر', ar: 'أيوه. أعد رقم الصفحة لو سمحت.' },
+            },
+            {
+                scene: 'المدرس أعاد الرقم:',
+                them: 'The page number is ten.',
+                themAr: 'رقم الصفحة عشرة.',
+                choices: ["Thank you. I found page ten.", "Thank you. I page found ten.", "Thank you. I found ten page."],
+                correct: 0,
+                explain: '"Thank you. I found page ten." يعني "شكرًا. لقيت صفحة عشرة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I found page ten.', pr: 'ثانك يو. آي فاوند بيج تن', ar: 'شكرًا. لقيت صفحة عشرة.' },
+            },
+            {
+                scene: 'المدرس طلب منك تقرا:',
+                them: 'Good. Please read the first paragraph.',
+                themAr: 'كويس. اقرا أول فقرة لو سمحت.',
+                choices: ["I will read the first paragraph now.", "I will read the paragraph first now.", "I will the read first paragraph now."],
+                correct: 0,
+                explain: '"I will read the first paragraph now." يعني "هقرا أول فقرة دلوقتي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I will read the first paragraph now.', pr: 'آي ويل ريد ذي فيرست باراجراف ناو', ar: 'هقرا أول فقرة دلوقتي.' },
+            },
+        ],
+        phrases: [
+            { en: 'Excuse me. Please speak slowly.', pr: 'إكسكيوز مي. بليز سبيك سلولي', ar: 'لو سمحت. اتكلم ببطء من فضلك.' },
+            { en: 'Yes. Please repeat the page number.', pr: 'يس. بليز ريبيت ذي بيج نمبر', ar: 'أيوه. أعد رقم الصفحة لو سمحت.' },
+            { en: 'Thank you. I found page ten.', pr: 'ثانك يو. آي فاوند بيج تن', ar: 'شكرًا. لقيت صفحة عشرة.' },
+            { en: 'I will read the first paragraph now.', pr: 'آي ويل ريد ذي فيرست باراجراف ناو', ar: 'هقرا أول فقرة دلوقتي.' },
+        ],
+    },
 ];
 
 const quiz = [
