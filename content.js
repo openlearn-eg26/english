@@ -25082,6 +25082,57 @@ const lessons = [
             { en: 'That is a bonus. Thanks for your help.', pr: 'ذات إز ا بونس. ثانكس فور يور هيلب', ar: 'ده مكسب زيادة. شكرًا على مساعدتك.' },
         ],
     },
+    {
+        id: 'askride',
+        number: 492,
+        title: 'طلب توصيلة',
+        subtitle: 'تسأل صاحبك يوصلك البيت',
+        intro: 'الدنيا بتشتي وانت لسه في الشغل. هتسأل صاحبك يوصلك، وتشكره، وتتفق معاه على الميعاد، وتقوله معاك حاجة تتشال. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'الدنيا شاتية وانت لسه في الشغل، وصاحبك قال:',
+                them: 'It is raining hard. How are you going home?',
+                themAr: 'الدنيا بتشتي جامد. هتروح البيت إزاي؟',
+                choices: ["I do not know. Can you give me a lift?", "I do not know. Can you give a lift me?", "I do not know. Can you me give a lift?"],
+                correct: 0,
+                explain: '"I do not know. Can you give me a lift?" يعني "مش عارف. تقدر توصّلني؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I do not know. Can you give me a lift?', pr: 'آي دو نوت نو. كان يو جيف مي ا ليفت', ar: 'مش عارف. تقدر توصّلني؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Of course. I am going that way anyway.',
+                themAr: 'طبعًا. أنا رايح في نفس الطريق أصلًا.',
+                choices: ["Thank you. That saves me a lot.", "Thank you. That saves a lot me.", "Thank you. That me saves a lot."],
+                correct: 0,
+                explain: '"Thank you. That saves me a lot." يعني "شكرًا. ده بيوفر عليّا كتير.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. That saves me a lot.', pr: 'ثانك يو. ذات سيفز مي ا لوت', ar: 'شكرًا. ده بيوفر عليّا كتير.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Wait for me at the gate at five.',
+                themAr: 'استناني عند البوابة الساعة خمسة.',
+                choices: ["No problem. I will be there.", "No problem. I will there be.", "No problem. I be will there."],
+                correct: 0,
+                explain: '"No problem. I will be there." يعني "مفيش مشكلة. هكون هناك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'No problem. I will be there.', pr: 'نو بروبلم. آي ويل بي ذير', ar: 'مفيش مشكلة. هكون هناك.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Do you have anything to carry?',
+                themAr: 'معاك حاجة تتشال؟',
+                choices: ["Just this bag. It is light.", "Just this bag. It light is.", "Just bag this. It is light."],
+                correct: 0,
+                explain: '"Just this bag. It is light." يعني "بس الشنطة دي. خفيفة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Just this bag. It is light.', pr: 'جاست ذيس باج. إت إز لايت', ar: 'بس الشنطة دي. خفيفة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I do not know. Can you give me a lift?', pr: 'آي دو نوت نو. كان يو جيف مي ا ليفت', ar: 'مش عارف. تقدر توصّلني؟' },
+            { en: 'Thank you. That saves me a lot.', pr: 'ثانك يو. ذات سيفز مي ا لوت', ar: 'شكرًا. ده بيوفر عليّا كتير.' },
+            { en: 'No problem. I will be there.', pr: 'نو بروبلم. آي ويل بي ذير', ar: 'مفيش مشكلة. هكون هناك.' },
+            { en: 'Just this bag. It is light.', pr: 'جاست ذيس باج. إت إز لايت', ar: 'بس الشنطة دي. خفيفة.' },
+        ],
+    },
 ];
 
 const quiz = [
