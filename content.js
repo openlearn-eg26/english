@@ -25490,6 +25490,57 @@ const lessons = [
             { en: 'Thank you. Which gate is it?', pr: 'ثانك يو. ويتش جيت إز إت', ar: 'شكرًا. البوابة رقم كام؟' },
         ],
     },
+    {
+        id: 'thankneighbor',
+        number: 500,
+        title: 'شكر الجار على المساعدة',
+        subtitle: 'تشكر جارك على مساعدته',
+        intro: 'جارك ساعدك في يوم صعب، ورحت تشكره. هتقول إنك جاي تشكره، وتوضح إنه ساعدك فعلًا، وتسأل لو ينفع تساعد، وتشكره وتنصرف. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'خبطت على باب جارك وجبتله حاجة، فقال:',
+                them: 'Oh, you did not have to bring anything.',
+                themAr: 'يا راجل، مش لازم تجيب حاجة.',
+                choices: ["I wanted to thank you for your help.", "I wanted to thank for your help you.", "I wanted thank you to your help."],
+                correct: 0,
+                explain: '"I wanted to thank you for your help." يعني "عايز أشكرك على مساعدتك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I wanted to thank you for your help.', pr: 'آي وانتيد تو ثانك يو فور يور هيلب', ar: 'عايز أشكرك على مساعدتك.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'It was nothing, really.',
+                themAr: 'ولا يهمك، مفيش حاجة.',
+                choices: ["You saved me that day.", "You saved that day me.", "You did saved me that day."],
+                correct: 0,
+                explain: '"You saved me that day." يعني "إنت ساعدتني جدًا اليوم ده.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'You saved me that day.', pr: 'يو سيفد مي ذات داي', ar: 'إنت ساعدتني جدًا اليوم ده.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Come in, I just made tea.',
+                themAr: 'اتفضل ادخل، لسه عامل شاي.',
+                choices: ["Only if you let me help you.", "Only if you let help me you.", "Only you if let me help you."],
+                correct: 0,
+                explain: '"Only if you let me help you." يعني "بس لو هتخليني أساعدك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Only if you let me help you.', pr: 'أونلي إف يو ليت مي هيلب يو', ar: 'بس لو هتخليني أساعدك.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Sit down, please.',
+                themAr: 'اتفضل اقعد.',
+                choices: ["Thank you. I cannot stay long.", "Thank you. I cannot long stay.", "Thank you. I cannot to stay long."],
+                correct: 0,
+                explain: '"Thank you. I cannot stay long." يعني "شكرًا. مش هقدر أطول.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. I cannot stay long.', pr: 'ثانك يو. آي كانوت ستاي لونج', ar: 'شكرًا. مش هقدر أطول.' },
+            },
+        ],
+        phrases: [
+            { en: 'I wanted to thank you for your help.', pr: 'آي وانتيد تو ثانك يو فور يور هيلب', ar: 'عايز أشكرك على مساعدتك.' },
+            { en: 'You saved me that day.', pr: 'يو سيفد مي ذات داي', ar: 'إنت ساعدتني جدًا اليوم ده.' },
+            { en: 'Only if you let me help you.', pr: 'أونلي إف يو ليت مي هيلب يو', ar: 'بس لو هتخليني أساعدك.' },
+            { en: 'Thank you. I cannot stay long.', pr: 'ثانك يو. آي كانوت ستاي لونج', ar: 'شكرًا. مش هقدر أطول.' },
+        ],
+    },
 ];
 
 const quiz = [
