@@ -22379,6 +22379,57 @@ const lessons = [
             { en: 'Thank you. Now all the books are fine.', pr: 'ثانك يو. ناو أول ذي بوكس آر فاين', ar: 'شكرًا. دلوقتي كل الكتب سليمة.' },
         ],
     },
+    {
+        id: 'bagzipper',
+        number: 439,
+        title: 'سوستة الشنطة المكسورة',
+        subtitle: 'اطلب تصليح شنطة المدرسة',
+        intro: 'سوستة شنطة المدرسة باظت. هتروح محل التصليح، وتقول إن السوستة مكسورة، وتوري الشنطة، وتوافق ترجع بعد ساعة، وتشكر الراجل لما تستلمها.',
+        steps: [
+            {
+                scene: 'دخلت محل تصليح الشنط:',
+                them: 'Good evening. Can I help you with something?',
+                themAr: 'مساء الخير. أقدر أساعدك في حاجة؟',
+                choices: ["The zipper on my school bag is broken.", "The zipper on my school bag broken is.", "The zipper my on school bag is broken."],
+                correct: 0,
+                explain: '"The zipper on my school bag is broken." يعني "سوستة شنطة المدرسة بتاعتي مكسورة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The zipper on my school bag is broken.', pr: 'ذي زيبر أون ماي سكول باج إز بروكن', ar: 'سوستة شنطة المدرسة بتاعتي مكسورة.' },
+            },
+            {
+                scene: 'الراجل طلب يشوف الشنطة:',
+                them: 'Please show me the bag.',
+                themAr: 'وريني الشنطة لو سمحت.',
+                choices: ["Here is the bag. The zipper is stuck.", "Here is the bag. The zipper stuck is.", "Here is the bag. Zipper the is stuck."],
+                correct: 0,
+                explain: '"Here is the bag. The zipper is stuck." يعني "اتفضل الشنطة. السوستة عالقة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Here is the bag. The zipper is stuck.', pr: 'هير إز ذي باج. ذي زيبر إز ستاك', ar: 'اتفضل الشنطة. السوستة عالقة.' },
+            },
+            {
+                scene: 'الراجل هيصلح السوستة:',
+                them: 'I can fix the zipper. Please come back in one hour.',
+                themAr: 'أقدر أصلح السوستة. ارجع بعد ساعة لو سمحت.',
+                choices: ["Okay. I will come back in one hour.", "Okay. I will back come in one hour.", "Okay. I come will back in one hour."],
+                correct: 0,
+                explain: '"Okay. I will come back in one hour." يعني "تمام. هرجع بعد ساعة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I will come back in one hour.', pr: 'أوكي. آي ويل كام باك إن وان أور', ar: 'تمام. هرجع بعد ساعة.' },
+            },
+            {
+                scene: 'رجعت بعد ساعة:',
+                them: 'Here is your bag. The zipper works now.',
+                themAr: 'اتفضل شنطتك. السوستة شغالة دلوقتي.',
+                choices: ["Thank you very much. The bag looks good.", "Thank you very much. The bag good looks.", "Thank you very much. Bag the looks good."],
+                correct: 0,
+                explain: '"Thank you very much. The bag looks good." يعني "شكرًا جدًا. الشنطة شكلها حلو.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you very much. The bag looks good.', pr: 'ثانك يو فيري ماتش. ذي باج لوكس جود', ar: 'شكرًا جدًا. الشنطة شكلها حلو.' },
+            },
+        ],
+        phrases: [
+            { en: 'The zipper on my school bag is broken.', pr: 'ذي زيبر أون ماي سكول باج إز بروكن', ar: 'سوستة شنطة المدرسة بتاعتي مكسورة.' },
+            { en: 'Here is the bag. The zipper is stuck.', pr: 'هير إز ذي باج. ذي زيبر إز ستاك', ar: 'اتفضل الشنطة. السوستة عالقة.' },
+            { en: 'Okay. I will come back in one hour.', pr: 'أوكي. آي ويل كام باك إن وان أور', ar: 'تمام. هرجع بعد ساعة.' },
+            { en: 'Thank you very much. The bag looks good.', pr: 'ثانك يو فيري ماتش. ذي باج لوكس جود', ar: 'شكرًا جدًا. الشنطة شكلها حلو.' },
+        ],
+    },
 ];
 
 const quiz = [
