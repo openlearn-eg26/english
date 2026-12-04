@@ -23705,6 +23705,57 @@ const lessons = [
             { en: 'Thank you. I like geography.', pr: 'ثانك يو. آي لايك جيوجرافي', ar: 'شكرًا. أنا بحب الجغرافيا.' },
         ],
     },
+    {
+        id: 'museumtrip',
+        number: 465,
+        title: 'رحلة المتحف',
+        subtitle: 'اسأل المدرس عن ميعاد الرحلة',
+        intro: 'الفصل رايح المتحف بكرة. هتسأل عن الميعاد ومكان التجمع والفلوس. الساعة والمكان هنا أمثلة مخترعة للتدريب.',
+        steps: [
+            {
+                scene: 'قبل رحلة المدرسة، المدرس قال:',
+                them: 'Tomorrow we are going to the museum.',
+                themAr: 'بكرة هنروح المتحف.',
+                choices: ["What time should I come?", "What time I should come?", "What should time I come?"],
+                correct: 0,
+                explain: '"What time should I come?" يعني "أجي الساعة كام؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'What time should I come?', pr: 'وات تايم شود آي كام', ar: 'أجي الساعة كام؟' },
+            },
+            {
+                scene: 'المدرس رد:',
+                them: 'Please come at eight in the morning.',
+                themAr: 'تعالى الساعة ثمانية الصبح لو سمحت.',
+                choices: ["Where will we meet?", "Where we will meet?", "Will where we meet?"],
+                correct: 0,
+                explain: '"Where will we meet?" يعني "هنتقابل فين؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Where will we meet?', pr: 'وير ويل وي ميت', ar: 'هنتقابل فين؟' },
+            },
+            {
+                scene: 'المدرس حدد المكان:',
+                them: 'We will meet at the school gate.',
+                themAr: 'هنتقابل عند بوابة المدرسة.',
+                choices: ["Do I need to bring money?", "Do I need bring to money?", "Do need I to bring money?"],
+                correct: 0,
+                explain: '"Do I need to bring money?" يعني "محتاج أجيب فلوس؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Do I need to bring money?', pr: 'دو آي نيد تو برينج ماني', ar: 'محتاج أجيب فلوس؟' },
+            },
+            {
+                scene: 'المدرس قال:',
+                them: 'No, the ticket is free for students.',
+                themAr: 'لأ، التذكرة مجانية للطلاب.',
+                choices: ["Great. I am excited about the trip.", "Great. I excited am about the trip.", "Great. I am about excited the trip."],
+                correct: 0,
+                explain: '"Great. I am excited about the trip." يعني "ممتاز. أنا متحمس للرحلة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Great. I am excited about the trip.', pr: 'جريت. آي آم إكسايتد أباوت ذا تريب', ar: 'ممتاز. أنا متحمس للرحلة.' },
+            },
+        ],
+        phrases: [
+            { en: 'What time should I come?', pr: 'وات تايم شود آي كام', ar: 'أجي الساعة كام؟' },
+            { en: 'Where will we meet?', pr: 'وير ويل وي ميت', ar: 'هنتقابل فين؟' },
+            { en: 'Do I need to bring money?', pr: 'دو آي نيد تو برينج ماني', ar: 'محتاج أجيب فلوس؟' },
+            { en: 'Great. I am excited about the trip.', pr: 'جريت. آي آم إكسايتد أباوت ذا تريب', ar: 'ممتاز. أنا متحمس للرحلة.' },
+        ],
+    },
 ];
 
 const quiz = [
