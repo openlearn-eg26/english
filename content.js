@@ -23246,6 +23246,57 @@ const lessons = [
             { en: 'Thank you. This is very kind.', pr: 'ثانك يو. ذيس إز فيري كايند', ar: 'شكرًا. ده لطف منك.' },
         ],
     },
+    {
+        id: 'nextclass',
+        number: 456,
+        title: 'الحصة الجاية',
+        subtitle: 'اسأل زميلك عن الحصة اللي بعد الفسحة',
+        intro: 'الفسحة خلصت. هتسأل زميلك عن الحصة الجاية ومكانها وميعادها، وتروحوا سوا. المواد والأرقام هنا أمثلة مخترعة للتدريب.',
+        steps: [
+            {
+                scene: 'بعد الفسحة، سألت زميلك:',
+                them: 'Excuse me. What is our next class?',
+                themAr: 'لو سمحت. الحصة الجاية إيه؟',
+                choices: ["Our next class is science.", "Our class next is science.", "Next our class is science."],
+                correct: 0,
+                explain: '"Our next class is science." يعني "الحصة الجاية علوم.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Our next class is science.', pr: 'أور نيكست كلاس إز ساينس', ar: 'الحصة الجاية علوم.' },
+            },
+            {
+                scene: 'سألت عن المكان:',
+                them: 'Where is the science class?',
+                themAr: 'حصة العلوم فين؟',
+                choices: ["It is in room twelve.", "It in is room twelve.", "Is it in twelve room."],
+                correct: 0,
+                explain: '"It is in room twelve." يعني "هي في فصل اتناشر.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'It is in room twelve.', pr: 'إت إز إن روم تويلف', ar: 'هي في فصل اتناشر.' },
+            },
+            {
+                scene: 'سألت عن الميعاد:',
+                them: 'When does the class start?',
+                themAr: 'الحصة بتبدأ إمتى؟',
+                choices: ["It starts in five minutes.", "It starts five in minutes.", "It five starts in minutes."],
+                correct: 0,
+                explain: '"It starts in five minutes." يعني "بتبدأ كمان خمس دقايق.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'It starts in five minutes.', pr: 'إت ستارتس إن فايف مينتس', ar: 'بتبدأ كمان خمس دقايق.' },
+            },
+            {
+                scene: 'زميلك قال:',
+                them: 'We should go now.',
+                themAr: 'المفروض نمشي دلوقتي.',
+                choices: ["Yes, let us go together.", "Yes, us let go together.", "Yes, let go us together."],
+                correct: 0,
+                explain: '"Yes, let us go together." يعني "أيوه، يلا نروح سوا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, let us go together.', pr: 'يس، ليت أس جو توجيذر', ar: 'أيوه، يلا نروح سوا.' },
+            },
+        ],
+        phrases: [
+            { en: 'Our next class is science.', pr: 'أور نيكست كلاس إز ساينس', ar: 'الحصة الجاية علوم.' },
+            { en: 'It is in room twelve.', pr: 'إت إز إن روم تويلف', ar: 'هي في فصل اتناشر.' },
+            { en: 'It starts in five minutes.', pr: 'إت ستارتس إن فايف مينتس', ar: 'بتبدأ كمان خمس دقايق.' },
+            { en: 'Yes, let us go together.', pr: 'يس، ليت أس جو توجيذر', ar: 'أيوه، يلا نروح سوا.' },
+        ],
+    },
 ];
 
 const quiz = [
