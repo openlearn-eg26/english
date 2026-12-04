@@ -23093,6 +23093,57 @@ const lessons = [
             { en: 'Yes, I finished all of them.', pr: 'يس، آي فينيشد أول أوف ذيم', ar: 'أيوه، خلصتهم كلهم.' },
         ],
     },
+    {
+        id: 'askexamresult',
+        number: 453,
+        title: 'نتيجة الامتحان',
+        subtitle: 'استلم ورقة الامتحان واسأل عن درجتك',
+        intro: 'المدرس رجّع ورق الامتحان. هتشكره، وتسأل عن درجتك، وتقول إنك مبسوط، وتوعده تذاكر أكتر. الدرجات هنا أمثلة مخترعة للتدريب.',
+        steps: [
+            {
+                scene: 'المدرس رجّع ورق الامتحان:',
+                them: 'Here is your test paper.',
+                themAr: 'اتفضل ورقة الامتحان بتاعتك.',
+                choices: ["Thank you. What is my score?", "Thank you. What my is score?", "Thank you. Is what my score?"],
+                correct: 0,
+                explain: '"Thank you. What is my score?" يعني "شكرًا. درجتي كام؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. What is my score?', pr: 'ثانك يو. وات إز ماي سكور', ar: 'شكرًا. درجتي كام؟' },
+            },
+            {
+                scene: 'المدرس قال الدرجة:',
+                them: 'You got nine out of ten.',
+                themAr: 'جبت تسعة من عشرة.',
+                choices: ["I am very happy with that.", "I am happy very with that.", "I very am happy with that."],
+                correct: 0,
+                explain: '"I am very happy with that." يعني "أنا مبسوط بيها أوي.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I am very happy with that.', pr: 'آي آم فيري هابي ويذ ذات', ar: 'أنا مبسوط بيها أوي.' },
+            },
+            {
+                scene: 'المدرس سأل عن زميلك:',
+                them: 'Your friend studied hard too.',
+                themAr: 'صاحبك ذاكر كويس هو كمان.',
+                choices: ["I hope he did well.", "I hope he well did.", "I he hope did well."],
+                correct: 0,
+                explain: '"I hope he did well." يعني "أتمنى إنه عمل كويس.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I hope he did well.', pr: 'آي هوب هي ديد ويل', ar: 'أتمنى إنه عمل كويس.' },
+            },
+            {
+                scene: 'المدرس شجّعك:',
+                them: 'Keep up the good work.',
+                themAr: 'كمّل على نفس المستوى.',
+                choices: ["I will study hard next time.", "I will hard study next time.", "I study will hard next time."],
+                correct: 0,
+                explain: '"I will study hard next time." يعني "هذاكر كويس المرة الجاية.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I will study hard next time.', pr: 'آي ويل ستادي هارد نيكست تايم', ar: 'هذاكر كويس المرة الجاية.' },
+            },
+        ],
+        phrases: [
+            { en: 'Thank you. What is my score?', pr: 'ثانك يو. وات إز ماي سكور', ar: 'شكرًا. درجتي كام؟' },
+            { en: 'I am very happy with that.', pr: 'آي آم فيري هابي ويذ ذات', ar: 'أنا مبسوط بيها أوي.' },
+            { en: 'I hope he did well.', pr: 'آي هوب هي ديد ويل', ar: 'أتمنى إنه عمل كويس.' },
+            { en: 'I will study hard next time.', pr: 'آي ويل ستادي هارد نيكست تايم', ar: 'هذاكر كويس المرة الجاية.' },
+        ],
+    },
 ];
 
 const quiz = [
