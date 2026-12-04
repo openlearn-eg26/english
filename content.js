@@ -23654,6 +23654,57 @@ const lessons = [
             { en: 'Thank you. I worked hard on it.', pr: 'ثانك يو. آي وركد هارد أون إت', ar: 'شكرًا. تعبت فيها.' },
         ],
     },
+    {
+        id: 'findonmap',
+        number: 464,
+        title: 'حصة الجغرافيا',
+        subtitle: 'دوّر على مصر في الخريطة',
+        intro: 'في حصة الجغرافيا هتدوّر على مصر في الخريطة. هتقول إنها في أفريقيا، وتسمّي البحر المتوسط والبحر الأحمر، وترد على تشجيع المدرس.',
+        steps: [
+            {
+                scene: 'في حصة الجغرافيا، المدرس فتح الخريطة:',
+                them: 'Look at the map. Can you find Egypt?',
+                themAr: 'بص على الخريطة. تقدر تلاقي مصر؟',
+                choices: ["Yes, it is in Africa.", "Yes, it in is Africa.", "Yes, in it is Africa."],
+                correct: 0,
+                explain: '"Yes, it is in Africa." يعني "أيوه، هي في أفريقيا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, it is in Africa.', pr: 'يس، إت إز إن أفريكا', ar: 'أيوه، هي في أفريقيا.' },
+            },
+            {
+                scene: 'المدرس سأل:',
+                them: 'Good. Which sea is next to Egypt?',
+                themAr: 'حلو. أنهي بحر جنب مصر؟',
+                choices: ["The Mediterranean Sea is to the north.", "The Mediterranean Sea to the north is.", "The Sea Mediterranean is to the north."],
+                correct: 0,
+                explain: '"The Mediterranean Sea is to the north." يعني "البحر المتوسط في الشمال.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'The Mediterranean Sea is to the north.', pr: 'ذا ميديتيرينيان سي إز تو ذا نورث', ar: 'البحر المتوسط في الشمال.' },
+            },
+            {
+                scene: 'المدرس سأل عن البحر التاني:',
+                them: 'Is there another sea?',
+                themAr: 'فيه بحر تاني؟',
+                choices: ["Yes, the Red Sea is to the east.", "Yes, the Red Sea to the east is.", "Yes, the Sea Red is to the east."],
+                correct: 0,
+                explain: '"Yes, the Red Sea is to the east." يعني "أيوه، البحر الأحمر في الشرق.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, the Red Sea is to the east.', pr: 'يس، ذا ريد سي إز تو ذي إيست', ar: 'أيوه، البحر الأحمر في الشرق.' },
+            },
+            {
+                scene: 'المدرس شجعك:',
+                them: 'Excellent. You know the map well.',
+                themAr: 'ممتاز. إنت عارف الخريطة كويس.',
+                choices: ["Thank you. I like geography.", "Thank you. I geography like.", "Thank you. Like I geography."],
+                correct: 0,
+                explain: '"Thank you. I like geography." يعني "شكرًا. أنا بحب الجغرافيا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. I like geography.', pr: 'ثانك يو. آي لايك جيوجرافي', ar: 'شكرًا. أنا بحب الجغرافيا.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, it is in Africa.', pr: 'يس، إت إز إن أفريكا', ar: 'أيوه، هي في أفريقيا.' },
+            { en: 'The Mediterranean Sea is to the north.', pr: 'ذا ميديتيرينيان سي إز تو ذا نورث', ar: 'البحر المتوسط في الشمال.' },
+            { en: 'Yes, the Red Sea is to the east.', pr: 'يس، ذا ريد سي إز تو ذي إيست', ar: 'أيوه، البحر الأحمر في الشرق.' },
+            { en: 'Thank you. I like geography.', pr: 'ثانك يو. آي لايك جيوجرافي', ar: 'شكرًا. أنا بحب الجغرافيا.' },
+        ],
+    },
 ];
 
 const quiz = [
