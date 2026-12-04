@@ -573,6 +573,7 @@
     Object.assign(AUDIO_MAP, {"I would like to send this package to Alexandria.": "104dc9e17d", "Please put it on the scale.": "c8af2cc3a3", "Here you go. How much is it?": "27cb11dacd", "It is thirty pounds. It will arrive in three days.": "e19d01c888", "That is fine. Here is the money.": "5f2092135c", "Here is your receipt. Keep it safe.": "a328eb1679"});
     Object.assign(AUDIO_MAP, {"Look at those birds near the fountain.": "654fcbca62", "They are beautiful. What are they eating?": "cac12a0095", "They are eating small pieces of bread.": "4bb985014d", "Can I give them some bread too?": "a158956418", "Yes, but only a little. Too much is not good for them.": "c3117dfb22", "I understand. I will give them a little.": "0c44398e9e", "Look, they are coming closer.": "35853a3005", "They are not afraid of us.": "2e8303dab1"});
     Object.assign(AUDIO_MAP, {"Can you help me set the table?": "cdf0d30423", "Sure. How many plates do we need?": "c9bf15adb0", "We need five plates. Your uncle is coming too.": "23f4b6321c", "Okay. Where are the spoons and forks?": "0dcc20528b", "They are in the drawer next to the sink.": "2bc66cbf34", "Found them. Should I bring the water too?": "9ff326f87d", "Yes, please. Then we can eat together.": "61038f9d89", "Good idea. I am very hungry.": "1018b52441"});
+    Object.assign(AUDIO_MAP, {"The car is very dirty. Can you help me wash it?": "0ac1441f9b", "Of course. Where is the bucket?": "a7f1675803", "It is next to the garden hose.": "dae61d6bbb", "Got it. Should I start with the windows?": "dc7f4a52a8", "Yes, and then we will do the doors.": "2a72420877", "Alright. The water is a little cold.": "d596f483f0", "Do not worry. Soon it will be clean and shiny.": "fd7b6ecca2", "Great. I like helping you.": "ab7190c547"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1425,7 +1426,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٤٨١ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٤٨٢ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
