@@ -24725,6 +24725,57 @@ const lessons = [
             { en: 'That is great. I will borrow this one.', pr: 'ذات إز جريت. آي ويل بورو ذيس وان', ar: 'ده حلو. هستعير ده.' },
         ],
     },
+    {
+        id: 'clothshop',
+        number: 485,
+        title: 'في محل القماش',
+        subtitle: 'تشتري تلاتة متر قماش',
+        intro: 'رحت محل القماش عشان تشتري قماش للترابيزة. هتقول إنك عايز تلاتة متر، وتختار اللون، وتقول القماش للترابيزة ولا للشباك، وتوافق على السعر. الأسعار والأرقام في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'دخلت محل القماش والبائع سلّم عليك:',
+                them: 'Good afternoon. Can I help you?',
+                themAr: 'مساء الخير. أقدر أساعدك؟',
+                choices: ["Yes, I need three metres of this cloth.", "Yes, I need three of metres this cloth.", "Yes, I three need metres of this cloth."],
+                correct: 0,
+                explain: '"Yes, I need three metres of this cloth." يعني "أيوه، عايز تلاتة متر من القماش ده.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I need three metres of this cloth.', pr: 'يس، آي نيد ثري ميترز أوف ذيس كلوث', ar: 'أيوه، عايز تلاتة متر من القماش ده.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Which colour do you want?',
+                themAr: 'عايز أنهي لون؟',
+                choices: ["The light blue one, please.", "The light one blue, please.", "The one light blue, please."],
+                correct: 0,
+                explain: '"The light blue one, please." يعني "اللون الأزرق الفاتح، لو سمحت.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'The light blue one, please.', pr: 'ذا لايت بلو وان، بليز', ar: 'اللون الأزرق الفاتح، لو سمحت.' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'Is it for a table or a window?',
+                themAr: 'ده للترابيزة ولا للشباك؟',
+                choices: ["It is for a long table.", "It is for a table long.", "It for is a long table."],
+                correct: 0,
+                explain: '"It is for a long table." يعني "ده لترابيزة طويلة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'It is for a long table.', pr: 'إت إز فور ا لونج تيبل', ar: 'ده لترابيزة طويلة.' },
+            },
+            {
+                scene: 'حسب السعر وقال:',
+                them: 'Three metres is eighty pounds.',
+                themAr: 'تلاتة متر بتمانين جنيه.',
+                choices: ["That is fine. I will take it.", "That is fine. I will it take.", "That fine is. I will take it."],
+                correct: 0,
+                explain: '"That is fine. I will take it." يعني "ده تمام. هاخده.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That is fine. I will take it.', pr: 'ذات إز فاين. آي ويل تيك إت', ar: 'ده تمام. هاخده.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I need three metres of this cloth.', pr: 'يس، آي نيد ثري ميترز أوف ذيس كلوث', ar: 'أيوه، عايز تلاتة متر من القماش ده.' },
+            { en: 'The light blue one, please.', pr: 'ذا لايت بلو وان، بليز', ar: 'اللون الأزرق الفاتح، لو سمحت.' },
+            { en: 'It is for a long table.', pr: 'إت إز فور ا لونج تيبل', ar: 'ده لترابيزة طويلة.' },
+            { en: 'That is fine. I will take it.', pr: 'ذات إز فاين. آي ويل تيك إت', ar: 'ده تمام. هاخده.' },
+        ],
+    },
 ];
 
 const quiz = [
