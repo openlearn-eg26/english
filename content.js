@@ -25031,6 +25031,57 @@ const lessons = [
             { en: 'No, it is my fault. I will bring it tomorrow.', pr: 'نو، إت إز ماي فولت. آي ويل برينج إت تومورو', ar: 'لأ، ده غلطي أنا. هجيبه بكرة.' },
         ],
     },
+    {
+        id: 'askopinion',
+        number: 491,
+        title: 'رأي صاحبك',
+        subtitle: 'تسأل صاحبك رأيه قبل ما تشتري',
+        intro: 'وقفت قدام قميصين ومش عارف تختار. هتسأل صاحبك رأيه، وتسمع نصيحته، وتشكره. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'صاحبك واقف معاك وقال:',
+                them: 'You have been looking at those two shirts for ten minutes.',
+                themAr: 'بقالك عشر دقايق بتبص على القميصين.',
+                choices: ["I cannot decide. What do you think?", "I cannot decide. What you think do?", "I cannot decide. What think you do?"],
+                correct: 0,
+                explain: '"I cannot decide. What do you think?" يعني "مش عارف أقرر. انت شايف إيه؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I cannot decide. What do you think?', pr: 'آي كانوت ديسايد. وات دو يو ثينك', ar: 'مش عارف أقرر. انت شايف إيه؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'I think the white one suits you more.',
+                themAr: 'أنا شايف الأبيض بيلزمك أكتر.',
+                choices: ["Do you really think so?", "Do you think really so?", "You do really think so?"],
+                correct: 0,
+                explain: '"Do you really think so?" يعني "انت فاكر كده بجد؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Do you really think so?', pr: 'دو يو ريلي ثينك سو', ar: 'انت فاكر كده بجد؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Yes. It looks better with your jacket.',
+                themAr: 'أيوه. بيبان أحسن مع الجاكيت بتاعك.',
+                choices: ["You are right. I will take the white one.", "You are right. I will the white one take.", "You right are. I will take the white one."],
+                correct: 0,
+                explain: '"You are right. I will take the white one." يعني "معاك حق. هاخد الأبيض.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'You are right. I will take the white one.', pr: 'يو آر رايت. آي ويل تيك ذا وايت وان', ar: 'معاك حق. هاخد الأبيض.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Good choice. It is also cheaper.',
+                themAr: 'اختيار حلو. وكمان أرخص.',
+                choices: ["That is a bonus. Thanks for your help.", "That is a bonus. Thanks your for help.", "That bonus is a. Thanks for your help."],
+                correct: 0,
+                explain: '"That is a bonus. Thanks for your help." يعني "ده مكسب زيادة. شكرًا على مساعدتك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That is a bonus. Thanks for your help.', pr: 'ذات إز ا بونس. ثانكس فور يور هيلب', ar: 'ده مكسب زيادة. شكرًا على مساعدتك.' },
+            },
+        ],
+        phrases: [
+            { en: 'I cannot decide. What do you think?', pr: 'آي كانوت ديسايد. وات دو يو ثينك', ar: 'مش عارف أقرر. انت شايف إيه؟' },
+            { en: 'Do you really think so?', pr: 'دو يو ريلي ثينك سو', ar: 'انت فاكر كده بجد؟' },
+            { en: 'You are right. I will take the white one.', pr: 'يو آر رايت. آي ويل تيك ذا وايت وان', ar: 'معاك حق. هاخد الأبيض.' },
+            { en: 'That is a bonus. Thanks for your help.', pr: 'ذات إز ا بونس. ثانكس فور يور هيلب', ar: 'ده مكسب زيادة. شكرًا على مساعدتك.' },
+        ],
+    },
 ];
 
 const quiz = [
