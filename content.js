@@ -22073,6 +22073,57 @@ const lessons = [
             { en: 'Thank you. We will arrive on time.', pr: 'ثانك يو. وي ويل أرايف أون تايم', ar: 'شكرًا. هنوصل في الميعاد.' },
         ],
     },
+    {
+        id: 'examschedule',
+        number: 433,
+        title: 'جدول الامتحانات',
+        subtitle: 'اسأل المدرسة عن الامتحانات',
+        intro: 'اتصلت بالمدرسة تسأل عن جدول الامتحانات. هتقول إنك عايز تسأل، وتسأل أول امتحان في أنهي مادة، وتسأل مدة امتحان الإنجليزي، وتطلب الجدول على تليفونك. التواريخ والمواعيد في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'اتصلت بالمدرسة تسأل عن الامتحانات:',
+                them: 'Hello. This is the school secretary.',
+                themAr: 'أهلًا. معاك سكرتير المدرسة.',
+                choices: ["Hello. I want to ask about the exam schedule.", "Hello. I want to ask about the schedule exam.", "Hello. I want ask to about the exam schedule."],
+                correct: 0,
+                explain: '"Hello. I want to ask about the exam schedule." يعني "أهلًا. عايز أسأل عن جدول الامتحانات.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Hello. I want to ask about the exam schedule.', pr: 'هالو. آي وانت تو آسك أباوت ذي إجزام سكيجول', ar: 'أهلًا. عايز أسأل عن جدول الامتحانات.' },
+            },
+            {
+                scene: 'السكرتير قالك بداية الامتحانات:',
+                them: 'The exams start on the tenth of January.',
+                themAr: 'الامتحانات بتبدأ يوم عشرة يناير.',
+                choices: ["Which subject is the first exam?", "Which subject is the exam first?", "Which is subject the first exam?"],
+                correct: 0,
+                explain: '"Which subject is the first exam?" يعني "أول امتحان في أنهي مادة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Which subject is the first exam?', pr: 'ويتش ساب جكت إز ذي فيرست إجزام', ar: 'أول امتحان في أنهي مادة؟' },
+            },
+            {
+                scene: 'السكرتير قالك أول امتحان:',
+                them: 'The first exam is English at nine in the morning.',
+                themAr: 'أول امتحان إنجليزي الساعة تسعة الصبح.',
+                choices: ["How long is the English exam?", "How long is the exam English?", "How is long the English exam?"],
+                correct: 0,
+                explain: '"How long is the English exam?" يعني "امتحان الإنجليزي مدته قد إيه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How long is the English exam?', pr: 'هاو لونج إز ذي إنجليش إجزام', ar: 'امتحان الإنجليزي مدته قد إيه؟' },
+            },
+            {
+                scene: 'السكرتير قالك مدة الامتحان:',
+                them: 'The exam is two hours long.',
+                themAr: 'الامتحان مدته ساعتين.',
+                choices: ["Thank you. Please send the full schedule to my phone.", "Thank you. Please send the schedule full to my phone.", "Thank you. Please send the full schedule my to phone."],
+                correct: 0,
+                explain: '"Thank you. Please send the full schedule to my phone." يعني "شكرًا. ابعت الجدول كامل على تليفوني لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. Please send the full schedule to my phone.', pr: 'ثانك يو. بليز سيند ذي فول سكيجول تو ماي فون', ar: 'شكرًا. ابعت الجدول كامل على تليفوني لو سمحت.' },
+            },
+        ],
+        phrases: [
+            { en: 'Hello. I want to ask about the exam schedule.', pr: 'هالو. آي وانت تو آسك أباوت ذي إجزام سكيجول', ar: 'أهلًا. عايز أسأل عن جدول الامتحانات.' },
+            { en: 'Which subject is the first exam?', pr: 'ويتش ساب جكت إز ذي فيرست إجزام', ar: 'أول امتحان في أنهي مادة؟' },
+            { en: 'How long is the English exam?', pr: 'هاو لونج إز ذي إنجليش إجزام', ar: 'امتحان الإنجليزي مدته قد إيه؟' },
+            { en: 'Thank you. Please send the full schedule to my phone.', pr: 'ثانك يو. بليز سيند ذي فول سكيجول تو ماي فون', ar: 'شكرًا. ابعت الجدول كامل على تليفوني لو سمحت.' },
+        ],
+    },
 ];
 
 const quiz = [
