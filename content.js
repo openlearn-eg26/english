@@ -22532,6 +22532,57 @@ const lessons = [
             { en: 'Thank you. I see the stairs now.', pr: 'ثانك يو. آي سي ذي ستيرز ناو', ar: 'شكرًا. شفت السلم دلوقتي.' },
         ],
     },
+    {
+        id: 'noticeboard',
+        number: 442,
+        title: 'إعلان على لوحة المدرسة',
+        subtitle: 'اتكلم مع زميلك عن إجازة',
+        intro: 'في إعلان جديد على لوحة المدرسة. هتقول لزميلك إنك بتقرا إعلان عن الإجازة، وتأكد إن المدرسة مقفولة يوم الخميس، وتعرف الدراسة هتبدأ إمتى، وتودّعه. الأيام في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'واقف قدام لوحة الإعلانات:',
+                them: 'What are you reading on the board?',
+                themAr: 'بتقرا إيه على اللوحة؟',
+                choices: ["I am reading a notice about the holiday.", "I am reading a notice the holiday about.", "I reading am a notice about the holiday."],
+                correct: 0,
+                explain: '"I am reading a notice about the holiday." يعني "بقرا إعلان عن الإجازة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am reading a notice about the holiday.', pr: 'آي آم ريدينج ا نوتس أباوت ذي هوليداي', ar: 'بقرا إعلان عن الإجازة.' },
+            },
+            {
+                scene: 'زميلك سألك عن يوم الخميس:',
+                them: 'Is school closed on Thursday?',
+                themAr: 'المدرسة مقفولة يوم الخميس؟',
+                choices: ["Yes. School is closed on Thursday.", "Yes. School closed is on Thursday.", "Yes. School is on closed Thursday."],
+                correct: 0,
+                explain: '"Yes. School is closed on Thursday." يعني "أيوه. المدرسة مقفولة يوم الخميس.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. School is closed on Thursday.', pr: 'يس. سكول إز كلوزد أون ثيرزداي', ar: 'أيوه. المدرسة مقفولة يوم الخميس.' },
+            },
+            {
+                scene: 'زميلك سأل عن الدراسة:',
+                them: 'When do classes start again?',
+                themAr: 'الحصص هتبدأ تاني إمتى؟',
+                choices: ["Classes start again on Sunday.", "Classes again start on Sunday.", "Classes start on again Sunday."],
+                correct: 0,
+                explain: '"Classes start again on Sunday." يعني "الحصص هتبدأ تاني يوم الحد.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Classes start again on Sunday.', pr: 'كلاسيز ستارت أجين أون صنداي', ar: 'الحصص هتبدأ تاني يوم الحد.' },
+            },
+            {
+                scene: 'زميلك شكرك:',
+                them: 'Great. Thank you for telling me.',
+                themAr: 'ممتاز. شكرًا إنك قلتلي.',
+                choices: ["You are welcome. See you on Sunday.", "You are welcome. See on you Sunday.", "You welcome are. See you on Sunday."],
+                correct: 0,
+                explain: '"You are welcome. See you on Sunday." يعني "العفو. أشوفك يوم الحد.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'You are welcome. See you on Sunday.', pr: 'يو آر ويلكم. سي يو أون صنداي', ar: 'العفو. أشوفك يوم الحد.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am reading a notice about the holiday.', pr: 'آي آم ريدينج ا نوتس أباوت ذي هوليداي', ar: 'بقرا إعلان عن الإجازة.' },
+            { en: 'Yes. School is closed on Thursday.', pr: 'يس. سكول إز كلوزد أون ثيرزداي', ar: 'أيوه. المدرسة مقفولة يوم الخميس.' },
+            { en: 'Classes start again on Sunday.', pr: 'كلاسيز ستارت أجين أون صنداي', ar: 'الحصص هتبدأ تاني يوم الحد.' },
+            { en: 'You are welcome. See you on Sunday.', pr: 'يو آر ويلكم. سي يو أون صنداي', ar: 'العفو. أشوفك يوم الحد.' },
+        ],
+    },
 ];
 
 const quiz = [
