@@ -24266,6 +24266,57 @@ const lessons = [
             { en: 'I promise. Thank you very much.', pr: 'آي بروميس. ثانك يو فيري ماتش', ar: 'أوعدك. شكرًا جزيلًا.' },
         ],
     },
+    {
+        id: 'planttree',
+        number: 476,
+        title: 'زرع شجرة',
+        subtitle: 'تزرع شجرة مع بابا في الجنينة',
+        intro: 'بابا عايز يزرع شجرة في الجنينة. هتسأله تساعده إزاي، وتسأله الشجرة محتاجة إيه، وتوعده تسقيها كل يوم.',
+        steps: [
+            {
+                scene: 'بابا قال لك:',
+                them: 'Today we will plant a tree in the garden.',
+                themAr: 'النهارده هنزرع شجرة في الجنينة.',
+                choices: ["That sounds great. How can I help?", "That sounds great. I can how help?", "That great sounds. How can I help?"],
+                correct: 0,
+                explain: '"That sounds great. How can I help?" يعني "ده شكله حلو. أساعدك إزاي؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That sounds great. How can I help?', pr: 'ذات ساوندز جريت. هاو كان آي هيلب', ar: 'ده شكله حلو. أساعدك إزاي؟' },
+            },
+            {
+                scene: 'طلب منك:',
+                them: 'Please bring the small shovel.',
+                themAr: 'هات الجاروف الصغير لو سمحت.',
+                choices: ["Here it is. Where should I dig?", "Here it is. Where I should dig?", "Here is it. Where should dig I?"],
+                correct: 0,
+                explain: '"Here it is. Where should I dig?" يعني "اتفضل. أحفر فين؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Here it is. Where should I dig?', pr: 'هير إت إز. وير شود آي ديج', ar: 'اتفضل. أحفر فين؟' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'Dig a hole near the wall.',
+                themAr: 'احفر حفرة جنب الحيطة.',
+                choices: ["Now what does the tree need?", "Now what the tree does need?", "Now what does need the tree?"],
+                correct: 0,
+                explain: '"Now what does the tree need?" يعني "دلوقتي الشجرة محتاجة إيه؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Now what does the tree need?', pr: 'ناو وات داز ذا تري نيد', ar: 'دلوقتي الشجرة محتاجة إيه؟' },
+            },
+            {
+                scene: 'رد عليك:',
+                them: 'It needs water every day.',
+                themAr: 'محتاجة مية كل يوم.',
+                choices: ["I will water it every morning.", "I will it water every morning.", "I water will it every morning."],
+                correct: 0,
+                explain: '"I will water it every morning." يعني "هسقيها كل صباح.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I will water it every morning.', pr: 'آي ويل واتر إت إيفري مورنينج', ar: 'هسقيها كل صباح.' },
+            },
+        ],
+        phrases: [
+            { en: 'That sounds great. How can I help?', pr: 'ذات ساوندز جريت. هاو كان آي هيلب', ar: 'ده شكله حلو. أساعدك إزاي؟' },
+            { en: 'Here it is. Where should I dig?', pr: 'هير إت إز. وير شود آي ديج', ar: 'اتفضل. أحفر فين؟' },
+            { en: 'Now what does the tree need?', pr: 'ناو وات داز ذا تري نيد', ar: 'دلوقتي الشجرة محتاجة إيه؟' },
+            { en: 'I will water it every morning.', pr: 'آي ويل واتر إت إيفري مورنينج', ar: 'هسقيها كل صباح.' },
+        ],
+    },
 ];
 
 const quiz = [
