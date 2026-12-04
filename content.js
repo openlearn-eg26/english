@@ -21818,6 +21818,57 @@ const lessons = [
             { en: 'Please tell the teacher that my son will bring his homework tomorrow.', pr: 'بليز تيل ذي تيتشر ذات ماي صن ويل برينج هيز هوم وورك تومورو', ar: 'قول للمدرس إن ابني هيجيب الواجب بكرة.' },
         ],
     },
+    {
+        id: 'photocopyshop',
+        number: 428,
+        title: 'محل التصوير',
+        subtitle: 'صور نسخ من استمارة',
+        intro: 'رحت محل تصوير علشان تصور استمارة. هتطلب عشر نسخ، وتقول أبيض وأسود، وتطلب تدبيس كل استمارة لوحدها، وتدفع. السعر في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت محل التصوير تصور ورقة:',
+                them: 'Hello. What do you need to copy?',
+                themAr: 'أهلًا. محتاج تصور إيه؟',
+                choices: ["Please make ten copies of this form.", "Please make ten copies of form this.", "Please make copies ten of this form."],
+                correct: 0,
+                explain: '"Please make ten copies of this form." يعني "صوّر عشر نسخ من الاستمارة دي لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Please make ten copies of this form.', pr: 'بليز ميك تن كوبيز أوف ذيس فورم', ar: 'صوّر عشر نسخ من الاستمارة دي لو سمحت.' },
+            },
+            {
+                scene: 'البائع بيسأل عن نوع الطباعة:',
+                them: 'Do you want black and white or color copies?',
+                themAr: 'عايز نسخ أبيض وأسود ولا ملونة؟',
+                choices: ["Black and white copies are fine.", "Black and white are copies fine.", "Black white and copies are fine."],
+                correct: 0,
+                explain: '"Black and white copies are fine." يعني "النسخ الأبيض والأسود كويسة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Black and white copies are fine.', pr: 'بلاك آند وايت كوبيز آر فاين', ar: 'النسخ الأبيض والأسود كويسة.' },
+            },
+            {
+                scene: 'البائع بيسأل عن الدبوس:',
+                them: 'Do you want the pages stapled together?',
+                themAr: 'عايز الصفحات متدبسة مع بعض؟',
+                choices: ["Yes. Please staple each form separately.", "Yes. Please staple form each separately.", "Yes. Please each form staple separately."],
+                correct: 0,
+                explain: '"Yes. Please staple each form separately." يعني "أيوه. دبّس كل استمارة لوحدها لو سمحت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. Please staple each form separately.', pr: 'يس. بليز ستيبل إيتش فورم سيبريتلي', ar: 'أيوه. دبّس كل استمارة لوحدها لو سمحت.' },
+            },
+            {
+                scene: 'البائع قالك الحساب:',
+                them: 'Ten copies are five pounds.',
+                themAr: 'عشر نسخ بخمسة جنيه.',
+                choices: ["Here is the money. Thank you for your help.", "Here is the money. Thank you for help your.", "Here the money is. Thank you for your help."],
+                correct: 0,
+                explain: '"Here is the money. Thank you for your help." يعني "اتفضل الفلوس. شكرًا على مساعدتك.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Here is the money. Thank you for your help.', pr: 'هير إز ذي ماني. ثانك يو فور يور هيلب', ar: 'اتفضل الفلوس. شكرًا على مساعدتك.' },
+            },
+        ],
+        phrases: [
+            { en: 'Please make ten copies of this form.', pr: 'بليز ميك تن كوبيز أوف ذيس فورم', ar: 'صوّر عشر نسخ من الاستمارة دي لو سمحت.' },
+            { en: 'Black and white copies are fine.', pr: 'بلاك آند وايت كوبيز آر فاين', ar: 'النسخ الأبيض والأسود كويسة.' },
+            { en: 'Yes. Please staple each form separately.', pr: 'يس. بليز ستيبل إيتش فورم سيبريتلي', ar: 'أيوه. دبّس كل استمارة لوحدها لو سمحت.' },
+            { en: 'Here is the money. Thank you for your help.', pr: 'هير إز ذي ماني. ثانك يو فور يور هيلب', ar: 'اتفضل الفلوس. شكرًا على مساعدتك.' },
+        ],
+    },
 ];
 
 const quiz = [
