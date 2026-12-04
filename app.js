@@ -540,6 +540,7 @@
     Object.assign(AUDIO_MAP, {"School is over. Are you going home?": "99ded9921c", "Yes. I live near the park.": "8306650781", "I live near the park too.": "855ca2833b", "Let us walk home together.": "4756d4058e", "Good idea. Do you want to cross at the light?": "c92ea3ac34", "Yes. We should cross at the light.": "bedcb131e6", "Wait for the green light.": "0ee0985c10", "Okay. Now the light is green.": "973c39e853"});
     Object.assign(AUDIO_MAP, {"Open your books to page ten.": "b0b4897b35", "Excuse me. Please speak slowly.": "d0051b7ae1", "Sorry. Is this speed better?": "92dfc58032", "Yes. Please repeat the page number.": "7497a0de60", "The page number is ten.": "9cae6becc4", "Thank you. I found page ten.": "44ec9f6427", "Good. Please read the first paragraph.": "786cb5c2d0", "I will read the first paragraph now.": "7633f29454"});
     Object.assign(AUDIO_MAP, {"Hi. We need one more player.": "dbe6bce420", "Sure. You can be on my team.": "824310d916", "Thank you. Which side should I play on?": "3415cfd697", "Play on the left side.": "26df5e91fd", "Okay. I am ready to play.": "f949504d42", "The break is over. Let us go back.": "6814d8fa4f", "That was fun. Thank you for the game.": "2292490295"});
+    Object.assign(AUDIO_MAP, {"Yes? What do you need?": "9bec72db81", "May I leave the class for a moment?": "b0334d08bd", "Why do you need to leave?": "f373501156", "I need to go to the bathroom.": "b3985dab2c", "Yes, you may go. Come back quickly.": "0d9bbcd6df", "Thank you. I will come back quickly.": "6bda262e46", "Welcome back. Please sit down.": "ee78df13f0", "Thank you, teacher. I am sorry for the delay.": "6a64b98217"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1392,7 +1393,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٤٤٨ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٤٤٩ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
