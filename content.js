@@ -22277,6 +22277,57 @@ const lessons = [
             { en: 'Here is my student card. Thank you very much.', pr: 'هير إز ماي ستيودنت كارد. ثانك يو فيري ماتش', ar: 'اتفضل كارنيه الطالب بتاعي. شكرًا جدًا.' },
         ],
     },
+    {
+        id: 'schoollocker',
+        number: 437,
+        title: 'خزانة في المدرسة',
+        subtitle: 'اطلب خزانة لكتبك',
+        intro: 'عايز خزانة تحط فيها كتبك. هتروح مكتب المدرسة، وتطلب خزانة، وتقول إنت في سنة كام، وتسأل إمتى ترجع المفتاح، وتقول إنك هترجعه آخر يوم.',
+        steps: [
+            {
+                scene: 'دخلت مكتب المدرسة:',
+                them: 'Hello. Do you need something from the office?',
+                themAr: 'أهلًا. محتاج حاجة من المكتب؟',
+                choices: ["I need a locker for my books.", "I need a locker my books for.", "I a need locker for my books."],
+                correct: 0,
+                explain: '"I need a locker for my books." يعني "محتاج خزانة لكتبي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I need a locker for my books.', pr: 'آي نيد ا لوكر فور ماي بوكس', ar: 'محتاج خزانة لكتبي.' },
+            },
+            {
+                scene: 'الموظف بيسأل عن سنتك:',
+                them: 'Which grade are you in?',
+                themAr: 'إنت في سنة كام؟',
+                choices: ["I am in the second grade.", "I am in the grade second.", "I in am the second grade."],
+                correct: 0,
+                explain: '"I am in the second grade." يعني "أنا في تانية.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I am in the second grade.', pr: 'آي آم إن ذي سيكند جريد', ar: 'أنا في تانية.' },
+            },
+            {
+                scene: 'الموظف عنده خزانة فاضية:',
+                them: 'Locker number twelve is free. Here is the key.',
+                themAr: 'الخزانة رقم اتناشر فاضية. اتفضل المفتاح.',
+                choices: ["Thank you. When should I return the key?", "Thank you. When I should return the key?", "Thank you. When should I the key return?"],
+                correct: 0,
+                explain: '"Thank you. When should I return the key?" يعني "شكرًا. أرجع المفتاح إمتى؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. When should I return the key?', pr: 'ثانك يو. وين شود آي ريترن ذي كي', ar: 'شكرًا. أرجع المفتاح إمتى؟' },
+            },
+            {
+                scene: 'الموظف بيرد على سؤالك:',
+                them: 'Please return the key at the end of the year.',
+                themAr: 'رجّع المفتاح في آخر السنة لو سمحت.',
+                choices: ["I will return the key on the last day.", "I will return the key the on last day.", "I will the key return on the last day."],
+                correct: 0,
+                explain: '"I will return the key on the last day." يعني "هرجّع المفتاح في آخر يوم.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I will return the key on the last day.', pr: 'آي ويل ريترن ذي كي أون ذي لاست داي', ar: 'هرجّع المفتاح في آخر يوم.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need a locker for my books.', pr: 'آي نيد ا لوكر فور ماي بوكس', ar: 'محتاج خزانة لكتبي.' },
+            { en: 'I am in the second grade.', pr: 'آي آم إن ذي سيكند جريد', ar: 'أنا في تانية.' },
+            { en: 'Thank you. When should I return the key?', pr: 'ثانك يو. وين شود آي ريترن ذي كي', ar: 'شكرًا. أرجع المفتاح إمتى؟' },
+            { en: 'I will return the key on the last day.', pr: 'آي ويل ريترن ذي كي أون ذي لاست داي', ar: 'هرجّع المفتاح في آخر يوم.' },
+        ],
+    },
 ];
 
 const quiz = [
