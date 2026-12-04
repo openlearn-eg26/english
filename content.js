@@ -21563,6 +21563,57 @@ const lessons = [
             { en: 'Thank you. I will bring the signed form tomorrow.', pr: 'ثانك يو. آي ويل برينج ذي ساينت فورم تومورو', ar: 'شكرًا. هجيب الاستمارة الممضية بكرة.' },
         ],
     },
+    {
+        id: 'buytextbook',
+        number: 423,
+        title: 'كتب المدرسة',
+        subtitle: 'اشتري كتاب من المكتبة',
+        intro: 'رحت المكتبة تشتري كتاب لابنك. هتقول إنك محتاج كتاب الإنجليزي، وتقول المدرسة بتستخدم أنهي طبعة، وتسأل عن كراسة، وتقول هتاخد إيه. السعر في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت المكتبة تشتري كتب المدرسة:',
+                them: 'Good evening. Are you looking for something?',
+                themAr: 'مساء الخير. بتدور على حاجة؟',
+                choices: ["Yes. I need the English textbook for the fourth grade.", "Yes. I need the textbook English for the fourth grade.", "Yes. I need the English textbook for the grade fourth."],
+                correct: 0,
+                explain: '"Yes. I need the English textbook for the fourth grade." يعني "أيوه. محتاج كتاب الإنجليزي للصف الرابع.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. I need the English textbook for the fourth grade.', pr: 'يس. آي نيد ذي إنجليش تكست بوك فور ذي فورث جريد', ar: 'أيوه. محتاج كتاب الإنجليزي للصف الرابع.' },
+            },
+            {
+                scene: 'البائع بيسأل عن الطبعة:',
+                them: 'Which edition does the school use?',
+                themAr: 'المدرسة بتستخدم أنهي طبعة؟',
+                choices: ["The school uses the new edition from this year.", "The school uses the edition new from this year.", "The school uses the new edition this from year."],
+                correct: 0,
+                explain: '"The school uses the new edition from this year." يعني "المدرسة بتستخدم الطبعة الجديدة من السنة دي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The school uses the new edition from this year.', pr: 'ذي سكول يوزيز ذي نيو إديشن فروم ذيس يير', ar: 'المدرسة بتستخدم الطبعة الجديدة من السنة دي.' },
+            },
+            {
+                scene: 'البائع لقى الكتاب وقال السعر:',
+                them: 'We have it. The price is two hundred pounds.',
+                themAr: 'عندنا الكتاب. السعر مية جنيه.',
+                choices: ["Do you have a notebook for the class as well?", "Do you have a notebook for the as well class?", "Do you have for the class a notebook as well?"],
+                correct: 0,
+                explain: '"Do you have a notebook for the class as well?" يعني "عندك كراسة للفصل كمان؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Do you have a notebook for the class as well?', pr: 'دو يو هاف أ نوت بوك فور ذي كلاس آز ويل', ar: 'عندك كراسة للفصل كمان؟' },
+            },
+            {
+                scene: 'البائع بيقولك مكان الكراسات:',
+                them: 'Yes. The notebooks are on the second shelf.',
+                themAr: 'أيوه. الكراسات على الرف التاني.',
+                choices: ["Thank you. I will take the textbook and one notebook.", "Thank you. I will take the textbook and notebook one.", "Thank you. I will take one the textbook and notebook."],
+                correct: 0,
+                explain: '"Thank you. I will take the textbook and one notebook." يعني "شكرًا. هاخد الكتاب وكراسة واحدة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will take the textbook and one notebook.', pr: 'ثانك يو. آي ويل تيك ذي تكست بوك آند وان نوت بوك', ar: 'شكرًا. هاخد الكتاب وكراسة واحدة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. I need the English textbook for the fourth grade.', pr: 'يس. آي نيد ذي إنجليش تكست بوك فور ذي فورث جريد', ar: 'أيوه. محتاج كتاب الإنجليزي للصف الرابع.' },
+            { en: 'The school uses the new edition from this year.', pr: 'ذي سكول يوزيز ذي نيو إديشن فروم ذيس يير', ar: 'المدرسة بتستخدم الطبعة الجديدة من السنة دي.' },
+            { en: 'Do you have a notebook for the class as well?', pr: 'دو يو هاف أ نوت بوك فور ذي كلاس آز ويل', ar: 'عندك كراسة للفصل كمان؟' },
+            { en: 'Thank you. I will take the textbook and one notebook.', pr: 'ثانك يو. آي ويل تيك ذي تكست بوك آند وان نوت بوك', ar: 'شكرًا. هاخد الكتاب وكراسة واحدة.' },
+        ],
+    },
 ];
 
 const quiz = [
