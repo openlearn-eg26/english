@@ -24215,6 +24215,57 @@ const lessons = [
             { en: 'Thank you. How much are they?', pr: 'ثانك يو. هاو ماتش آر ذي', ar: 'شكرًا. بكام دول؟' },
         ],
     },
+    {
+        id: 'borrowbook',
+        number: 475,
+        title: 'استعارة كتاب',
+        subtitle: 'تستعير كتاب من زميلك',
+        intro: 'عايز تقرأ كتاب زميلك. هتسأله لو تقدر تستعيره، وتسأله هيرجعه إمتى، وتوعده ترجعه في الميعاد، وتشكره.',
+        steps: [
+            {
+                scene: 'زميلك سألك:',
+                them: 'Hi. Do you need something?',
+                themAr: 'أهلا. محتاج حاجة؟',
+                choices: ["Can I borrow your English book, please?", "Can I your English borrow book, please?", "I can borrow your English book, please?"],
+                correct: 0,
+                explain: '"Can I borrow your English book, please?" يعني "أقدر أستعير كتاب الإنجليزي بتاعك لو سمحت؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Can I borrow your English book, please?', pr: 'كان آي بورو يور إنجليش بوك، بليز', ar: 'أقدر أستعير كتاب الإنجليزي بتاعك لو سمحت؟' },
+            },
+            {
+                scene: 'رد عليك:',
+                them: 'Of course. Do you need it today?',
+                themAr: 'طبعًا. محتاجه النهارده؟',
+                choices: ["Yes, I need it for my homework.", "Yes, I need for it my homework.", "Yes, I it need for my homework."],
+                correct: 0,
+                explain: '"Yes, I need it for my homework." يعني "أيوه، محتاجه للواجب.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I need it for my homework.', pr: 'يس، آي نيد إت فور ماي هوم وورك', ar: 'أيوه، محتاجه للواجب.' },
+            },
+            {
+                scene: 'وافق:',
+                them: 'Sure. Please bring it back on Sunday.',
+                themAr: 'أكيد. رجّعه يوم الأحد لو سمحت.',
+                choices: ["I will bring it back on Sunday.", "I will bring back it on Sunday.", "I bring will it back on Sunday."],
+                correct: 0,
+                explain: '"I will bring it back on Sunday." يعني "هرجعه يوم الأحد.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I will bring it back on Sunday.', pr: 'آي ويل برينج إت باك أون صنداي', ar: 'هرجعه يوم الأحد.' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'Take good care of it.',
+                themAr: 'خلي بالك منه.',
+                choices: ["I promise. Thank you very much.", "I promise. Thank very you much.", "Promise I. Thank you very much."],
+                correct: 0,
+                explain: '"I promise. Thank you very much." يعني "أوعدك. شكرًا جزيلًا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I promise. Thank you very much.', pr: 'آي بروميس. ثانك يو فيري ماتش', ar: 'أوعدك. شكرًا جزيلًا.' },
+            },
+        ],
+        phrases: [
+            { en: 'Can I borrow your English book, please?', pr: 'كان آي بورو يور إنجليش بوك، بليز', ar: 'أقدر أستعير كتاب الإنجليزي بتاعك لو سمحت؟' },
+            { en: 'Yes, I need it for my homework.', pr: 'يس، آي نيد إت فور ماي هوم وورك', ar: 'أيوه، محتاجه للواجب.' },
+            { en: 'I will bring it back on Sunday.', pr: 'آي ويل برينج إت باك أون صنداي', ar: 'هرجعه يوم الأحد.' },
+            { en: 'I promise. Thank you very much.', pr: 'آي بروميس. ثانك يو فيري ماتش', ar: 'أوعدك. شكرًا جزيلًا.' },
+        ],
+    },
 ];
 
 const quiz = [
