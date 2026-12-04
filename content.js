@@ -23042,6 +23042,57 @@ const lessons = [
             { en: 'Okay. I will write it now.', pr: 'أوكي. آي ويل رايت إت ناو', ar: 'تمام. هكتبها دلوقتي.' },
         ],
     },
+    {
+        id: 'handinhomework',
+        number: 452,
+        title: 'سلّم الواجب',
+        subtitle: 'اعتذر للمدرس عن واجب نسيته',
+        intro: 'المدرس بيجمع الواجبات، وإنت نسيت واجبك. هتقول إنك نسيته، وتوعده يجيبه بكرة، وتعتذر، وتقول إنك خلصت الأسئلة.',
+        steps: [
+            {
+                scene: 'المدرس بيجمع الواجبات:',
+                them: 'Please hand in your homework.',
+                themAr: 'سلّم الواجب بتاعك لو سمحت.',
+                choices: ["I forgot my homework at home.", "I forgot homework my at home.", "I my forgot homework at home."],
+                correct: 0,
+                explain: '"I forgot my homework at home." يعني "نسيت الواجب في البيت.". الجملة الأولى هي الصح، والتانيتين غلط في الترتيب أو في الأفعال المساعدة.',
+                phrase: { en: 'I forgot my homework at home.', pr: 'آي فورجوت ماي هوم ورك آت هوم', ar: 'نسيت الواجب في البيت.' },
+            },
+            {
+                scene: 'المدرس سألك:',
+                them: 'Can you bring it tomorrow?',
+                themAr: 'تقدر تجيبه بكرة؟',
+                choices: ["Yes, I will bring it tomorrow.", "Yes, I bring will it tomorrow.", "Yes, will I bring it tomorrow."],
+                correct: 0,
+                explain: '"Yes, I will bring it tomorrow." يعني "أيوه، هجيبه بكرة.". الجملة الأولى هي الصح، والتانيتين غلط في الترتيب أو في الأفعال المساعدة.',
+                phrase: { en: 'Yes, I will bring it tomorrow.', pr: 'يس، آي ويل برينج إت تومورو', ar: 'أيوه، هجيبه بكرة.' },
+            },
+            {
+                scene: 'المدرس وافق:',
+                them: 'Okay, but do not forget again.',
+                themAr: 'تمام، بس متنساش تاني.',
+                choices: ["I am sorry. I will not forget.", "I am sorry. I not will forget.", "I sorry am. I will not forget."],
+                correct: 0,
+                explain: '"I am sorry. I will not forget." يعني "آسف. مش هنسى.". الجملة الأولى هي الصح، والتانيتين غلط في الترتيب أو في الأفعال المساعدة.',
+                phrase: { en: 'I am sorry. I will not forget.', pr: 'آي آم سوري. آي ويل نوت فورجت', ar: 'آسف. مش هنسى.' },
+            },
+            {
+                scene: 'المدرس سألك عن الواجب:',
+                them: 'Did you finish all the questions?',
+                themAr: 'خلصت كل الأسئلة؟',
+                choices: ["Yes, I finished all of them.", "Yes, I all finished of them.", "Yes, finished I all of them."],
+                correct: 0,
+                explain: '"Yes, I finished all of them." يعني "أيوه، خلصتهم كلهم.". الجملة الأولى هي الصح، والتانيتين غلط في الترتيب أو في الأفعال المساعدة.',
+                phrase: { en: 'Yes, I finished all of them.', pr: 'يس، آي فينيشد أول أوف ذيم', ar: 'أيوه، خلصتهم كلهم.' },
+            },
+        ],
+        phrases: [
+            { en: 'I forgot my homework at home.', pr: 'آي فورجوت ماي هوم ورك آت هوم', ar: 'نسيت الواجب في البيت.' },
+            { en: 'Yes, I will bring it tomorrow.', pr: 'يس، آي ويل برينج إت تومورو', ar: 'أيوه، هجيبه بكرة.' },
+            { en: 'I am sorry. I will not forget.', pr: 'آي آم سوري. آي ويل نوت فورجت', ar: 'آسف. مش هنسى.' },
+            { en: 'Yes, I finished all of them.', pr: 'يس، آي فينيشد أول أوف ذيم', ar: 'أيوه، خلصتهم كلهم.' },
+        ],
+    },
 ];
 
 const quiz = [
