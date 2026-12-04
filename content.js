@@ -22430,6 +22430,57 @@ const lessons = [
             { en: 'Thank you very much. The bag looks good.', pr: 'ثانك يو فيري ماتش. ذي باج لوكس جود', ar: 'شكرًا جدًا. الشنطة شكلها حلو.' },
         ],
     },
+    {
+        id: 'borrowpentest',
+        number: 440,
+        title: 'استلف قلم قبل الاختبار',
+        subtitle: 'اطلب قلم من زميلك',
+        intro: 'قلمك ضاع قبل الاختبار. هتقول لزميلك إنك مش لاقي القلم، وتسأله تستلف قلمه، وتوعده ترجعه بعد الاختبار، وتشكره.',
+        steps: [
+            {
+                scene: 'قبل الاختبار، زميلك شافك:',
+                them: 'Hi. Why are you looking in your bag?',
+                themAr: 'أهلًا. بتدوّر على إيه في شنطتك؟',
+                choices: ["I cannot find my pen.", "I cannot my find pen.", "I find cannot my pen."],
+                correct: 0,
+                explain: '"I cannot find my pen." يعني "مش لاقي القلم بتاعي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I cannot find my pen.', pr: 'آي كانات فايند ماي بن', ar: 'مش لاقي القلم بتاعي.' },
+            },
+            {
+                scene: 'زميلك عرض عليك قلمه:',
+                them: 'Do you want to borrow my pen?',
+                themAr: 'عايز تستلف القلم بتاعي؟',
+                choices: ["Yes. Can I use your pen for the test?", "Yes. Can I your use pen for the test?", "Yes. Can I use your pen the test for?"],
+                correct: 0,
+                explain: '"Yes. Can I use your pen for the test?" يعني "أيوه. أقدر أستخدم قلمك في الاختبار؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. Can I use your pen for the test?', pr: 'يس. كان آي يوز يور بن فور ذي تست', ar: 'أيوه. أقدر أستخدم قلمك في الاختبار؟' },
+            },
+            {
+                scene: 'زميلك وافق:',
+                them: 'Sure. Please give the pen back after the test.',
+                themAr: 'طبعًا. رجّع القلم بعد الاختبار لو سمحت.',
+                choices: ["I will give the pen back after the test.", "I will give back the pen after test the.", "I give will the pen back after the test."],
+                correct: 0,
+                explain: '"I will give the pen back after the test." يعني "هرجّع القلم بعد الاختبار.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I will give the pen back after the test.', pr: 'آي ويل جيف ذي بن باك أفتر ذي تست', ar: 'هرجّع القلم بعد الاختبار.' },
+            },
+            {
+                scene: 'زميلك بيتمنالك التوفيق:',
+                them: 'Good luck on the test.',
+                themAr: 'بالتوفيق في الاختبار.',
+                choices: ["Thank you. I will do my best.", "Thank you. I will my do best.", "Thank you. I do will my best."],
+                correct: 0,
+                explain: '"Thank you. I will do my best." يعني "شكرًا. هعمل اللي أقدر عليه.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I will do my best.', pr: 'ثانك يو. آي ويل دو ماي بست', ar: 'شكرًا. هعمل اللي أقدر عليه.' },
+            },
+        ],
+        phrases: [
+            { en: 'I cannot find my pen.', pr: 'آي كانات فايند ماي بن', ar: 'مش لاقي القلم بتاعي.' },
+            { en: 'Yes. Can I use your pen for the test?', pr: 'يس. كان آي يوز يور بن فور ذي تست', ar: 'أيوه. أقدر أستخدم قلمك في الاختبار؟' },
+            { en: 'I will give the pen back after the test.', pr: 'آي ويل جيف ذي بن باك أفتر ذي تست', ar: 'هرجّع القلم بعد الاختبار.' },
+            { en: 'Thank you. I will do my best.', pr: 'ثانك يو. آي ويل دو ماي بست', ar: 'شكرًا. هعمل اللي أقدر عليه.' },
+        ],
+    },
 ];
 
 const quiz = [
