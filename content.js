@@ -22124,6 +22124,57 @@ const lessons = [
             { en: 'Thank you. Please send the full schedule to my phone.', pr: 'ثانك يو. بليز سيند ذي فول سكيجول تو ماي فون', ar: 'شكرًا. ابعت الجدول كامل على تليفوني لو سمحت.' },
         ],
     },
+    {
+        id: 'reportcard',
+        number: 434,
+        title: 'شهادة الدرجات',
+        subtitle: 'استلم شهادة ابنك',
+        intro: 'رحت المدرسة تستلم شهادة درجات ابنك. هتقول إنك عايز تستلمها، وتقول ابنك في أنهي صف، وتسأل تكتب اسمك فين، وتشكر الموظف.',
+        steps: [
+            {
+                scene: 'رحت المدرسة تستلم شهادة ابنك:',
+                them: 'Good afternoon. What can I do for you?',
+                themAr: 'مساء الخير. أقدر أخدمك بإيه؟',
+                choices: ["I would like to get my son's report card.", "I would like to get my son's card report.", "I would like get to my son's report card."],
+                correct: 0,
+                explain: '"I would like to get my son\'s report card." يعني "عايز أستلم شهادة ابني.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I would like to get my son\'s report card.', pr: 'آي وود لايك تو جيت ماي صنز ريبورت كارد', ar: 'عايز أستلم شهادة ابني.' },
+            },
+            {
+                scene: 'الموظف بيسأل عن سنة ابنك:',
+                them: 'Which grade is your son in this year?',
+                themAr: 'ابنك في أنهي صف السنة دي؟',
+                choices: ["My son is in the fifth grade this year.", "My son is in the grade fifth this year.", "My son is in the fifth grade year this."],
+                correct: 0,
+                explain: '"My son is in the fifth grade this year." يعني "ابني في الصف الخامس السنة دي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'My son is in the fifth grade this year.', pr: 'ماي صن إز إن ذي فيفث جريد ذيس يير', ar: 'ابني في الصف الخامس السنة دي.' },
+            },
+            {
+                scene: 'الموظف طلب منك تمضي:',
+                them: 'The report card is ready. Please sign this paper first.',
+                themAr: 'الشهادة جاهزة. امضي على الورقة دي الأول لو سمحت.',
+                choices: ["Where should I write my name?", "Where I should write my name?", "Where should I my name write?"],
+                correct: 0,
+                explain: '"Where should I write my name?" يعني "أكتب اسمي فين؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Where should I write my name?', pr: 'وير شود آي رايت ماي نيم', ar: 'أكتب اسمي فين؟' },
+            },
+            {
+                scene: 'الموظف وراك مكان الاسم:',
+                them: 'Write your name at the bottom of the paper.',
+                themAr: 'اكتب اسمك في آخر الورقة.',
+                choices: ["Thank you. My son did well in English this term.", "Thank you. My son did well English in this term.", "Thank you. My son well did in English this term."],
+                correct: 0,
+                explain: '"Thank you. My son did well in English this term." يعني "شكرًا. ابني كان كويس في الإنجليزي الترم ده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. My son did well in English this term.', pr: 'ثانك يو. ماي صن ديد ويل إن إنجليش ذيس تيرم', ar: 'شكرًا. ابني كان كويس في الإنجليزي الترم ده.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like to get my son\'s report card.', pr: 'آي وود لايك تو جيت ماي صنز ريبورت كارد', ar: 'عايز أستلم شهادة ابني.' },
+            { en: 'My son is in the fifth grade this year.', pr: 'ماي صن إز إن ذي فيفث جريد ذيس يير', ar: 'ابني في الصف الخامس السنة دي.' },
+            { en: 'Where should I write my name?', pr: 'وير شود آي رايت ماي نيم', ar: 'أكتب اسمي فين؟' },
+            { en: 'Thank you. My son did well in English this term.', pr: 'ثانك يو. ماي صن ديد ويل إن إنجليش ذيس تيرم', ar: 'شكرًا. ابني كان كويس في الإنجليزي الترم ده.' },
+        ],
+    },
 ];
 
 const quiz = [
