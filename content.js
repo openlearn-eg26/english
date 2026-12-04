@@ -21971,6 +21971,57 @@ const lessons = [
             { en: 'Thank you. I will pay on Sunday morning.', pr: 'ثانك يو. آي ويل باي أون صنداي مورنينج', ar: 'شكرًا. هدفع يوم الأحد الصبح.' },
         ],
     },
+    {
+        id: 'chessclub',
+        number: 431,
+        title: 'نادي الشطرنج',
+        subtitle: 'سجل ابنك في نادي الشطرنج',
+        intro: 'رحت نادي الشطرنج في المدرسة مع ابنك. هتقول إنه عايز ينضم، وتقول إنه لعب مع جده، وتسأل الاجتماع بيستمر قد إيه، وتوعد إنه هييجي الأربعاء. المدة في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت نادي الشطرنج في المدرسة مع ابنك:',
+                them: 'Welcome to the chess club. Are you a new member?',
+                themAr: 'أهلًا بيك في نادي الشطرنج. إنت عضو جديد؟',
+                choices: ["Yes. My son wants to join the chess club.", "Yes. My son wants to join the club chess.", "Yes. My son wants join to the chess club."],
+                correct: 0,
+                explain: '"Yes. My son wants to join the chess club." يعني "أيوه. ابني عايز ينضم لنادي الشطرنج.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. My son wants to join the chess club.', pr: 'يس. ماي صن وانتس تو جوين ذي تشيس كلاب', ar: 'أيوه. ابني عايز ينضم لنادي الشطرنج.' },
+            },
+            {
+                scene: 'المشرف بيسأل عن خبرة ابنك:',
+                them: 'Has your son played chess before?',
+                themAr: 'ابنك لعب شطرنج قبل كده؟',
+                choices: ["My son played with his grandfather last year.", "My son played with his grandfather year last.", "My son played his grandfather with last year."],
+                correct: 0,
+                explain: '"My son played with his grandfather last year." يعني "ابني لعب مع جده السنة اللي فاتت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'My son played with his grandfather last year.', pr: 'ماي صن بلايد ويذ هيز جراند فاذر لاست يير', ar: 'ابني لعب مع جده السنة اللي فاتت.' },
+            },
+            {
+                scene: 'المشرف قالك ميعاد النادي:',
+                them: 'Good. The club meets every Wednesday after school.',
+                themAr: 'كويس. النادي بيتجمع كل أربعاء بعد المدرسة.',
+                choices: ["How long does each meeting last?", "How long each meeting does last?", "How does long each meeting last?"],
+                correct: 0,
+                explain: '"How long does each meeting last?" يعني "كل اجتماع بيستمر قد إيه؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'How long does each meeting last?', pr: 'هاو لونج داز إيتش ميتينج لاست', ar: 'كل اجتماع بيستمر قد إيه؟' },
+            },
+            {
+                scene: 'المشرف قالك مدة الاجتماع:',
+                them: 'Each meeting lasts one hour.',
+                themAr: 'كل اجتماع ساعة.',
+                choices: ["Thank you. My son will come this Wednesday.", "Thank you. My son will come Wednesday this.", "Thank you. My son come will this Wednesday."],
+                correct: 0,
+                explain: '"Thank you. My son will come this Wednesday." يعني "شكرًا. ابني هييجي الأربعاء ده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. My son will come this Wednesday.', pr: 'ثانك يو. ماي صن ويل كام ذيس ونزداي', ar: 'شكرًا. ابني هييجي الأربعاء ده.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. My son wants to join the chess club.', pr: 'يس. ماي صن وانتس تو جوين ذي تشيس كلاب', ar: 'أيوه. ابني عايز ينضم لنادي الشطرنج.' },
+            { en: 'My son played with his grandfather last year.', pr: 'ماي صن بلايد ويذ هيز جراند فاذر لاست يير', ar: 'ابني لعب مع جده السنة اللي فاتت.' },
+            { en: 'How long does each meeting last?', pr: 'هاو لونج داز إيتش ميتينج لاست', ar: 'كل اجتماع بيستمر قد إيه؟' },
+            { en: 'Thank you. My son will come this Wednesday.', pr: 'ثانك يو. ماي صن ويل كام ذيس ونزداي', ar: 'شكرًا. ابني هييجي الأربعاء ده.' },
+        ],
+    },
 ];
 
 const quiz = [
