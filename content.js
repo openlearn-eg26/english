@@ -24878,6 +24878,57 @@ const lessons = [
             { en: 'Thank you. Can I try it on?', pr: 'ثانك يو. كان آي تراي إت أون', ar: 'شكرًا. أقدر أقيسه؟' },
         ],
     },
+    {
+        id: 'carpenter',
+        number: 488,
+        title: 'النجار جه',
+        subtitle: 'تشرح له عيب الباب',
+        intro: 'الباب مش بيقفل، فجبت النجار. هتقوله العيب، وتسأله لو يصلحه النهاردة، وتسأل هياخد وقت قد إيه، وتوافق على الوقت. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'النجار وصل وقرع الجرس، وقال:',
+                them: 'You said the door does not close?',
+                themAr: 'قلت إن الباب مش بيقفل؟',
+                choices: ["Yes, it sticks at the bottom.", "Yes, it sticks at bottom the.", "Yes, it at the bottom sticks."],
+                correct: 0,
+                explain: '"Yes, it sticks at the bottom." يعني "أيوه، بيحتك في الأرض من تحت.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, it sticks at the bottom.', pr: 'يس، إت ستيكس أت ذا باتوم', ar: 'أيوه، بيحتك في الأرض من تحت.' },
+            },
+            {
+                scene: 'بص على الباب وقال:',
+                them: 'I can see that. The wood has swollen.',
+                themAr: 'شايف كده. الخشب انتفخ.',
+                choices: ["Can you fix it today?", "Can you fix today it?", "You can fix it today?"],
+                correct: 0,
+                explain: '"Can you fix it today?" يعني "تقدر تصلحه النهاردة؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Can you fix it today?', pr: 'كان يو فيكس إت توداي', ar: 'تقدر تصلحه النهاردة؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'I need to take a little off the edge.',
+                themAr: 'محتاج أشيل حتة صغيرة من الطرف.',
+                choices: ["How long will it take?", "How long it will take?", "How will long it take?"],
+                correct: 0,
+                explain: '"How long will it take?" يعني "هياخد وقت قد إيه؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'How long will it take?', pr: 'هاو لونج ويل إت تيك', ar: 'هياخد وقت قد إيه؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'About an hour. I have the tools in the car.',
+                themAr: 'حوالي ساعة. العدة معايا في العربية.',
+                choices: ["That is fine. I will be here.", "That is fine. I will here be.", "That fine is. I will be here."],
+                correct: 0,
+                explain: '"That is fine. I will be here." يعني "ده تمام. هكون هنا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That is fine. I will be here.', pr: 'ذات إز فاين. آي ويل بي هير', ar: 'ده تمام. هكون هنا.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, it sticks at the bottom.', pr: 'يس، إت ستيكس أت ذا باتوم', ar: 'أيوه، بيحتك في الأرض من تحت.' },
+            { en: 'Can you fix it today?', pr: 'كان يو فيكس إت توداي', ar: 'تقدر تصلحه النهاردة؟' },
+            { en: 'How long will it take?', pr: 'هاو لونج ويل إت تيك', ar: 'هياخد وقت قد إيه؟' },
+            { en: 'That is fine. I will be here.', pr: 'ذات إز فاين. آي ويل بي هير', ar: 'ده تمام. هكون هنا.' },
+        ],
+    },
 ];
 
 const quiz = [
