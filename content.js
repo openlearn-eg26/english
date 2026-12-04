@@ -23909,6 +23909,57 @@ const lessons = [
             { en: 'Thank you. I will do my best.', pr: 'ثانك يو. آي ويل دو ماي بيست', ar: 'شكرًا. هعمل اللي عليّ.' },
         ],
     },
+    {
+        id: 'forgotlunch',
+        number: 469,
+        title: 'نسيت الأكل',
+        subtitle: 'زميلك يشاركك أكله',
+        intro: 'نسيت أكلك في البيت. هتقول لزميلك إيه حصل، وتشكره على عرضه، وتقوله إنك بتحب الجبنة، وتوعده تجيب له أكل بكرة.',
+        steps: [
+            {
+                scene: 'في الفسحة، اكتشفت إنك نسيت الأكل:',
+                them: 'You look worried. What is wrong?',
+                themAr: 'باين عليك قلقان. فيه إيه؟',
+                choices: ["I forgot my lunch at home.", "I forgot lunch my at home.", "I my forgot lunch at home."],
+                correct: 0,
+                explain: '"I forgot my lunch at home." يعني "نسيت أكلي في البيت.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I forgot my lunch at home.', pr: 'آي فورجوت ماي لانش آت هوم', ar: 'نسيت أكلي في البيت.' },
+            },
+            {
+                scene: 'زميلك عرض:',
+                them: 'Do not worry. I have extra food.',
+                themAr: 'متقلقش. معايا أكل زيادة.',
+                choices: ["Really? That is very kind of you.", "Really? That very is kind of you.", "Really? Is that very kind you of."],
+                correct: 0,
+                explain: '"Really? That is very kind of you." يعني "بجد؟ ده لطف منك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Really? That is very kind of you.', pr: 'ريلي؟ ذات إز فيري كايند أوف يو', ar: 'بجد؟ ده لطف منك.' },
+            },
+            {
+                scene: 'زميلك سأل:',
+                them: 'Do you like cheese sandwiches?',
+                themAr: 'بتحب سندوتشات الجبنة؟',
+                choices: ["Yes, I like them a lot.", "Yes, I them like a lot.", "Yes, like I them a lot."],
+                correct: 0,
+                explain: '"Yes, I like them a lot." يعني "أيوه، بحبها أوي.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I like them a lot.', pr: 'يس، آي لايك ذيم ا لوت', ar: 'أيوه، بحبها أوي.' },
+            },
+            {
+                scene: 'زميلك أعطاك:',
+                them: 'Here you go. Enjoy your lunch.',
+                themAr: 'اتفضل. بالهنا.',
+                choices: ["Thank you. I will bring you lunch tomorrow.", "Thank you. I will you bring lunch tomorrow.", "Thank you. I bring will you lunch tomorrow."],
+                correct: 0,
+                explain: '"Thank you. I will bring you lunch tomorrow." يعني "شكرًا. هجيب لك أكل بكرة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. I will bring you lunch tomorrow.', pr: 'ثانك يو. آي ويل برينج يو لانش تومورو', ar: 'شكرًا. هجيب لك أكل بكرة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I forgot my lunch at home.', pr: 'آي فورجوت ماي لانش آت هوم', ar: 'نسيت أكلي في البيت.' },
+            { en: 'Really? That is very kind of you.', pr: 'ريلي؟ ذات إز فيري كايند أوف يو', ar: 'بجد؟ ده لطف منك.' },
+            { en: 'Yes, I like them a lot.', pr: 'يس، آي لايك ذيم ا لوت', ar: 'أيوه، بحبها أوي.' },
+            { en: 'Thank you. I will bring you lunch tomorrow.', pr: 'ثانك يو. آي ويل برينج يو لانش تومورو', ar: 'شكرًا. هجيب لك أكل بكرة.' },
+        ],
+    },
 ];
 
 const quiz = [
