@@ -24164,6 +24164,57 @@ const lessons = [
             { en: 'Thank you. You too.', pr: 'ثانك يو. يو تو', ar: 'شكرًا. وانت كمان.' },
         ],
     },
+    {
+        id: 'newshoes',
+        number: 474,
+        title: 'جزمة جديدة',
+        subtitle: 'تشتري جزمة من المحل',
+        intro: 'دخلت محل جزم. هتقول للبائع إنك عايز جزمة، وتحدد المقاس، وتجرب الجزمة، وتقول إنها مريحة وتاخدها.',
+        steps: [
+            {
+                scene: 'دخلت المحل والبائع رحّب بيك:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلا. أقدر أساعدك إزاي؟',
+                choices: ["I am looking for a pair of black shoes.", "I am looking for a black pair of shoes.", "I looking am for a pair of black shoes."],
+                correct: 0,
+                explain: '"I am looking for a pair of black shoes." يعني "أنا بدور على جزمة سودا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I am looking for a pair of black shoes.', pr: 'آي أم لوكينج فور ا بير أوف بلاك شوز', ar: 'أنا بدور على جزمة سودا.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'What size do you wear?',
+                themAr: 'بتلبس مقاس كام؟',
+                choices: ["I wear size forty-two.", "I size wear forty-two.", "Wear I size forty-two."],
+                correct: 0,
+                explain: '"I wear size forty-two." يعني "أنا بلبس مقاس اتنين وأربعين.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I wear size forty-two.', pr: 'آي وير سايز فورتي تو', ar: 'أنا بلبس مقاس اتنين وأربعين.' },
+            },
+            {
+                scene: 'إداك جزمة:',
+                them: 'Please try these. They are new.',
+                themAr: 'جرّب دي لو سمحت. دي جديدة.',
+                choices: ["They are very comfortable. I will take them.", "They are comfortable very. I will take them.", "They are very comfortable. I take will them."],
+                correct: 0,
+                explain: '"They are very comfortable. I will take them." يعني "دي مريحة جدًا. هاخدها.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'They are very comfortable. I will take them.', pr: 'ذي آر فيري كمفورتبل. آي ويل تيك ذيم', ar: 'دي مريحة جدًا. هاخدها.' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'That is a good choice.',
+                themAr: 'ده اختيار كويس.',
+                choices: ["Thank you. How much are they?", "Thank you. How are much they?", "Thank you. How much they are?"],
+                correct: 0,
+                explain: '"Thank you. How much are they?" يعني "شكرًا. بكام دول؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. How much are they?', pr: 'ثانك يو. هاو ماتش آر ذي', ar: 'شكرًا. بكام دول؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I am looking for a pair of black shoes.', pr: 'آي أم لوكينج فور ا بير أوف بلاك شوز', ar: 'أنا بدور على جزمة سودا.' },
+            { en: 'I wear size forty-two.', pr: 'آي وير سايز فورتي تو', ar: 'أنا بلبس مقاس اتنين وأربعين.' },
+            { en: 'They are very comfortable. I will take them.', pr: 'ذي آر فيري كمفورتبل. آي ويل تيك ذيم', ar: 'دي مريحة جدًا. هاخدها.' },
+            { en: 'Thank you. How much are they?', pr: 'ثانك يو. هاو ماتش آر ذي', ar: 'شكرًا. بكام دول؟' },
+        ],
+    },
 ];
 
 const quiz = [
