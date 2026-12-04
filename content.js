@@ -25439,6 +25439,57 @@ const lessons = [
             { en: 'I will take the first one then.', pr: 'آي ويل تيك ذا فيرست وان ذين', ar: 'هاخد الأول بقى.' },
         ],
     },
+    {
+        id: 'boardingpass',
+        number: 499,
+        title: 'تسجيل الحضور في المطار',
+        subtitle: 'تسأل عن الشنطة والبوابة',
+        intro: 'رحت المطار تسجل حضورك. هتقول مسافر فين، وتسأل عن الشنطة، وتشوف البوابة. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'رحت المطار تسجل حضورك، والموظف قال:',
+                them: 'Good evening. Where are you flying today?',
+                themAr: 'مساء الخير. مسافر فين النهاردة؟',
+                choices: ["I am flying to Dubai.", "I am to Dubai flying.", "I flying am to Dubai."],
+                correct: 0,
+                explain: '"I am flying to Dubai." يعني "مسافر دبي.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I am flying to Dubai.', pr: 'آي آم فلايينج تو دبي', ar: 'مسافر دبي.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'How many bags are you checking in?',
+                themAr: 'هتسجل كام شنطة؟',
+                choices: ["Just one bag, please.", "Just one please bag.", "One just bag, please."],
+                correct: 0,
+                explain: '"Just one bag, please." يعني "شنطة واحدة بس، لو سمحت.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Just one bag, please.', pr: 'جاست وان باج، بليز', ar: 'شنطة واحدة بس، لو سمحت.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Please put your bag on the scale.',
+                themAr: 'حط الشنطة على الميزان.',
+                choices: ["Can I keep this small bag with me?", "Can I keep with me this small bag?", "Can I this small bag keep with me?"],
+                correct: 0,
+                explain: '"Can I keep this small bag with me?" يعني "أقدر أخلي الشنطة الصغيرة دي معايا؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Can I keep this small bag with me?', pr: 'كان آي كيب ذيس سمول باج ويذ مي', ar: 'أقدر أخلي الشنطة الصغيرة دي معايا؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Here is your boarding pass.',
+                themAr: 'اتفضل بطاقة الصعود.',
+                choices: ["Thank you. Which gate is it?", "Thank you. Which gate it is?", "Thank you. Which is gate it?"],
+                correct: 0,
+                explain: '"Thank you. Which gate is it?" يعني "شكرًا. البوابة رقم كام؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. Which gate is it?', pr: 'ثانك يو. ويتش جيت إز إت', ar: 'شكرًا. البوابة رقم كام؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I am flying to Dubai.', pr: 'آي آم فلايينج تو دبي', ar: 'مسافر دبي.' },
+            { en: 'Just one bag, please.', pr: 'جاست وان باج، بليز', ar: 'شنطة واحدة بس، لو سمحت.' },
+            { en: 'Can I keep this small bag with me?', pr: 'كان آي كيب ذيس سمول باج ويذ مي', ar: 'أقدر أخلي الشنطة الصغيرة دي معايا؟' },
+            { en: 'Thank you. Which gate is it?', pr: 'ثانك يو. ويتش جيت إز إت', ar: 'شكرًا. البوابة رقم كام؟' },
+        ],
+    },
 ];
 
 const quiz = [
