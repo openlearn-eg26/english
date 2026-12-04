@@ -518,6 +518,7 @@
     Object.assign(AUDIO_MAP, {"Welcome to the sports club. Which activity do you want?": "d5cabf83f0", "I want to register my son for the football team.": "5324990a00", "How old is your son?": "faa7702c74", "My son is ten years old.": "262771e968", "The training is on Sunday and Tuesday at five o'clock.": "11ecd49947", "Does my son need special shoes for the training?": "418020b378", "Yes. Your son needs sports shoes and a water bottle.": "cb2a6ae58e", "Thank you. My son will start the training this Sunday.": "c8f9983b27"});
     Object.assign(AUDIO_MAP, {"Hello. What would you like from the school canteen?": "d5d94c3c10", "I would like a cheese sandwich and an orange juice.": "f8937d4f64", "Would you like tomato in the sandwich?": "7871851f84", "Yes. Please add tomato but no onion.": "395c0de899", "The total is eight pounds.": "dcc5d3c886", "Here are ten pounds. Please give me the change.": "7b03a7897d", "Here is your change, two pounds. Enjoy your break.": "2dd0515506", "Thank you very much. See you tomorrow.": "42bf59abab"});
     Object.assign(AUDIO_MAP, {"School reception. How can I help you?": "9e8c834be6", "My son lost his water bottle at school yesterday.": "2fd1b15b15", "What color is the water bottle?": "be30302a64", "The water bottle is blue with a white cap.": "ffa7de8779", "Please wait here. I will check the lost items box.": "3b4ab86671", "Thank you. I will wait near the front door.": "2ad08f8497", "We found a blue water bottle. Is this the one?": "772db7f222", "Yes. That is my son's water bottle. Thank you very much.": "b4925afdb1"});
+    Object.assign(AUDIO_MAP, {"Good morning. Do you have a note for the teacher?": "13bdce12f6", "Yes. My son was sick yesterday and stayed at home.": "a8ed96df15", "Is your son feeling better today?": "ebbad686d2", "Yes. My son is feeling much better today.": "845c4e59e8", "Please write the date on the note.": "8f8ac91425", "I wrote the date and my phone number here.": "f2a838b50b", "Thank you. The teacher will see the note today.": "136fd19544", "Please tell the teacher that my son will bring his homework tomorrow.": "11de229693"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1370,7 +1371,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٤٢٦ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٤٢٧ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
