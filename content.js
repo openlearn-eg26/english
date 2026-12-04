@@ -21767,6 +21767,57 @@ const lessons = [
             { en: 'Yes. That is my son\'s water bottle. Thank you very much.', pr: 'يس. ذات إز ماي صنز واتر بوتل. ثانك يو فيري ماتش', ar: 'أيوه. دي إزازة مياه ابني. شكرًا جدًا.' },
         ],
     },
+    {
+        id: 'absencenote',
+        number: 427,
+        title: 'ورقة غياب',
+        subtitle: 'سلّم ورقة غياب ابنك',
+        intro: 'ابنك غاب يوم عن المدرسة. هتسلّم ورقة الغياب، وتقول إنه كان تعبان وبقى أحسن، وتكتب التاريخ ورقم تليفونك، وتقول إنه هيجيب الواجب بكرة.',
+        steps: [
+            {
+                scene: 'رحت المدرسة بورقة غياب لابنك:',
+                them: 'Good morning. Do you have a note for the teacher?',
+                themAr: 'صباح الخير. معاك ورقة للمدرس؟',
+                choices: ["Yes. My son was sick yesterday and stayed at home.", "Yes. My son was sick yesterday and at home stayed.", "Yes. My son sick was yesterday and stayed at home."],
+                correct: 0,
+                explain: '"Yes. My son was sick yesterday and stayed at home." يعني "أيوه. ابني كان تعبان امبارح وفضل في البيت.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. My son was sick yesterday and stayed at home.', pr: 'يس. ماي صن واز سيك يستردي آند ستيد آت هوم', ar: 'أيوه. ابني كان تعبان امبارح وفضل في البيت.' },
+            },
+            {
+                scene: 'الموظف بيسأل عن صحة ابنك:',
+                them: 'Is your son feeling better today?',
+                themAr: 'ابنك أحسن النهارده؟',
+                choices: ["Yes. My son is feeling much better today.", "Yes. My son is feeling better much today.", "Yes. My son feeling is much better today."],
+                correct: 0,
+                explain: '"Yes. My son is feeling much better today." يعني "أيوه. ابني أحسن بكتير النهارده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. My son is feeling much better today.', pr: 'يس. ماي صن إز فيلنج ماتش بيتر تودي', ar: 'أيوه. ابني أحسن بكتير النهارده.' },
+            },
+            {
+                scene: 'الموظف طلب منك تكتب تاريخ:',
+                them: 'Please write the date on the note.',
+                themAr: 'اكتب التاريخ على الورقة لو سمحت.',
+                choices: ["I wrote the date and my phone number here.", "I wrote the date and my number phone here.", "I the date wrote and my phone number here."],
+                correct: 0,
+                explain: '"I wrote the date and my phone number here." يعني "كتبت التاريخ ورقم تليفوني هنا.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I wrote the date and my phone number here.', pr: 'آي روت ذي ديت آند ماي فون نمبر هير', ar: 'كتبت التاريخ ورقم تليفوني هنا.' },
+            },
+            {
+                scene: 'الموظف قبل الورقة:',
+                them: 'Thank you. The teacher will see the note today.',
+                themAr: 'شكرًا. المدرس هيشوف الورقة النهارده.',
+                choices: ["Please tell the teacher that my son will bring his homework tomorrow.", "Please tell the teacher that my son will his homework bring tomorrow.", "Please tell that the teacher my son will bring his homework tomorrow."],
+                correct: 0,
+                explain: '"Please tell the teacher that my son will bring his homework tomorrow." يعني "قول للمدرس إن ابني هيجيب الواجب بكرة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Please tell the teacher that my son will bring his homework tomorrow.', pr: 'بليز تيل ذي تيتشر ذات ماي صن ويل برينج هيز هوم وورك تومورو', ar: 'قول للمدرس إن ابني هيجيب الواجب بكرة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. My son was sick yesterday and stayed at home.', pr: 'يس. ماي صن واز سيك يستردي آند ستيد آت هوم', ar: 'أيوه. ابني كان تعبان امبارح وفضل في البيت.' },
+            { en: 'Yes. My son is feeling much better today.', pr: 'يس. ماي صن إز فيلنج ماتش بيتر تودي', ar: 'أيوه. ابني أحسن بكتير النهارده.' },
+            { en: 'I wrote the date and my phone number here.', pr: 'آي روت ذي ديت آند ماي فون نمبر هير', ar: 'كتبت التاريخ ورقم تليفوني هنا.' },
+            { en: 'Please tell the teacher that my son will bring his homework tomorrow.', pr: 'بليز تيل ذي تيتشر ذات ماي صن ويل برينج هيز هوم وورك تومورو', ar: 'قول للمدرس إن ابني هيجيب الواجب بكرة.' },
+        ],
+    },
 ];
 
 const quiz = [
