@@ -22634,6 +22634,57 @@ const lessons = [
             { en: 'Yes. The room is warm now.', pr: 'يس. ذي روم إز وورم ناو', ar: 'أيوه. الأوضة دفيت دلوقتي.' },
         ],
     },
+    {
+        id: 'findclassroom',
+        number: 444,
+        title: 'مش لاقي الفصل',
+        subtitle: 'اسأل عن أوضة رقم اتناشر',
+        intro: 'أول يوم في مبنى جديد ومش لاقي الفصل. هتقول لزميلك إنك مش لاقي أوضة رقم اتناشر، وتسأل لو هي جنب المكتبة، وتكرر الطريق، وتشكره لما تشوف الباب.',
+        steps: [
+            {
+                scene: 'وقفت في الطرقة وشكلك تايه:',
+                them: 'Hello. You look lost. Can I help?',
+                themAr: 'أهلًا. شكلك تايه. أقدر أساعدك؟',
+                choices: ["I cannot find room twelve.", "I cannot room find twelve.", "I cannot find twelve room."],
+                correct: 0,
+                explain: '"I cannot find room twelve." يعني "مش لاقي أوضة رقم اتناشر.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I cannot find room twelve.', pr: 'آي كانات فايند روم توِلف', ar: 'مش لاقي أوضة رقم اتناشر.' },
+            },
+            {
+                scene: 'زميلك قالك الدور:',
+                them: 'Room twelve is on the second floor.',
+                themAr: 'أوضة اتناشر في الدور التاني.',
+                choices: ["Is the room near the library?", "Is the room the near library?", "The is room near the library?"],
+                correct: 0,
+                explain: '"Is the room near the library?" يعني "الأوضة جنب المكتبة؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Is the room near the library?', pr: 'إز ذي روم نير ذي لايبراري', ar: 'الأوضة جنب المكتبة؟' },
+            },
+            {
+                scene: 'زميلك شرح الطريق:',
+                them: 'Yes. Go past the library and turn right.',
+                themAr: 'أيوه. عدّي المكتبة وانعطف يمين.',
+                choices: ["I will go past the library and turn right.", "I will go the past library and turn right.", "I will go past the library and right turn."],
+                correct: 0,
+                explain: '"I will go past the library and turn right." يعني "هعدّي المكتبة وأنعطف يمين.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'I will go past the library and turn right.', pr: 'آي ويل جو باست ذي لايبراري أند تيرن رايت', ar: 'هعدّي المكتبة وأنعطف يمين.' },
+            },
+            {
+                scene: 'زميلك قالك على الباب:',
+                them: 'Good. You will see the door on the left.',
+                themAr: 'كويس. هتشوف الباب على الشمال.',
+                choices: ["Thank you. I see the door now.", "Thank you. I see now the door.", "Thank you. See I the door now."],
+                correct: 0,
+                explain: '"Thank you. I see the door now." يعني "شكرًا. شفت الباب دلوقتي.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. I see the door now.', pr: 'ثانك يو. آي سي ذي دور ناو', ar: 'شكرًا. شفت الباب دلوقتي.' },
+            },
+        ],
+        phrases: [
+            { en: 'I cannot find room twelve.', pr: 'آي كانات فايند روم توِلف', ar: 'مش لاقي أوضة رقم اتناشر.' },
+            { en: 'Is the room near the library?', pr: 'إز ذي روم نير ذي لايبراري', ar: 'الأوضة جنب المكتبة؟' },
+            { en: 'I will go past the library and turn right.', pr: 'آي ويل جو باست ذي لايبراري أند تيرن رايت', ar: 'هعدّي المكتبة وأنعطف يمين.' },
+            { en: 'Thank you. I see the door now.', pr: 'ثانك يو. آي سي ذي دور ناو', ar: 'شكرًا. شفت الباب دلوقتي.' },
+        ],
+    },
 ];
 
 const quiz = [
