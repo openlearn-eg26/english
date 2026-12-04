@@ -24827,6 +24827,57 @@ const lessons = [
             { en: 'Perfect. Have a good lunch on Friday.', pr: 'بيرفكت. هاف ا جود لانش أون فرايدي', ar: 'تمام. استمتع بغداك يوم الجمعة.' },
         ],
     },
+    {
+        id: 'askdiscount',
+        number: 487,
+        title: 'سؤال عن خصم',
+        subtitle: 'تسأل عن السعر والخصم والمقاس',
+        intro: 'رحت محل الهدوم عشان تشتري جاكيت. هتسأل عن السعر، وتسأل لو فيه خصم، وتطلب مقاس أكبر، وتسأل لو تقدر تقيسه. الأسعار في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'دخلت محل الهدوم والبائع قال:',
+                them: 'Good morning. That jacket is new in this week.',
+                themAr: 'صباح الخير. الجاكيت ده جديد الأسبوع ده.',
+                choices: ["How much is it?", "How much it is?", "How is much it?"],
+                correct: 0,
+                explain: '"How much is it?" يعني "بكام؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            },
+            {
+                scene: 'قال لك:',
+                them: 'It is four hundred pounds.',
+                themAr: 'بأربعميت جنيه.',
+                choices: ["Is there a discount on it?", "Is there a discount it on?", "There is a discount on it?"],
+                correct: 0,
+                explain: '"Is there a discount on it?" يعني "فيه خصم عليه؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Is there a discount on it?', pr: 'إز ذير ا ديسكاونت أون إت', ar: 'فيه خصم عليه؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'We have ten percent off this week.',
+                themAr: 'عندنا عشرة في المية خصم الأسبوع ده.',
+                choices: ["That sounds good. Do you have a larger size?", "That sounds good. Do you have a size larger?", "That sounds good. Do you a larger size have?"],
+                correct: 0,
+                explain: '"That sounds good. Do you have a larger size?" يعني "ده يبان حلو. عندك مقاس أكبر؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That sounds good. Do you have a larger size?', pr: 'ذات ساوندز جود. دو يو هاف ا لارجَر سايز', ar: 'ده يبان حلو. عندك مقاس أكبر؟' },
+            },
+            {
+                scene: 'راح يشوف وقال:',
+                them: 'Let me check. Yes, here you are.',
+                themAr: 'خليني أشوف. أيوه، اتفضل.',
+                choices: ["Thank you. Can I try it on?", "Thank you. Can I try on it?", "Thank you. Can I it try on?"],
+                correct: 0,
+                explain: '"Thank you. Can I try it on?" يعني "شكرًا. أقدر أقيسه؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. Can I try it on?', pr: 'ثانك يو. كان آي تراي إت أون', ar: 'شكرًا. أقدر أقيسه؟' },
+            },
+        ],
+        phrases: [
+            { en: 'How much is it?', pr: 'هاو ماتش إز إت', ar: 'بكام؟' },
+            { en: 'Is there a discount on it?', pr: 'إز ذير ا ديسكاونت أون إت', ar: 'فيه خصم عليه؟' },
+            { en: 'That sounds good. Do you have a larger size?', pr: 'ذات ساوندز جود. دو يو هاف ا لارجَر سايز', ar: 'ده يبان حلو. عندك مقاس أكبر؟' },
+            { en: 'Thank you. Can I try it on?', pr: 'ثانك يو. كان آي تراي إت أون', ar: 'شكرًا. أقدر أقيسه؟' },
+        ],
+    },
 ];
 
 const quiz = [
