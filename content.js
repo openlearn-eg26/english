@@ -23399,6 +23399,57 @@ const lessons = [
             { en: 'You are welcome. The room looks clean.', pr: 'يو آر ويلكم. ذا روم لوكس كلين', ar: 'العفو. الفصل شكله نضيف.' },
         ],
     },
+    {
+        id: 'classleadervote',
+        number: 459,
+        title: 'اختيار مسؤول الفصل',
+        subtitle: 'رشّح زميلك وصوّت',
+        intro: 'الفصل هيختار مسؤول. هتقترح زميلك، وتقول ليه، وتصوّت، وتبارك للي كسب. الاسم هنا مثال مخترع للتدريب.',
+        steps: [
+            {
+                scene: 'المدرس عايز يختار مسؤول الفصل:',
+                them: 'We need a class leader. Who has an idea?',
+                themAr: 'محتاجين مسؤول للفصل. مين عنده فكرة؟',
+                choices: ["I think Youssef is a good choice.", "I think Youssef a good choice is.", "I Youssef think is a good choice."],
+                correct: 0,
+                explain: '"I think Youssef is a good choice." يعني "أنا شايف يوسف اختيار كويس.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I think Youssef is a good choice.', pr: 'آي ثينك يوسف إز ا جود تشويس', ar: 'أنا شايف يوسف اختيار كويس.' },
+            },
+            {
+                scene: 'المدرس سأل:',
+                them: 'Why do you think so?',
+                themAr: 'ليه شايف كده؟',
+                choices: ["He is kind and he helps everyone.", "He kind is and he helps everyone.", "He is kind and helps he everyone."],
+                correct: 0,
+                explain: '"He is kind and he helps everyone." يعني "هو طيب وبيساعد الكل.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'He is kind and he helps everyone.', pr: 'هي إز كايند آند هي هيلبس إيفريوان', ar: 'هو طيب وبيساعد الكل.' },
+            },
+            {
+                scene: 'المدرس قال:',
+                them: 'Let us vote. Raise your hand.',
+                themAr: 'نصوّت. ارفعوا إيديكم.',
+                choices: ["I vote for Youssef.", "I for vote Youssef.", "Vote I for Youssef."],
+                correct: 0,
+                explain: '"I vote for Youssef." يعني "أنا بصوّت ليوسف.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I vote for Youssef.', pr: 'آي فوت فور يوسف', ar: 'أنا بصوّت ليوسف.' },
+            },
+            {
+                scene: 'المدرس أعلن النتيجة:',
+                them: 'Youssef is our new leader.',
+                themAr: 'يوسف مسؤول الفصل الجديد.',
+                choices: ["Congratulations, Youssef.", "Congratulations Youssef, is.", "Youssef congratulations, is."],
+                correct: 0,
+                explain: '"Congratulations, Youssef." يعني "مبروك يا يوسف.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Congratulations, Youssef.', pr: 'كونجراتشوليشنز، يوسف', ar: 'مبروك يا يوسف.' },
+            },
+        ],
+        phrases: [
+            { en: 'I think Youssef is a good choice.', pr: 'آي ثينك يوسف إز ا جود تشويس', ar: 'أنا شايف يوسف اختيار كويس.' },
+            { en: 'He is kind and he helps everyone.', pr: 'هي إز كايند آند هي هيلبس إيفريوان', ar: 'هو طيب وبيساعد الكل.' },
+            { en: 'I vote for Youssef.', pr: 'آي فوت فور يوسف', ar: 'أنا بصوّت ليوسف.' },
+            { en: 'Congratulations, Youssef.', pr: 'كونجراتشوليشنز، يوسف', ar: 'مبروك يا يوسف.' },
+        ],
+    },
 ];
 
 const quiz = [
