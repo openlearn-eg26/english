@@ -22838,6 +22838,57 @@ const lessons = [
             { en: 'I will read the first paragraph now.', pr: 'آي ويل ريد ذي فيرست باراجراف ناو', ar: 'هقرا أول فقرة دلوقتي.' },
         ],
     },
+    {
+        id: 'joinbreakgame',
+        number: 448,
+        title: 'العب مع زمايلك في الفسحة',
+        subtitle: 'اسألهم تلعب معاهم',
+        intro: 'في الفسحة زمايلك بيلعبوا ناقصهم لاعب. هتسألهم تلعب معاهم، وتسأل تلعب في انهي ناحية، وتقول إنك جاهز، وتشكرهم لما الفسحة تخلص.',
+        steps: [
+            {
+                scene: 'في الفسحة جاتلك مجموعة زمايل:',
+                them: 'Hi. We need one more player.',
+                themAr: 'أهلًا. محتاجين لاعب كمان.',
+                choices: ["Can I join your game?", "Can I your join game?", "Can join I your game?"],
+                correct: 0,
+                explain: '"Can I join your game?" يعني "ينفع ألعب معاكم؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Can I join your game?', pr: 'كان آي جوين يور جيم', ar: 'ينفع ألعب معاكم؟' },
+            },
+            {
+                scene: 'زميلك وافق:',
+                them: 'Sure. You can be on my team.',
+                themAr: 'طبعًا. ممكن تبقى في فريقي.',
+                choices: ["Thank you. Which side should I play on?", "Thank you. Which side I should play on?", "Thank you. Which should side I play on?"],
+                correct: 0,
+                explain: '"Thank you. Which side should I play on?" يعني "شكرًا. ألعب في انهي ناحية؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. Which side should I play on?', pr: 'ثانك يو. ويتش سايد شود آي بلاي أون', ar: 'شكرًا. ألعب في انهي ناحية؟' },
+            },
+            {
+                scene: 'زميلك حدد الناحية:',
+                them: 'Play on the left side.',
+                themAr: 'العب في الناحية الشمال.',
+                choices: ["Okay. I am ready to play.", "Okay. I ready am to play.", "Okay. I am to ready play."],
+                correct: 0,
+                explain: '"Okay. I am ready to play." يعني "تمام. أنا جاهز ألعب.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Okay. I am ready to play.', pr: 'أوكي. آي آم ريدي تو بلاي', ar: 'تمام. أنا جاهز ألعب.' },
+            },
+            {
+                scene: 'الفسحة خلصت:',
+                them: 'The break is over. Let us go back.',
+                themAr: 'الفسحة خلصت. تعالوا نرجع.',
+                choices: ["That was fun. Thank you for the game.", "That was fun. Thank you the for game.", "That fun was. Thank you for the game."],
+                correct: 0,
+                explain: '"That was fun. Thank you for the game." يعني "كانت ممتعة. شكرًا على اللعبة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'That was fun. Thank you for the game.', pr: 'ذات واز فان. ثانك يو فور ذي جيم', ar: 'كانت ممتعة. شكرًا على اللعبة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Can I join your game?', pr: 'كان آي جوين يور جيم', ar: 'ينفع ألعب معاكم؟' },
+            { en: 'Thank you. Which side should I play on?', pr: 'ثانك يو. ويتش سايد شود آي بلاي أون', ar: 'شكرًا. ألعب في انهي ناحية؟' },
+            { en: 'Okay. I am ready to play.', pr: 'أوكي. آي آم ريدي تو بلاي', ar: 'تمام. أنا جاهز ألعب.' },
+            { en: 'That was fun. Thank you for the game.', pr: 'ذات واز فان. ثانك يو فور ذي جيم', ar: 'كانت ممتعة. شكرًا على اللعبة.' },
+        ],
+    },
 ];
 
 const quiz = [
