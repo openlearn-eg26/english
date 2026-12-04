@@ -526,6 +526,7 @@
     Object.assign(AUDIO_MAP, {"Hello. Are you here about the science fair?": "439acdd6fb", "Yes. My son has a project for the science fair.": "181eee84c7", "What is the project about?": "c0ff02bbd5", "The project is about plants and water.": "d07a2f582a", "Please bring the project to the school hall on Thursday morning.": "e9c1ffb862", "What time should we arrive at the school hall?": "a903c2f220", "Please arrive at eight o'clock. The fair starts at nine.": "01d5cd5bd4", "Thank you. We will arrive on time.": "06538e2d16"});
     Object.assign(AUDIO_MAP, {"Hello. This is the school secretary.": "12a8e14788", "Hello. I want to ask about the exam schedule.": "938f82797e", "The exams start on the tenth of January.": "2ef64dba09", "Which subject is the first exam?": "4a805bcd12", "The first exam is English at nine in the morning.": "9d18b241d4", "How long is the English exam?": "7a07363a82", "The exam is two hours long.": "887378da27", "Thank you. Please send the full schedule to my phone.": "e453f51ced"});
     Object.assign(AUDIO_MAP, {"Good afternoon. What can I do for you?": "fcf57ae61a", "I would like to get my son's report card.": "eadb2c71b3", "Which grade is your son in this year?": "e97acc6400", "My son is in the fifth grade this year.": "c4b67b2454", "The report card is ready. Please sign this paper first.": "fd25bebb41", "Where should I write my name?": "3d09f17cb5", "Write your name at the bottom of the paper.": "9ed7c06d21", "Thank you. My son did well in English this term.": "98a91d9a9a"});
+    Object.assign(AUDIO_MAP, {"Good morning. This is technical help for parents.": "b6cdcefd36", "I cannot open the school application on my phone.": "27b4e16879", "Do you see an error message on the screen?": "aecd4071fc", "Yes. The screen says the password is wrong.": "c64b6f4685", "Please press the button to reset the password.": "027e184c46", "I pressed the button. What should I do now?": "1a4c86d884", "Check your email. We sent a new link.": "dd9c9fe8e1", "I got the link. Thank you for your help.": "3d0cd5125e"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1378,7 +1379,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٤٣٤ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٤٣٥ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
