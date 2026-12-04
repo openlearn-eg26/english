@@ -23552,6 +23552,57 @@ const lessons = [
             { en: 'Thank you. Now I understand.', pr: 'ثانك يو. ناو آي أندرستاند', ar: 'شكرًا. فهمت دلوقتي.' },
         ],
     },
+    {
+        id: 'dictationtest',
+        number: 462,
+        title: 'اختبار الإملاء',
+        subtitle: 'اكتب اللي المدرس بيمليه',
+        intro: 'المدرس هيعمل اختبار إملاء. هتقول إنك جاهز، وتطلب إعادة الجملة، وتأكد إنك كتبتها، وتراجع إملاءك. الجملة هنا مثال مخترع للتدريب.',
+        steps: [
+            {
+                scene: 'المدرس بدأ الإملاء:',
+                them: 'Take out a pen and a sheet of paper.',
+                themAr: 'طلّع قلم وورقة.',
+                choices: ["I am ready. Please begin.", "I ready am. Please begin.", "I am ready. Begin please not."],
+                correct: 0,
+                explain: '"I am ready. Please begin." يعني "أنا جاهز. ابدأ لو سمحت.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I am ready. Please begin.', pr: 'آي آم ريدي. بليز بيجين', ar: 'أنا جاهز. ابدأ لو سمحت.' },
+            },
+            {
+                scene: 'المدرس بدأ يملي:',
+                them: 'The sun is bright today.',
+                themAr: 'الشمس ساطعة النهاردة.',
+                choices: ["Sorry, can you repeat that?", "Sorry, you can repeat that?", "Sorry, repeat can you that?"],
+                correct: 0,
+                explain: '"Sorry, can you repeat that?" يعني "آسف، ممكن تعيد؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Sorry, can you repeat that?', pr: 'سوري، كان يو ريبيت ذات', ar: 'آسف، ممكن تعيد؟' },
+            },
+            {
+                scene: 'المدرس أعاد الجملة:',
+                them: 'The sun is bright today. Did you write it?',
+                themAr: 'الشمس ساطعة النهاردة. كتبتها؟',
+                choices: ["Yes, I wrote it. Thank you.", "Yes, I it wrote. Thank you.", "Yes, wrote I it. Thank you."],
+                correct: 0,
+                explain: '"Yes, I wrote it. Thank you." يعني "أيوه، كتبتها. شكرًا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I wrote it. Thank you.', pr: 'يس، آي روت إت. ثانك يو', ar: 'أيوه، كتبتها. شكرًا.' },
+            },
+            {
+                scene: 'المدرس قال:',
+                them: 'Now check your spelling.',
+                themAr: 'دلوقتي راجع الإملاء.',
+                choices: ["I checked it. I think it is correct.", "I checked it. I it think is correct.", "I checked it. I think is it correct."],
+                correct: 0,
+                explain: '"I checked it. I think it is correct." يعني "راجعتها. أظن إنها صح.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I checked it. I think it is correct.', pr: 'آي تشيكد إت. آي ثينك إت إز كوريكت', ar: 'راجعتها. أظن إنها صح.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am ready. Please begin.', pr: 'آي آم ريدي. بليز بيجين', ar: 'أنا جاهز. ابدأ لو سمحت.' },
+            { en: 'Sorry, can you repeat that?', pr: 'سوري، كان يو ريبيت ذات', ar: 'آسف، ممكن تعيد؟' },
+            { en: 'Yes, I wrote it. Thank you.', pr: 'يس، آي روت إت. ثانك يو', ar: 'أيوه، كتبتها. شكرًا.' },
+            { en: 'I checked it. I think it is correct.', pr: 'آي تشيكد إت. آي ثينك إت إز كوريكت', ar: 'راجعتها. أظن إنها صح.' },
+        ],
+    },
 ];
 
 const quiz = [
