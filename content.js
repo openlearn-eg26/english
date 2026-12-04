@@ -22022,6 +22022,57 @@ const lessons = [
             { en: 'Thank you. My son will come this Wednesday.', pr: 'ثانك يو. ماي صن ويل كام ذيس ونزداي', ar: 'شكرًا. ابني هييجي الأربعاء ده.' },
         ],
     },
+    {
+        id: 'sciencefair',
+        number: 432,
+        title: 'معرض العلوم',
+        subtitle: 'سلّم مشروع ابنك',
+        intro: 'رحت المدرسة بمشروع ابنك لمعرض العلوم. هتقول إن عنده مشروع، وتقول المشروع عن إيه، وتسأل هتوصلوا الساعة كام، وتوعد إنكم هتوصلوا في الميعاد. الميعاد في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'رحت المدرسة بمشروع ابنك:',
+                them: 'Hello. Are you here about the science fair?',
+                themAr: 'أهلًا. جاي بخصوص معرض العلوم؟',
+                choices: ["Yes. My son has a project for the science fair.", "Yes. My son has a project for the fair science.", "Yes. My son has a for project the science fair."],
+                correct: 0,
+                explain: '"Yes. My son has a project for the science fair." يعني "أيوه. ابني عنده مشروع لمعرض العلوم.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Yes. My son has a project for the science fair.', pr: 'يس. ماي صن هاز أ بروجكت فور ذي ساينس فير', ar: 'أيوه. ابني عنده مشروع لمعرض العلوم.' },
+            },
+            {
+                scene: 'المنظم بيسأل عن المشروع:',
+                them: 'What is the project about?',
+                themAr: 'المشروع عن إيه؟',
+                choices: ["The project is about plants and water.", "The project is about plants water and.", "The project about is plants and water."],
+                correct: 0,
+                explain: '"The project is about plants and water." يعني "المشروع عن النباتات والمياه.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'The project is about plants and water.', pr: 'ذي بروجكت إز أباوت بلانتس آند واتر', ar: 'المشروع عن النباتات والمياه.' },
+            },
+            {
+                scene: 'المنظم قالك تجيب المشروع يوم الخميس:',
+                them: 'Please bring the project to the school hall on Thursday morning.',
+                themAr: 'هات المشروع قاعة المدرسة يوم الخميس الصبح لو سمحت.',
+                choices: ["What time should we arrive at the school hall?", "What time we should arrive at the school hall?", "What time should we arrive the at school hall?"],
+                correct: 0,
+                explain: '"What time should we arrive at the school hall?" يعني "نوصل قاعة المدرسة الساعة كام؟". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'What time should we arrive at the school hall?', pr: 'وات تايم شود وي أرايف آت ذي سكول هول', ar: 'نوصل قاعة المدرسة الساعة كام؟' },
+            },
+            {
+                scene: 'المنظم قالك الميعاد:',
+                them: 'Please arrive at eight o\'clock. The fair starts at nine.',
+                themAr: 'من فضلك توصل الساعة تمانية. المعرض بيبدأ الساعة تسعة.',
+                choices: ["Thank you. We will arrive on time.", "Thank you. We will on arrive time.", "Thank you. We arrive will on time."],
+                correct: 0,
+                explain: '"Thank you. We will arrive on time." يعني "شكرًا. هنوصل في الميعاد.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. We will arrive on time.', pr: 'ثانك يو. وي ويل أرايف أون تايم', ar: 'شكرًا. هنوصل في الميعاد.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes. My son has a project for the science fair.', pr: 'يس. ماي صن هاز أ بروجكت فور ذي ساينس فير', ar: 'أيوه. ابني عنده مشروع لمعرض العلوم.' },
+            { en: 'The project is about plants and water.', pr: 'ذي بروجكت إز أباوت بلانتس آند واتر', ar: 'المشروع عن النباتات والمياه.' },
+            { en: 'What time should we arrive at the school hall?', pr: 'وات تايم شود وي أرايف آت ذي سكول هول', ar: 'نوصل قاعة المدرسة الساعة كام؟' },
+            { en: 'Thank you. We will arrive on time.', pr: 'ثانك يو. وي ويل أرايف أون تايم', ar: 'شكرًا. هنوصل في الميعاد.' },
+        ],
+    },
 ];
 
 const quiz = [
