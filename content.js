@@ -23501,6 +23501,57 @@ const lessons = [
             { en: 'I agree. Thank you for sharing.', pr: 'آي أجري. ثانك يو فور شيرينج', ar: 'موافق. شكرًا إنك شاركتني.' },
         ],
     },
+    {
+        id: 'readaloud',
+        number: 461,
+        title: 'القراءة بصوت عالي',
+        subtitle: 'اقرا فقرة قدام الفصل',
+        intro: 'المدرس عايز حد يقرا بصوت عالي. هتتطوع، وتقرا ببطء، وتسأل عن نطق كلمة، وتشكر المدرس.',
+        steps: [
+            {
+                scene: 'المدرس عايز حد يقرا:',
+                them: 'Who can read the next paragraph aloud?',
+                themAr: 'مين يقدر يقرا الفقرة الجاية بصوت عالي؟',
+                choices: ["I can read it, please.", "I read can it, please.", "Can I it read, please."],
+                correct: 0,
+                explain: '"I can read it, please." يعني "أقدر أقراها لو سمحت.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I can read it, please.', pr: 'آي كان ريد إت، بليز', ar: 'أقدر أقراها لو سمحت.' },
+            },
+            {
+                scene: 'المدرس سمحلك:',
+                them: 'Go ahead. Read slowly and clearly.',
+                themAr: 'اتفضل. اقرا ببطء ووضوح.',
+                choices: ["Okay. I will read slowly.", "Okay. I read will slowly.", "Okay. Slowly will I read."],
+                correct: 0,
+                explain: '"Okay. I will read slowly." يعني "تمام. هقرا ببطء.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Okay. I will read slowly.', pr: 'أوكي. آي ويل ريد سلولي', ar: 'تمام. هقرا ببطء.' },
+            },
+            {
+                scene: 'وسط القراءة وقفت عند كلمة:',
+                them: 'Do you need help with a word?',
+                themAr: 'محتاج مساعدة في كلمة؟',
+                choices: ["Yes, how do I say this word?", "Yes, how I do say this word?", "Yes, do how I say this word?"],
+                correct: 0,
+                explain: '"Yes, how do I say this word?" يعني "أيوه، أنطق الكلمة دي إزاي؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, how do I say this word?', pr: 'يس، هاو دو آي سي ذيس ورد', ar: 'أيوه، أنطق الكلمة دي إزاي؟' },
+            },
+            {
+                scene: 'المدرس نطق الكلمة:',
+                them: 'It is said like this. Try again.',
+                themAr: 'بتتنطق كده. جرّب تاني.',
+                choices: ["Thank you. Now I understand.", "Thank you. Now understand I.", "Thank you. I understand now not."],
+                correct: 0,
+                explain: '"Thank you. Now I understand." يعني "شكرًا. فهمت دلوقتي.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. Now I understand.', pr: 'ثانك يو. ناو آي أندرستاند', ar: 'شكرًا. فهمت دلوقتي.' },
+            },
+        ],
+        phrases: [
+            { en: 'I can read it, please.', pr: 'آي كان ريد إت، بليز', ar: 'أقدر أقراها لو سمحت.' },
+            { en: 'Okay. I will read slowly.', pr: 'أوكي. آي ويل ريد سلولي', ar: 'تمام. هقرا ببطء.' },
+            { en: 'Yes, how do I say this word?', pr: 'يس، هاو دو آي سي ذيس ورد', ar: 'أيوه، أنطق الكلمة دي إزاي؟' },
+            { en: 'Thank you. Now I understand.', pr: 'ثانك يو. ناو آي أندرستاند', ar: 'شكرًا. فهمت دلوقتي.' },
+        ],
+    },
 ];
 
 const quiz = [
