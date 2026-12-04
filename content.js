@@ -21869,6 +21869,57 @@ const lessons = [
             { en: 'Here is the money. Thank you for your help.', pr: 'هير إز ذي ماني. ثانك يو فور يور هيلب', ar: 'اتفضل الفلوس. شكرًا على مساعدتك.' },
         ],
     },
+    {
+        id: 'privatelesson',
+        number: 429,
+        title: 'درس خصوصي',
+        subtitle: 'احجز حصص حساب لابنك',
+        intro: 'كلمت مدرس خصوصي علشان ابنك. هتقول إنه محتاج مساعدة في الحساب، وتختار حصتين في الأسبوع، وتوافق على ميعاد السبت، وتوعد بإحضار الكتاب والكراسة. الميعاد في الحوار مثال خيالي للتدريب بس.',
+        steps: [
+            {
+                scene: 'كلمت مدرس خصوصي لابنك:',
+                them: 'Hello. Which subject does your son need help with?',
+                themAr: 'أهلًا. ابنك محتاج مساعدة في أنهي مادة؟',
+                choices: ["My son needs help with math this term.", "My son needs help math with this term.", "My son needs with help math this term."],
+                correct: 0,
+                explain: '"My son needs help with math this term." يعني "ابني محتاج مساعدة في الحساب الترم ده.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'My son needs help with math this term.', pr: 'ماي صن نيدز هيلب ويذ ماث ذيس تيرم', ar: 'ابني محتاج مساعدة في الحساب الترم ده.' },
+            },
+            {
+                scene: 'المدرس بيسأل عن عدد الحصص:',
+                them: 'How many lessons does your son want each week?',
+                themAr: 'ابنك عايز كام حصة في الأسبوع؟',
+                choices: ["Two lessons each week are enough.", "Two lessons week each are enough.", "Two each lessons week are enough."],
+                correct: 0,
+                explain: '"Two lessons each week are enough." يعني "حصتين في الأسبوع كفاية.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Two lessons each week are enough.', pr: 'تو ليسنز إيتش ويك آر إيناف', ar: 'حصتين في الأسبوع كفاية.' },
+            },
+            {
+                scene: 'المدرس قال ميعاد أول حصة:',
+                them: 'Each lesson is one hour. The first lesson is on Saturday.',
+                themAr: 'الحصة ساعة. أول حصة يوم السبت.',
+                choices: ["Saturday at four o'clock is a good time.", "Saturday at four o'clock is a time good.", "Saturday four at o'clock is a good time."],
+                correct: 0,
+                explain: '"Saturday at four o\'clock is a good time." يعني "السبت الساعة أربعة ميعاد كويس.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Saturday at four o\'clock is a good time.', pr: 'ساترداي آت فور أوكلوك إز أ جود تايم', ar: 'السبت الساعة أربعة ميعاد كويس.' },
+            },
+            {
+                scene: 'المدرس طلب منك تجيب الكتاب:',
+                them: 'Please bring the math book to the first lesson.',
+                themAr: 'هات كتاب الحساب لأول حصة لو سمحت.',
+                choices: ["Thank you. My son will bring the book and a notebook.", "Thank you. My son will bring the book and notebook a.", "Thank you. My son will the book bring and a notebook."],
+                correct: 0,
+                explain: '"Thank you. My son will bring the book and a notebook." يعني "شكرًا. ابني هيجيب الكتاب وكراسة.". الترتيب الصح هو الجملة الأولى، والتانيتين ترتيب الكلمات فيهم غلط.',
+                phrase: { en: 'Thank you. My son will bring the book and a notebook.', pr: 'ثانك يو. ماي صن ويل برينج ذي بوك آند أ نوت بوك', ar: 'شكرًا. ابني هيجيب الكتاب وكراسة.' },
+            },
+        ],
+        phrases: [
+            { en: 'My son needs help with math this term.', pr: 'ماي صن نيدز هيلب ويذ ماث ذيس تيرم', ar: 'ابني محتاج مساعدة في الحساب الترم ده.' },
+            { en: 'Two lessons each week are enough.', pr: 'تو ليسنز إيتش ويك آر إيناف', ar: 'حصتين في الأسبوع كفاية.' },
+            { en: 'Saturday at four o\'clock is a good time.', pr: 'ساترداي آت فور أوكلوك إز أ جود تايم', ar: 'السبت الساعة أربعة ميعاد كويس.' },
+            { en: 'Thank you. My son will bring the book and a notebook.', pr: 'ثانك يو. ماي صن ويل برينج ذي بوك آند أ نوت بوك', ar: 'شكرًا. ابني هيجيب الكتاب وكراسة.' },
+        ],
+    },
 ];
 
 const quiz = [
