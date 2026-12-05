@@ -26000,6 +26000,57 @@ const lessons = [
             { en: 'Yes, dinner is on me.', pr: 'يس، دينر إز أون مي', ar: 'أيوه، العشا عليا.' },
         ],
     },
+    {
+        id: 'metrodelay',
+        number: 510,
+        title: 'تأخير المترو',
+        subtitle: 'تعتذر لزميلك عن التأخير',
+        intro: 'وصلت الشغل متأخر عشان المترو وقف. هتقول السبب، وتعترف إنك لازم تمشي بدري، وتسأل لو الاجتماع بدأ، وتوعد تعتذر. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'وصلت الشغل متأخر، وزميلك قال:',
+                them: 'You are late! What happened?',
+                themAr: 'إنت متأخر! إيه اللي حصل؟',
+                choices: ["The metro stopped for twenty minutes.", "Stopped the metro for twenty minutes.", "The metro for twenty minutes stopped."],
+                correct: 0,
+                explain: '"The metro stopped for twenty minutes." يعني "المترو وقف عشرين دقيقة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'The metro stopped for twenty minutes.', pr: 'ذا ميترو ستوبد فور توينتي مينيتس', ar: 'المترو وقف عشرين دقيقة.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Again? That is the third time.',
+                themAr: 'تاني؟ دي تالت مرة.',
+                choices: ["I know. I should leave earlier.", "Know I. Leave earlier should I.", "I know. Earlier I leave should."],
+                correct: 0,
+                explain: '"I know. I should leave earlier." يعني "عارف. المفروض أمشي بدري.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I know. I should leave earlier.', pr: 'آي نو. آي شود ليف إيرليير', ar: 'عارف. المفروض أمشي بدري.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'We saved you a seat.',
+                themAr: 'حجزنالك كرسي.',
+                choices: ["Thanks. Did the meeting start?", "Thanks. The meeting did start?", "Thanks. Start did the meeting?"],
+                correct: 0,
+                explain: '"Thanks. Did the meeting start?" يعني "شكرًا. الاجتماع بدأ؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thanks. Did the meeting start?', pr: 'ثانكس. ديد ذا ميتينج ستارت', ar: 'شكرًا. الاجتماع بدأ؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Ten minutes ago.',
+                themAr: 'من عشر دقايق.',
+                choices: ["I will apologise after it ends.", "I will after it ends apologise.", "After it ends I apologise will."],
+                correct: 0,
+                explain: '"I will apologise after it ends." يعني "هعتذر بعد ما يخلص.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I will apologise after it ends.', pr: 'آي ويل أبولوجايز آفتر إت إندز', ar: 'هعتذر بعد ما يخلص.' },
+            },
+        ],
+        phrases: [
+            { en: 'The metro stopped for twenty minutes.', pr: 'ذا ميترو ستوبد فور توينتي مينيتس', ar: 'المترو وقف عشرين دقيقة.' },
+            { en: 'I know. I should leave earlier.', pr: 'آي نو. آي شود ليف إيرليير', ar: 'عارف. المفروض أمشي بدري.' },
+            { en: 'Thanks. Did the meeting start?', pr: 'ثانكس. ديد ذا ميتينج ستارت', ar: 'شكرًا. الاجتماع بدأ؟' },
+            { en: 'I will apologise after it ends.', pr: 'آي ويل أبولوجايز آفتر إت إندز', ar: 'هعتذر بعد ما يخلص.' },
+        ],
+    },
 ];
 
 const quiz = [
