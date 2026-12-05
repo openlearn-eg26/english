@@ -26255,6 +26255,57 @@ const lessons = [
             { en: 'Thank you very much. I will wait over there.', pr: 'ثانك يو فيري ماتش. آي ويل ويت أوفر ذير', ar: 'شكراً جزيلاً. هستنى هناك.' },
         ],
     },
+    {
+        id: 'tripphotos',
+        number: 515,
+        title: 'صور الرحلة',
+        subtitle: 'تطلب من صاحبك يبعتلك الصور',
+        intro: 'صاحبك رجع من رحلة وصور كتير، وعايز يبعتهملك. هتطلب منه الصور، وتقول عايز كام واحدة، وتستنى لما النت يبقى أحسن، وتشكره لما توصل. عدد الصور في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'صاحبك رجع من السفر، وقالك:',
+                them: 'I took a lot of photos on the trip.',
+                themAr: 'صورت كتير في الرحلة.',
+                choices: ["Can you send them to me, please?", "Can you to me send them, please?", "Send can you them to me, please?"],
+                correct: 0,
+                explain: '"Can you send them to me, please?" يعني "ممكن تبعتهالي، لو سمحت؟". كلمة them بترجع على الصور، والجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Can you send them to me, please?', pr: 'كان يو سيند ذيم تو مي، بليز', ar: 'ممكن تبعتهالي، لو سمحت؟' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Sure. All of them?',
+                themAr: 'أكيد. كلهم؟',
+                choices: ["Just five or six of the best ones.", "Just five or six of the ones best.", "Five just or six of the best ones."],
+                correct: 0,
+                explain: '"Just five or six of the best ones." يعني "خمسة أو ستة بس من أحسنهم.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Just five or six of the best ones.', pr: 'جاست فايف أور سيكس أوف ذا بيست وَنز', ar: 'خمسة أو ستة بس من أحسنهم.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'All right. The internet is slow here.',
+                themAr: 'تمام. النت هنا بطيء.',
+                choices: ["No problem. Send them when you can.", "No problem. Send them when can you.", "Problem no. Them send when you can."],
+                correct: 0,
+                explain: '"No problem. Send them when you can." يعني "مفيش مشكلة. ابعتهم لما تقدر.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'No problem. Send them when you can.', pr: 'نو بروبلم. سيند ذيم وين يو كان', ar: 'مفيش مشكلة. ابعتهم لما تقدر.' },
+            },
+            {
+                scene: 'بعد شوية قالك:',
+                them: 'I sent them now. Did you get them?',
+                themAr: 'بعتهم دلوقتي. وصلوك؟',
+                choices: ["Yes, I got them. They are great, thank you.", "Yes, I them got. They great are, thank you.", "Yes, got I them. Great they are, thank you."],
+                correct: 0,
+                explain: '"Yes, I got them. They are great, thank you." يعني "أيوه وصلوني. تحفة، شكراً.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I got them. They are great, thank you.', pr: 'يس، آي جوت ذيم. ذي آر جريت، ثانك يو', ar: 'أيوه وصلوني. تحفة، شكراً.' },
+            },
+        ],
+        phrases: [
+            { en: 'Can you send them to me, please?', pr: 'كان يو سيند ذيم تو مي، بليز', ar: 'ممكن تبعتهالي، لو سمحت؟' },
+            { en: 'Just five or six of the best ones.', pr: 'جاست فايف أور سيكس أوف ذا بيست وَنز', ar: 'خمسة أو ستة بس من أحسنهم.' },
+            { en: 'No problem. Send them when you can.', pr: 'نو بروبلم. سيند ذيم وين يو كان', ar: 'مفيش مشكلة. ابعتهم لما تقدر.' },
+            { en: 'Yes, I got them. They are great, thank you.', pr: 'يس، آي جوت ذيم. ذي آر جريت، ثانك يو', ar: 'أيوه وصلوني. تحفة، شكراً.' },
+        ],
+    },
 ];
 
 const quiz = [
