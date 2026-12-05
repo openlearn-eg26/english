@@ -25694,6 +25694,57 @@ const lessons = [
             { en: 'That is fine. Please come now.', pr: 'ذات إز فاين. بليز كام ناو', ar: 'ده تمام. تعالى دلوقتي.' },
         ],
     },
+    {
+        id: 'coffeemachine',
+        number: 504,
+        title: 'ماكينة القهوة',
+        subtitle: 'تساعد زميلك في المطبخ',
+        intro: 'ماكينة القهوة في المكتب باظت، وزميلك مش عارف يعمل إيه. هتسأله لو حط مية، وتقول إنك هتشوف الفيشة، وتستنى دقيقة، وتشكره. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'ماكينة القهوة في المكتب مش شغالة، وزميلك قال:',
+                them: 'It is not working again.',
+                themAr: 'باظت تاني.',
+                choices: ["Did you put water in it?", "Did you put in it water?", "Did you water put in it?"],
+                correct: 0,
+                explain: '"Did you put water in it?" يعني "حطيت فيها مية؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Did you put water in it?', pr: 'ديد يو بوت ووتر إن إت', ar: 'حطيت فيها مية؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Yes, I did.',
+                themAr: 'أيوه حطيت.',
+                choices: ["Then let me check the plug.", "Then let me to check the plug.", "Then let check me the plug."],
+                correct: 0,
+                explain: '"Then let me check the plug." يعني "خليني أشوف الفيشة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Then let me check the plug.', pr: 'ذين ليت مي تشيك ذا بلاج', ar: 'خليني أشوف الفيشة.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Be careful, it is hot.',
+                themAr: 'خد بالك، سخنة.',
+                choices: ["I will wait a minute.", "I will waiting a minute.", "I will a minute wait."],
+                correct: 0,
+                explain: '"I will wait a minute." يعني "هستنى دقيقة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I will wait a minute.', pr: 'آي ويل ويت ا مينيت', ar: 'هستنى دقيقة.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'There, it works now.',
+                themAr: 'أهو اشتغلت.',
+                choices: ["Great. I owe you a coffee.", "Great. I owe a coffee you.", "Great. I you owe a coffee."],
+                correct: 0,
+                explain: '"Great. I owe you a coffee." يعني "عظيم. أنا مديون لك بقهوة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Great. I owe you a coffee.', pr: 'جريت. آي أو يو ا كوفي', ar: 'عظيم. أنا مديون لك بقهوة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Did you put water in it?', pr: 'ديد يو بوت ووتر إن إت', ar: 'حطيت فيها مية؟' },
+            { en: 'Then let me check the plug.', pr: 'ذين ليت مي تشيك ذا بلاج', ar: 'خليني أشوف الفيشة.' },
+            { en: 'I will wait a minute.', pr: 'آي ويل ويت ا مينيت', ar: 'هستنى دقيقة.' },
+            { en: 'Great. I owe you a coffee.', pr: 'جريت. آي أو يو ا كوفي', ar: 'عظيم. أنا مديون لك بقهوة.' },
+        ],
+    },
 ];
 
 const quiz = [
