@@ -26204,6 +26204,57 @@ const lessons = [
             { en: 'No, I insist. You helped me.', pr: 'نو، آي إنسيست. يو هيلبد مي', ar: 'لأ، لازم. إنت ساعدتني.' },
         ],
     },
+    {
+        id: 'birthcert',
+        number: 514,
+        title: 'شهادة ميلاد',
+        subtitle: 'تستخرج شهادة ميلاد من السجل المدني',
+        intro: 'رحت السجل المدني تستخرج شهادة ميلاد. هتقول للموظف عايز إيه، وتطلع البطاقة، وتسأل عن الاستمارة، وتعرف هياخد وقت قد إيه. المدة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'وقفت على شباك الموظف، فسألك:',
+                them: 'Good morning. What do you need?',
+                themAr: 'صباح الخير. عايز إيه؟',
+                choices: ["I would like a copy of my birth certificate, please.", "I like would a copy of my birth certificate, please.", "A copy I would like of my birth certificate, please."],
+                correct: 0,
+                explain: '"I would like a copy of my birth certificate, please." يعني "عايز نسخة من شهادة ميلادي، لو سمحت.". "I would like" أسلوب مؤدب في الطلب، والجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I would like a copy of my birth certificate, please.', pr: 'آي وود لايك أ كوبي أوف ماي بيرث سيرتيفيكيت، بليز', ar: 'عايز نسخة من شهادة ميلادي، لو سمحت.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Do you have your ID card with you?',
+                themAr: 'معاك البطاقة؟',
+                choices: ["Yes, here it is. Do I need to fill in a form?", "Yes, here it is. Do I to need fill in a form?", "Yes, here it is. Need do I to fill in a form?"],
+                correct: 0,
+                explain: '"Yes, here it is." يعني "أيوه، اهي.". و"Do I need to fill in a form?" يعني "لازم أملا استمارة؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, here it is. Do I need to fill in a form?', pr: 'يس، هير إت إز. دو آي نيد تو فيل إن أ فورم', ar: 'أيوه، اهي. لازم أملا استمارة؟' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Yes, this form. Write your name and address.',
+                themAr: 'أيوه، الاستمارة دي. اكتب اسمك وعنوانك.',
+                choices: ["All right. How long will it take?", "All right. How long it will take?", "All right. Will how long it take?"],
+                correct: 0,
+                explain: '"How long will it take?" يعني "هياخد وقت قد إيه؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'All right. How long will it take?', pr: 'أول رايت. هاو لونج ويل إت تيك', ar: 'تمام. هياخد وقت قد إيه؟' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'About twenty minutes. Please wait over there.',
+                themAr: 'حوالي عشرين دقيقة. استنى هناك.',
+                choices: ["Thank you very much. I will wait over there.", "Thank you very much. I will over there wait.", "Very much thank you. Over there I will wait."],
+                correct: 0,
+                explain: '"Thank you very much. I will wait over there." يعني "شكراً جزيلاً. هستنى هناك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you very much. I will wait over there.', pr: 'ثانك يو فيري ماتش. آي ويل ويت أوفر ذير', ar: 'شكراً جزيلاً. هستنى هناك.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like a copy of my birth certificate, please.', pr: 'آي وود لايك أ كوبي أوف ماي بيرث سيرتيفيكيت، بليز', ar: 'عايز نسخة من شهادة ميلادي، لو سمحت.' },
+            { en: 'Yes, here it is. Do I need to fill in a form?', pr: 'يس، هير إت إز. دو آي نيد تو فيل إن أ فورم', ar: 'أيوه، اهي. لازم أملا استمارة؟' },
+            { en: 'All right. How long will it take?', pr: 'أول رايت. هاو لونج ويل إت تيك', ar: 'تمام. هياخد وقت قد إيه؟' },
+            { en: 'Thank you very much. I will wait over there.', pr: 'ثانك يو فيري ماتش. آي ويل ويت أوفر ذير', ar: 'شكراً جزيلاً. هستنى هناك.' },
+        ],
+    },
 ];
 
 const quiz = [
