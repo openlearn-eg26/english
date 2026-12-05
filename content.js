@@ -26510,6 +26510,57 @@ const lessons = [
             { en: 'All right. I will do it now.', pr: 'أول رايت. آي ويل دو إت ناو', ar: 'تمام. هعملها دلوقتي.' },
         ],
     },
+    {
+        id: 'studybuddy',
+        number: 520,
+        title: 'مراجعة مع صاحبك',
+        subtitle: 'تذاكروا مع بعض للامتحان',
+        intro: 'قرب الامتحان وعايز تذاكر مع صاحبك. هتقول إنك مش جاهز، وتوافق على المراجعة معاه، وتحددوا ميعاد ومكان، وتشكره. المواعيد في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'قابلك صاحبك في الجامعة وسألك:',
+                them: 'Are you ready for the exam on Thursday?',
+                themAr: 'جاهز لامتحان الخميس؟',
+                choices: ["Not yet. I still have two chapters to read.", "Not yet. I still have two chapters read to.", "Not yet. Have I still two chapters to read."],
+                correct: 0,
+                explain: '"Not yet. I still have two chapters to read." يعني "لسه. فاضل عندي فصلين أقراهم.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Not yet. I still have two chapters to read.', pr: 'نوت يت. آي ستيو هاف تو تشابترز تو ريد', ar: 'لسه. فاضل عندي فصلين أقراهم.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Do you want to revise together?',
+                themAr: 'تحب نذاكر مع بعض؟',
+                choices: ["Yes, that would help a lot.", "Yes, that would a lot help.", "Yes, help would that a lot."],
+                correct: 0,
+                explain: '"Yes, that would help a lot." يعني "أيوه، ده هيساعد كتير.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, that would help a lot.', pr: 'يس، ذات وود هيلب أ لوت', ar: 'أيوه، ده هيساعد كتير.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Let us meet at the library at five.',
+                themAr: 'نتقابل في المكتبة الساعة خمسة.',
+                choices: ["Five is good. Can you bring your notes?", "Five is good. Can you your notes bring?", "Five good is. Bring can you your notes?"],
+                correct: 0,
+                explain: '"Five is good. Can you bring your notes?" يعني "خمسة مناسب. ممكن تجيب ملاحظاتك؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Five is good. Can you bring your notes?', pr: 'فايف إز جود. كان يو برينج يور نوتس', ar: 'خمسة مناسب. ممكن تجيب ملاحظاتك؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Sure. I will bring them.',
+                themAr: 'أكيد. هجيبهم.',
+                choices: ["Thank you. See you at five.", "Thank you. See you five at.", "Thank you. You see at five."],
+                correct: 0,
+                explain: '"Thank you. See you at five." يعني "شكراً. أشوفك الساعة خمسة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. See you at five.', pr: 'ثانك يو. سي يو آت فايف', ar: 'شكراً. أشوفك الساعة خمسة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Not yet. I still have two chapters to read.', pr: 'نوت يت. آي ستيو هاف تو تشابترز تو ريد', ar: 'لسه. فاضل عندي فصلين أقراهم.' },
+            { en: 'Yes, that would help a lot.', pr: 'يس، ذات وود هيلب أ لوت', ar: 'أيوه، ده هيساعد كتير.' },
+            { en: 'Five is good. Can you bring your notes?', pr: 'فايف إز جود. كان يو برينج يور نوتس', ar: 'خمسة مناسب. ممكن تجيب ملاحظاتك؟' },
+            { en: 'Thank you. See you at five.', pr: 'ثانك يو. سي يو آت فايف', ar: 'شكراً. أشوفك الساعة خمسة.' },
+        ],
+    },
 ];
 
 const quiz = [
