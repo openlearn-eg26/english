@@ -26765,6 +26765,57 @@ const lessons = [
             { en: 'Thank you. I will bring it to you tomorrow.', pr: 'ثانك يو. آي ويل برينج إت تو يو تومورو', ar: 'شكراً. هجيبهولك بكرة.' },
         ],
     },
+    {
+        id: 'fixphone',
+        number: 525,
+        title: 'صيانة موبايل',
+        subtitle: 'تصلح شاشة موبايل مكسورة',
+        intro: 'شاشتك اتكسرت ورايح محل صيانة. هتقول إيه اللي حصل، وتسأل لو ينفع يتصلح، وتعرف هيكلف كام، وتطلب فاتورة. السعر والميعاد في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'دخلت محل صيانة الموبايل، فسألك:',
+                them: 'Hello. How can I help you?',
+                themAr: 'أهلاً. أساعدك إزاي؟',
+                choices: ["My phone fell down, and the screen is broken.", "My phone fell down, and the screen broken is.", "My phone down fell, and the screen is broken."],
+                correct: 0,
+                explain: '"fell down" يعني وقع، و"the screen is broken" يعني الشاشة مكسورة: is بتيجي قبل الوصف. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'My phone fell down, and the screen is broken.', pr: 'ماي فون فيل داون، آند ذا سكرين إز بروكِن', ar: 'الموبايل وقع مني، والشاشة مكسورة.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'When did that happen?',
+                themAr: 'ده حصل إمتى؟',
+                choices: ["This morning, but it still works.", "This morning, but it works still.", "This morning, but it still work."],
+                correct: 0,
+                explain: 'still بتيجي قبل الفعل، والفعل بياخد s مع it: it still works. الجملة الأولى هي الصح، والتانيتين غلط في الترتيب أو في الفعل.',
+                phrase: { en: 'This morning, but it still works.', pr: 'ذيس مورنينج، بات إت ستيل ووركس', ar: 'النهاردة الصبح، بس لسه شغال.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'I can fix it, but I need one day.',
+                themAr: 'أقدر أصلحه، بس محتاج يوم.',
+                choices: ["How much will it cost?", "How much it will cost?", "How much will cost it?"],
+                correct: 0,
+                explain: 'السؤال عن السعر في المستقبل: How much will it cost? الترتيب will بعدين it بعدين cost. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'How much will it cost?', pr: 'هاو ماتش ويل إت كوست', ar: 'هيكلف كام؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'About six hundred pounds. Leave it with me until tomorrow.',
+                themAr: 'حوالي ستمية جنيه. سيبه معايا لبكرة.',
+                choices: ["That is fine. Can I have a receipt, please?", "That is fine. Can I have receipt a, please?", "That is fine. Can have I a receipt, please?"],
+                correct: 0,
+                explain: '"Can I have a receipt?" يعني ممكن فاتورة؟ الترتيب can بعدين I بعدين have، والـa بتيجي قبل الاسم. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That is fine. Can I have a receipt, please?', pr: 'ذات إز فاين. كان آي هاف أ ريسيت، بليز', ar: 'ده تمام. ممكن فاتورة لو سمحت؟' },
+            },
+        ],
+        phrases: [
+            { en: 'My phone fell down, and the screen is broken.', pr: 'ماي فون فيل داون، آند ذا سكرين إز بروكِن', ar: 'الموبايل وقع مني، والشاشة مكسورة.' },
+            { en: 'This morning, but it still works.', pr: 'ذيس مورنينج، بات إت ستيل ووركس', ar: 'النهاردة الصبح، بس لسه شغال.' },
+            { en: 'How much will it cost?', pr: 'هاو ماتش ويل إت كوست', ar: 'هيكلف كام؟' },
+            { en: 'That is fine. Can I have a receipt, please?', pr: 'ذات إز فاين. كان آي هاف أ ريسيت، بليز', ar: 'ده تمام. ممكن فاتورة لو سمحت؟' },
+        ],
+    },
 ];
 
 const quiz = [
