@@ -27071,6 +27071,57 @@ const lessons = [
             { en: 'Thank you. See you on Tuesday at six.', pr: 'ثانك يو. سي يو أون تيوزداي أت سيكس', ar: 'شكراً. أشوفك الثلاثاء الساعة ستة.' },
         ],
     },
+    {
+        id: 'wrongorderfix',
+        number: 531,
+        title: 'الطلب غلط',
+        subtitle: 'تطلب من المطعم يغير الطلب',
+        intro: 'الويتر جابلك طلب غلط. هتقول له إنك طلبت حاجة تانية، وتقوله إنك تقدر تستنى، وتطلب ماية، وتقوله إنها حصلت عادي. الأكل والكميات في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'الويتر جاب الطلب، بس هو مش اللي طلبته:',
+                them: 'Here is your chicken sandwich.',
+                themAr: 'اتفضل ساندوتش الفراخ.',
+                choices: ["Sorry, I ordered the beef sandwich, not the chicken.", "Sorry, I ordered the beef sandwich, not chicken the.", "Sorry, I the beef sandwich ordered, not the chicken."],
+                correct: 0,
+                explain: 'الترتيب: I ordered بعدين the beef sandwich، وبعدين not the chicken. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Sorry, I ordered the beef sandwich, not the chicken.', pr: 'سوري، آي أوردرد ذا بيف ساندويتش، نوت ذا تشيكن', ar: 'معلش، أنا طلبت ساندوتش لحمة مش فراخ.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'I am sorry. Let me check the order.',
+                themAr: 'معلش. خليني أبص على الطلب.',
+                choices: ["No problem. I can wait a few minutes.", "No problem. I can a few minutes wait.", "No problem. I wait can a few minutes."],
+                correct: 0,
+                explain: 'بعد can بنحط الفعل على طول: can wait، وبعدها a few minutes. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'No problem. I can wait a few minutes.', pr: 'نو بروبلم. آي كان ويت أ فيو مينتس', ar: 'مفيش مشكلة. أقدر أستنى كام دقيقة.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'The kitchen will make the right one now.',
+                themAr: 'المطبخ هيعمل الطلب الصح دلوقتي.',
+                choices: ["Thank you. Can I have some water, please?", "Thank you. Can I have water some, please?", "Thank you. Can have I some water, please?"],
+                correct: 0,
+                explain: '"Can I have some water?" يعني ممكن ماية؟ الترتيب can بعدين I بعدين have، وsome بتيجي قبل الاسم. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. Can I have some water, please?', pr: 'ثانك يو. كان آي هاف سام ووتَر، بليز', ar: 'شكراً. ممكن ماية لو سمحت؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Of course. Here you are. Sorry again for the mistake.',
+                themAr: 'أكيد. اتفضل. معلش تاني على الغلطة.',
+                choices: ["That is okay. It happens.", "That is okay. It happen.", "That is okay. Happens it."],
+                correct: 0,
+                explain: '"It happens" يعني بيحصل عادي. الفعل بياخد s مع it، والترتيب it بعدين happens. الجملة الأولى هي الصح، والتانيتين غلط.',
+                phrase: { en: 'That is okay. It happens.', pr: 'ذات إز أوكيه. إت هابنز', ar: 'عادي. بيحصل.' },
+            },
+        ],
+        phrases: [
+            { en: 'Sorry, I ordered the beef sandwich, not the chicken.', pr: 'سوري، آي أوردرد ذا بيف ساندويتش، نوت ذا تشيكن', ar: 'معلش، أنا طلبت ساندوتش لحمة مش فراخ.' },
+            { en: 'No problem. I can wait a few minutes.', pr: 'نو بروبلم. آي كان ويت أ فيو مينتس', ar: 'مفيش مشكلة. أقدر أستنى كام دقيقة.' },
+            { en: 'Thank you. Can I have some water, please?', pr: 'ثانك يو. كان آي هاف سام ووتَر، بليز', ar: 'شكراً. ممكن ماية لو سمحت؟' },
+            { en: 'That is okay. It happens.', pr: 'ذات إز أوكيه. إت هابنز', ar: 'عادي. بيحصل.' },
+        ],
+    },
 ];
 
 const quiz = [
