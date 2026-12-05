@@ -27173,6 +27173,57 @@ const lessons = [
             { en: 'Okay. Can I pay by card?', pr: 'أوكيه. كان آي باي باي كارد', ar: 'تمام. أقدر أدفع بالكارت؟' },
         ],
     },
+    {
+        id: 'airportbagdrop',
+        number: 533,
+        title: 'تسجيل الوصول في المطار',
+        subtitle: 'تسجل الوصول وتشيّك الشنطة',
+        intro: 'في المطار عند الكاونتر: هتطلع الباسبور ورقم الحجز، وتقول عندك كام شنطة، وتختار كرسي الشباك، وتسأل عن البوابة والطابور. الأرقام والمواعيد في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'موظف الكاونتر في المطار قالك:',
+                them: 'Good morning. May I see your passport, please?',
+                themAr: 'صباح الخير. ممكن أشوف الباسبور؟',
+                choices: ["Here it is. My booking reference is on my phone.", "Here is. My booking reference is on my phone.", "Here it is. My booking reference on my phone."],
+                correct: 0,
+                explain: 'بنقول here it is وفيها it، ولازم فعل is قبل on my phone. الجملة الأولى هي الصح، والتانية ناقصة it، والتالتة ناقصة is.',
+                phrase: { en: 'Here it is. My booking reference is on my phone.', pr: 'هير إت إز. ماي بوكينج ريفرنس إز أون ماي فون', ar: 'اتفضل. رقم الحجز بتاعي على الموبايل.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Thank you. How many bags are you checking in today?',
+                themAr: 'شكراً. بتسجل كام شنطة النهاردة؟',
+                choices: ["Just this one bag, please.", "Just one this bag, please.", "Just this one bags, please."],
+                correct: 0,
+                explain: 'الترتيب this بعدين one بعدين bag، ومع one الاسم بيبقى مفرد من غير s. الجملة الأولى هي الصح، والتانية ترتيبها غلط، والتالتة فيها bags مع one.',
+                phrase: { en: 'Just this one bag, please.', pr: 'جاست ذيس وان باج، بليز', ar: 'الشنطة دي بس لو سمحت.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Would you like a window seat or an aisle seat?',
+                themAr: 'عايز كرسي شباك ولا كرسي ممر؟',
+                choices: ["A window seat, please.", "A seat window, please.", "A window seats, please."],
+                correct: 0,
+                explain: 'بنقول window seat: الكلمة الأولى بتوصف التانية، ومع a الاسم بيبقى مفرد. الجملة الأولى هي الصح، والتانية ترتيبها غلط، والتالتة فيها seats.',
+                phrase: { en: 'A window seat, please.', pr: 'أ ويندو سيت، بليز', ar: 'كرسي شباك لو سمحت.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Your gate is twenty two. Boarding starts at eight thirty.',
+                themAr: 'البوابة رقم اتنين وعشرين. البوردنغ بيبدأ تمانية ونص.',
+                choices: ["Thank you. Is this the right queue for the gate?", "Thank you. This is the right queue for the gate?", "Thank you. Is this right queue for the gate the?"],
+                correct: 0,
+                explain: 'السؤال بيبدأ بـIs، والترتيب: is بعدين this بعدين the right queue. الجملة الأولى هي الصح، والتانية ناقصة Is، والتالتة ترتيبها غلط.',
+                phrase: { en: 'Thank you. Is this the right queue for the gate?', pr: 'ثانك يو. إز ذيس ذا رايت كيو فور ذا جيت', ar: 'شكراً. ده الطابور الصح للبوابة؟' },
+            },
+        ],
+        phrases: [
+            { en: 'Here it is. My booking reference is on my phone.', pr: 'هير إت إز. ماي بوكينج ريفرنس إز أون ماي فون', ar: 'اتفضل. رقم الحجز بتاعي على الموبايل.' },
+            { en: 'Just this one bag, please.', pr: 'جاست ذيس وان باج، بليز', ar: 'الشنطة دي بس لو سمحت.' },
+            { en: 'A window seat, please.', pr: 'أ ويندو سيت، بليز', ar: 'كرسي شباك لو سمحت.' },
+            { en: 'Thank you. Is this the right queue for the gate?', pr: 'ثانك يو. إز ذيس ذا رايت كيو فور ذا جيت', ar: 'شكراً. ده الطابور الصح للبوابة؟' },
+        ],
+    },
 ];
 
 const quiz = [
