@@ -26357,6 +26357,57 @@ const lessons = [
             { en: 'Thank you. I will send it on Tuesday morning.', pr: 'ثانك يو. آي ويل سيند إت أون تيوزداي مورنينج', ar: 'شكراً. هبعتها صباح الثلاثاء.' },
         ],
     },
+    {
+        id: 'payback',
+        number: 517,
+        title: 'ترجيع سلفة',
+        subtitle: 'ترجّع فلوس لصاحبك سلفها',
+        intro: 'صاحبك سلفك فلوس من أسبوع، ورحت ترجعهاله. هتقول إنك جاي ترجع الفلوس، وتطمنه إنك مش محتاجها، وتشكره إنه ساعدك. المبلغ في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'فتحلك باب البيت وقال:',
+                them: 'Oh, hi. I did not expect you today.',
+                themAr: 'أهلاً. مكنتش متوقعك النهاردة.',
+                choices: ["I came to give you back the money I borrowed.", "I came to give back you the money I borrowed.", "Came I to give you back the money I borrowed."],
+                correct: 0,
+                explain: '"I came to give you back the money I borrowed." يعني "جيت أرجّعلك الفلوس اللي سلفتها.". give you back ترتيبها كده، والجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I came to give you back the money I borrowed.', pr: 'آي كيم تو جيف يو باك ذا موني آي بورود', ar: 'جيت أرجّعلك الفلوس اللي سلفتها.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'There was no hurry, really.',
+                themAr: 'مكنش فيه داعي تستعجل، بجد.',
+                choices: ["I know, but I do not like to keep it long.", "I know, but I do not like to keep long it.", "Know I, but like I do not to keep it long."],
+                correct: 0,
+                explain: '"I know, but I do not like to keep it long." يعني "عارف، بس مش بحب أخليها معايا كتير.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I know, but I do not like to keep it long.', pr: 'آي نو، بات آي دو نوت لايك تو كيب إت لونج', ar: 'عارف، بس مش بحب أخليها معايا كتير.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Thank you. Are you sure you do not need it?',
+                themAr: 'شكراً. متأكد إنك مش محتاجها؟',
+                choices: ["Yes, I am sure. Here it is.", "Yes, I sure am. Here it is.", "Yes, am I sure. Here is it."],
+                correct: 0,
+                explain: '"Yes, I am sure. Here it is." يعني "أيوه متأكد. اهي الفلوس.". بنقول Here it is مش Here is it. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I am sure. Here it is.', pr: 'يس، آي آم شور. هير إت إز', ar: 'أيوه متأكد. اهي الفلوس.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Thank you. That was fast.',
+                themAr: 'شكراً. ده كان سريع.',
+                choices: ["You helped me a lot. Call me if you need anything.", "You helped a lot me. Call me if you need anything.", "You a lot helped me. Call me anything if you need."],
+                correct: 0,
+                explain: '"You helped me a lot. Call me if you need anything." يعني "إنت ساعدتني كتير. كلمني لو احتجت أي حاجة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'You helped me a lot. Call me if you need anything.', pr: 'يو هيلبد مي أ لوت. كول مي إف يو نيد إنيثينج', ar: 'إنت ساعدتني كتير. كلمني لو احتجت أي حاجة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I came to give you back the money I borrowed.', pr: 'آي كيم تو جيف يو باك ذا موني آي بورود', ar: 'جيت أرجّعلك الفلوس اللي سلفتها.' },
+            { en: 'I know, but I do not like to keep it long.', pr: 'آي نو، بات آي دو نوت لايك تو كيب إت لونج', ar: 'عارف، بس مش بحب أخليها معايا كتير.' },
+            { en: 'Yes, I am sure. Here it is.', pr: 'يس، آي آم شور. هير إت إز', ar: 'أيوه متأكد. اهي الفلوس.' },
+            { en: 'You helped me a lot. Call me if you need anything.', pr: 'يو هيلبد مي أ لوت. كول مي إف يو نيد إنيثينج', ar: 'إنت ساعدتني كتير. كلمني لو احتجت أي حاجة.' },
+        ],
+    },
 ];
 
 const quiz = [
