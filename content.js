@@ -26051,6 +26051,57 @@ const lessons = [
             { en: 'I will apologise after it ends.', pr: 'آي ويل أبولوجايز آفتر إت إندز', ar: 'هعتذر بعد ما يخلص.' },
         ],
     },
+    {
+        id: 'pickfilm',
+        number: 511,
+        title: 'اختيار فيلم',
+        subtitle: 'تسأل عن الفيلم والتذاكر',
+        intro: 'رحت السينما مع أصحابك. هتقول عايزين فيلم إيه، وتسأل لو إنجليزي بترجمة، وتطلب تذكرتين، وتوافق على الصف. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'رحت السينما مع أصحابك، فسألك الموظف:',
+                them: 'What would you like to watch?',
+                themAr: 'تحبوا تتفرجوا على إيه؟',
+                choices: ["Something funny, please. We have had a long week.", "Funny something, please. A long week we have had.", "Something funny, please. We had a week long have."],
+                correct: 0,
+                explain: '"Something funny, please. We have had a long week." يعني "حاجة مضحكة، لو سمحت. كان أسبوع طويل.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Something funny, please. We have had a long week.', pr: 'سامثينج فاني، بليز. وي هاف هاد ا لونج ويك', ar: 'حاجة مضحكة، لو سمحت. كان أسبوع طويل.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'This one starts at seven.',
+                themAr: 'ده بيبدأ الساعة سبعة.',
+                choices: ["Is it in English with Arabic subtitles?", "It is in English with Arabic subtitles is?", "In English is it with subtitles Arabic?"],
+                correct: 0,
+                explain: '"Is it in English with Arabic subtitles?" يعني "إنجليزي وبتترجمة عربي؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Is it in English with Arabic subtitles?', pr: 'إز إت إن إنجليش ويذ أرابيك سابتايتلز', ar: 'إنجليزي وبتترجمة عربي؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Yes, it is.',
+                themAr: 'أيوه.',
+                choices: ["Then two tickets, please.", "Two tickets then, please it.", "Then please two tickets it."],
+                correct: 0,
+                explain: '"Then two tickets, please." يعني "يبقى تذكرتين، لو سمحت.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Then two tickets, please.', pr: 'ذين تو تيكيتس، بليز', ar: 'يبقى تذكرتين، لو سمحت.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Row F, is that all right?',
+                themAr: 'الصف السادس، تمام كده؟',
+                choices: ["Perfect. Thank you.", "Thank perfect you.", "You perfect thank."],
+                correct: 0,
+                explain: '"Perfect. Thank you." يعني "تمام. شكرًا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Perfect. Thank you.', pr: 'بيرفكت. ثانك يو', ar: 'تمام. شكرًا.' },
+            },
+        ],
+        phrases: [
+            { en: 'Something funny, please. We have had a long week.', pr: 'سامثينج فاني، بليز. وي هاف هاد ا لونج ويك', ar: 'حاجة مضحكة، لو سمحت. كان أسبوع طويل.' },
+            { en: 'Is it in English with Arabic subtitles?', pr: 'إز إت إن إنجليش ويذ أرابيك سابتايتلز', ar: 'إنجليزي وبتترجمة عربي؟' },
+            { en: 'Then two tickets, please.', pr: 'ذين تو تيكيتس، بليز', ar: 'يبقى تذكرتين، لو سمحت.' },
+            { en: 'Perfect. Thank you.', pr: 'بيرفكت. ثانك يو', ar: 'تمام. شكرًا.' },
+        ],
+    },
 ];
 
 const quiz = [
