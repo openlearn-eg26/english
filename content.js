@@ -26561,6 +26561,57 @@ const lessons = [
             { en: 'Thank you. See you at five.', pr: 'ثانك يو. سي يو آت فايف', ar: 'شكراً. أشوفك الساعة خمسة.' },
         ],
     },
+    {
+        id: 'holditem',
+        number: 521,
+        title: 'احتفظ بالحاجة',
+        subtitle: 'تطلب من المحل يحفظلك الحاجة',
+        intro: 'عجبتك جاكيت في محل بس مش معاك فلوس كفاية، فطلبت من البائع يحفظهالك لبكرة. هتطلب منه يحفظها، وتسأل عن ميعاد القفل، وتشكره. الاسم والميعاد في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'دخلت المحل، فسألك البائع:',
+                them: 'Can I help you with anything?',
+                themAr: 'أساعدك في حاجة؟',
+                choices: ["Yes, I like this jacket, but I do not have enough money today.", "Yes, I like this jacket, but I do not have money enough today.", "Yes, I like this jacket, but do not I have enough money today."],
+                correct: 0,
+                explain: '"I do not have enough money today" يعني "معايا فلوس مش كفاية النهاردة". enough بتيجي قبل الاسم، والجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I like this jacket, but I do not have enough money today.', pr: 'يس، آي لايك ذيس جاكيت، بات آي دو نوت هاف إناف موني توداي', ar: 'أيوه عجبني الجاكيت ده، بس معايا فلوس مش كفاية النهاردة.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Do you want to pay part of it now?',
+                themAr: 'تحب تدفع جزء دلوقتي؟',
+                choices: ["Can you keep it for me until tomorrow?", "Can you keep it for tomorrow until me?", "Keep can you it for me until tomorrow?"],
+                correct: 0,
+                explain: '"Can you keep it for me until tomorrow?" يعني "ممكن تحفظهالي لبكرة؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Can you keep it for me until tomorrow?', pr: 'كان يو كيب إت فور مي أنتِل تومورو', ar: 'ممكن تحفظهالي لبكرة؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Sure. We can hold it for one day.',
+                themAr: 'أكيد. نقدر نحفظها يوم واحد.',
+                choices: ["Great. What time do you close?", "Great. What time you do close?", "Great. What do time you close?"],
+                correct: 0,
+                explain: '"What time do you close?" يعني "بتقفلوا الساعة كام؟". السؤال بـ what time، والجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Great. What time do you close?', pr: 'جريت. وات تايم دو يو كلوز', ar: 'تمام. بتقفلوا الساعة كام؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'At nine. Ask for me. My name is Ahmed.',
+                themAr: 'الساعة تسعة. اسأل عني، اسمي أحمد.',
+                choices: ["Thank you, Ahmed. I will come before nine.", "Thank you, Ahmed. I will come nine before.", "Thank you, Ahmed. Come will I before nine."],
+                correct: 0,
+                explain: '"Thank you, Ahmed. I will come before nine." يعني "شكراً يا أحمد. هجيلك قبل تسعة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you, Ahmed. I will come before nine.', pr: 'ثانك يو، أحمد. آي ويل كام بيفور ناين', ar: 'شكراً يا أحمد. هجيلك قبل تسعة.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I like this jacket, but I do not have enough money today.', pr: 'يس، آي لايك ذيس جاكيت، بات آي دو نوت هاف إناف موني توداي', ar: 'أيوه عجبني الجاكيت ده، بس معايا فلوس مش كفاية النهاردة.' },
+            { en: 'Can you keep it for me until tomorrow?', pr: 'كان يو كيب إت فور مي أنتِل تومورو', ar: 'ممكن تحفظهالي لبكرة؟' },
+            { en: 'Great. What time do you close?', pr: 'جريت. وات تايم دو يو كلوز', ar: 'تمام. بتقفلوا الساعة كام؟' },
+            { en: 'Thank you, Ahmed. I will come before nine.', pr: 'ثانك يو، أحمد. آي ويل كام بيفور ناين', ar: 'شكراً يا أحمد. هجيلك قبل تسعة.' },
+        ],
+    },
 ];
 
 const quiz = [
