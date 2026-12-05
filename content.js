@@ -26817,7 +26817,7 @@ const lessons = [
         ],
     },
     {
-        id: 'borrowbook',
+        id: 'borrowbookagain',
         number: 526,
         title: 'استعارة كتاب',
         subtitle: 'تستعير كتاب من المكتبة',
