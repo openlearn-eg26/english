@@ -1165,7 +1165,11 @@
         if (!lesson) return home();
         const stored = P.lessons[lesson.id];
         app.innerHTML = '';
-        app.appendChild(pageHead(lesson.title, 'الدرس ' + lesson.number + ' من ' + lessons.length + ': ' + lesson.subtitle));
+        const lh = pageHead(lesson.title, lesson.subtitle);
+        const meta = el('p', 'page-meta', 'الدرس ' + lesson.number + ' من ' + lessons.length);
+        const subEl = lh.querySelector('.page-sub');
+        if (subEl) lh.insertBefore(meta, subEl); else lh.appendChild(meta);
+        app.appendChild(lh);
         const main = el('div', 'main-col');
         main.appendChild(el('p', 'lead', lesson.intro));
         if (stored) main.appendChild(el('p', 'caption', 'خلصت الدرس ده قبل كده: ' + stored.score + ' من ' + lesson.steps.length + ' صح من أول مرة. تقدر تعيده في أي وقت.'));
