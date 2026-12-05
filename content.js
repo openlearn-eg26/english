@@ -25643,6 +25643,57 @@ const lessons = [
             { en: 'Fine. Please call me when it is ready.', pr: 'فاين. بليز كول مي وين إت إز ريدي', ar: 'تمام. كلمني لما يخلص.' },
         ],
     },
+    {
+        id: 'lockedout',
+        number: 503,
+        title: 'قفلت على نفسك برة',
+        subtitle: 'تطلب نجار يفتحلك الباب',
+        intro: 'قفلت على نفسك برة الشقة وطلبت نجار. هتقول اللي حصل، وتقول المفتاح الاحتياطي فين، وتسأل عن التكلفة، وتطلبه ييجي. السعر في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'قفلت على نفسك برة الشقة، والنجار سألك:',
+                them: 'What happened?',
+                themAr: 'إيه اللي حصل؟',
+                choices: ["I locked myself out of my flat.", "I locked out myself of my flat.", "I locked myself of my flat out."],
+                correct: 0,
+                explain: '"I locked myself out of my flat." يعني "قفلت على نفسي برة الشقة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I locked myself out of my flat.', pr: 'آي لوكد مايسيلف آوت أوف ماي فلات', ar: 'قفلت على نفسي برة الشقة.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Do you have a spare key?',
+                themAr: 'معاك مفتاح احتياطي؟',
+                choices: ["My brother has one, but he is not in Cairo.", "My brother has one, but he not is in Cairo.", "My brother one has, but he is not in Cairo."],
+                correct: 0,
+                explain: '"My brother has one, but he is not in Cairo." يعني "أخويا معاه واحد، بس هو مش في القاهرة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'My brother has one, but he is not in Cairo.', pr: 'ماي براذر هاز وان، بات هي إز نوت إن كايرو', ar: 'أخويا معاه واحد، بس هو مش في القاهرة.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'I can open it for you.',
+                themAr: 'أقدر أفتحهولك.',
+                choices: ["How much will that cost?", "How much it will cost?", "How much will cost it?"],
+                correct: 0,
+                explain: '"How much will that cost?" يعني "هيكلف كام؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'How much will that cost?', pr: 'هاو ماتش ويل إت كوست', ar: 'هيكلف كام؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'One hundred pounds.',
+                themAr: 'مية جنيه.',
+                choices: ["That is fine. Please come now.", "That is fine. Please come it now.", "That fine is. Please come now."],
+                correct: 0,
+                explain: '"That is fine. Please come now." يعني "ده تمام. تعالى دلوقتي.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That is fine. Please come now.', pr: 'ذات إز فاين. بليز كام ناو', ar: 'ده تمام. تعالى دلوقتي.' },
+            },
+        ],
+        phrases: [
+            { en: 'I locked myself out of my flat.', pr: 'آي لوكد مايسيلف آوت أوف ماي فلات', ar: 'قفلت على نفسي برة الشقة.' },
+            { en: 'My brother has one, but he is not in Cairo.', pr: 'ماي براذر هاز وان، بات هي إز نوت إن كايرو', ar: 'أخويا معاه واحد، بس هو مش في القاهرة.' },
+            { en: 'How much will that cost?', pr: 'هاو ماتش ويل إت كوست', ar: 'هيكلف كام؟' },
+            { en: 'That is fine. Please come now.', pr: 'ذات إز فاين. بليز كام ناو', ar: 'ده تمام. تعالى دلوقتي.' },
+        ],
+    },
 ];
 
 const quiz = [
