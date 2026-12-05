@@ -26153,6 +26153,57 @@ const lessons = [
             { en: 'Yes, that is perfect. How much is it?', pr: 'يس، ذات إز بيرفكت. هاو ماتش إز إت', ar: 'أيوه، ده تمام. الحساب كام؟' },
         ],
     },
+    {
+        id: 'borrowsugar',
+        number: 513,
+        title: 'سلفة سكر',
+        subtitle: 'تطلب من جارك حاجة صغيرة',
+        intro: 'محتاج سكر ولسه بدري على السوق، فهتخبط على جارك. هتطلب منه، وتقول محتاج قد إيه، وتوعد ترجعه، وتصمم ترجعه. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'خبطت على باب جارك، فقال:',
+                them: 'Oh, hello. Is everything all right?',
+                themAr: 'أهلا. فيه حاجة؟',
+                choices: ["Sorry to bother you. Do you have any sugar?", "Bother sorry you to. Any sugar do you have?", "Sorry you to bother. Have you any do sugar?"],
+                correct: 0,
+                explain: '"Sorry to bother you. Do you have any sugar?" يعني "آسف أزعجك. عندك سكر؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Sorry to bother you. Do you have any sugar?', pr: 'سوري تو باذر يو. دو يو هاف إني شوجر', ar: 'آسف أزعجك. عندك سكر؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Of course. How much do you need?',
+                themAr: 'طبعًا. محتاج قد إيه؟',
+                choices: ["Just two spoons, if you have it.", "Two just spoons, if have you it.", "Spoons two just, if it you have."],
+                correct: 0,
+                explain: '"Just two spoons, if you have it." يعني "معلقتين بس، لو عندك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Just two spoons, if you have it.', pr: 'جاست تو سبونز، إف يو هاف إت', ar: 'معلقتين بس، لو عندك.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Here you are.',
+                themAr: 'اتفضل.',
+                choices: ["Thank you. I will bring it back tomorrow.", "Thank you. Bring will I it back tomorrow.", "You thank. It back tomorrow I will bring."],
+                correct: 0,
+                explain: '"Thank you. I will bring it back tomorrow." يعني "شكرًا. هرجعهولك بكرة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. I will bring it back tomorrow.', pr: 'ثانك يو. آي ويل برينج إت باك تومورو', ar: 'شكرًا. هرجعهولك بكرة.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'No need, really.',
+                themAr: 'مش لازم، بجد.',
+                choices: ["No, I insist. You helped me.", "No, insist I. Me you helped.", "I no insist. Helped you me."],
+                correct: 0,
+                explain: '"No, I insist. You helped me." يعني "لأ، لازم. إنت ساعدتني.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'No, I insist. You helped me.', pr: 'نو، آي إنسيست. يو هيلبد مي', ar: 'لأ، لازم. إنت ساعدتني.' },
+            },
+        ],
+        phrases: [
+            { en: 'Sorry to bother you. Do you have any sugar?', pr: 'سوري تو باذر يو. دو يو هاف إني شوجر', ar: 'آسف أزعجك. عندك سكر؟' },
+            { en: 'Just two spoons, if you have it.', pr: 'جاست تو سبونز، إف يو هاف إت', ar: 'معلقتين بس، لو عندك.' },
+            { en: 'Thank you. I will bring it back tomorrow.', pr: 'ثانك يو. آي ويل برينج إت باك تومورو', ar: 'شكرًا. هرجعهولك بكرة.' },
+            { en: 'No, I insist. You helped me.', pr: 'نو، آي إنسيست. يو هيلبد مي', ar: 'لأ، لازم. إنت ساعدتني.' },
+        ],
+    },
 ];
 
 const quiz = [
