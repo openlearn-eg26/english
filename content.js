@@ -27275,6 +27275,57 @@ const lessons = [
             { en: 'How much is the postage?', pr: 'هاو ماتش إز ذا بوستيج', ar: 'الشحن بكام؟' },
         ],
     },
+    {
+        id: 'bankbalance',
+        number: 535,
+        title: 'في البنك',
+        subtitle: 'تسأل عن رصيدك وتحوّل فلوس',
+        intro: 'في البنك: هتسأل عن رصيدك، وتطلع الكارت، وتحوّل فلوس لأخوك، وتسأل عن العمولة. الأرقام والأسماء في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'الموظف في البنك قالك:',
+                them: 'Good morning. How can I help you today?',
+                themAr: 'صباح الخير. أساعدك في إيه النهاردة؟',
+                choices: ["I would like to check my balance, please.", "I would like check my balance, please.", "I would like to checking my balance, please."],
+                correct: 0,
+                explain: 'بعد would like بنحط to والفعل الأساسي: would like to check. الجملة الأولى هي الصح، والتانية ناقصة to، والتالتة فيها checking بعد to.',
+                phrase: { en: 'I would like to check my balance, please.', pr: 'آي وود لايك تو تشيك ماي بالانس، بليز', ar: 'عايز أعرف الرصيد بتاعي لو سمحت.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Sure. Can I have your card, please?',
+                themAr: 'أكيد. ممكن الكارت؟',
+                choices: ["Here you are.", "Here you is.", "Here are you."],
+                correct: 0,
+                explain: 'لما بتدي حاجة لحد بتقول here you are. الجملة الأولى هي الصح، والتانية فيها is، والتالتة ترتيبها غلط.',
+                phrase: { en: 'Here you are.', pr: 'هير يو آر', ar: 'اتفضل.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Your balance is two thousand pounds.',
+                themAr: 'الرصيد بتاعك ألفين جنيه.',
+                choices: ["I would also like to send money to my brother.", "I would also like send money to my brother.", "I would also like to send to my brother money."],
+                correct: 0,
+                explain: 'بنقول would like to send، والترتيب send money بعدين to my brother. الجملة الأولى هي الصح، والتانية ناقصة to، والتالتة ترتيبها غلط.',
+                phrase: { en: 'I would also like to send money to my brother.', pr: 'آي وود أولسو لايك تو سيند ماني تو ماي براذر', ar: 'كمان عايز أحوّل فلوس لأخويا.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Fill in this form with his account number.',
+                themAr: 'املا الفورم ده برقم حسابه.',
+                choices: ["Is there a fee for the transfer?", "Is there fee for the transfer?", "Is there a fee to the transfer?"],
+                correct: 0,
+                explain: 'بنقول a fee for the transfer. الجملة الأولى هي الصح، والتانية ناقصة a، والتالتة فيها to بدل for.',
+                phrase: { en: 'Is there a fee for the transfer?', pr: 'إز ذير أ في فور ذا ترانسفير', ar: 'في عمولة على التحويل؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like to check my balance, please.', pr: 'آي وود لايك تو تشيك ماي بالانس، بليز', ar: 'عايز أعرف الرصيد بتاعي لو سمحت.' },
+            { en: 'Here you are.', pr: 'هير يو آر', ar: 'اتفضل.' },
+            { en: 'I would also like to send money to my brother.', pr: 'آي وود أولسو لايك تو سيند ماني تو ماي براذر', ar: 'كمان عايز أحوّل فلوس لأخويا.' },
+            { en: 'Is there a fee for the transfer?', pr: 'إز ذير أ في فور ذا ترانسفير', ar: 'في عمولة على التحويل؟' },
+        ],
+    },
 ];
 
 const quiz = [
