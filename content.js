@@ -26918,6 +26918,57 @@ const lessons = [
             { en: 'Sure. Thank you for your help.', pr: 'شور. ثانك يو فور يور هيلب', ar: 'تمام. شكراً على مساعدتك.' },
         ],
     },
+    {
+        id: 'prescription',
+        number: 528,
+        title: 'الصيدلية',
+        subtitle: 'تصرف روشتة من الصيدلية',
+        intro: 'رحت الصيدلية تصرف روشتة. هتقول معاك روشتة، وتسأل لو الدوا موجود، وتسأل عن تمنه، وتسأل الدكتور كتب كام مرة في اليوم. التمن أمثلة للتدريب، والجرعة بترجع لكلام الدكتور اللي في الروشتة.',
+        steps: [
+            {
+                scene: 'دخلت الصيدلية، فسألك الصيدلي:',
+                them: 'Good evening. Can I help you?',
+                themAr: 'مساء الخير. أساعدك؟',
+                choices: ["Yes, I have a prescription from the doctor.", "Yes, I have a prescription from the doctor it is.", "Yes, I have from the doctor a prescription."],
+                correct: 0,
+                explain: '"a prescription from the doctor" يعني روشتة من الدكتور. الترتيب: a prescription بعدين from the doctor. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I have a prescription from the doctor.', pr: 'يس، آي هاف أ بريسكريبتشن فروم ذا دوكتر', ar: 'أيوه، معايا روشتة من الدكتور.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Let me see it, please. Do you want the same brand?',
+                themAr: 'وريهالي لو سمحت. عايز نفس النوع؟',
+                choices: ["Any brand is fine. Is it in stock?", "Any brand is fine. Is in stock it?", "Any brand fine is. Is it in stock?"],
+                correct: 0,
+                explain: '"Any brand is fine" يعني أي نوع تمام. والسؤال: Is it in stock? يعني موجود عندكم؟ الترتيب is بعدين it. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Any brand is fine. Is it in stock?', pr: 'إني براند إز فاين. إز إت إن ستوك', ar: 'أي نوع تمام. موجود عندكم؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Yes, we have it. It costs eighty pounds.',
+                themAr: 'أيوه موجود. تمنه تمانين جنيه.',
+                choices: ["How many times a day should I take it?", "How many times a day I should take it?", "How many times a day should take I it?"],
+                correct: 0,
+                explain: 'السؤال بـ should: should بعدين I بعدين take. و"a day" يعني في اليوم. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'How many times a day should I take it?', pr: 'هاو ميني تايمز أ داي شود آي تايك إت', ar: 'آخده كام مرة في اليوم؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'The doctor wrote it on the paper. Follow what he wrote.',
+                themAr: 'الدكتور كاتبها في الورقة. امشي على اللي هو كتبه.',
+                choices: ["I understand. Thank you.", "I understand. Thank you to you.", "I understand. Thank for you."],
+                correct: 0,
+                explain: '"Thank you" كفاية لوحدها، مش محتاجة to you، وfor لوحدها غلط من غير you. الجملة الأولى هي الصح، والتانيتين غلط.',
+                phrase: { en: 'I understand. Thank you.', pr: 'آي أندرستاند. ثانك يو', ar: 'فهمت. شكراً.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I have a prescription from the doctor.', pr: 'يس، آي هاف أ بريسكريبتشن فروم ذا دوكتر', ar: 'أيوه، معايا روشتة من الدكتور.' },
+            { en: 'Any brand is fine. Is it in stock?', pr: 'إني براند إز فاين. إز إت إن ستوك', ar: 'أي نوع تمام. موجود عندكم؟' },
+            { en: 'How many times a day should I take it?', pr: 'هاو ميني تايمز أ داي شود آي تايك إت', ar: 'آخده كام مرة في اليوم؟' },
+            { en: 'I understand. Thank you.', pr: 'آي أندرستاند. ثانك يو', ar: 'فهمت. شكراً.' },
+        ],
+    },
 ];
 
 const quiz = [
