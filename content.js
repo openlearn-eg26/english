@@ -25541,6 +25541,57 @@ const lessons = [
             { en: 'Thank you. I cannot stay long.', pr: 'ثانك يو. آي كانوت ستاي لونج', ar: 'شكرًا. مش هقدر أطول.' },
         ],
     },
+    {
+        id: 'covershift',
+        number: 501,
+        title: 'تغطية الشيفت',
+        subtitle: 'تسأل زميلك يغطي شيفتك',
+        intro: 'محتاج تمشي بدري النهاردة، وهتسأل زميلك يغطي شيفتك. هتقول إنك محتاج تمشي، وتسأله لو يقدر، وتوافق على وقته، وتشكره. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'زميلك في الشغل شافك قلقان، فقال:',
+                them: 'You look worried. Is everything all right?',
+                themAr: 'شكلك قلقان. فيه حاجة؟',
+                choices: ["I need to leave early today.", "I need to leave today early.", "I need leave early to today."],
+                correct: 0,
+                explain: '"I need to leave early today." يعني "محتاج أمشي بدري النهاردة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I need to leave early today.', pr: 'آي نيد تو ليف إيرلي توداي', ar: 'محتاج أمشي بدري النهاردة.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'What time do you have to go?',
+                themAr: 'الساعة كام لازم تمشي؟',
+                choices: ["At four. Can you cover my shift?", "At four. Can you cover shift my?", "At four. You can cover my shift?"],
+                correct: 0,
+                explain: '"At four. Can you cover my shift?" يعني "الساعة أربعة. تقدر تغطي شيفتي؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'At four. Can you cover my shift?', pr: 'أت فور. كان يو كافر ماي شيفت', ar: 'الساعة أربعة. تقدر تغطي شيفتي؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'I can, but I finish at three.',
+                themAr: 'أقدر، بس أنا بخلص الساعة ثلاثة.',
+                choices: ["That is still fine for me.", "That is still fine to me for.", "That still is fine for me."],
+                correct: 0,
+                explain: '"That is still fine for me." يعني "ده لسه مناسب ليا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That is still fine for me.', pr: 'ذات إز ستيل فاين فور مي', ar: 'ده لسه مناسب ليا.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'All right, go ahead.',
+                themAr: 'تمام، خلص حاجتك.',
+                choices: ["Thank you. I owe you one.", "Thank you. I owe one you.", "Thank you. I am owe you one."],
+                correct: 0,
+                explain: '"Thank you. I owe you one." يعني "شكرًا. أنا مديون لك.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. I owe you one.', pr: 'ثانك يو. آي أو يو وان', ar: 'شكرًا. أنا مديون لك.' },
+            },
+        ],
+        phrases: [
+            { en: 'I need to leave early today.', pr: 'آي نيد تو ليف إيرلي توداي', ar: 'محتاج أمشي بدري النهاردة.' },
+            { en: 'At four. Can you cover my shift?', pr: 'أت فور. كان يو كافر ماي شيفت', ar: 'الساعة أربعة. تقدر تغطي شيفتي؟' },
+            { en: 'That is still fine for me.', pr: 'ذات إز ستيل فاين فور مي', ar: 'ده لسه مناسب ليا.' },
+            { en: 'Thank you. I owe you one.', pr: 'ثانك يو. آي أو يو وان', ar: 'شكرًا. أنا مديون لك.' },
+        ],
+    },
 ];
 
 const quiz = [
