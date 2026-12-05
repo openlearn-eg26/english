@@ -26663,6 +26663,57 @@ const lessons = [
             { en: 'Thank you for your help. Do I need to pay anything?', pr: 'ثانك يو فور يور هيلب. دو آي نيد تو باي إنيثينج', ar: 'شكراً على مساعدتك. لازم أدفع أي حاجة؟' },
         ],
     },
+    {
+        id: 'sendparcel',
+        number: 523,
+        title: 'إرسال طرد',
+        subtitle: 'تبعت طرد من مكتب البريد',
+        intro: 'رايح مكتب البريد تبعت طرد لإسكندرية. هتقول عايز تبعت إيه، وتسأل عن السعر، وتسأل لو لازم تكتب رقم تليفونك، وتعرف هياخد قد إيه لحد ما يوصل. السعر والمدينة في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'دخلت مكتب البريد، فسألك الموظف:',
+                them: 'Good morning. What can I do for you?',
+                themAr: 'صباح الخير. أعمللك إيه؟',
+                choices: ["I want to send this parcel to Alexandria.", "I want to send to Alexandria this parcel.", "I want send this parcel to Alexandria."],
+                correct: 0,
+                explain: 'بعد want بنحط to وبعدها الفعل: want to send. والطرد بيتحط بعد الفعل. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I want to send this parcel to Alexandria.', pr: 'آي وانت تو سيند ذيس بارسل تو ألكسندريا', ar: 'عايز أبعت الطرد ده لإسكندرية.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Do you want it by express or normal post?',
+                themAr: 'تحبه إكسبريس ولا بريد عادي؟',
+                choices: ["Normal post is fine. How much does it cost?", "Normal post is fine. How much it does cost?", "Normal post is fine. How much does cost it?"],
+                correct: 0,
+                explain: 'السؤال عن السعر: How much does it cost? الترتيب does بعدين it بعدين cost. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Normal post is fine. How much does it cost?', pr: 'نورمال بوست إز فاين. هاو ماتش داز إت كوست', ar: 'البريد العادي تمام. بيتكلف كام؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'It costs forty pounds. Please write the address here.',
+                themAr: 'بيتكلف أربعين جنيه. اكتب العنوان هنا لو سمحت.',
+                choices: ["Do I need to write my phone number too?", "Do I need write my phone number too?", "I need to write my phone number too do?"],
+                correct: 0,
+                explain: 'بعد need بنحط to وبعدها الفعل، والسؤال يبدأ بـ Do. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Do I need to write my phone number too?', pr: 'دو آي نيد تو رايت ماي فون نمبر تو', ar: 'لازم أكتب رقم تليفوني كمان؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Yes, and keep this receipt. It has the tracking number.',
+                themAr: 'أيوه، وخد الفاتورة دي. فيها رقم التتبع.',
+                choices: ["Thank you. How long will it take to arrive?", "Thank you. How long it will take to arrive?", "Thank you. How long will take it to arrive?"],
+                correct: 0,
+                explain: 'السؤال عن المدة: How long will it take? الترتيب will بعدين it بعدين take. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. How long will it take to arrive?', pr: 'ثانك يو. هاو لونج ويل إت تايك تو أرايف', ar: 'شكراً. هياخد قد إيه لحد ما يوصل؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to send this parcel to Alexandria.', pr: 'آي وانت تو سيند ذيس بارسل تو ألكسندريا', ar: 'عايز أبعت الطرد ده لإسكندرية.' },
+            { en: 'Normal post is fine. How much does it cost?', pr: 'نورمال بوست إز فاين. هاو ماتش داز إت كوست', ar: 'البريد العادي تمام. بيتكلف كام؟' },
+            { en: 'Do I need to write my phone number too?', pr: 'دو آي نيد تو رايت ماي فون نمبر تو', ar: 'لازم أكتب رقم تليفوني كمان؟' },
+            { en: 'Thank you. How long will it take to arrive?', pr: 'ثانك يو. هاو لونج ويل إت تايك تو أرايف', ar: 'شكراً. هياخد قد إيه لحد ما يوصل؟' },
+        ],
+    },
 ];
 
 const quiz = [
