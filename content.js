@@ -25949,6 +25949,57 @@ const lessons = [
             { en: 'Perfect. I will buy that one.', pr: 'بيرفكت. آي ويل باي ذات وان', ar: 'تمام. هشتري دي.' },
         ],
     },
+    {
+        id: 'newjobwish',
+        number: 509,
+        title: 'مبروك الوظيفة',
+        subtitle: 'تبارك لصاحبك وتشجعه',
+        intro: 'صاحبك أخد وظيفة جديدة، وهتباركله. هتقول مبروك وتسأل هو هيبدأ إمتى، وتشجعه، وتتفق تحتفلوا. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'صاحبك قابلته وهو فرحان، وقال:',
+                them: 'I got the job!',
+                themAr: 'أخدت الوظيفة!',
+                choices: ["Congratulations! When do you start?", "Start do you when? Congratulations!", "Congratulations! Do when you start?"],
+                correct: 0,
+                explain: '"Congratulations! When do you start?" يعني "مبروك! هتبدأ إمتى؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Congratulations! When do you start?', pr: 'كونجراتشوليشنز! وين دو يو ستارت', ar: 'مبروك! هتبدأ إمتى؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Next Sunday.',
+                themAr: 'الأحد الجاي.',
+                choices: ["That is great news. Are you excited?", "News great that is. Excited you are?", "That great news is. You are excited?"],
+                correct: 0,
+                explain: '"That is great news. Are you excited?" يعني "ده خبر جميل. إنت متحمس؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That is great news. Are you excited?', pr: 'ذات إز جريت نيوز. آر يو إكسايتد', ar: 'ده خبر جميل. إنت متحمس؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'A little nervous too.',
+                themAr: 'ومتوتر شوية كمان.',
+                choices: ["Do not worry. You will do well.", "Worry do not. Do well you will.", "Not do worry. Will you do well."],
+                correct: 0,
+                explain: '"Do not worry. You will do well." يعني "متقلقش. هتعمل كويس.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Do not worry. You will do well.', pr: 'دو نوت ووري. يو ويل دو ويل', ar: 'متقلقش. هتعمل كويس.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Thanks. Let\'s celebrate.',
+                themAr: 'شكرًا. تعال نحتفل.',
+                choices: ["Yes, dinner is on me.", "Yes, on me dinner is.", "Yes, dinner me on is."],
+                correct: 0,
+                explain: '"Yes, dinner is on me." يعني "أيوه، العشا عليا.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, dinner is on me.', pr: 'يس، دينر إز أون مي', ar: 'أيوه، العشا عليا.' },
+            },
+        ],
+        phrases: [
+            { en: 'Congratulations! When do you start?', pr: 'كونجراتشوليشنز! وين دو يو ستارت', ar: 'مبروك! هتبدأ إمتى؟' },
+            { en: 'That is great news. Are you excited?', pr: 'ذات إز جريت نيوز. آر يو إكسايتد', ar: 'ده خبر جميل. إنت متحمس؟' },
+            { en: 'Do not worry. You will do well.', pr: 'دو نوت ووري. يو ويل دو ويل', ar: 'متقلقش. هتعمل كويس.' },
+            { en: 'Yes, dinner is on me.', pr: 'يس، دينر إز أون مي', ar: 'أيوه، العشا عليا.' },
+        ],
+    },
 ];
 
 const quiz = [
