@@ -618,6 +618,7 @@
     Object.assign(AUDIO_MAP, {"Oh, hello. Is everything okay?": "7bd9f9314c", "I am travelling next week, and I need a favour.": "52a39ddcea", "Sure. What do you need?": "6996886c8b", "Can you water my plants while I am away?": "eac015a58e", "Of course. How many days will you be away?": "6b140cd721", "Only five days. I will be back on Friday.": "49c3ce4e0e", "No problem. Leave the key with me.": "526310788c", "Thank you. I will bring it to you tomorrow.": "bd28598876"});
     Object.assign(AUDIO_MAP, {"My phone fell down, and the screen is broken.": "9aabc69d0f", "When did that happen?": "1fac6b9d68", "This morning, but it still works.": "15f7c432c2", "I can fix it, but I need one day.": "fa50259692", "About six hundred pounds. Leave it with me until tomorrow.": "65e8b7e8d1", "That is fine. Can I have a receipt, please?": "6ccdf2795b"});
     Object.assign(AUDIO_MAP, {"Yes, I am looking for a book about history.": "d6036b6357", "We have a few. Do you have a library card?": "61aa710209", "Not yet. How can I get one?": "8d716ad095", "Bring your ID and we will make one for you today.": "c3bb2a1fbf", "Great. How long can I keep the book?": "645ef14234", "For two weeks. Please return it on time.": "dbd8ad0da1", "I will. Thank you for your help.": "1bcd4fd277"});
+    Object.assign(AUDIO_MAP, {"The air conditioner in my flat is not working.": "a5d51458fc", "I am sorry about that. Did you check the remote?": "7623d9e62b", "Yes, I did. I think the machine is broken.": "ef50573645", "I will send someone to look at it tomorrow.": "a9cad1b60a", "What time will he come?": "be68d3c1ba", "Around ten in the morning. Call me if he is late.": "9cced956e4", "Sure. Thank you for your help.": "1933fe2b00"});
     const Speech = (function () {
         const synth = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
         const ok = true;
@@ -1165,11 +1166,7 @@
         if (!lesson) return home();
         const stored = P.lessons[lesson.id];
         app.innerHTML = '';
-        const lh = pageHead(lesson.title, lesson.subtitle);
-        const meta = el('p', 'page-meta', 'الدرس ' + lesson.number + ' من ' + lessons.length);
-        const subEl = lh.querySelector('.page-sub');
-        if (subEl) lh.insertBefore(meta, subEl); else lh.appendChild(meta);
-        app.appendChild(lh);
+        app.appendChild(pageHead(lesson.title, 'الدرس ' + lesson.number + ' من ' + lessons.length + ': ' + lesson.subtitle));
         const main = el('div', 'main-col');
         main.appendChild(el('p', 'lead', lesson.intro));
         if (stored) main.appendChild(el('p', 'caption', 'خلصت الدرس ده قبل كده: ' + stored.score + ' من ' + lesson.steps.length + ' صح من أول مرة. تقدر تعيده في أي وقت.'));
@@ -1474,7 +1471,7 @@
     /* ---------- first-entry quick tour: consecutive screenshots with Next ---------- */
     const TOUR = [
         { img: 'tour/1.jpg', t: 'أهلاً بيك!', d: 'الموقع بيعلّمك إنجليزي من مواقف حقيقية. هتشوف دلوقتي في ٦ صور سريعة إنت هتعمل إيه وفين. الشريط اللي فوق فيه كل الأقسام.' },
-        { img: 'tour/2.jpg', t: 'الدروس: ٥٢٦ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
+        { img: 'tour/2.jpg', t: 'الدروس: ٥٢٧ موقف', d: 'من قسم «الدروس» اختار موقف (مطار، فندق، مطعم...) وابدأ بالترتيب. كل درس بيتحسب ومحفوظ ليك.' },
         { img: 'tour/3.jpg', t: 'جوه الدرس', d: 'بتقرأ الموقف وتسمع الشخص اللي قدامك، وبعدين تختار ردك من ٣ اختيارات. التصحيح بيظهر فورًا مع السبب بالعربي.' },
         { img: 'tour/4.jpg', t: 'التدريب والاختبارات', d: 'من «تدريب واختبارات» جرّب أسئلة متنوعة، تمرين السمع، ترتيب الجملة، وراجع أخطاءك. وفيه اختبار لكل درس.' },
         { img: 'tour/5.jpg', t: 'القاموس', d: 'في «القاموس» كل الجمل الأساسية في مكان واحد، تقدر تسمع نطقها بالعادي أو بالبطيء.' },
