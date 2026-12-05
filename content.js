@@ -27020,6 +27020,57 @@ const lessons = [
             { en: 'Here you are. Keep the change.', pr: 'هير يو آر. كيب ذا تشينج', ar: 'اتفضل. سيب الباقي.' },
         ],
     },
+    {
+        id: 'doctorappt',
+        number: 530,
+        title: 'حجز موعد عند الدكتور',
+        subtitle: 'تحجز ميعاد بالتليفون',
+        intro: 'بتتصل بعيادة تحجز ميعاد. هتقول عايز تحجز، وتسأل عن أقرب ميعاد، وتقول إنت فاضي إمتى، وتأكد الميعاد. الأيام والمواعيد في الدرس أمثلة للتدريب، والكلام هنا عن الحجز بس مش عن أي نصيحة طبية.',
+        steps: [
+            {
+                scene: 'اتصلت بالعيادة، فرد الموظف:',
+                them: 'Good morning. This is the clinic. How can I help you?',
+                themAr: 'صباح الخير. دي العيادة. أساعدك إزاي؟',
+                choices: ["I would like to book an appointment, please.", "I would like to book please an appointment.", "I would book like an appointment, please."],
+                correct: 0,
+                explain: '"I would like to book an appointment" يعني عايز أحجز ميعاد. الترتيب: would like بعدين to book بعدين an appointment. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I would like to book an appointment, please.', pr: 'آي وود لايك تو بوك أن أبوينتمنت، بليز', ar: 'عايز أحجز ميعاد لو سمحت.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'The doctor is free on Tuesday morning. Is that okay?',
+                themAr: 'الدكتور فاضي الثلاثاء الصبح. تمام كده؟',
+                choices: ["I am at work in the morning. Can I come after five?", "I am at work in the morning. Can I after five come?", "I am in the morning at work. Can I come after five?"],
+                correct: 0,
+                explain: '"at work in the morning" يعني في الشغل الصبح. والسؤال: Can I come after five? الترتيب can بعدين I بعدين come. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I am at work in the morning. Can I come after five?', pr: 'آي آم أت وورك إن ذا مورنينج. كان آي كام آفتَر فايف', ar: 'أنا في الشغل الصبح. ينفع أجي بعد الخمسة؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Yes, we have a slot at six. What is your name?',
+                themAr: 'أيوه، عندنا ميعاد الساعة ستة. اسمك إيه؟',
+                choices: ["My name is Ahmed. Do I need to bring anything?", "My name is Ahmed. Do I need bring anything?", "My name is Ahmed. I need to bring anything do?"],
+                correct: 0,
+                explain: 'بعد need بنحط to وبعدها الفعل: need to bring. والسؤال يبدأ بـ Do. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'My name is Ahmed. Do I need to bring anything?', pr: 'ماي نيم إز أحمد. دو آي نيد تو برينج إنيثينج', ar: 'اسمي أحمد. لازم أجيب حاجة معايا؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Just your ID and your insurance card.',
+                themAr: 'بطاقتك وكارت التأمين بس.',
+                choices: ["Thank you. See you on Tuesday at six.", "Thank you. See you on Tuesday at six it is.", "Thank you. See on Tuesday you at six."],
+                correct: 0,
+                explain: '"See you on Tuesday at six" يعني أشوفك الثلاثاء الساعة ستة. الترتيب: see بعدين you بعدين on Tuesday بعدين at six. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. See you on Tuesday at six.', pr: 'ثانك يو. سي يو أون تيوزداي أت سيكس', ar: 'شكراً. أشوفك الثلاثاء الساعة ستة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I would like to book an appointment, please.', pr: 'آي وود لايك تو بوك أن أبوينتمنت، بليز', ar: 'عايز أحجز ميعاد لو سمحت.' },
+            { en: 'I am at work in the morning. Can I come after five?', pr: 'آي آم أت وورك إن ذا مورنينج. كان آي كام آفتَر فايف', ar: 'أنا في الشغل الصبح. ينفع أجي بعد الخمسة؟' },
+            { en: 'My name is Ahmed. Do I need to bring anything?', pr: 'ماي نيم إز أحمد. دو آي نيد تو برينج إنيثينج', ar: 'اسمي أحمد. لازم أجيب حاجة معايا؟' },
+            { en: 'Thank you. See you on Tuesday at six.', pr: 'ثانك يو. سي يو أون تيوزداي أت سيكس', ar: 'شكراً. أشوفك الثلاثاء الساعة ستة.' },
+        ],
+    },
 ];
 
 const quiz = [
