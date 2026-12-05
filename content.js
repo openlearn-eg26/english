@@ -27224,6 +27224,57 @@ const lessons = [
             { en: 'Thank you. Is this the right queue for the gate?', pr: 'ثانك يو. إز ذيس ذا رايت كيو فور ذا جيت', ar: 'شكراً. ده الطابور الصح للبوابة؟' },
         ],
     },
+    {
+        id: 'parcelreturn',
+        number: 534,
+        title: 'طرد رجع',
+        subtitle: 'تستلم طرد رجع لمكتب البريد',
+        intro: 'رحت مكتب البريد تستلم طرد، ولقيت إنه رجع. هتطلع الكارت والـID، وتعرف السبب، وتطلب تبعته على عنوان تاني، وتسأل عن سعر الشحن. العناوين والأسعار في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'موظف مكتب البريد قالك:',
+                them: 'Good morning. How can I help you?',
+                themAr: 'صباح الخير. أقدر أساعدك في إيه؟',
+                choices: ["I got a card saying my parcel is here.", "I got a card say my parcel is here.", "I got a card says my parcel is here."],
+                correct: 0,
+                explain: 'بعد card بنحط saying، ومعناها إن الورقة بتقول. الجملة الأولى هي الصح، والتانيتين فيها say و says بدل saying.',
+                phrase: { en: 'I got a card saying my parcel is here.', pr: 'آي جات أ كارد سيينج ماي بارسل إز هير', ar: 'وصلتني ورقة بتقول إن الطرد بتاعي هنا.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Can I see the card and your ID, please?',
+                themAr: 'ممكن أشوف الكارت والـID؟',
+                choices: ["Here they are.", "Here are they.", "Here they is."],
+                correct: 0,
+                explain: 'بنتكلم عن حاجتين، فبنستخدم they مع are. الجملة الأولى هي الصح، والتانية ترتيبها غلط، والتالتة فيها is بدل are.',
+                phrase: { en: 'Here they are.', pr: 'هير ذيه آر', ar: 'اتفضل، دول.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'This parcel came back because the address was wrong.',
+                themAr: 'الطرد ده رجع لأن العنوان كان غلط.',
+                choices: ["Can I send it again to a different address?", "Can I send it again to different address?", "Can I again send to a different address it?"],
+                correct: 0,
+                explain: 'بعد can بييجي الفعل على طول: can I send، وبعدها it، وبعدها to a different address. الجملة الأولى هي الصح، والتانية ناقصة a، والتالتة ترتيبها غلط.',
+                phrase: { en: 'Can I send it again to a different address?', pr: 'كان آي سيند إت أجين تو أ ديفرنت أدرس', ar: 'أقدر أبعته تاني على عنوان تاني؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Yes. Write the new address here and pay the postage again.',
+                themAr: 'أيوه. اكتب العنوان الجديد هنا وادفع الشحن تاني.',
+                choices: ["How much is the postage?", "How much the postage is?", "How many is the postage?"],
+                correct: 0,
+                explain: 'بنسأل عن السعر بـhow much مش how many، والترتيب: how much بعدين is بعدين the postage. الجملة الأولى هي الصح، والتانية ترتيبها غلط، والتالتة فيها how many.',
+                phrase: { en: 'How much is the postage?', pr: 'هاو ماتش إز ذا بوستيج', ar: 'الشحن بكام؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I got a card saying my parcel is here.', pr: 'آي جات أ كارد سيينج ماي بارسل إز هير', ar: 'وصلتني ورقة بتقول إن الطرد بتاعي هنا.' },
+            { en: 'Here they are.', pr: 'هير ذيه آر', ar: 'اتفضل، دول.' },
+            { en: 'Can I send it again to a different address?', pr: 'كان آي سيند إت أجين تو أ ديفرنت أدرس', ar: 'أقدر أبعته تاني على عنوان تاني؟' },
+            { en: 'How much is the postage?', pr: 'هاو ماتش إز ذا بوستيج', ar: 'الشحن بكام؟' },
+        ],
+    },
 ];
 
 const quiz = [
