@@ -26714,6 +26714,57 @@ const lessons = [
             { en: 'Thank you. How long will it take to arrive?', pr: 'ثانك يو. هاو لونج ويل إت تايك تو أرايف', ar: 'شكراً. هياخد قد إيه لحد ما يوصل؟' },
         ],
     },
+    {
+        id: 'waterplants',
+        number: 524,
+        title: 'جارك يسقي الزرع',
+        subtitle: 'تطلب من جارك خدمة وإنت مسافر',
+        intro: 'هتسافر الأسبوع الجاي ومحتاج حد يسقي الزرع. هتطلب الخدمة من جارك، وتقول هتغيب كام يوم، وتوعد تجيبله المفتاح بكرة. عدد الأيام واليوم في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'خبطت على باب جارك، ففتح وقال:',
+                them: 'Oh, hello. Is everything okay?',
+                themAr: 'أهلاً. فيه حاجة؟',
+                choices: ["I am travelling next week, and I need a favour.", "I am travelling next week, and I need favour a.", "I am next week travelling, and I need a favour."],
+                correct: 0,
+                explain: '"next week" بتيجي بعد الفعل، و"a favour" يعني خدمة، والـa بتيجي قبل الاسم. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I am travelling next week, and I need a favour.', pr: 'آي آم ترافلينج نكست ويك، آند آي نيد أ فيفَر', ar: 'أنا مسافر الأسبوع الجاي، ومحتاج خدمة.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Sure. What do you need?',
+                themAr: 'تمام. محتاج إيه؟',
+                choices: ["Can you water my plants while I am away?", "Can you water while I am away my plants?", "Can water you my plants while I am away?"],
+                correct: 0,
+                explain: 'بعد Can بنحط الفاعل بعدين الفعل: Can you water. و"while I am away" يعني وأنا مسافر. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Can you water my plants while I am away?', pr: 'كان يو ووتر ماي بلانتس وايل آي آم أواي', ar: 'ممكن تسقي الزرع بتاعي وأنا مسافر؟' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Of course. How many days will you be away?',
+                themAr: 'أكيد. هتغيب كام يوم؟',
+                choices: ["Only five days. I will be back on Friday.", "Only five days. I will back on Friday.", "Only five days. Back I will on Friday."],
+                correct: 0,
+                explain: 'بعد will بنحط be: I will be back، يعني هرجع. الجملة الأولى هي الصح، والتانيتين ناقصة أو غلط في ترتيب الكلمات.',
+                phrase: { en: 'Only five days. I will be back on Friday.', pr: 'أونلي فايف دايز. آي ويل بي باك أون فرايداي', ar: 'خمس أيام بس. هرجع يوم الجمعة.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'No problem. Leave the key with me.',
+                themAr: 'مفيش مشكلة. سيب المفتاح معايا.',
+                choices: ["Thank you. I will bring it to you tomorrow.", "Thank you. I will bring it you to tomorrow.", "Thank you. I bring will it to you tomorrow."],
+                correct: 0,
+                explain: '"I will bring it to you" يعني هجيبهولك: bring بعدين it بعدين to you. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. I will bring it to you tomorrow.', pr: 'ثانك يو. آي ويل برينج إت تو يو تومورو', ar: 'شكراً. هجيبهولك بكرة.' },
+            },
+        ],
+        phrases: [
+            { en: 'I am travelling next week, and I need a favour.', pr: 'آي آم ترافلينج نكست ويك، آند آي نيد أ فيفَر', ar: 'أنا مسافر الأسبوع الجاي، ومحتاج خدمة.' },
+            { en: 'Can you water my plants while I am away?', pr: 'كان يو ووتر ماي بلانتس وايل آي آم أواي', ar: 'ممكن تسقي الزرع بتاعي وأنا مسافر؟' },
+            { en: 'Only five days. I will be back on Friday.', pr: 'أونلي فايف دايز. آي ويل بي باك أون فرايداي', ar: 'خمس أيام بس. هرجع يوم الجمعة.' },
+            { en: 'Thank you. I will bring it to you tomorrow.', pr: 'ثانك يو. آي ويل برينج إت تو يو تومورو', ar: 'شكراً. هجيبهولك بكرة.' },
+        ],
+    },
 ];
 
 const quiz = [
