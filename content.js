@@ -26612,6 +26612,57 @@ const lessons = [
             { en: 'Thank you, Ahmed. I will come before nine.', pr: 'ثانك يو، أحمد. آي ويل كام بيفور ناين', ar: 'شكراً يا أحمد. هجيلك قبل تسعة.' },
         ],
     },
+    {
+        id: 'exchangesize',
+        number: 522,
+        title: 'استبدال المقاس',
+        subtitle: 'تبدل حاجة اشتريتها بمقاس أكبر',
+        intro: 'اشتريت قميص امبارح وطلع صغير، فرجعت المحل تبدله. هتقول إنه صغير، وتطلع الفاتورة، وتسأل عن مقاس أكبر، وتسأل لو لازم تدفع حاجة. المقاسات والميعاد في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'رجعت المحل وعندك قميص عايز تبدله، فسألك البائع:',
+                them: 'Hello. Can I help you with something?',
+                themAr: 'أهلاً. أقدر أساعدك في حاجة؟',
+                choices: ["I bought this shirt here yesterday, but it is too small.", "I bought this shirt here yesterday, but it too small is.", "I bought here this shirt yesterday, but it is too small."],
+                correct: 0,
+                explain: '"too small" يعني "صغير أوي"، و too بتيجي قبل الوصف. والترتيب الصح bought this shirt here. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I bought this shirt here yesterday, but it is too small.', pr: 'آي بوت ذيس شيرت هير يسترداي، بات إت إز تو سمول', ar: 'اشتريت القميص ده من هنا امبارح، بس هو صغير أوي.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Do you have the receipt with you?',
+                themAr: 'معاك الفاتورة؟',
+                choices: ["Yes, here it is. Do you have a larger size?", "Yes, the receipt here. You have a larger size?", "Yes, here it is. Do you have a size larger?"],
+                correct: 0,
+                explain: '"here it is" بتقولها وأنت بتسلّم الحاجة بإيدك. و"a larger size" يعني "مقاس أكبر"، والصفة بتيجي قبل الاسم. الجملة الأولى هي الصح.',
+                phrase: { en: 'Yes, here it is. Do you have a larger size?', pr: 'يس، هير إت إز. دو يو هاف أ لارجَر سايز', ar: 'أيوه، اهي. عندكم مقاس أكبر؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'We have it in large. Would you like to try it on?',
+                themAr: 'عندنا مقاس لارج. تحب تقيسه؟',
+                choices: ["Yes, please. Where is the fitting room?", "Yes, please. Where the fitting room is?", "Yes, please. Where is fitting room the?"],
+                correct: 0,
+                explain: '"fitting room" هي أوضة القياس. والسؤال يبدأ بـ Where is وبعده الاسم. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, please. Where is the fitting room?', pr: 'يس، بليز. وير إز ذا فيتينج روم', ar: 'أيوه لو سمحت. أوضة القياس فين؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'It fits you well. Take it to the counter and they will exchange it.',
+                themAr: 'مقاسه مظبوط عليك. خده للكاشير وهيبدلوهولك.',
+                choices: ["Thank you for your help. Do I need to pay anything?", "Thank you for your help. Do I need pay anything?", "Thank you for your help. I need to pay anything do?"],
+                correct: 0,
+                explain: '"Do I need to pay anything?" يعني "لازم أدفع أي حاجة؟". بعد need بنحط to وبعدها الفعل، والسؤال يبدأ بـ Do. الجملة الأولى هي الصح.',
+                phrase: { en: 'Thank you for your help. Do I need to pay anything?', pr: 'ثانك يو فور يور هيلب. دو آي نيد تو باي إنيثينج', ar: 'شكراً على مساعدتك. لازم أدفع أي حاجة؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I bought this shirt here yesterday, but it is too small.', pr: 'آي بوت ذيس شيرت هير يسترداي، بات إت إز تو سمول', ar: 'اشتريت القميص ده من هنا امبارح، بس هو صغير أوي.' },
+            { en: 'Yes, here it is. Do you have a larger size?', pr: 'يس، هير إت إز. دو يو هاف أ لارجَر سايز', ar: 'أيوه، اهي. عندكم مقاس أكبر؟' },
+            { en: 'Yes, please. Where is the fitting room?', pr: 'يس، بليز. وير إز ذا فيتينج روم', ar: 'أيوه لو سمحت. أوضة القياس فين؟' },
+            { en: 'Thank you for your help. Do I need to pay anything?', pr: 'ثانك يو فور يور هيلب. دو آي نيد تو باي إنيثينج', ar: 'شكراً على مساعدتك. لازم أدفع أي حاجة؟' },
+        ],
+    },
 ];
 
 const quiz = [
