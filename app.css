@@ -22,8 +22,6 @@ p{margin:0 0 12px}
 .page-head{margin-bottom:22px;max-width:760px}
 .page-head h1:focus{outline:none}
 .page-sub,.lead{color:var(--ink-2);font-size:17px}
-.page-meta{color:var(--ink-2);font-size:14px;font-weight:600;margin:0 0 2px}
-#guest-note{margin:0 0 18px}
 .caption{color:var(--ink-2);font-size:13px}
 .en{unicode-bidi:isolate}.en.block{display:block;font-weight:600}
 .cols{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
