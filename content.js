@@ -25847,6 +25847,57 @@ const lessons = [
             { en: 'Then I will take it.', pr: 'ذين آي ويل تيك إت', ar: 'يبقى هاخدها.' },
         ],
     },
+    {
+        id: 'chargertype',
+        number: 507,
+        title: 'شاحن موبايل',
+        subtitle: 'تسأل عن الشاحن والكابل',
+        intro: 'رحت تشتري شاحن لموبايلك. هتقول نوع الموبايل، وتسأل عن طول الكابل، وتوافق، وتقول إن عندك فيشة. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'رحت تشتري شاحن، فسألك البياع:',
+                them: 'What kind of phone do you have?',
+                themAr: 'معاك موبايل نوعه إيه؟',
+                choices: ["It is a small one with a USB-C port.", "Port USB-C with a small one it is.", "A one small with port USB-C it is."],
+                correct: 0,
+                explain: '"It is a small one with a USB-C port." يعني "موبايل صغير بمنفذ USB-C.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'It is a small one with a USB-C port.', pr: 'إت إز ا سمول وان ويذ ا يو إس بي سي بورت', ar: 'موبايل صغير بمنفذ USB-C.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'This charger works with it.',
+                themAr: 'الشاحن ده ينفع معاه.',
+                choices: ["How long is the cable?", "Cable the how long is?", "Long cable how the is?"],
+                correct: 0,
+                explain: '"How long is the cable?" يعني "الكابل طوله قد إيه؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'How long is the cable?', pr: 'هاو لونج إز ذا كيبل', ar: 'الكابل طوله قد إيه؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Two metres.',
+                themAr: 'مترين.',
+                choices: ["That is long enough. I will take it.", "Enough long that is. Take will I it.", "That long is enough. Will I take it."],
+                correct: 0,
+                explain: '"That is long enough. I will take it." يعني "ده طويل كفاية. هاخده.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That is long enough. I will take it.', pr: 'ذات إز لونج إناف. آي ويل تيك إت', ar: 'ده طويل كفاية. هاخده.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Do you need a plug as well?',
+                themAr: 'محتاج فيشة كمان؟',
+                choices: ["No, I have one at home.", "No, one have I at home.", "No, at home have I one."],
+                correct: 0,
+                explain: '"No, I have one at home." يعني "لأ، عندي واحدة في البيت.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'No, I have one at home.', pr: 'نو، آي هاف وان أت هوم', ar: 'لأ، عندي واحدة في البيت.' },
+            },
+        ],
+        phrases: [
+            { en: 'It is a small one with a USB-C port.', pr: 'إت إز ا سمول وان ويذ ا يو إس بي سي بورت', ar: 'موبايل صغير بمنفذ USB-C.' },
+            { en: 'How long is the cable?', pr: 'هاو لونج إز ذا كيبل', ar: 'الكابل طوله قد إيه؟' },
+            { en: 'That is long enough. I will take it.', pr: 'ذات إز لونج إناف. آي ويل تيك إت', ar: 'ده طويل كفاية. هاخده.' },
+            { en: 'No, I have one at home.', pr: 'نو، آي هاف وان أت هوم', ar: 'لأ، عندي واحدة في البيت.' },
+        ],
+    },
 ];
 
 const quiz = [
