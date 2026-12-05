@@ -25745,6 +25745,57 @@ const lessons = [
             { en: 'Great. I owe you a coffee.', pr: 'جريت. آي أو يو ا كوفي', ar: 'عظيم. أنا مديون لك بقهوة.' },
         ],
     },
+    {
+        id: 'deposit',
+        number: 505,
+        title: 'تأمين الشقة',
+        subtitle: 'تسأل صاحب الشقة يرجّعلك التأمين',
+        intro: 'بتسلم الشقة وهتطلب تأمينها. هتقول إمتى هتمشي، وتسأل عن التأمين، وتقول إن السخان شغال، وتدي عنوانك الجديد. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'بتسلم الشقة لصاحبها، فسألك:',
+                them: 'Are you leaving at the end of the month?',
+                themAr: 'ماشي آخر الشهر؟',
+                choices: ["Yes, I am moving out on Friday.", "Yes, I am moving on out Friday.", "Yes, I moving am out on Friday."],
+                correct: 0,
+                explain: '"Yes, I am moving out on Friday." يعني "أيوه، هسيب الشقة يوم الجمعة.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I am moving out on Friday.', pr: 'يس، آي آم موفينج آوت أون فرايداي', ar: 'أيوه، هسيب الشقة يوم الجمعة.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'The flat looks fine.',
+                themAr: 'الشقة شكلها تمام.',
+                choices: ["So can I have my deposit back?", "So can I have back my deposit?", "So I can have my deposit back?"],
+                correct: 0,
+                explain: '"So can I have my deposit back?" يعني "يعني أقدر أخد تأمين الشقة بتاعي؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'So can I have my deposit back?', pr: 'سو كان آي هاف ماي ديبوزيت باك', ar: 'يعني أقدر أخد تأمين الشقة بتاعي؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'I need to check the water heater first.',
+                themAr: 'لازم أشوف السخان الأول.',
+                choices: ["It works fine. I checked it yesterday.", "It works fine. I checked yesterday it.", "It work fine. I checked it yesterday."],
+                correct: 0,
+                explain: '"It works fine. I checked it yesterday." يعني "شغال تمام. أنا شيكت عليه إمبارح.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'It works fine. I checked it yesterday.', pr: 'إت ويركس فاين. آي تشيكد إت يسترداي', ar: 'شغال تمام. أنا شيكت عليه إمبارح.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'All right, I will send it tomorrow.',
+                themAr: 'تمام، هبعتهولك بكرة.',
+                choices: ["Thank you. Please send it to my new address.", "Thank you. Please send it my new address to.", "Thank you. Please send to it my new address."],
+                correct: 0,
+                explain: '"Thank you. Please send it to my new address." يعني "شكرًا. ابعته على عنواني الجديد.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. Please send it to my new address.', pr: 'ثانك يو. بليز سيند إت تو ماي نيو أدرس', ar: 'شكرًا. ابعته على عنواني الجديد.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I am moving out on Friday.', pr: 'يس، آي آم موفينج آوت أون فرايداي', ar: 'أيوه، هسيب الشقة يوم الجمعة.' },
+            { en: 'So can I have my deposit back?', pr: 'سو كان آي هاف ماي ديبوزيت باك', ar: 'يعني أقدر أخد تأمين الشقة بتاعي؟' },
+            { en: 'It works fine. I checked it yesterday.', pr: 'إت ويركس فاين. آي تشيكد إت يسترداي', ar: 'شغال تمام. أنا شيكت عليه إمبارح.' },
+            { en: 'Thank you. Please send it to my new address.', pr: 'ثانك يو. بليز سيند إت تو ماي نيو أدرس', ar: 'شكرًا. ابعته على عنواني الجديد.' },
+        ],
+    },
 ];
 
 const quiz = [
