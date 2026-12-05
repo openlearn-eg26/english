@@ -27326,6 +27326,57 @@ const lessons = [
             { en: 'Is there a fee for the transfer?', pr: 'إز ذير أ في فور ذا ترانسفير', ar: 'في عمولة على التحويل؟' },
         ],
     },
+    {
+        id: 'licencerenew',
+        number: 536,
+        title: 'تجديد رخصة القيادة',
+        subtitle: 'تجدد الرخصة في المرور',
+        intro: 'رحت المرور تجدد رخصة القيادة. هتقول عايز تجدد، وتطلع الرخصة القديمة والـID، وتسأل تدفع فين، وتسأل لو تقدر تسوق بالقديمة لحد ما الجديدة تطلع. الرسوم والمدد في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'الموظف في المرور قالك:',
+                them: 'Good morning. What do you need today?',
+                themAr: 'صباح الخير. محتاج إيه النهاردة؟',
+                choices: ["I want to renew my driving licence.", "I want renew my driving licence.", "I want to renewing my driving licence."],
+                correct: 0,
+                explain: 'بعد want بنحط to والفعل الأساسي: want to renew. الجملة الأولى هي الصح، والتانية ناقصة to، والتالتة فيها renewing.',
+                phrase: { en: 'I want to renew my driving licence.', pr: 'آي وانت تو رينيو ماي درايفينج لايسنس', ar: 'عايز أجدد رخصة القيادة بتاعي.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Do you have the old licence and your ID?',
+                themAr: 'معاك الرخصة القديمة والـID؟',
+                choices: ["Yes, here they are.", "Yes, here they is.", "Yes, here are it."],
+                correct: 0,
+                explain: 'بنتكلم عن حاجتين، فبنقول they are. الجملة الأولى هي الصح، والتانية فيها is، والتالتة فيها it بدل they.',
+                phrase: { en: 'Yes, here they are.', pr: 'يس، هير ذيه آر', ar: 'أيوه، اتفضل.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'You need to fill in this form and pay two hundred pounds.',
+                themAr: 'لازم تملا الفورم ده وتدفع ميتين جنيه.',
+                choices: ["Where do I pay?", "Where I pay?", "Where do pay I?"],
+                correct: 0,
+                explain: 'السؤال: where بعدين do بعدين I بعدين pay. الجملة الأولى هي الصح، والتانية ناقصة do، والتالتة ترتيبها غلط.',
+                phrase: { en: 'Where do I pay?', pr: 'وير دو آي باي', ar: 'أدفع فين؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'At the window on the right. The new licence will be ready in a week.',
+                themAr: 'عند الشباك اللي على اليمين. الرخصة الجديدة هتكون جاهزة في أسبوع.',
+                choices: ["Can I drive with the old one until then?", "Can I drive with the old one until after?", "Can I driving with the old one until then?"],
+                correct: 0,
+                explain: 'بعد can الفعل من غير ing: can I drive، وuntil then معناها لحد ساعتها. الجملة الأولى هي الصح، والتانية فيها until after، والتالتة فيها driving.',
+                phrase: { en: 'Can I drive with the old one until then?', pr: 'كان آي درايف ويذ ذي أولد وان أنتيل ذين', ar: 'أقدر أسوق بالرخصة القديمة لحد ساعتها؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to renew my driving licence.', pr: 'آي وانت تو رينيو ماي درايفينج لايسنس', ar: 'عايز أجدد رخصة القيادة بتاعي.' },
+            { en: 'Yes, here they are.', pr: 'يس، هير ذيه آر', ar: 'أيوه، اتفضل.' },
+            { en: 'Where do I pay?', pr: 'وير دو آي باي', ar: 'أدفع فين؟' },
+            { en: 'Can I drive with the old one until then?', pr: 'كان آي درايف ويذ ذي أولد وان أنتيل ذين', ar: 'أقدر أسوق بالرخصة القديمة لحد ساعتها؟' },
+        ],
+    },
 ];
 
 const quiz = [
