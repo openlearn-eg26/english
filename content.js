@@ -26816,6 +26816,57 @@ const lessons = [
             { en: 'That is fine. Can I have a receipt, please?', pr: 'ذات إز فاين. كان آي هاف أ ريسيت، بليز', ar: 'ده تمام. ممكن فاتورة لو سمحت؟' },
         ],
     },
+    {
+        id: 'borrowbook',
+        number: 526,
+        title: 'استعارة كتاب',
+        subtitle: 'تستعير كتاب من المكتبة',
+        intro: 'رحت المكتبة تستعير كتاب. هتقول بتدور على إيه، وتسأل إزاي تعمل كارت المكتبة، وتعرف تقدر تخلي الكتاب معاك قد إيه، وتشكر الموظف. المدة في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'رحت المكتبة، فسألك الموظف:',
+                them: 'Hello. Are you looking for something?',
+                themAr: 'أهلاً. بتدور على حاجة؟',
+                choices: ["Yes, I am looking for a book about history.", "Yes, I looking am for a book about history.", "Yes, I am looking for about history a book."],
+                correct: 0,
+                explain: 'بعد am بنحط الفعل + ing: I am looking for، والحاجة بتيجي بعد for. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, I am looking for a book about history.', pr: 'يس، آي آم لوكينج فور أ بوك أباونت هيستوري', ar: 'أيوه، بدور على كتاب عن التاريخ.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'We have a few. Do you have a library card?',
+                themAr: 'عندنا كام واحد. معاك كارت المكتبة؟',
+                choices: ["Not yet. How can I get one?", "Not yet. How I can get one?", "Not yet. How can get I one?"],
+                correct: 0,
+                explain: 'السؤال: How can I get one? الترتيب can بعدين I بعدين get. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Not yet. How can I get one?', pr: 'نوت يت. هاو كان آي جيت وان', ar: 'لسه لأ. أعمله إزاي؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Bring your ID and we will make one for you today.',
+                themAr: 'هات البطاقة وهنعملك واحد النهاردة.',
+                choices: ["Great. How long can I keep the book?", "Great. How long I can keep the book?", "Great. How long can keep I the book?"],
+                correct: 0,
+                explain: 'السؤال عن المدة: How long can I keep the book? الترتيب can بعدين I بعدين keep. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Great. How long can I keep the book?', pr: 'جريت. هاو لونج كان آي كيب ذا بوك', ar: 'تمام. أقدر أخلي الكتاب معايا قد إيه؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'For two weeks. Please return it on time.',
+                themAr: 'لمدة أسبوعين. رجّعه في ميعاده لو سمحت.',
+                choices: ["I will. Thank you for your help.", "I will. Thank you for help your.", "I will. Thank you your for help."],
+                correct: 0,
+                explain: '"Thank you for your help" ترتيبها ثابت: for بعدين your بعدين help. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I will. Thank you for your help.', pr: 'آي ويل. ثانك يو فور يور هيلب', ar: 'هعمل كده. شكراً على مساعدتك.' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, I am looking for a book about history.', pr: 'يس، آي آم لوكينج فور أ بوك أباونت هيستوري', ar: 'أيوه، بدور على كتاب عن التاريخ.' },
+            { en: 'Not yet. How can I get one?', pr: 'نوت يت. هاو كان آي جيت وان', ar: 'لسه لأ. أعمله إزاي؟' },
+            { en: 'Great. How long can I keep the book?', pr: 'جريت. هاو لونج كان آي كيب ذا بوك', ar: 'تمام. أقدر أخلي الكتاب معايا قد إيه؟' },
+            { en: 'I will. Thank you for your help.', pr: 'آي ويل. ثانك يو فور يور هيلب', ar: 'هعمل كده. شكراً على مساعدتك.' },
+        ],
+    },
 ];
 
 const quiz = [
