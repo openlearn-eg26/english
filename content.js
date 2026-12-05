@@ -25592,6 +25592,57 @@ const lessons = [
             { en: 'Thank you. I owe you one.', pr: 'ثانك يو. آي أو يو وان', ar: 'شكرًا. أنا مديون لك.' },
         ],
     },
+    {
+        id: 'phonerepair',
+        number: 502,
+        title: 'تصليح الموبايل',
+        subtitle: 'تسأل عن مدة التصليح والسعر',
+        intro: 'رحت محل تصلح تليفونك. هتقول المشكلة، وتسأل لو يخلص النهاردة، وتسأل عن فرق السعر، وتوافق. المدة والسعر في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'رحت محل الموبايلات تصلح تليفونك، فسألك:',
+                them: 'What is wrong with it?',
+                themAr: 'ماله إيه؟',
+                choices: ["The screen is cracked and it will not charge.", "The screen is cracked and it will not charging.", "The screen cracked is and it will not charge."],
+                correct: 0,
+                explain: '"The screen is cracked and it will not charge." يعني "الشاشة مكسورة ومش بيشحن.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'The screen is cracked and it will not charge.', pr: 'ذا سكرين إز كراكد أند إت ويل نوت تشارج', ar: 'الشاشة مكسورة ومش بيشحن.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'It will take two days.',
+                themAr: 'هياخد يومين.',
+                choices: ["Can you do it today?", "Can you do today it?", "You can do it today?"],
+                correct: 0,
+                explain: '"Can you do it today?" يعني "تقدر تعمله النهاردة؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Can you do it today?', pr: 'كان يو دو إت توداي', ar: 'تقدر تعمله النهاردة؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Today is more expensive.',
+                themAr: 'النهاردة أغلى.',
+                choices: ["How much more?", "How more much?", "How much is more?"],
+                correct: 0,
+                explain: '"How much more?" يعني "أغلى بكام؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'How much more?', pr: 'هاو ماتش مور', ar: 'أغلى بكام؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Fifty pounds more.',
+                themAr: 'خمسين جنيه زيادة.',
+                choices: ["Fine. Please call me when it is ready.", "Fine. Please call me when it ready is.", "Fine. Please call to me when it is ready."],
+                correct: 0,
+                explain: '"Fine. Please call me when it is ready." يعني "تمام. كلمني لما يخلص.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Fine. Please call me when it is ready.', pr: 'فاين. بليز كول مي وين إت إز ريدي', ar: 'تمام. كلمني لما يخلص.' },
+            },
+        ],
+        phrases: [
+            { en: 'The screen is cracked and it will not charge.', pr: 'ذا سكرين إز كراكد أند إت ويل نوت تشارج', ar: 'الشاشة مكسورة ومش بيشحن.' },
+            { en: 'Can you do it today?', pr: 'كان يو دو إت توداي', ar: 'تقدر تعمله النهاردة؟' },
+            { en: 'How much more?', pr: 'هاو ماتش مور', ar: 'أغلى بكام؟' },
+            { en: 'Fine. Please call me when it is ready.', pr: 'فاين. بليز كول مي وين إت إز ريدي', ar: 'تمام. كلمني لما يخلص.' },
+        ],
+    },
 ];
 
 const quiz = [
