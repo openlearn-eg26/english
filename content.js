@@ -25796,6 +25796,57 @@ const lessons = [
             { en: 'Thank you. Please send it to my new address.', pr: 'ثانك يو. بليز سيند إت تو ماي نيو أدرس', ar: 'شكرًا. ابعته على عنواني الجديد.' },
         ],
     },
+    {
+        id: 'usedbike',
+        number: 506,
+        title: 'دراجة مستعملة',
+        subtitle: 'تسأل عن الدراجة قبل ما تشتريها',
+        intro: 'لقيت دراجة مستعملة للبيع. هتسأل لو تقدر تجربها، وتقول ملاحظتك، وتسأل عن تكلفة التصليح، وتقرر. السعر في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'لقيت دراجة مستعملة للبيع، وصاحبها قال:',
+                them: 'It is in good condition.',
+                themAr: 'حالتها كويسة.',
+                choices: ["Can I try it first?", "Try first can I it?", "First try it can I?"],
+                correct: 0,
+                explain: '"Can I try it first?" يعني "أقدر أجربها الأول؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Can I try it first?', pr: 'كان آي تراي إت فيرست', ar: 'أقدر أجربها الأول؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Of course. Go around the block.',
+                themAr: 'طبعًا. لف حول العمارة.',
+                choices: ["The brakes are a little weak.", "Weak a little are the brakes.", "Little the brakes are a weak."],
+                correct: 0,
+                explain: '"The brakes are a little weak." يعني "الفرامل ضعيفة شوية.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'The brakes are a little weak.', pr: 'ذا بريكس آر ا ليتل ويك', ar: 'الفرامل ضعيفة شوية.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'I can fix them for you.',
+                themAr: 'أقدر أصلحهالك.',
+                choices: ["How much would that cost?", "Cost would how much that?", "That would how much cost?"],
+                correct: 0,
+                explain: '"How much would that cost?" يعني "هتكلف كام؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'How much would that cost?', pr: 'هاو ماتش وود ذات كوست', ar: 'هتكلف كام؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Two hundred pounds.',
+                themAr: 'ميتين جنيه.',
+                choices: ["Then I will take it.", "Take it will then I.", "I then will take it."],
+                correct: 0,
+                explain: '"Then I will take it." يعني "يبقى هاخدها.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Then I will take it.', pr: 'ذين آي ويل تيك إت', ar: 'يبقى هاخدها.' },
+            },
+        ],
+        phrases: [
+            { en: 'Can I try it first?', pr: 'كان آي تراي إت فيرست', ar: 'أقدر أجربها الأول؟' },
+            { en: 'The brakes are a little weak.', pr: 'ذا بريكس آر ا ليتل ويك', ar: 'الفرامل ضعيفة شوية.' },
+            { en: 'How much would that cost?', pr: 'هاو ماتش وود ذات كوست', ar: 'هتكلف كام؟' },
+            { en: 'Then I will take it.', pr: 'ذين آي ويل تيك إت', ar: 'يبقى هاخدها.' },
+        ],
+    },
 ];
 
 const quiz = [
