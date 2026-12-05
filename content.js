@@ -25898,6 +25898,57 @@ const lessons = [
             { en: 'No, I have one at home.', pr: 'نو، آي هاف وان أت هوم', ar: 'لأ، عندي واحدة في البيت.' },
         ],
     },
+    {
+        id: 'choosegift',
+        number: 508,
+        title: 'اختيار هدية',
+        subtitle: 'تسأل صاحبك يساعدك تختار',
+        intro: 'بتشتري هدية لأختك وصاحبك معاك. هتقول الهدية لمين، وتسمع رأيه، وتسأل عن لون تاني، وتقرر. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'رحت تجيب هدية لأختك، وصاحبك سألك:',
+                them: 'Who is it for?',
+                themAr: 'لمين الهدية دي؟',
+                choices: ["It is for my sister. She likes reading.", "For my sister it is. Reading likes she.", "It for my sister is. She reading likes."],
+                correct: 0,
+                explain: '"It is for my sister. She likes reading." يعني "لأختي. هي بتحب القراية.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'It is for my sister. She likes reading.', pr: 'إت إز فور ماي سيستر. شي لايكس ريدينج', ar: 'لأختي. هي بتحب القراية.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'How about this lamp?',
+                themAr: 'إيه رأيك في اللمبة دي؟',
+                choices: ["That is a good idea, but it is expensive.", "A good idea that is, but expensive it is.", "Good a idea is that, but it expensive is."],
+                correct: 0,
+                explain: '"That is a good idea, but it is expensive." يعني "دي فكرة حلوة، بس هي غالية.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'That is a good idea, but it is expensive.', pr: 'ذات إز ا جود آيديا، بات إت إز إكسبينسيف', ar: 'دي فكرة حلوة، بس هي غالية.' },
+            },
+            {
+                scene: 'قال:',
+                them: 'There is a cheaper one.',
+                themAr: 'فيه واحدة أرخص.',
+                choices: ["Does it come in another colour?", "It does in another colour come?", "Another colour does it come in?"],
+                correct: 0,
+                explain: '"Does it come in another colour?" يعني "بتيجي بلون تاني؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Does it come in another colour?', pr: 'داز إت كام إن أناذر كالر', ar: 'بتيجي بلون تاني؟' },
+            },
+            {
+                scene: 'قال:',
+                them: 'Yes, in blue.',
+                themAr: 'أيوه، بالأزرق.',
+                choices: ["Perfect. I will buy that one.", "Buy will I that one perfect.", "That one perfect will I buy."],
+                correct: 0,
+                explain: '"Perfect. I will buy that one." يعني "تمام. هشتري دي.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Perfect. I will buy that one.', pr: 'بيرفكت. آي ويل باي ذات وان', ar: 'تمام. هشتري دي.' },
+            },
+        ],
+        phrases: [
+            { en: 'It is for my sister. She likes reading.', pr: 'إت إز فور ماي سيستر. شي لايكس ريدينج', ar: 'لأختي. هي بتحب القراية.' },
+            { en: 'That is a good idea, but it is expensive.', pr: 'ذات إز ا جود آيديا، بات إت إز إكسبينسيف', ar: 'دي فكرة حلوة، بس هي غالية.' },
+            { en: 'Does it come in another colour?', pr: 'داز إت كام إن أناذر كالر', ar: 'بتيجي بلون تاني؟' },
+            { en: 'Perfect. I will buy that one.', pr: 'بيرفكت. آي ويل باي ذات وان', ar: 'تمام. هشتري دي.' },
+        ],
+    },
 ];
 
 const quiz = [
