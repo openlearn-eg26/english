@@ -27122,6 +27122,57 @@ const lessons = [
             { en: 'That is okay. It happens.', pr: 'ذات إز أوكيه. إت هابنز', ar: 'عادي. بيحصل.' },
         ],
     },
+    {
+        id: 'gymrenew',
+        number: 532,
+        title: 'تجديد الاشتراك',
+        subtitle: 'تجدد اشتراك الجيم',
+        intro: 'اشتراكك في الجيم بيخلص، وهتجدده. هتسأل عن السعر، وتسأل إذا كان شامل الكلاسات، وتسأل لو تقدر تدفع بالكارت. السعر والمدة في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'الموظف في الاستقبال قالك:',
+                them: 'Hello. My membership ends this week.',
+                themAr: 'أهلاً. اشتراكي بيخلص الأسبوع ده.',
+                choices: ["I want to renew it for three months.", "I want renew it for three months.", "I wants to renew it for three months."],
+                correct: 0,
+                explain: 'بعد want بنحط to والفعل: want to renew، وبعدها it. الجملة الأولى هي الصح. التانية ناقصة to، والتالتة فيها wants وده غلط مع I.',
+                phrase: { en: 'I want to renew it for three months.', pr: 'آي وانت تو رينيو إت فور ثري مانثس', ar: 'عايز أجدده لمدة تلات شهور.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Do you want the same plan as last year?',
+                themAr: 'عايز نفس الخطة بتاعة السنة اللي فاتت؟',
+                choices: ["Yes. How much is it for three months?", "Yes. How much is for three months?", "Yes. How many is it for three months?"],
+                correct: 0,
+                explain: 'السؤال عن السعر بـhow much مش how many، وit بتيجي بعد is. الجملة الأولى هي الصح، والتانية ناقصة it، والتالتة فيها how many وده للسؤال عن العدد.',
+                phrase: { en: 'Yes. How much is it for three months?', pr: 'يس. هاو ماتش إز إت فور ثري مانثس', ar: 'أيوه. بكام لمدة تلات شهور؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'It is six hundred pounds for three months.',
+                themAr: 'ستمية جنيه لمدة تلات شهور.',
+                choices: ["Does that include the classes?", "Does that includes the classes?", "That includes the classes?"],
+                correct: 0,
+                explain: 'لما نسأل عن that بنستخدم does، والفعل بعدها بيبقى من غير s: does that include. الجملة الأولى هي الصح، والتانية فيها includes بـs، والتالتة ناقصة does فبقت جملة مش سؤال.',
+                phrase: { en: 'Does that include the classes?', pr: 'داز ذات إنكلود ذا كلاسيز', ar: 'ده بيشمل الكلاسات؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Yes, it includes all the classes and the gym.',
+                themAr: 'أيوه، بيشمل كل الكلاسات والجيم.',
+                choices: ["Okay. Can I pay by card?", "Okay. Can I pay card?", "Okay. Can I paying by card?"],
+                correct: 0,
+                explain: 'بنقول pay by card، والترتيب: can بعدين I بعدين pay. الجملة الأولى هي الصح، والتانية ناقصة by، والتالتة فيها paying بعد can وده غلط.',
+                phrase: { en: 'Okay. Can I pay by card?', pr: 'أوكيه. كان آي باي باي كارد', ar: 'تمام. أقدر أدفع بالكارت؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to renew it for three months.', pr: 'آي وانت تو رينيو إت فور ثري مانثس', ar: 'عايز أجدده لمدة تلات شهور.' },
+            { en: 'Yes. How much is it for three months?', pr: 'يس. هاو ماتش إز إت فور ثري مانثس', ar: 'أيوه. بكام لمدة تلات شهور؟' },
+            { en: 'Does that include the classes?', pr: 'داز ذات إنكلود ذا كلاسيز', ar: 'ده بيشمل الكلاسات؟' },
+            { en: 'Okay. Can I pay by card?', pr: 'أوكيه. كان آي باي باي كارد', ar: 'تمام. أقدر أدفع بالكارت؟' },
+        ],
+    },
 ];
 
 const quiz = [
