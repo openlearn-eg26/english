@@ -26306,6 +26306,57 @@ const lessons = [
             { en: 'Yes, I got them. They are great, thank you.', pr: 'يس، آي جوت ذيم. ذي آر جريت، ثانك يو', ar: 'أيوه وصلوني. تحفة، شكراً.' },
         ],
     },
+    {
+        id: 'deadextension',
+        number: 516,
+        title: 'تمديد تسليم',
+        subtitle: 'تطلب من المدرس مهلة زيادة',
+        intro: 'الواجب مش هتلحق تخلصه في الميعاد، فقررت تكلم المدرس. هتقول إنك مش هتخلص، وتشرح السبب، وتطلب يومين زيادة، وتوعد تبعت الواجب في الميعاد الجديد. المدد في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'قابلت المدرس بعد الحصة، فسألك:',
+                them: 'You look worried. Is everything all right?',
+                themAr: 'شكلك قلقان. فيه حاجة؟',
+                choices: ["Not really. I cannot finish the assignment by Sunday.", "Not really. I cannot finish by Sunday the assignment.", "Not really. Cannot I finish the assignment by Sunday."],
+                correct: 0,
+                explain: '"Not really. I cannot finish the assignment by Sunday." يعني "مش أوي. مش هعرف أخلص الواجب قبل يوم الحد.". كلمة by معناها "قبل أو في". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Not really. I cannot finish the assignment by Sunday.', pr: 'نوت ريلي. آي كانوت فينيش ذي أساينمنت باي صنداي', ar: 'مش أوي. مش هعرف أخلص الواجب قبل يوم الحد.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Why? It is only two pages.',
+                themAr: 'ليه؟ دي صفحتين بس.',
+                choices: ["I know, but I have two exams this week.", "I know, but I have this week two exams.", "Know I, but two exams I have this week."],
+                correct: 0,
+                explain: '"I know, but I have two exams this week." يعني "عارف، بس عندي امتحانين الأسبوع ده.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'I know, but I have two exams this week.', pr: 'آي نو، بات آي هاف تو إجزامز ذيس ويك', ar: 'عارف، بس عندي امتحانين الأسبوع ده.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'I see. What do you want to do?',
+                themAr: 'فهمت. عايز تعمل إيه؟',
+                choices: ["Can I have two more days, please?", "Can I have more two days, please?", "Have can I two more days, please?"],
+                correct: 0,
+                explain: '"Can I have two more days, please?" يعني "ممكن تاديني يومين كمان، لو سمحت؟". بنقول two more days مش more two days. الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Can I have two more days, please?', pr: 'كان آي هاف تو مور دايز، بليز', ar: 'ممكن تاديني يومين كمان، لو سمحت؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'All right. Send it by Tuesday.',
+                themAr: 'تمام. ابعتها قبل يوم الثلاثاء.',
+                choices: ["Thank you. I will send it on Tuesday morning.", "Thank you. I will send it Tuesday on morning.", "Thank you. Send will I it on Tuesday morning."],
+                correct: 0,
+                explain: '"Thank you. I will send it on Tuesday morning." يعني "شكراً. هبعتها صباح الثلاثاء.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. I will send it on Tuesday morning.', pr: 'ثانك يو. آي ويل سيند إت أون تيوزداي مورنينج', ar: 'شكراً. هبعتها صباح الثلاثاء.' },
+            },
+        ],
+        phrases: [
+            { en: 'Not really. I cannot finish the assignment by Sunday.', pr: 'نوت ريلي. آي كانوت فينيش ذي أساينمنت باي صنداي', ar: 'مش أوي. مش هعرف أخلص الواجب قبل يوم الحد.' },
+            { en: 'I know, but I have two exams this week.', pr: 'آي نو، بات آي هاف تو إجزامز ذيس ويك', ar: 'عارف، بس عندي امتحانين الأسبوع ده.' },
+            { en: 'Can I have two more days, please?', pr: 'كان آي هاف تو مور دايز، بليز', ar: 'ممكن تاديني يومين كمان، لو سمحت؟' },
+            { en: 'Thank you. I will send it on Tuesday morning.', pr: 'ثانك يو. آي ويل سيند إت أون تيوزداي مورنينج', ar: 'شكراً. هبعتها صباح الثلاثاء.' },
+        ],
+    },
 ];
 
 const quiz = [
