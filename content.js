@@ -26102,6 +26102,57 @@ const lessons = [
             { en: 'Perfect. Thank you.', pr: 'بيرفكت. ثانك يو', ar: 'تمام. شكرًا.' },
         ],
     },
+    {
+        id: 'haircutstyle',
+        number: 512,
+        title: 'عند الحلاق',
+        subtitle: 'تقول للحلاق عايز إيه',
+        intro: 'قعدت عند الحلاق وهتقول له عايز إيه. هتقول القص من الجناب، وتشرح اللي فوق، وتقول إنك مش عايز حلاقة دقن، وتسأل على الحساب. المناسبة في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'قعدت على كرسي الحلاقة، فسألك الحلاق:',
+                them: 'How would you like it?',
+                themAr: 'تحبها إزاي؟',
+                choices: ["Short on the sides and the back, please.", "On the back and the sides short, please.", "The sides and back on short, please."],
+                correct: 0,
+                explain: '"Short on the sides and the back, please." يعني "قصير من الجناب ومن ورا، لو سمحت.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Short on the sides and the back, please.', pr: 'شورت أون ذا سايدز أند ذا باك، بليز', ar: 'قصير من الجناب ومن ورا، لو سمحت.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'And on top?',
+                themAr: 'وفوق؟',
+                choices: ["Not too short. I like it a little long.", "Too not short. A little long I like it.", "Not short too. It a little long like I."],
+                correct: 0,
+                explain: '"Not too short. I like it a little long." يعني "مش قصير أوي. أنا بحبه طويل شوية.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Not too short. I like it a little long.', pr: 'نوت تو شورت. آي لايك إت ا ليتل لونج', ar: 'مش قصير أوي. أنا بحبه طويل شوية.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Do you want a shave too?',
+                themAr: 'تحب تحلق دقنك كمان؟',
+                choices: ["No, thank you. Just the haircut.", "Thank no you. Haircut the just.", "No, you thank. Just haircut the."],
+                correct: 0,
+                explain: '"No, thank you. Just the haircut." يعني "لأ، شكرًا. الحلاقة بس.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'No, thank you. Just the haircut.', pr: 'نو، ثانك يو. جاست ذا هيركت', ar: 'لأ، شكرًا. الحلاقة بس.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'Is that all right?',
+                themAr: 'كده تمام؟',
+                choices: ["Yes, that is perfect. How much is it?", "That yes is perfect. Much how is it?", "Yes, perfect that is. It much how is?"],
+                correct: 0,
+                explain: '"Yes, that is perfect. How much is it?" يعني "أيوه، ده تمام. الحساب كام؟". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Yes, that is perfect. How much is it?', pr: 'يس، ذات إز بيرفكت. هاو ماتش إز إت', ar: 'أيوه، ده تمام. الحساب كام؟' },
+            },
+        ],
+        phrases: [
+            { en: 'Short on the sides and the back, please.', pr: 'شورت أون ذا سايدز أند ذا باك، بليز', ar: 'قصير من الجناب ومن ورا، لو سمحت.' },
+            { en: 'Not too short. I like it a little long.', pr: 'نوت تو شورت. آي لايك إت ا ليتل لونج', ar: 'مش قصير أوي. أنا بحبه طويل شوية.' },
+            { en: 'No, thank you. Just the haircut.', pr: 'نو، ثانك يو. جاست ذا هيركت', ar: 'لأ، شكرًا. الحلاقة بس.' },
+            { en: 'Yes, that is perfect. How much is it?', pr: 'يس، ذات إز بيرفكت. هاو ماتش إز إت', ar: 'أيوه، ده تمام. الحساب كام؟' },
+        ],
+    },
 ];
 
 const quiz = [
