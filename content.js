@@ -26408,6 +26408,57 @@ const lessons = [
             { en: 'You helped me a lot. Call me if you need anything.', pr: 'يو هيلبد مي أ لوت. كول مي إف يو نيد إنيثينج', ar: 'إنت ساعدتني كتير. كلمني لو احتجت أي حاجة.' },
         ],
     },
+    {
+        id: 'showme',
+        number: 518,
+        title: 'طريقة الشاي',
+        subtitle: 'تطلب من صاحبك يوريك إزاي',
+        intro: 'صاحبك بيعمل شاي طعمه حلو، فطلبت منه يوريك الطريقة. هتسأله يوريك، وتسأل عن الكمية والمدة، وتقول إنك هتجربها بكرة. المقادير في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'صاحبك بيعمل شاي في المطبخ وقال:',
+                them: 'It is easy. I make it every morning.',
+                themAr: 'سهلة. بعملها كل صباح.',
+                choices: ["Can you show me how to make it?", "Can you show how me to make it?", "Show can you me how to make it?"],
+                correct: 0,
+                explain: '"Can you show me how to make it?" يعني "ممكن توريني أعملها إزاي؟". بنقول show me how، والجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Can you show me how to make it?', pr: 'كان يو شو مي هاو تو ميك إت', ar: 'ممكن توريني أعملها إزاي؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Sure. First, boil the water.',
+                themAr: 'أكيد. الأول، اسلق المية.',
+                choices: ["All right. How much tea do you put in?", "All right. How much tea you do put in?", "All right. How tea much do you put in?"],
+                correct: 0,
+                explain: '"How much tea do you put in?" يعني "بتحط شاي قد إيه؟". بنسأل عن الكمية بـ how much، والجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'All right. How much tea do you put in?', pr: 'أول رايت. هاو ماتش تي دو يو بوت إن', ar: 'تمام. بتحط شاي قد إيه؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Two spoons for this pot.',
+                themAr: 'معلقتين للبراد ده.',
+                choices: ["And how long do you leave it?", "And how long you do leave it?", "And long how do you leave it?"],
+                correct: 0,
+                explain: '"And how long do you leave it?" يعني "و بتسيبه قد إيه؟". بنسأل عن المدة بـ how long، والجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'And how long do you leave it?', pr: 'آند هاو لونج دو يو ليف إت', ar: 'وبتسيبه قد إيه؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Five minutes, then add the sugar.',
+                themAr: 'خمس دقايق، وبعدين ضيف السكر.',
+                choices: ["Got it. I will try it tomorrow morning.", "Got it. I will try tomorrow it morning.", "Got it. Try will I it tomorrow morning."],
+                correct: 0,
+                explain: '"Got it. I will try it tomorrow morning." يعني "فهمت. هجربها بكرة الصبح.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Got it. I will try it tomorrow morning.', pr: 'جوت إت. آي ويل تراي إت تومورو مورنينج', ar: 'فهمت. هجربها بكرة الصبح.' },
+            },
+        ],
+        phrases: [
+            { en: 'Can you show me how to make it?', pr: 'كان يو شو مي هاو تو ميك إت', ar: 'ممكن توريني أعملها إزاي؟' },
+            { en: 'All right. How much tea do you put in?', pr: 'أول رايت. هاو ماتش تي دو يو بوت إن', ar: 'تمام. بتحط شاي قد إيه؟' },
+            { en: 'And how long do you leave it?', pr: 'آند هاو لونج دو يو ليف إت', ar: 'وبتسيبه قد إيه؟' },
+            { en: 'Got it. I will try it tomorrow morning.', pr: 'جوت إت. آي ويل تراي إت تومورو مورنينج', ar: 'فهمت. هجربها بكرة الصبح.' },
+        ],
+    },
 ];
 
 const quiz = [
