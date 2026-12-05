@@ -26459,6 +26459,57 @@ const lessons = [
             { en: 'Got it. I will try it tomorrow morning.', pr: 'جوت إت. آي ويل تراي إت تومورو مورنينج', ar: 'فهمت. هجربها بكرة الصبح.' },
         ],
     },
+    {
+        id: 'resetpass',
+        number: 519,
+        title: 'نسيت كلمة السر',
+        subtitle: 'تتكلم مع الدعم الفني',
+        intro: 'مش عارف تدخل على حسابك، فاتصلت بالدعم الفني. هتقول المشكلة، وتسمع الحل، وتسأل عن الكود، وتغيّر كلمة السر. المدد في الدرس مثال للتدريب.',
+        steps: [
+            {
+                scene: 'رد عليك موظف الدعم وقال:',
+                them: 'Support. How can I help you?',
+                themAr: 'الدعم الفني. أساعدك إزاي؟',
+                choices: ["Hello. I cannot log in to my account.", "Hello. I cannot log in my account to.", "Hello. Log cannot I in to my account."],
+                correct: 0,
+                explain: '"Hello. I cannot log in to my account." يعني "أهلاً. مش عارف أدخل على حسابي.". بنقول log in to، والجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Hello. I cannot log in to my account.', pr: 'هيلو. آي كانوت لوج إن تو ماي أكاونت', ar: 'أهلاً. مش عارف أدخل على حسابي.' },
+            },
+            {
+                scene: 'سألك:',
+                them: 'What happens when you try?',
+                themAr: 'بيحصل إيه لما تحاول؟',
+                choices: ["It says my password is wrong.", "It says my password wrong is.", "Says it my password is wrong."],
+                correct: 0,
+                explain: '"It says my password is wrong." يعني "بيقول إن كلمة السر غلط.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'It says my password is wrong.', pr: 'إت سيز ماي باسوورد إز رونج', ar: 'بيقول إن كلمة السر غلط.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'All right. I will send a code to your phone.',
+                themAr: 'تمام. هبعتلك كود على تليفونك.',
+                choices: ["Thank you. How long does the code take?", "Thank you. How long the code does take?", "Thank you. How does long the code take?"],
+                correct: 0,
+                explain: '"How long does the code take?" يعني "الكود بياخد وقت قد إيه؟". السؤال بـ how long، والجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'Thank you. How long does the code take?', pr: 'ثانك يو. هاو لونج داز ذا كود تيك', ar: 'شكراً. الكود بياخد وقت قد إيه؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'A minute. Then change your password.',
+                themAr: 'دقيقة. وبعدين غيّر كلمة السر.',
+                choices: ["All right. I will do it now.", "All right. I will do now it.", "All right. Do will I it now."],
+                correct: 0,
+                explain: '"All right. I will do it now." يعني "تمام. هعملها دلوقتي.". الجملة الأولى هي الصح، والتانيتين غلط في ترتيب الكلمات.',
+                phrase: { en: 'All right. I will do it now.', pr: 'أول رايت. آي ويل دو إت ناو', ar: 'تمام. هعملها دلوقتي.' },
+            },
+        ],
+        phrases: [
+            { en: 'Hello. I cannot log in to my account.', pr: 'هيلو. آي كانوت لوج إن تو ماي أكاونت', ar: 'أهلاً. مش عارف أدخل على حسابي.' },
+            { en: 'It says my password is wrong.', pr: 'إت سيز ماي باسوورد إز رونج', ar: 'بيقول إن كلمة السر غلط.' },
+            { en: 'Thank you. How long does the code take?', pr: 'ثانك يو. هاو لونج داز ذا كود تيك', ar: 'شكراً. الكود بياخد وقت قد إيه؟' },
+            { en: 'All right. I will do it now.', pr: 'أول رايت. آي ويل دو إت ناو', ar: 'تمام. هعملها دلوقتي.' },
+        ],
+    },
 ];
 
 const quiz = [
