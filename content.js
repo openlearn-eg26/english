@@ -27479,6 +27479,57 @@ const lessons = [
             { en: 'Okay. Can you bring some boxes with you?', pr: 'أوكيه. كان يو برينج سام بوكسيز ويذ يو', ar: 'تمام. تقدر تجيب معاك كراتين؟' },
         ],
     },
+    {
+        id: 'billdispute',
+        number: 539,
+        title: 'شكوى على الفاتورة',
+        subtitle: 'تعترض على فاتورة الموبايل',
+        intro: 'فاتورة الموبايل جت غالية، وبتكلم خدمة العملاء. هتقول إن الفاتورة عالية، وتدي الرقم، وتقول إنك ما استخدمتش النت، وتطلب رقم مرجعي للشكوى. الأسعار في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'موظف خدمة العملاء قالك:',
+                them: 'Good morning. This is customer service. How can I help?',
+                themAr: 'صباح الخير. دي خدمة العملاء. أقدر أساعدك في إيه؟',
+                choices: ["My bill this month is much higher than usual.", "My bill this month is much high than usual.", "My bill this month is much more higher than usual."],
+                correct: 0,
+                explain: 'المقارنة بـmuch higher، مش much high ولا much more higher. الجملة الأولى هي الصح، والتانيتين فيهم غلط في المقارنة.',
+                phrase: { en: 'My bill this month is much higher than usual.', pr: 'ماي بيل ذيس مانث إز ماتش هاير ذان يوجوال', ar: 'فاتورتي الشهر ده أعلى بكتير من العادة.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Can you give me your phone number, please?',
+                themAr: 'ممكن تديني رقم التليفون؟',
+                choices: ["Yes, it is on the bill here.", "Yes, it is in the bill here.", "Yes, it is at the bill here."],
+                correct: 0,
+                explain: 'الرقم بيكون on the bill. الجملة الأولى هي الصح، والتانيتين فيهم in و at بدل on.',
+                phrase: { en: 'Yes, it is on the bill here.', pr: 'يس، إت إز أون ذا بيل هير', ar: 'أيوه، موجود على الفاتورة هنا.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'I see two extra charges for internet.',
+                themAr: 'شايف رسومين زيادة على الإنترنت.',
+                choices: ["I did not use internet outside the house.", "I did not used internet outside the house.", "I not use internet outside the house."],
+                correct: 0,
+                explain: 'بعد did بنستخدم الفعل الأساسي use مش used، ولازم did not. الجملة الأولى هي الصح، والتانية فيها used، والتالتة ناقصة did.',
+                phrase: { en: 'I did not use internet outside the house.', pr: 'آي ديد نوت يوز إنترنت أوتسايد ذا هاوس', ar: 'أنا ما استخدمتش نت برة البيت.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'I will open a complaint and someone will call you in two days.',
+                themAr: 'هفتح شكوى وحد هيكلمك في خلال يومين.',
+                choices: ["Thank you. Can I have a reference number?", "Thank you. Can I have reference number?", "Thank you. Can I has a reference number?"],
+                correct: 0,
+                explain: 'مع can بنقول can I have، ومحتاجة a. الجملة الأولى هي الصح، والتانية ناقصة a، والتالتة فيها has.',
+                phrase: { en: 'Thank you. Can I have a reference number?', pr: 'ثانك يو. كان آي هاف أ ريفرنس نامبر', ar: 'شكراً. ممكن رقم مرجعي؟' },
+            },
+        ],
+        phrases: [
+            { en: 'My bill this month is much higher than usual.', pr: 'ماي بيل ذيس مانث إز ماتش هاير ذان يوجوال', ar: 'فاتورتي الشهر ده أعلى بكتير من العادة.' },
+            { en: 'Yes, it is on the bill here.', pr: 'يس، إت إز أون ذا بيل هير', ar: 'أيوه، موجود على الفاتورة هنا.' },
+            { en: 'I did not use internet outside the house.', pr: 'آي ديد نوت يوز إنترنت أوتسايد ذا هاوس', ar: 'أنا ما استخدمتش نت برة البيت.' },
+            { en: 'Thank you. Can I have a reference number?', pr: 'ثانك يو. كان آي هاف أ ريفرنس نامبر', ar: 'شكراً. ممكن رقم مرجعي؟' },
+        ],
+    },
 ];
 
 const quiz = [
