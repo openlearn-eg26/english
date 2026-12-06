@@ -27377,6 +27377,57 @@ const lessons = [
             { en: 'Can I drive with the old one until then?', pr: 'كان آي درايف ويذ ذي أولد وان أنتيل ذين', ar: 'أقدر أسوق بالرخصة القديمة لحد ساعتها؟' },
         ],
     },
+    {
+        id: 'visarequest',
+        number: 537,
+        title: 'تقديم طلب تأشيرة',
+        subtitle: 'تقدم طلب فيزا في السفارة',
+        intro: 'رحت السفارة تقدم طلب تأشيرة. هتطلع الباسبور، وتقول سبب السفر، وتقول هتقعد قد إيه، وتسأل تستلم الباسبور إمتى. المواعيد والمدد في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'الموظف في السفارة قالك:',
+                them: 'Good morning. Do you have an appointment?',
+                themAr: 'صباح الخير. عندك ميعاد؟',
+                choices: ["Yes, at ten o'clock. Here is my passport.", "Yes, at ten o'clock. Here is my passport it.", "Yes, at ten o'clock. Here is passport my."],
+                correct: 0,
+                explain: 'بنقول here is my passport: my بتيجي قبل الاسم. الجملة الأولى هي الصح، والتانية فيها it زيادة، والتالتة ترتيبها غلط.',
+                phrase: { en: 'Yes, at ten o\'clock. Here is my passport.', pr: 'يس، آت تين أوكلوك. هير إز ماي باسبورت', ar: 'أيوه، الساعة عشرة. اتفضل الباسبور بتاعي.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Thank you. What is the purpose of your visit?',
+                themAr: 'شكراً. سبب الزيارة إيه؟',
+                choices: ["I am going for a short holiday.", "I go for a short holiday.", "I am go for a short holiday."],
+                correct: 0,
+                explain: 'لما بتتكلم عن خطة قريبة بنقول I am going. الجملة الأولى هي الصح، والتانية في المضارع البسيط، والتالتة فيها am go.',
+                phrase: { en: 'I am going for a short holiday.', pr: 'آي آم جوينج فور أ شورت هوليداي', ar: 'مسافر أجازة قصيرة.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'How long will you stay?',
+                themAr: 'هتقعد قد إيه؟',
+                choices: ["For ten days, in June.", "For ten days, on June.", "For ten days, at June."],
+                correct: 0,
+                explain: 'مع الشهور بنقول in: in June. الجملة الأولى هي الصح، والتانيتين فيهم on و at بدل in.',
+                phrase: { en: 'For ten days, in June.', pr: 'فور تين دايز، إن جون', ar: 'عشرة أيام، في يونيو.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Okay. Please pay the fee and come back on Thursday for the passport.',
+                themAr: 'تمام. ادفع الرسوم وارجع الخميس تستلم الباسبور.',
+                choices: ["What time can I collect it?", "What time I can collect it?", "What time can I collect?"],
+                correct: 0,
+                explain: 'السؤال: what time بعدين can بعدين I بعدين collect بعدين it. الجملة الأولى هي الصح، والتانية ترتيبها غلط، والتالتة ناقصة it.',
+                phrase: { en: 'What time can I collect it?', pr: 'ووت تايم كان آي كوليكت إت', ar: 'أستلمه الساعة كام؟' },
+            },
+        ],
+        phrases: [
+            { en: 'Yes, at ten o\'clock. Here is my passport.', pr: 'يس، آت تين أوكلوك. هير إز ماي باسبورت', ar: 'أيوه، الساعة عشرة. اتفضل الباسبور بتاعي.' },
+            { en: 'I am going for a short holiday.', pr: 'آي آم جوينج فور أ شورت هوليداي', ar: 'مسافر أجازة قصيرة.' },
+            { en: 'For ten days, in June.', pr: 'فور تين دايز، إن جون', ar: 'عشرة أيام، في يونيو.' },
+            { en: 'What time can I collect it?', pr: 'ووت تايم كان آي كوليكت إت', ar: 'أستلمه الساعة كام؟' },
+        ],
+    },
 ];
 
 const quiz = [
