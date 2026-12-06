@@ -27428,6 +27428,57 @@ const lessons = [
             { en: 'What time can I collect it?', pr: 'ووت تايم كان آي كوليكت إت', ar: 'أستلمه الساعة كام؟' },
         ],
     },
+    {
+        id: 'movers',
+        number: 538,
+        title: 'شركة نقل العفش',
+        subtitle: 'تتفق على النقل والسعر',
+        intro: 'بتنقل شقة، وبتتفق مع شركة نقل. هتقول إمتى هتنقل، وتقول عندك كام أوضة، وتسأل عن الأسانسير، وتطلب كراتين. الأيام والأسعار في الدرس أمثلة للتدريب.',
+        steps: [
+            {
+                scene: 'موظف شركة النقل قالك:',
+                them: 'Good morning. How can I help you?',
+                themAr: 'صباح الخير. أقدر أساعدك في إيه؟',
+                choices: ["I am moving to a new flat next Saturday.", "I move to a new flat next Saturday.", "I am move to a new flat next Saturday."],
+                correct: 0,
+                explain: 'لما بتتكلم عن خطة قريبة بنقول am moving. الجملة الأولى هي الصح، والتانية في المضارع البسيط، والتالتة فيها am move.',
+                phrase: { en: 'I am moving to a new flat next Saturday.', pr: 'آي آم موفينج تو أ نيو فلات نيكست ساترداي', ar: 'هناكل شقة جديدة السبت الجاي.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'How many rooms do you have?',
+                themAr: 'عندك كام أوضة؟',
+                choices: ["Two bedrooms and one living room.", "Two bedroom and one living room.", "Two bedrooms and one living rooms."],
+                correct: 0,
+                explain: 'مع two بنجمع bedrooms، ومع one بنسيب الاسم مفرد. الجملة الأولى هي الصح، والتانية فيها bedroom مفرد، والتالتة فيها living rooms.',
+                phrase: { en: 'Two bedrooms and one living room.', pr: 'تو بيدرومز أند وان ليفينج روم', ar: 'أوضتين نوم وريسبشن.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Is there a lift in both buildings?',
+                themAr: 'في أسانسير في العمارتين؟',
+                choices: ["There is a lift in the new one, but not in the old one.", "There is a lift in the new one, but no in the old one.", "There are a lift in the new one, but not in the old one."],
+                correct: 0,
+                explain: 'بنقول there is a lift، وبنقول but not مش but no. الجملة الأولى هي الصح، والتانية فيها but no، والتالتة فيها are مع a lift.',
+                phrase: { en: 'There is a lift in the new one, but not in the old one.', pr: 'ذير إز أ ليفت إن ذا نيو وان، بات نوت إن ذي أولد وان', ar: 'في أسانسير في الجديدة، بس مش في القديمة.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'That will cost more. We can come at eight in the morning.',
+                themAr: 'ده هيكلف أكتر. نقدر نيجي تمانية الصبح.',
+                choices: ["Okay. Can you bring some boxes with you?", "Okay. Can you bring some boxes with?", "Okay. Can you bringing some boxes with you?"],
+                correct: 0,
+                explain: 'بعد can الفعل من غير ing: can you bring، ولازم with you في الآخر. الجملة الأولى هي الصح، والتانية ناقصة you، والتالتة فيها bringing.',
+                phrase: { en: 'Okay. Can you bring some boxes with you?', pr: 'أوكيه. كان يو برينج سام بوكسيز ويذ يو', ar: 'تمام. تقدر تجيب معاك كراتين؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I am moving to a new flat next Saturday.', pr: 'آي آم موفينج تو أ نيو فلات نيكست ساترداي', ar: 'هناكل شقة جديدة السبت الجاي.' },
+            { en: 'Two bedrooms and one living room.', pr: 'تو بيدرومز أند وان ليفينج روم', ar: 'أوضتين نوم وريسبشن.' },
+            { en: 'There is a lift in the new one, but not in the old one.', pr: 'ذير إز أ ليفت إن ذا نيو وان، بات نوت إن ذي أولد وان', ar: 'في أسانسير في الجديدة، بس مش في القديمة.' },
+            { en: 'Okay. Can you bring some boxes with you?', pr: 'أوكيه. كان يو برينج سام بوكسيز ويذ يو', ar: 'تمام. تقدر تجيب معاك كراتين؟' },
+        ],
+    },
 ];
 
 const quiz = [
