@@ -27530,6 +27530,57 @@ const lessons = [
             { en: 'Thank you. Can I have a reference number?', pr: 'ثانك يو. كان آي هاف أ ريفرنس نامبر', ar: 'شكراً. ممكن رقم مرجعي؟' },
         ],
     },
+    {
+        id: 'healthcover',
+        number: 540,
+        title: 'التأمين الصحي',
+        subtitle: 'تسأل التأمين بيغطي إيه',
+        intro: 'بتسأل شركة التأمين الصحي بتغطي إيه. هتدي رقم البوليصة، وتسأل لو لازم تدفع الأول، وتسأل عن علاج الأسنان. الكلام هنا عن التغطية بس، مش نصيحة طبية.',
+        steps: [
+            {
+                scene: 'موظف التأمين قالك:',
+                them: 'Good morning. How can I help you?',
+                themAr: 'صباح الخير. أقدر أساعدك في إيه؟',
+                choices: ["I want to know what my health insurance covers.", "I want to know what my health insurance cover.", "I want know what my health insurance covers."],
+                correct: 0,
+                explain: 'بعد want بنحط to، ومع insurance بنقول covers بـs. الجملة الأولى هي الصح، والتانية ناقصة s، والتالتة ناقصة to.',
+                phrase: { en: 'I want to know what my health insurance covers.', pr: 'آي وانت تو نو ووت ماي هيلث إنسيورنس كافرز', ar: 'عايز أعرف التأمين الصحي بيغطي إيه.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'Can I have your policy number, please?',
+                themAr: 'ممكن رقم البوليصة؟',
+                choices: ["Yes, it is on this card.", "Yes, it is in this card.", "Yes, it is at this card."],
+                correct: 0,
+                explain: 'الرقم بيكون on the card. الجملة الأولى هي الصح، والتانيتين فيهم in و at بدل on.',
+                phrase: { en: 'Yes, it is on this card.', pr: 'يس، إت إز أون ذيس كارد', ar: 'أيوه، موجود على الكارت ده.' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'You are covered for check-ups and blood tests.',
+                themAr: 'إنت متغطي في الكشف والتحاليل.',
+                choices: ["Do I need to pay first and get the money back?", "Do I need pay first and get the money back?", "I need to pay first and get the money back?"],
+                correct: 0,
+                explain: 'السؤال بيبدأ بـDo، وبعد need بنحط to: need to pay. الجملة الأولى هي الصح، والتانية ناقصة to، والتالتة ناقصة Do.',
+                phrase: { en: 'Do I need to pay first and get the money back?', pr: 'دو آي نيد تو باي فيرست أند جيت ذا ماني باك', ar: 'لازم أدفع الأول وأسترد الفلوس؟' },
+            },
+            {
+                scene: 'قالك:',
+                them: 'No. Just show the card at the clinic.',
+                themAr: 'لأ. بس ورّي الكارت في العيادة.',
+                choices: ["Great. Is dental treatment included?", "Great. Is dental treatment include?", "Great. Dental treatment is included?"],
+                correct: 0,
+                explain: 'السؤال بيبدأ بـIs، وبنقول included. الجملة الأولى هي الصح، والتانية فيها include، والتالتة ناقصة Is في الأول.',
+                phrase: { en: 'Great. Is dental treatment included?', pr: 'جريت. إز دينتال تريتمنت إنكلودد', ar: 'تمام. علاج الأسنان مشمول؟' },
+            },
+        ],
+        phrases: [
+            { en: 'I want to know what my health insurance covers.', pr: 'آي وانت تو نو ووت ماي هيلث إنسيورنس كافرز', ar: 'عايز أعرف التأمين الصحي بيغطي إيه.' },
+            { en: 'Yes, it is on this card.', pr: 'يس، إت إز أون ذيس كارد', ar: 'أيوه، موجود على الكارت ده.' },
+            { en: 'Do I need to pay first and get the money back?', pr: 'دو آي نيد تو باي فيرست أند جيت ذا ماني باك', ar: 'لازم أدفع الأول وأسترد الفلوس؟' },
+            { en: 'Great. Is dental treatment included?', pr: 'جريت. إز دينتال تريتمنت إنكلودد', ar: 'تمام. علاج الأسنان مشمول؟' },
+        ],
+    },
 ];
 
 const quiz = [
