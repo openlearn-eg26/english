@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://openlearn-eg26.github.io/english/sitemap.xml
